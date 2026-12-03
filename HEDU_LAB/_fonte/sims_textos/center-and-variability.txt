@@ -1,0 +1,90 @@
+# Rótulos do simulador PhET "center-and-variability" em português do Brasil (chave interna = texto que aparece na tela)
+center-and-variability.title = Centro e Variabilidade
+dataValuesInMeters = Valores dos Dados (em metros):
+distanceInMetersAccordionBoxTitle = Distância do Chute (em metros)
+distanceInMetersChartLabel = Distância (em metros)
+dotPlot = Pontos
+interquartileRangeIQR = Intervalo Interquartil (IIQ)
+intervalTool = Barra de Intervalo
+iqr = IIQ
+iqrDescription = O <strong>intervalo interquartil (IIQ)</strong> indica a dispersão dos 50% dados centrais.
+iqrEqualsIQRUnitsPattern = IIQ = {{iqr}} {{units}}
+iqrEqualsQ3MinusQ3Pattern = IIQ = {{q3}} – {{q1}}
+iqrEqualsUnknown = IIQ = ?
+iqrEqualsValueMPattern = IIQ = {{value}} m
+keyboardHelpDialog.endOfNumberLine = fim da linha numérica
+keyboardHelpDialog.grabOrReleaseBall = Bola
+keyboardHelpDialog.jumpBallToTickMark = Pular a bola até o marcador
+keyboardHelpDialog.jumpToEndOfNumberLine = Pular para o fim da linha numérica
+keyboardHelpDialog.jumpToStartOfNumberLine = Pular para o início da linha numérica
+keyboardHelpDialog.meanAndMedianScreen.moveInLargerSteps = Mover a passos largos
+keyboardHelpDialog.meanAndMedianScreen.movePredictMeanInSmallerSteps = Mover previsão de média em pequenos passos
+keyboardHelpDialog.meanAndMedianScreen.movePredictMeanOrMedian = Mover Previsão de Média ou Mediana
+keyboardHelpDialog.meanAndMedianScreen.movePredictionPointer = Mover apontador de previsão
+keyboardHelpDialog.medianScreen.grabOrReleaseBallOrCard = Bola ou Cartão
+keyboardHelpDialog.medianScreen.jumpToEndOfCardsOrNumberLine = Ir para o final dos cartões ou da linha numérica
+keyboardHelpDialog.medianScreen.jumpToStartOfCardsOrNumberLine = Ir para o início dos cartões ou da linha numérica
+keyboardHelpDialog.medianScreen.moveGrabbedBallOrCard = Segurar a Bola ou o Cartão para mover
+keyboardHelpDialog.medianScreen.moveGrabbedBallOrCardTitle = Agarrar a Bola ou o Cartão
+keyboardHelpDialog.medianScreen.movePredictMedian = Mover Previsão de Mediana
+keyboardHelpDialog.medianScreen.predictMedian = Previsão de Mediana
+keyboardHelpDialog.move = Mover
+keyboardHelpDialog.moveGrabbedBall = Mover a bola agarrada
+keyboardHelpDialog.moveGrabbedBallTitle = Agarrar a Bola
+keyboardHelpDialog.moveInLargerSteps = Move a passos largos
+keyboardHelpDialog.startOfNumberLine = início da linha numérica
+keyboardHelpDialog.variabilityScreen.movePointerIntervalHandleOrIntervalBlock = Mover as Alças ou os Blocos de Intervalo ou o Apontador
+keyboardHelpDialog.variabilityScreen.object = objeto
+kickValuePattern = Chute {{value}}
+linePlot = Linha
+mad = DMA
+madDescription = <strong>Desvio médio absoluto (DMA)</strong> é a média da distância de cada ponto até a média do conjunto de dados.
+madEquals = DMA =
+madEqualsMADMetersPattern = DMA = {{mad}} metros
+madEqualsUnknown = DMA = ?
+madEqualsValueMPattern = DMA = {{value}} m
+max = máx
+maxKicks = Máximo de Chutes
+maxKicksDescription = Determina o número máximo de chutes permitidos para todas as telas. O número máximo de chutes na tela Mediana é 15.
+mean = Média
+meanAbsoluteDeviationMAD = Desvio Médio Absoluto (DMA)
+meanAndMedianQuestion = Como cada chute influencia a média e a mediana?
+meanDescription = <strong>Média</strong> é a média aritmética simples de todos os valores em qualquer conjunto de dados.
+meanEquals = Média =
+meanEqualsUnknown = Média = ?
+meanEqualsValueMPattern = Média = {{value}} m
+meanEqualsValueMetersPattern = Média = {{value}} metros
+median = Mediana
+medianDescription = <strong>Mediana</strong> é o número que divide ao meio um conjunto de dados ordenados.
+medianEqualsUnknown = Mediana = ?
+medianEqualsValueMPattern = Mediana = {{value}} m
+medianEqualsValuePattern = Mediana = {{value}}
+medianEqualsValueUnitsPattern = Mediana = {{value}} {{units}}
+medianQuestion = Qual é a distância típica do chute?
+meter = metro
+meters = metros
+min = mín
+needAtLeastFiveKicks = São necessários ao menos 5 chutes
+outliers = Valores Discrepantes
+outliersDescription = Mostra valores discrepantes no diagrama de caixa ("boxplot") como marcações, em vez de incluí-los no fio de bigode ("whisker").
+plotType = Tipo de Gráfico
+pointer = Apontador
+predictMean = Predizer Média
+predictMedian = Predizer Mediana
+q1 = Q1
+q3 = Q3
+range = Faixa
+rangeDescription = <strong>Faixa</strong> (ou intervalo) é a distância entre os pontos mínimo e máximo dos dados.
+rangeEqualsMaxMinusMinPattern = Faixa = {{max}} – {{min}}
+rangeEqualsRangeUnitsPattern = Faixa = {{range}} {{units}}
+rangeEqualsUnknown = Faixa = ?
+rangeEqualsValueMPattern = Faixa = {{value}} m
+screen.meanAndMedian = Média & Mediana
+screen.median = Mediana
+screen.variability = Variabilidade
+sortData = Ordenar Dados
+valueKicksPattern = {{value}} chutes
+valueUnknown = ?
+variabilityQuestion = Quão espalhadas estão as distâncias dos chutes?
+youSortedTheData = Você classificou os dados!
+needAtLeastOneKick = Precisa chutar ao menos uma vez

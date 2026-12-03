@@ -1,0 +1,22 @@
+# Rótulos do simulador PhET "diffusion" em português do Brasil (chave interna = texto que aparece na tela)
+diffusion.title = Difusão
+atmospheres = atm
+centerOfMass = Centro de Massa
+data = Dados
+initialTemperatureK = Temperatura Inicial (K)
+kilopascals = kPa
+massAMU = Massa (u)
+nanometers = nm
+numberOfParticles = Número de Partículas
+particleFlowRate = Taxa de Fluxo de Partículas
+picoseconds = ps
+pressure = Pressão
+radiusPm = Raio (pm)
+removeDivider = Remover Divisor
+resetDivider = Reiniciar Divisor
+scale = Escala
+screen.diffusion = Difusão
+stopwatch = Cronômetro
+tAvg = T<sub>média</sub> = {{value}}
+tAvgK = T<sub>média</sub> = {{value}} K
+valueUnits = {{value}} {{units}}

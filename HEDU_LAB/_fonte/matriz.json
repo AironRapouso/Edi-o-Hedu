@@ -1,0 +1,61 @@
+{
+  "labs": [
+    {"id": "fisica", "nome": "Física", "lema": "Movimento, energia e fenômenos físicos", "cor": "#4285F4", "aulas": [
+      {"n": 1, "objeto": "Força e movimento", "sim": "forces-and-motion-basics", "sim_nome": "Forças e Movimento: Noções Básicas", "bncc": ["EM13CNT101"]},
+      {"n": 2, "objeto": "Conservação da energia", "sim": "energy-skate-park", "sim_nome": "Energia na Pista de Skate", "bncc": ["EM13CNT101"], "piloto": "Para onde vai a energia?"},
+      {"n": 3, "objeto": "Cinemática: lançamento de projéteis", "sim": "projectile-motion", "sim_nome": "Movimento de Projétil", "bncc": ["EM13CNT101"]},
+      {"n": 4, "objeto": "Ondulatória", "sim": "wave-on-a-string", "sim_nome": "Onda em Corda", "bncc": ["EM13CNT301"]},
+      {"n": 5, "objeto": "Termodinâmica: comportamento dos gases", "sim": "gas-properties", "sim_nome": "Propriedades dos Gases", "bncc": ["EM13CNT102"]},
+      {"n": 6, "objeto": "Eletricidade: circuitos", "sim": "circuit-construction-kit-dc", "sim_nome": "Kit para Montar Circuito DC", "bncc": ["EM13CNT107"]}
+    ]},
+    {"id": "matematica", "nome": "Matemática", "lema": "Funções, álgebra e geometria", "cor": "#EA4335", "aulas": [
+      {"n": 1, "objeto": "Função afim", "sim": "graphing-lines", "sim_nome": "Traçando Retas", "bncc": ["EM13MAT501"]},
+      {"n": 2, "objeto": "Função quadrática", "sim": "graphing-quadratics", "sim_nome": "Gráfico de Quadráticas", "bncc": ["EM13MAT502"], "piloto": "A matemática por trás das trajetórias"},
+      {"n": 3, "objeto": "Máximos e mínimos", "sim": "graphing-quadratics", "sim_nome": "Gráfico de Quadráticas", "bncc": ["EM13MAT503"]},
+      {"n": 4, "objeto": "Razão e proporcionalidade", "sim": "proportion-playground", "sim_nome": "Parque da Proporção", "bncc": ["EM13MAT314"]},
+      {"n": 5, "objeto": "Geometria e medidas: área e perímetro", "sim": "area-builder", "sim_nome": "Construtor de Área", "bncc": ["EM13MAT201"]},
+      {"n": 6, "objeto": "Trigonometria", "sim": "trig-tour", "sim_nome": "Tour Trigonométrico", "bncc": ["EM13MAT306"]}
+    ]},
+    {"id": "estatistica", "nome": "Estatística", "lema": "Dados, probabilidades e previsões", "cor": "#FBBC05", "aulas": [
+      {"n": 1, "objeto": "Média aritmética", "sim": "mean-share-and-balance", "sim_nome": "Média: Distribuição e Equilíbrio", "bncc": ["EM13MAT316"]},
+      {"n": 2, "objeto": "Mediana e dispersão", "sim": "center-and-variability", "sim_nome": "Centro e Variabilidade", "bncc": ["EM13MAT316"]},
+      {"n": 3, "objeto": "Probabilidade", "sim": "plinko-probability", "sim_nome": "Probabilidade Plinko", "bncc": ["EM13MAT311"], "piloto": "É sorte ou probabilidade?"},
+      {"n": 4, "objeto": "Eventos aleatórios sucessivos", "sim": "plinko-probability", "sim_nome": "Probabilidade Plinko", "bncc": ["EM13MAT312"]},
+      {"n": 5, "objeto": "Correlação entre variáveis", "sim": "least-squares-regression", "sim_nome": "Regressão por Quadrados Mínimos", "bncc": ["EM13MAT510"]},
+      {"n": 6, "objeto": "Amostragem e incerteza", "sim": "projectile-sampling-distributions", "sim_nome": "Distribuição Amostral de Projéteis", "bncc": ["EM13MAT102"]}
+    ]},
+    {"id": "quimica", "nome": "Química", "lema": "Matéria e transformações", "cor": "#34A853", "aulas": [
+      {"n": 1, "objeto": "Estrutura atômica", "sim": "build-an-atom", "sim_nome": "Monte um Átomo", "bncc": ["EM13CNT301"]},
+      {"n": 2, "objeto": "Estados físicos da matéria", "sim": "states-of-matter", "sim_nome": "Estados da Matéria", "bncc": ["EM13CNT101"]},
+      {"n": 3, "objeto": "Reações químicas e conservação da massa", "sim": "balancing-chemical-equations", "sim_nome": "Balanceamento de Equações Químicas", "bncc": ["EM13CNT101"], "piloto": "A matéria não desaparece"},
+      {"n": 4, "objeto": "Estequiometria", "sim": "reactants-products-and-leftovers", "sim_nome": "Reagentes, Produtos e Excesso", "bncc": ["EM13CNT101"]},
+      {"n": 5, "objeto": "Soluções e concentração", "sim": "molarity", "sim_nome": "Molaridade", "bncc": ["EM13CNT301"]},
+      {"n": 6, "objeto": "Ácidos, bases e pH", "sim": "ph-scale", "sim_nome": "Escala de pH", "bncc": ["EM13CNT104"]}
+    ]},
+    {"id": "terra-espaco", "nome": "Terra e Espaço", "lema": "Astronomia, gravitação e clima", "cor": "#4285F4", "aulas": [
+      {"n": 1, "objeto": "Sistema Solar", "sim": "my-solar-system", "sim_nome": "Meu Sistema Solar", "bncc": ["EM13CNT204"]},
+      {"n": 2, "objeto": "Gravitação universal", "sim": "gravity-force-lab", "sim_nome": "Laboratório de Força Gravitacional", "bncc": ["EM13CNT204"]},
+      {"n": 3, "objeto": "Movimentos orbitais", "sim": "gravity-and-orbits", "sim_nome": "Gravidade e Órbitas", "bncc": ["EM13CNT204"], "piloto": "Por que os planetas não caem no Sol?"},
+      {"n": 4, "objeto": "Leis de Kepler", "sim": "keplers-laws", "sim_nome": "Leis de Kepler", "bncc": ["EM13CNT204"]},
+      {"n": 5, "objeto": "Efeito estufa e clima", "sim": "greenhouse-effect", "sim_nome": "Efeito Estufa", "bncc": ["EM13CNT203"]},
+      {"n": 6, "objeto": "Atmosfera e equilíbrio térmico", "sim": "greenhouse-effect", "sim_nome": "Efeito Estufa", "bncc": ["EM13CNT105"]}
+    ]},
+    {"id": "biologia", "nome": "Biologia", "lema": "Vida, evolução e meio ambiente", "cor": "#34A853", "aulas": [
+      {"n": 1, "objeto": "Transporte celular", "sim": "membrane-transport", "sim_nome": "Transporte Celular", "bncc": ["EM13CNT202"]},
+      {"n": 2, "objeto": "Difusão molecular", "sim": "diffusion", "sim_nome": "Difusão", "bncc": ["EM13CNT202"]},
+      {"n": 3, "objeto": "Expressão genética", "sim": "gene-expression-essentials", "sim_nome": "Fundamentos da Expressão Genética", "bncc": ["EM13CNT202"]},
+      {"n": 4, "objeto": "Evolução biológica", "sim": "natural-selection", "sim_nome": "Seleção Natural", "bncc": ["EM13CNT201"], "piloto": "Como as espécies evoluem?"},
+      {"n": 5, "objeto": "Adaptação e biodiversidade", "sim": "natural-selection", "sim_nome": "Seleção Natural", "bncc": ["EM13CNT206"]},
+      {"n": 6, "objeto": "Sistema nervoso: o neurônio", "sim": "neuron", "sim_nome": "Neurônio", "bncc": ["EM13CNT202"]}
+    ]}
+  ],
+  "rota": [
+    {"id": "problematizacao", "nome": "Problematização", "min": 3, "desc": "Áudio de abertura e conexão com a realidade."},
+    {"id": "fundamentacao", "nome": "Fundamentação teórica", "min": 7, "desc": "Explicação narrada dos conceitos essenciais."},
+    {"id": "hipoteses", "nome": "Formulação de hipóteses", "min": 5, "desc": "O estudante prevê o que acontecerá."},
+    {"id": "experimentacao", "nome": "Experimentação", "min": 15, "desc": "Interação orientada com o simulador."},
+    {"id": "desafio", "nome": "Desafio de aprendizagem", "min": 10, "desc": "Aplicação dos conceitos em uma situação-problema."},
+    {"id": "avaliacao", "nome": "Avaliação", "min": 7, "desc": "Verificação da compreensão."},
+    {"id": "sintese", "nome": "Síntese", "min": 3, "desc": "Registro das descobertas e conclusões."}
+  ]
+}

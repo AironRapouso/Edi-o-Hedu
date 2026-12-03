@@ -1,0 +1,24 @@
+# Rótulos do simulador PhET "area-builder" em português do Brasil (chave interna = texto que aparece na tela)
+aSolution = Uma solução
+aSolutionColon = Uma solução:
+area = Área:
+area-builder.title = Construtor de Área
+areaEquals = área = {0}
+areaQuestion = Área?
+buildIt = Monte!
+chooseYourLevel = Escolha o nível!
+explore = Explore
+findTheArea = Encontre a área
+game = Jogo
+invalidValue = --
+level = Nível {0}
+pattern.0challenge.1max = {0} de {1}
+perimeter = Perímetro:
+perimeterEquals = perímetro = {0}
+solution = Solução
+solutionColon = Solução:
+startOver = Reiniciar
+values = Valores
+youBuilt = Você fez:
+youEntered = Você colocou:
+yourGoal = Seu objetivo:

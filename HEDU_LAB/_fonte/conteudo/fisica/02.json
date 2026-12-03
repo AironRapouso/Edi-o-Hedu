@@ -1,0 +1,344 @@
+{
+  "id": "fis-02",
+  "lab": "fisica",
+  "numero": 2,
+  "titulo": "Para onde vai a energia?",
+  "objeto": "Conservação da energia",
+  "resumo": "Um skatista, uma pista e três gráficos para descobrir que a energia nunca some: ela só muda de forma.",
+  "bncc": [
+    "EM13CNT101"
+  ],
+  "objetivos": [
+    "Diferenciar energia potencial gravitacional, energia cinética e energia térmica.",
+    "Explicar o sobe e desce de um corpo usando a conservação da energia mecânica.",
+    "Reconhecer o papel do atrito na transformação de energia mecânica em energia térmica."
+  ],
+  "sim": {
+    "slug": "energy-skate-park",
+    "nome": "Energia na Pista de Skate",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Energia potencial gravitacional",
+      "definicao": "Energia guardada por causa da altura. Quanto mais alto e mais pesado o corpo, maior ela é."
+    },
+    {
+      "termo": "Energia cinética",
+      "definicao": "Energia do movimento. Depende da massa e, principalmente, da velocidade."
+    },
+    {
+      "termo": "Energia mecânica",
+      "definicao": "A soma da energia potencial com a energia cinética."
+    },
+    {
+      "termo": "Energia térmica",
+      "definicao": "Energia ligada à agitação das partículas. Aparece quando há atrito e é percebida como aquecimento."
+    },
+    {
+      "termo": "Sistema conservativo",
+      "definicao": "Sistema sem atrito nem resistência do ar, em que a energia mecânica permanece constante."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você já reparou no que acontece numa pista de skate? O skatista para lá no alto, respira e se solta. Na descida ele vai ficando cada vez mais rápido. Passa voando pelo fundo da pista, e aí começa a subir do outro lado, cada vez mais devagar, até quase parar. E então tudo se repete. Agora, pensa comigo. De onde vem essa velocidade toda na descida? E pra onde ela vai na subida? Será que a energia aparece do nada e depois some? A mesma pergunta vale pra uma montanha-russa, que só é puxada por um motor na primeira subida. Vale pra um balanço de parque. Vale até pra uma usina hidrelétrica, onde a água parada lá no alto da barragem vira eletricidade na sua casa. Em todos esses casos existe uma regra escondida, uma das mais importantes de toda a Física. E hoje é você quem vai descobrir essa regra. Você vai colocar um skatista numa pista, mexer no atrito, acompanhar os gráficos e investigar. No final desta aula, você vai conseguir responder, com suas palavras, à pergunta que guia tudo aqui: para onde vai a energia?",
+      "pergunta_norteadora": "Se o skatista ganha velocidade na descida e perde na subida, a energia dele aparece e desaparece, ou acontece outra coisa?",
+      "contexto": [
+        "Montanha-russa: o motor só atua na primeira subida.",
+        "Balanço de parque: sobe, desce e, sozinho, vai parando.",
+        "Usina hidrelétrica: água no alto da barragem vira eletricidade."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Energia que depende da altura",
+          "narracao": "Vamos começar pelo topo da pista. Lá em cima, parado, o skatista parece não ter energia nenhuma. Mas ele tem, e muita. É a energia potencial gravitacional, a energia que um corpo guarda só por estar no alto. Pensa numa pedra na beira de um barranco. Ela está quieta, mas você sabe o estrago que ela faz se cair. Essa energia guardada depende de três coisas: da massa do corpo, da gravidade do lugar e da altura. A conta é simples: energia potencial é igual a massa, vezes gravidade, vezes altura. Dobrou a altura, dobrou a energia potencial. E um detalhe importante: altura em relação a quê? Em relação a um nível que a gente escolhe como zero. Normalmente, o chão.",
+          "resumo": [
+            "Corpo no alto guarda energia, mesmo parado.",
+            "Depende de massa, gravidade e altura.",
+            "A altura é medida a partir de um nível de referência."
+          ],
+          "formula": {
+            "expressao": "Ep = m · g · h",
+            "legenda": "m: massa (kg) · g: gravidade (m/s²) · h: altura (m) · Ep em joules (J)"
+          },
+          "exemplo": "Um skatista de 60 kg a 5 m de altura, com g = 10 m/s², tem Ep = 60 · 10 · 5 = 3.000 J.",
+          "pare_e_pense": {
+            "pergunta": "Se o mesmo skatista subir para 10 m, quanto vale a energia potencial?",
+            "resposta": "6.000 J. A altura dobrou, então a energia potencial também dobrou."
+          }
+        },
+        {
+          "titulo": "Energia que depende da velocidade",
+          "narracao": "Agora o skatista se soltou e está descendo. A altura diminui, então a energia potencial diminui. Mas ele não está perdendo energia. Ele está trocando. O que era energia de altura vai virando energia de movimento, que a gente chama de energia cinética. A energia cinética depende da massa e da velocidade, e a velocidade pesa muito mais na conta, porque ela entra elevada ao quadrado. Energia cinética é igual a massa, vezes a velocidade ao quadrado, dividido por dois. Isso significa que dobrar a velocidade não dobra a energia. Quadruplica. É por isso que uma batida de carro a cem quilômetros por hora é muito mais grave do que a cinquenta. Não é o dobro de energia. São quatro vezes mais.",
+          "resumo": [
+            "Movimento é energia: a energia cinética.",
+            "A velocidade entra ao quadrado na conta.",
+            "Dobrar a velocidade quadruplica a energia cinética."
+          ],
+          "formula": {
+            "expressao": "Ec = m · v² / 2",
+            "legenda": "m: massa (kg) · v: velocidade (m/s) · Ec em joules (J)"
+          },
+          "exemplo": "O skatista de 60 kg a 10 m/s tem Ec = 60 · 10² / 2 = 3.000 J.",
+          "pare_e_pense": {
+            "pergunta": "Em que ponto da pista a energia cinética é máxima?",
+            "resposta": "No ponto mais baixo, onde a velocidade é a maior de todo o percurso."
+          }
+        },
+        {
+          "titulo": "A soma que não muda, e o papel do atrito",
+          "narracao": "Aqui está a regra escondida. Se a gente somar a energia potencial com a energia cinética, encontra a energia mecânica. E numa pista sem atrito, essa soma não muda nunca. No topo é tudo potencial. No fundo é tudo cinética. No meio do caminho é um pouco de cada. Mas o total é sempre o mesmo. Isso é a conservação da energia mecânica. E na vida real, onde o skatista vai parando? Aí entra o atrito. O atrito pega uma parte da energia mecânica e transforma em energia térmica. As rodinhas e a pista esquentam um pouco. Repara: a energia não sumiu. Ela só foi para uma forma que não ajuda mais o skatista a subir. Somando tudo, potencial, cinética e térmica, o total continua exatamente igual. Energia não se cria e não se perde. Ela se transforma.",
+          "resumo": [
+            "Energia mecânica = potencial + cinética.",
+            "Sem atrito, a energia mecânica se conserva.",
+            "Com atrito, parte vira energia térmica, mas o total continua o mesmo."
+          ],
+          "formula": {
+            "expressao": "Em = Ep + Ec",
+            "legenda": "Sem atrito: Em é constante · Com atrito: Ep + Ec + Et = constante"
+          },
+          "exemplo": "Solto do repouso a 5 m, sem atrito: os 3.000 J de energia potencial do topo viram 3.000 J de energia cinética no fundo.",
+          "pare_e_pense": {
+            "pergunta": "Numa pista com atrito, o skatista volta à mesma altura de onde saiu?",
+            "resposta": "Não. Parte da energia mecânica virou energia térmica, então sobra menos energia para virar altura."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Cientista não começa pela resposta, começa pela previsão. Leia as três perguntas e marque o que você acha que vai acontecer. Não vale chutar por chutar: pense no que você acabou de ouvir. E fica tranquilo, errar a previsão não tira ponto nenhum. O que importa é comparar, depois, o que você previu com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "Sem atrito, o skatista é solto do alto de um lado da pista. Até que altura ele chega do outro lado?",
+          "opcoes": [
+            "Mais alto do que saiu",
+            "Exatamente a mesma altura",
+            "Mais baixo do que saiu"
+          ],
+          "conferir": "Ligue a Grade e compare a altura dos dois lados da pista."
+        },
+        {
+          "pergunta": "No ponto mais baixo da pista, qual energia é a maior?",
+          "opcoes": [
+            "A potencial",
+            "A cinética",
+            "As duas são iguais"
+          ],
+          "conferir": "Observe o Gráfico de setores quando o skatista passa pelo fundo."
+        },
+        {
+          "pergunta": "Com o atrito ligado, o que acontece com a energia total do sistema?",
+          "opcoes": [
+            "Diminui até zerar",
+            "Continua a mesma",
+            "Aumenta"
+          ],
+          "conferir": "Abra o painel Energia e acompanhe a barra Total."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Intro. Siga os passos na ordem, sem pressa. Em cada um, eu digo o que fazer e o que observar. Anote o que você viu nos campos de registro, com as suas palavras. Se alguma coisa sair diferente do que você esperava, ótimo: é aí que a aprendizagem acontece. Volte, repita e confira.",
+      "preparo": [
+        "Use a tela Intro do simulador.",
+        "Marque as opções Gráfico de setores, Velocidade e Grade.",
+        "Abra o painel Energia, no canto superior esquerdo, clicando no sinal de mais.",
+        "Deixe o controle Atrito em Nenhum."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste o skatista até o ponto mais alto de um dos lados da pista e solte.",
+          "observe": "Compare, com a Grade, a altura que ele alcança de cada lado.",
+          "registre": "Ele chegou à mesma altura do outro lado? O que isso indica sobre a energia?"
+        },
+        {
+          "faca": "Mude a velocidade da animação para Lento e acompanhe o Gráfico de setores.",
+          "observe": "Veja como as fatias Cinética e Potencial mudam de tamanho na descida e na subida.",
+          "registre": "Em que ponto a fatia cinética é maior? E a potencial?"
+        },
+        {
+          "faca": "Olhe agora para o painel Energia enquanto o skatista se move.",
+          "observe": "As barras Cinética e Potencial sobem e descem. Repare na barra Total.",
+          "registre": "O que acontece com a barra Total durante todo o movimento?"
+        },
+        {
+          "faca": "Clique em Repor Atleta, leve o controle Atrito até a metade e solte o skatista do mesmo ponto.",
+          "observe": "Veja a altura alcançada a cada ida e volta e a barra Térmica no painel Energia.",
+          "registre": "O que mudou na altura alcançada? Que barra começou a crescer?"
+        },
+        {
+          "faca": "Deixe o skatista parar sozinho e observe as barras no final.",
+          "observe": "Compare a barra Térmica com a barra Total.",
+          "registre": "No fim do movimento, para onde foi a energia que o skatista tinha no começo?"
+        },
+        {
+          "faca": "Volte o Atrito para Nenhum, aumente a Massa até o máximo e solte o skatista do mesmo ponto.",
+          "observe": "Compare o tamanho das barras e a altura alcançada com o que você viu no passo 1.",
+          "registre": "Mudar a massa alterou a altura que ele alcança? E a quantidade de energia?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Compare as duas situações",
+        "colunas": [
+          "Situação",
+          "Altura alcançada do outro lado",
+          "Barra Total",
+          "Barra Térmica"
+        ],
+        "linhas": [
+          "Sem atrito",
+          "Com atrito"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso pra rua. Você viu que subir exige transformar energia cinética em energia potencial. Então pensa numa situação real: um carro numa estrada plana e, logo depois, numa serra. Use o que você observou no simulador para explicar o que muda. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Um carro percorre 10 km em uma estrada plana e depois 10 km subindo uma serra, sempre na mesma velocidade. Na subida, o consumo de combustível é bem maior.",
+      "tarefas": [
+        "Explique, usando energia potencial e energia cinética, por que a subida exige mais combustível.",
+        "Na descida da serra, o motorista precisa frear bastante. Para onde vai a energia nesse caso?",
+        "Um carro de 1.000 kg sobe 200 m de altura. Com g = 10 m/s², calcule quanta energia potencial ele ganhou."
+      ],
+      "dica": "Na subida, a velocidade não muda, mas a altura muda. Qual energia depende da altura?",
+      "resposta_esperada": "Na estrada plana, o motor só precisa repor a energia perdida por atrito e resistência do ar. Na subida, além disso, ele precisa fornecer a energia potencial que o carro ganha ao ficar mais alto, e essa energia vem do combustível. Na descida, a energia potencial vira cinética; ao frear, o atrito dos freios transforma essa energia em energia térmica, por isso os freios esquentam. Cálculo: Ep = m · g · h = 1.000 · 10 · 200 = 2.000.000 J, ou 2.000 kJ."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Um skatista parado no ponto mais alto da pista possui principalmente:",
+          "alternativas": [
+            "energia potencial gravitacional",
+            "energia cinética",
+            "energia térmica",
+            "nenhuma energia, pois está parado"
+          ],
+          "correta": 0,
+          "comentario": "No alto e parado, a velocidade é zero, então não há energia cinética. A energia está guardada na forma de energia potencial gravitacional, por causa da altura.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Em uma pista sem atrito, o skatista é solto do repouso a 4 m de altura. Do outro lado, ele alcança:",
+          "alternativas": [
+            "2 m, pois perde metade da energia no fundo",
+            "menos de 4 m, pois sempre há perdas",
+            "exatamente 4 m",
+            "mais de 4 m, por causa da velocidade que ganhou"
+          ],
+          "correta": 2,
+          "comentario": "Sem atrito, a energia mecânica se conserva. Toda a energia potencial do início vira cinética no fundo e volta a ser potencial na subida, até a mesma altura de 4 m.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um corpo de 2 kg se move a 3 m/s. Se a velocidade passar para 6 m/s, a energia cinética:",
+          "alternativas": [
+            "dobra, de 9 J para 18 J",
+            "quadruplica, de 9 J para 36 J",
+            "triplica, de 9 J para 27 J",
+            "não muda, pois a massa é a mesma"
+          ],
+          "correta": 1,
+          "comentario": "Ec = m · v² / 2. A 3 m/s: 2 · 9 / 2 = 9 J. A 6 m/s: 2 · 36 / 2 = 36 J. Como a velocidade entra ao quadrado, dobrar a velocidade multiplica a energia por quatro.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Com atrito, o skatista vai alcançando alturas cada vez menores até parar. A melhor explicação é:",
+          "alternativas": [
+            "a energia foi destruída pelo atrito",
+            "a gravidade ficou mais forte com o tempo",
+            "a energia mecânica foi transformada em energia térmica",
+            "a massa do skatista diminuiu"
+          ],
+          "correta": 2,
+          "comentario": "Energia não é destruída. O atrito transforma energia mecânica em energia térmica, aquecendo as rodas e a pista. A energia total continua a mesma, como mostrou a barra Total do simulador.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Uma montanha-russa sem motor ao longo do percurso precisa que a primeira subida seja a mais alta porque:",
+          "alternativas": [
+            "os carrinhos ficam mais pesados nas voltas seguintes",
+            "a energia cinética aumenta sozinha a cada volta",
+            "a gravidade é menor no começo do percurso",
+            "a energia potencial do início é toda a energia disponível, e parte dela vira energia térmica pelo caminho"
+          ],
+          "correta": 3,
+          "comentario": "A energia potencial da primeira subida é o saldo total de energia do passeio. Como o atrito transforma parte dela em energia térmica, o carrinho nunca conseguiria subir de novo até a mesma altura.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. Para onde vai a energia? Ela não vai a lugar nenhum. Ela muda de forma. No alto, é energia potencial. Na descida, vira energia cinética. E quando existe atrito, uma parte vira energia térmica. Mas a soma de tudo continua sempre igual. Essa é a conservação da energia, a mesma regra que explica a montanha-russa, o freio do carro e a usina hidrelétrica. Agora registre a sua investigação. Compare as previsões que você fez com o que você observou e escreva, com as suas palavras, o que aprendeu. Esse registro é a prova do seu aprendizado.",
+      "ideias": [
+        "Energia potencial depende da altura; energia cinética depende da velocidade.",
+        "Sem atrito, a soma das duas, a energia mecânica, permanece constante.",
+        "O atrito transforma energia mecânica em energia térmica: a energia total nunca desaparece."
+      ],
+      "star": {
+        "situacao": "Que fenômeno você investigou nesta aula?",
+        "tarefa": "Que pergunta você precisava responder?",
+        "acao": "O que você fez no simulador para investigar? Cite pelo menos dois testes.",
+        "resultado": "O que os gráficos mostraram com e sem atrito?",
+        "aprendizado": "O que você aprendeu e onde isso aparece no seu dia a dia?"
+      },
+      "para_casa": "Procure em casa ou na rua um exemplo de transformação de energia (um brinquedo, um escorregador, uma bicicleta na ladeira). Descreva em três linhas que energia vira qual."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
+      "Retome rapidamente os conceitos de massa, velocidade e altura."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos justifiquem a previsão em voz alta antes de testar.",
+      "Durante a experimentação, circule perguntando o que a barra Total está mostrando.",
+      "No passo 6, explore o fato de a altura alcançada não depender da massa."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que a energia acaba quando o skatista para.",
+        "como_intervir": "Mostre a barra Térmica igual à barra Total no fim do movimento e pergunte onde está a energia."
+      },
+      {
+        "erro": "Confundir velocidade com energia cinética, como se fossem proporcionais.",
+        "como_intervir": "Refaça a conta com a velocidade dobrada e compare os resultados: a energia quadruplica."
+      },
+      {
+        "erro": "Pensar que um skatista mais pesado sobe menos.",
+        "como_intervir": "Repita o passo 6 com massas diferentes e compare as alturas usando a Grade."
+      }
+    ],
+    "adaptacoes": "Sem internet para todos: projete o simulador e faça a experimentação coletiva, com um aluno operando por vez. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Raciocínio lógico e científico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação das transformações de energia",
+        "iniciante": "Cita os tipos de energia sem relacioná-los.",
+        "proficiente": "Relaciona potencial e cinética ao longo da pista.",
+        "avancado": "Inclui o papel do atrito e a conservação da energia total."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar os gráficos.",
+        "proficiente": "Usa os gráficos para justificar uma conclusão.",
+        "avancado": "Compara as situações com e sem atrito usando dados dos gráficos."
+      },
+      {
+        "criterio": "Aplicação ao cotidiano",
+        "iniciante": "Repete o exemplo da aula.",
+        "proficiente": "Explica corretamente o desafio do carro na serra.",
+        "avancado": "Propõe e explica um novo exemplo com cálculo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+As imagens desta pasta e os textos em sims_textos sao referencias de trabalho (telas e rotulos dos simuladores).
+Simulation by PhET Interactive Simulations, University of Colorado Boulder, licensed under CC BY-NC 4.0 (https://phet.colorado.edu).

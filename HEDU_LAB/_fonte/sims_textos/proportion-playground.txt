@@ -1,0 +1,13 @@
+# Rótulos do simulador PhET "proportion-playground" em português do Brasil (chave interna = texto que aparece na tela)
+apple = Maçã
+appleCost = Preço da Maçã
+apples = Maçãs
+costPerApple = Preço por Maçã
+length = Comprimento
+pattern = Padrão
+pricePattern = R$ {{price}}
+proportion-playground.title = Parque da Proporção
+screen.explore = Explorar
+screen.predict = Prever
+totalCost = Preço Total
+width = Largura
