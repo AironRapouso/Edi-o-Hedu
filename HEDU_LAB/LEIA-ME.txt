@@ -1,0 +1,43 @@
+HEDU LAB - Laboratórios Digitais de Aprendizagem
+=================================================
+
+COMO ABRIR
+  Dê dois cliques em "ABRIR HEDU LAB.html". Abre no navegador (Chrome ou Edge), direto do disco.
+  Não precisa instalar nada nem ter servidor. Para enviar a alguém, envie a pasta HEDU_LAB inteira
+  (pode compactar em .zip); a pasta _fonte não é necessária para assistir às aulas.
+
+O QUE TEM NA PASTA
+  ABRIR HEDU LAB.html        página inicial: os 6 laboratórios e as 36 aulas, com o progresso do aluno
+  ESTRUTURA DO PROJETO.html  o projeto organizado: matriz das aulas, rota, BNCC conferida, voz, licença do PhET
+  aulas/                     uma página por aula e uma página "Material do professor" por aula (para imprimir)
+  audios/                    a narração de cada etapa de cada aula (MP3)
+  videos/                    um vídeo de demonstração por aula: o simulador sendo usado, com a narração do professor
+  recursos/                  aparência e funcionamento das páginas
+  GERAR VOZ DO GOOGLE.bat    troca a voz provisória pela voz definitiva (ver abaixo)
+  _fonte/                    arquivos de produção (conteúdo das aulas, programas, roteiros dos vídeos)
+
+O QUE PRECISA DE INTERNET
+  Só o simulador PhET, dentro da etapa "Experimentação" de cada aula (ele é carregado do site oficial).
+  Todo o resto funciona sem internet: textos, narração, vídeo de demonstração, questões e registros.
+
+COMO O ALUNO USA
+  Cada aula tem 7 etapas (50 minutos), na barra do alto. Em cada etapa há o áudio do narrador e o botão
+  "Transcrição". As respostas ficam guardadas no próprio aparelho. Na última etapa, o botão
+  "Imprimir ou salvar em PDF" gera o Registro de aprendizagem, que é a evidência para o professor.
+
+COMO TROCAR PARA A VOZ DO GOOGLE (a mesma do Short)
+  A narração entregue usa a voz provisória Antonio. Para a voz definitiva (Zubenelgenubi):
+  1. Crie a chave gratuita em https://aistudio.google.com/apikey
+  2. Dê dois cliques em "GERAR VOZ DO GOOGLE.bat" e cole a chave quando ele pedir.
+  O programa regrava os áudios e os vídeos. Se o limite gratuito do dia acabar, ele avisa e para;
+  rode de novo no dia seguinte e ele continua de onde parou. Precisa de Python e do ffmpeg instalados.
+  Atenção: essa parte nunca foi testada com uma chave real e pode precisar de ajuste na primeira vez.
+
+ANTES DE VENDER
+  Os simuladores PhET têm licença CC BY-NC 4.0: uso gratuito é livre, com a atribuição que já está nas
+  páginas e nos vídeos. Para produto pago, assinatura ou programa institucional vendido, é preciso obter
+  a licença comercial da Universidade do Colorado: phet-partnerships@colorado.edu
+  Detalhes em "ESTRUTURA DO PROJETO.html".
+
+Simulation by PhET Interactive Simulations, University of Colorado Boulder, licensed under CC BY-NC 4.0
+(https://phet.colorado.edu).
