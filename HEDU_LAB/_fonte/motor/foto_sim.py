@@ -11,15 +11,21 @@ os.makedirs(dest, exist_ok=True)
 arq = os.path.abspath(os.path.join(aqui, "..", "sims_html", slug + ".html"))
 with sync_playwright() as p:
     b = None
-    for canal in ("msedge", "chrome"):
+    # tenta o Edge/Chrome do Windows; na nuvem (Linux) usa o Chromium que já vem instalado
+    tentativas = [dict(channel="msedge"), dict(channel="chrome")]
+    for exe in ("/opt/pw-browsers/chromium", os.environ.get("CHROMIUM", "")):
+        if exe and os.path.exists(exe):
+            tentativas.append(dict(executable_path=exe, args=["--no-sandbox", "--use-gl=swiftshader", "--enable-unsafe-swiftshader"]))
+    tentativas.append(dict())
+    for t in tentativas:
         try:
-            b = p.chromium.launch(channel=canal, headless=True)
+            b = p.chromium.launch(headless=True, **t)
             break
         except Exception:
             pass
     pg = b.new_page(viewport={"width": 1024, "height": 640})
     for i in range(1, n + 1):
-        pg.goto("file:///" + arq.replace("\\", "/") + f"?screens={i}", wait_until="load")
+        pg.goto("file:///" + arq.replace("\\", "/").lstrip("/") + f"?screens={i}", wait_until="load")
         pg.wait_for_timeout(4500)
         try:
             pg.screenshot(path=os.path.join(dest, f"{slug}_{i}.jpg"), type="jpeg", quality=70)
