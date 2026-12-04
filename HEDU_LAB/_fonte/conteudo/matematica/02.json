@@ -11,7 +11,7 @@
   "objetivos": [
     "Reconhecer a função quadrática na forma y = ax² + bx + c e a parábola como seu gráfico.",
     "Descrever o efeito de cada coeficiente sobre a concavidade, a abertura e a posição da parábola.",
-    "Determinar as raízes de uma função quadrática e interpretá-las em uma trajetória."
+    "Determinar as raízes de uma função quadrática e interpretá-las, junto com o ponto mais alto, em uma trajetória."
   ],
   "sim": {
     "slug": "graphing-quadratics",
@@ -91,10 +91,10 @@
         },
         {
           "titulo": "O c, o b e as raízes",
-          "narracao": "Faltam dois coeficientes e os pontos mais procurados da parábola. O c é o mais fácil. Quando x vale zero, os dois primeiros termos somem e sobra só o c. Então o c é a altura em que a curva corta o eixo y. Na trajetória de uma bola, é a altura de onde ela sai. Já o b empurra a curva para os lados, sem mexer no ponto de corte com o eixo y. E as raízes? São os valores de x em que y vale zero, ou seja, onde a parábola toca o eixo x. Para a bola, é onde ela encosta no chão. Uma parábola pode ter duas raízes, uma só ou nenhuma. Quem decide é o discriminante, o famoso delta: b ao quadrado, menos quatro vezes a vezes c. Delta positivo, duas raízes. Delta zero, uma. Delta negativo, nenhuma.",
+          "narracao": "Faltam dois coeficientes e os pontos mais procurados da parábola. O c é o mais fácil. Quando x vale zero, os dois primeiros termos somem e sobra só o c. Então o c é a altura em que a curva corta o eixo y. Na trajetória de uma bola, é a altura de onde ela sai. Já o b empurra a curva para o lado e muda a altura do ponto de virada, sem mexer no corte com o eixo y. E as raízes? São os valores de x em que y vale zero, ou seja, onde a parábola toca o eixo x. Para a bola, é onde ela encosta no chão. Uma parábola pode ter duas raízes, uma só ou nenhuma. Quem decide é o discriminante, o famoso delta: b ao quadrado, menos quatro vezes a vezes c. Delta positivo, duas raízes. Delta zero, uma. Delta negativo, nenhuma.",
           "resumo": [
             "O c é o ponto em que a parábola corta o eixo y.",
-            "O b desloca a curva para os lados, mantendo o corte no eixo y.",
+            "O b desloca a curva para o lado e muda a altura da virada, mantendo o corte no eixo y.",
             "As raízes são os cortes no eixo x; o sinal do delta diz quantas existem."
           ],
           "formula": {
@@ -167,13 +167,13 @@
         },
         {
           "faca": "Com y = −x² + 4 na tela, clique na câmera e aumente o b até 3.",
-          "observe": "Acompanhe para que lado a curva se desloca, o ponto em que ela corta o eixo y e as novas raízes.",
+          "observe": "Acompanhe para que lado a curva se desloca, se o ponto mais alto sobe ou desce, o ponto em que ela corta o eixo y e as novas raízes.",
           "registre": "O que o b mudou na parábola? O que ficou igual à cópia cinza?"
         },
         {
-          "faca": "Clique na borracha e monte uma trajetória: a igual a −1, b igual a 4 e c igual a 0. Pense no eixo x como o chão.",
-          "observe": "Leia as coordenadas das duas raízes: uma é o ponto de onde a bola sai e a outra é onde ela cai.",
-          "registre": "Em que valor de x a bola sai do chão e em que valor ela volta? Qual é a distância entre esses dois pontos?"
+          "faca": "Clique na borracha e monte uma trajetória: a igual a −1, b igual a 4 e c igual a 0. Pense no eixo x como o chão. Marque também a caixa Vértice.",
+          "observe": "Leia as coordenadas das duas raízes: uma é o ponto de onde a bola sai e a outra é onde ela cai. Leia também a etiqueta do vértice, o ponto mais alto da curva.",
+          "registre": "Em que valor de x a bola sai do chão e em que valor ela volta? Qual é a altura máxima da bola, e onde o ponto mais alto fica em relação às duas raízes?"
         },
         {
           "faca": "Desafio de pontaria: ajuste os três coeficientes para obter uma parábola que abre para baixo, corta o eixo y no 5 e tem raízes em −1 e 5.",
@@ -198,15 +198,15 @@
       }
     },
     "desafio": {
-      "narracao": "Agora vamos para o campo. Num treino de futebol, alguém filmou um chute e descobriu a função que descreve o caminho da bola. Com o que você aprendeu sobre os coeficientes e as raízes, dá para saber onde ela cai e se passa por cima de um jogador. Faça as contas no caderno antes de abrir a resposta.",
+      "narracao": "Agora vamos para o campo. Num treino de futebol, alguém filmou um chute e descobriu a função que descreve o caminho da bola. Com o que você aprendeu sobre os coeficientes e as raízes, dá para saber onde ela cai, até que altura ela sobe e se passa por cima de um jogador. Faça as contas no caderno antes de abrir a resposta.",
       "situacao": "Em um treino, a trajetória de uma bola chutada do chão foi modelada pela função y = −0,05x² + x, em que x é a distância horizontal desde o ponto do chute e y é a altura da bola, ambas em metros.",
       "tarefas": [
         "Sem fazer o gráfico, diga para onde abre essa parábola e de que altura a bola sai. Justifique com os coeficientes.",
-        "Calcule a que distância do ponto do chute a bola volta a tocar o chão.",
+        "Calcule a que distância do ponto do chute a bola volta a tocar o chão e determine a altura máxima que ela atinge.",
         "Um jogador de 1,80 m de altura está parado a 4 m do ponto do chute. A bola passa por cima dele? Justifique com um cálculo."
       ],
-      "dica": "A bola está no chão quando y vale zero. Coloque o x em evidência para resolver a equação sem precisar da fórmula completa.",
-      "resposta_esperada": "O coeficiente a vale −0,05, negativo, então a parábola abre para baixo, como toda trajetória. O c vale 0, então a bola sai da altura zero, do chão. Para achar onde ela cai, fazemos y = 0: −0,05x² + x = 0, ou x · (−0,05x + 1) = 0. As raízes são x = 0, o ponto do chute, e x = 1 / 0,05 = 20. A bola toca o chão a 20 m do chute. Para x = 4: y = −0,05 · 16 + 4 = −0,8 + 4 = 3,2 m. Como 3,2 m é maior que 1,80 m, a bola passa por cima do jogador com folga."
+      "dica": "A bola está no chão quando y vale zero. Coloque o x em evidência para resolver a equação sem precisar da fórmula completa. Para a altura máxima, lembre onde ficava o ponto mais alto em relação às raízes no passo 5.",
+      "resposta_esperada": "O coeficiente a vale −0,05, negativo, então a parábola abre para baixo, como toda trajetória. O c vale 0, então a bola sai da altura zero, do chão. Para achar onde ela cai, fazemos y = 0: −0,05x² + x = 0, ou x · (−0,05x + 1) = 0. As raízes são x = 0, o ponto do chute, e x = 1 / 0,05 = 20. A bola toca o chão a 20 m do chute. Pela simetria da parábola, o ponto mais alto fica no meio do caminho entre as raízes, em x = 10: y = −0,05 · 100 + 10 = −5 + 10 = 5. A altura máxima é 5 m. Para x = 4: y = −0,05 · 16 + 4 = −0,8 + 4 = 3,2 m. Como 3,2 m é maior que 1,80 m, a bola passa por cima do jogador com folga."
     },
     "avaliacao": {
       "narracao": "Vamos conferir o que ficou. São cinco questões sobre parábolas, coeficientes e raízes. Faça as contas com calma e leia o comentário de cada questão, inclusive das que você acertar. É ali que o raciocínio aparece completo.",
@@ -274,11 +274,11 @@
       ]
     },
     "sintese": {
-      "narracao": "Chegamos ao final, e você já sabe responder à pergunta da aula. O que cada número de uma função quadrática faz com a curva? O a decide para onde a parábola abre e se ela é fechada ou aberta. O c marca a altura em que ela corta o eixo y. O b empurra a curva para os lados. E as raízes mostram onde ela toca o eixo x, o chão da trajetória. É por isso que o arremesso, o chute e o jato do bebedouro têm o mesmo desenho: todos seguem uma função quadrática com o a negativo. Agora registre a sua investigação. Compare as suas previsões com o que a curva mostrou e escreva o que aprendeu.",
+      "narracao": "Chegamos ao final, e você já sabe responder à pergunta da aula. O que cada número de uma função quadrática faz com a curva? O a decide para onde a parábola abre e se ela é fechada ou aberta. O c marca a altura em que ela corta o eixo y. O b empurra a curva para o lado. E as raízes mostram onde ela toca o eixo x, o chão da trajetória. É por isso que o arremesso, o chute e o jato do bebedouro têm o mesmo desenho: todos seguem uma função quadrática com o a negativo. Agora registre a sua investigação. Compare as suas previsões com o que a curva mostrou e escreva o que aprendeu.",
       "ideias": [
         "O gráfico de y = ax² + bx + c é uma parábola: o sinal de a define a concavidade e o tamanho de a define a abertura.",
-        "O c é o corte no eixo y, e o b desloca a curva para os lados sem mudar esse corte.",
-        "As raízes são os cortes no eixo x; o sinal do delta diz se existem duas, uma ou nenhuma."
+        "O c é o corte no eixo y, e o b desloca a curva para o lado sem mudar esse corte.",
+        "As raízes são os cortes no eixo x; numa trajetória, o ponto mais alto fica no meio do caminho entre elas."
       ],
       "star": {
         "situacao": "Que tipo de curva e de movimento você investigou nesta aula?",
@@ -294,7 +294,7 @@
     "antes": [
       "Teste o simulador no equipamento da sala e deixe aberta a tela Forma Padrão, a segunda, com as caixas Raízes e Equações marcadas.",
       "Retome o cálculo de potências com base negativa e a resolução de equações do segundo grau.",
-      "Esta aula trata de coeficientes e raízes. O vértice e os problemas de máximo e mínimo ficam para a aula seguinte, que usa outra tela do mesmo simulador."
+      "Esta aula trata de coeficientes e raízes. O vértice aparece só no passo 5 e no desafio, como ponto mais alto da trajetória. A forma do vértice e os problemas de máximo e mínimo ficam para a aula seguinte, que usa outra tela do mesmo simulador."
     ],
     "durante": [
       "Na etapa de hipóteses, peça que os alunos justifiquem a segunda previsão com uma conta simples: x² + 3 pode valer zero?",
@@ -338,7 +338,7 @@
       {
         "criterio": "Raízes e interpretação da trajetória",
         "iniciante": "Calcula as raízes com erros de sinal ou sem interpretá-las.",
-        "proficiente": "Calcula as raízes e identifica onde a bola sai e onde cai.",
+        "proficiente": "Calcula as raízes, identifica onde a bola sai e onde cai e encontra a altura máxima.",
         "avancado": "Usa a função para decidir uma situação nova, como a bola passar por um obstáculo."
       }
     ]

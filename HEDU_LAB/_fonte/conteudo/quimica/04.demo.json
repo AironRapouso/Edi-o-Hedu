@@ -1,0 +1,5 @@
+{"cenas":[
+{"fala":"a","acoes":[{"a":"clicar","x":337,"y":498},{"a":"clicar","x":337,"y":498},{"a":"clicar","x":480,"y":498},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"clicar","x":989,"y":59},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"clicar","x":989,"y":94},{"a":"esperar","s":1}]}
+]}

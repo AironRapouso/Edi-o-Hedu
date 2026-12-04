@@ -35,6 +35,24 @@
 "texto": "124cebb8a850",
 "voz": "pt-BR-AntonioNeural"
 },
+"fis-01/5-desafio": {
+"motor": "edge",
+"seg": 20.5,
+"texto": "ccc29dcf0a98",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/6-avaliacao": {
+"motor": "edge",
+"seg": 13.2,
+"texto": "9c72554f20b5",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/7-sintese": {
+"motor": "edge",
+"seg": 43.3,
+"texto": "b10230326bf6",
+"voz": "pt-BR-AntonioNeural"
+},
 "fis-02/1-problematizacao": {
 "motor": "edge",
 "seg": 67.7,
@@ -87,6 +105,42 @@
 "motor": "edge",
 "seg": 42.5,
 "texto": "26e668ad4dfd",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/1-problematizacao": {
+"motor": "edge",
+"seg": 66.8,
+"texto": "a745bc47602d",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 54.4,
+"texto": "d84414c41015",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 56.7,
+"texto": "560832947853",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 54.1,
+"texto": "71c7288247f7",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/3-hipoteses": {
+"motor": "edge",
+"seg": 23.0,
+"texto": "7ed942f8ecf9",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/4-experimentacao": {
+"motor": "edge",
+"seg": 23.7,
+"texto": "6da4f195f523",
 "voz": "pt-BR-AntonioNeural"
 }
 }

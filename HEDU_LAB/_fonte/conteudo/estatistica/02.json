@@ -47,7 +47,7 @@
   ],
   "etapas": {
     "problematizacao": {
-      "narracao": "Imagina uma lanchonete com dez pessoas trabalhando. Nove funcionários ganham dois mil reais por mês. O dono tira trinta e dois mil. Aí alguém anuncia: aqui o salário médio é de cinco mil reais. A conta está certa. Soma tudo, dá cinquenta mil, divide por dez, dá cinco mil. Mas, pensa comigo. Quantas pessoas ali ganham cinco mil? Nenhuma. Nove em cada dez ganham bem menos que isso. A média não mentiu, mas contou só um pedaço da história. E isso acontece o tempo todo. No preço dos aluguéis de um bairro, onde uma mansão puxa a média lá pra cima. Nas notas de uma turma, quando dois ou três tiram dez e o resto vai mal. No tempo de espera do ônibus, que na média é de dez minutos, mas um dia chega em dois e no outro em quarenta. Pra entender um conjunto de dados de verdade, você precisa de duas coisas. Um valor que represente bem o meio do grupo. E uma medida de quanto os dados estão espalhados. Hoje você vai investigar isso chutando bolas num campo de futebol virtual. E no final vai responder à pergunta que guia esta aula: quando a média engana, o que usar no lugar dela, e como medir o espalhamento dos dados?",
+      "narracao": "Imagina uma lanchonete com dez pessoas trabalhando. Nove funcionários ganham dois mil reais por mês. O dono tira trinta e dois mil. Aí alguém anuncia: aqui o salário médio é de cinco mil reais. A conta está certa. Soma tudo, dá cinquenta mil, divide por dez, dá cinco mil. Mas, pensa comigo. Quantas pessoas ali ganham cinco mil? Nenhuma. Nove em cada dez ganham bem menos que isso. A média não mentiu, mas contou só um pedaço da história. E isso acontece o tempo todo. No preço dos aluguéis de um bairro, onde uma mansão puxa a média lá pra cima. Nas notas de uma turma, quando dois ou três tiram dez e o resto vai mal. No tempo de espera do ônibus, que na média é de dez minutos, mas um dia chega em dois e no outro em quarenta. Pra entender um conjunto de dados de verdade, você precisa de duas coisas. Um valor que represente bem o meio do grupo. E uma medida de quanto os dados estão espalhados. Hoje você vai investigar isso chutando bolas num campo de futebol virtual. E no final vai responder à pergunta que guia esta aula: quando a média engana, que valor representa melhor o grupo, e como medir o quanto os dados estão espalhados?",
       "pergunta_norteadora": "Quando a média engana, que valor representa melhor o grupo, e como medir o quanto os dados estão espalhados?",
       "contexto": [
         "Salários: um único salário muito alto puxa a média da empresa para cima.",
@@ -163,7 +163,7 @@
         },
         {
           "faca": "Clique no segundo ícone à esquerda do gráfico, o do diagrama de caixa, e marque a opção IIQ.",
-          "observe": "Veja a caixa desenhada sobre os dados, as posições de Q1 e Q3 e o valor do IIQ.",
+          "observe": "Veja a caixa desenhada sobre os dados e o valor do IIQ. A borda esquerda da caixa marca Q1 e a borda direita marca Q3.",
           "registre": "Quanto valem Q1, Q3 e o IIQ? A caixa cobre o trecho onde as bolas se empilham?"
         },
         {

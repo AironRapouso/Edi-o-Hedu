@@ -43,10 +43,10 @@
   ],
   "etapas": {
     "problematizacao": {
-      "narracao": "Você já viu uma roda de ciranda? Todo mundo de mãos dadas, girando em volta do centro. Se alguém solta a mão, sai da roda na hora. Agora olha pro céu numa noite sem nuvem. A Lua está lá, como estava ontem. Aquele ponto brilhante que não pisca pode ser Vênus ou Júpiter. E de dia tem o Sol, sempre ele. Tudo isso faz parte de uma ciranda gigante, o Sistema Solar. São oito planetas, mais de uma centena de luas, e uma multidão de asteroides e cometas, todos girando sem parar há bilhões de anos. Só que tem um detalhe estranho nessa roda. Ninguém está de mãos dadas. Não tem corda, não tem trilho, não tem nada encostando em nada. Entre a Terra e o Sol existe um vazio enorme. Então pensa comigo. O que mantém cada planeta no seu caminho? Por que eles não se espalham pelo espaço? E o Sol, fica paradão no meio só assistindo? Hoje você vai montar um sistema solar em miniatura, com um sol e um planeta, e vai mexer nas massas e nas velocidades pra ver o que acontece. No final, você vai responder à pergunta que guia esta aula: quem segura o Sistema Solar no lugar?",
+      "narracao": "Você já viu uma roda de ciranda? Todo mundo de mãos dadas, girando em volta do centro. Se alguém solta a mão, sai da roda na hora. Agora olha pro céu numa noite sem nuvem. A Lua está lá, como estava ontem. Aquele ponto brilhante que não pisca pode ser Vênus ou Júpiter. E de dia tem o Sol, sempre ele. Tudo isso faz parte de uma ciranda gigante, o Sistema Solar. São oito planetas, centenas de luas, e uma multidão de asteroides e cometas, todos girando sem parar há bilhões de anos. Só que tem um detalhe estranho nessa roda. Ninguém está de mãos dadas. Não tem corda, não tem trilho, não tem nada encostando em nada. Entre a Terra e o Sol existe um vazio enorme. Então pensa comigo. O que mantém cada planeta no seu caminho? Por que eles não se espalham pelo espaço? E o Sol, fica paradão no meio só assistindo? Hoje você vai montar um sistema solar em miniatura, com um sol e um planeta, e vai mexer nas massas e nas velocidades pra ver o que acontece. No final, você vai responder à pergunta que guia esta aula: quem segura o Sistema Solar no lugar?",
       "pergunta_norteadora": "Se nada encosta nos planetas, o que mantém cada um no seu caminho em volta do Sol, e do que depende esse caminho?",
       "contexto": [
-        "A Lua aparece no céu todas as noites do mês, sempre acompanhando a Terra.",
+        "A Lua acompanha a Terra o tempo todo e dá uma volta em torno dela a cada mês, aproximadamente.",
         "A Terra leva um ano para dar uma volta completa em torno do Sol.",
         "Cometas passam perto do Sol, somem por décadas e depois voltam."
       ]
@@ -190,7 +190,7 @@
       "situacao": "Planetas que giram em torno de outras estrelas quase nunca aparecem nas imagens dos telescópios, porque o brilho da estrela ofusca tudo. Mesmo assim, astrônomos do Brasil e do mundo já confirmaram milhares deles. Uma das pistas é um pequeno vaivém da estrela, que se repete sempre no mesmo ritmo.",
       "tarefas": [
         "Explique, usando o que você viu no simulador, por que uma estrela com um planeta em volta faz esse vaivém.",
-        "No simulador, reinicie, marque Centro de Massa e aumente a massa do corpo 2 de 25 para perto de 100. Compare o rastro amarelo com o do passo 2 e registre o que mudou.",
+        "No simulador, reinicie, marque Centro de Massa e aumente a massa do corpo 2 de 25 para perto de 100. Clique no botão Seguir Centro de Massa, que aparece embaixo, e inicie. Compare o rastro amarelo com o do passo 2 e registre o que mudou.",
         "Decida e justifique: é mais fácil descobrir por esse método um planeta de massa grande ou um planeta de massa pequena?"
       ],
       "dica": "As duas forças do par são sempre iguais. O que muda quando o planeta tem mais massa é o tamanho dessas forças e a posição do centro de massa.",

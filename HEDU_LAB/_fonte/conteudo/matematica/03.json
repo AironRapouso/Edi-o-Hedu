@@ -168,8 +168,8 @@
         },
         {
           "faca": "Baixe o a, um clique de cada vez, até −1.",
-          "observe": "Veja para onde a curva abre agora e compare a altura do vértice com a dos outros pontos.",
-          "registre": "O vértice virou o ponto mais alto ou continua o mais baixo? Qual é o maior valor de y dessa função? Existe um menor valor?"
+          "observe": "Ao passar pelo a igual a 0, repare que a curva vira uma reta horizontal e a bolinha do vértice some. Em a igual a −1, veja para onde a curva abre e compare a altura do vértice com a dos outros pontos.",
+          "registre": "Por que não existe vértice quando o a vale 0? Com a igual a −1, o vértice virou o ponto mais alto ou continua o mais baixo? Qual é o maior valor de y dessa função? Existe um menor valor?"
         },
         {
           "faca": "Monte a função do lucro: a igual a −1, h igual a 4 e k igual a 9. Pense no x como o preço e no y como o lucro.",
@@ -283,7 +283,7 @@
         "resultado": "O que aconteceu com o vértice e com a concavidade em cada teste?",
         "aprendizado": "O que você aprendeu e em que situação da vida real faz sentido procurar um valor máximo ou mínimo?"
       },
-      "para_casa": "Com 20 palitos de fósforo de mesmo tamanho, monte no papel o contorno de retângulos diferentes, usando todos os palitos. Anote a base, a altura e a área de cada um, em palitos. Qual retângulo tem a maior área? Escreva a área em função da base e confira pelo vértice."
+      "para_casa": "Uma cantina vende 100 salgados por dia a R$ 4 cada. A cada R$ 1 de aumento no preço, vende 10 salgados a menos. Monte uma tabela com o preço, a quantidade vendida e a arrecadação do dia para preços de R$ 4 a R$ 10. Qual preço dá a maior arrecadação? Escreva a arrecadação em função do preço e confira pelo vértice."
     }
   },
   "professor": {

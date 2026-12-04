@@ -1,0 +1,6 @@
+{"cenas":[
+{"fala":"a","acoes":[{"a":"clicar","x":300,"y":608},{"a":"arrastar","de":[206,341],"para":[206,185],"s":1.2},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"arrastar","de":[388,342],"para":[388,185],"s":1.2},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"arrastar","de":[388,185],"para":[388,437],"s":1.2},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"clicar","x":850,"y":608},{"a":"esperar","s":1}]}
+]}
