@@ -1,0 +1,345 @@
+{
+  "id": "fis-01",
+  "lab": "fisica",
+  "numero": 1,
+  "titulo": "Precisa de força para continuar andando?",
+  "objeto": "Força e movimento",
+  "resumo": "Um caixote sobre um skate, sem atrito, para descobrir o que a força realmente faz com o movimento.",
+  "bncc": [
+    "EM13CNT101"
+  ],
+  "objetivos": [
+    "Calcular a força resultante de forças que atuam na mesma direção.",
+    "Explicar, com a ideia de inércia, por que um corpo livre de forças mantém a sua velocidade.",
+    "Relacionar força resultante, massa e aceleração em situações do cotidiano."
+  ],
+  "sim": {
+    "slug": "forces-and-motion-basics",
+    "nome": "Forças e Movimento: Noções Básicas",
+    "tela": "Movimento",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Força",
+      "definicao": "Empurrão ou puxão que um corpo faz sobre outro. É medida em newtons e tem direção e sentido."
+    },
+    {
+      "termo": "Força resultante",
+      "definicao": "A soma de todas as forças que atuam sobre um corpo, levando em conta o sentido de cada uma. É ela que decide o que acontece com o movimento."
+    },
+    {
+      "termo": "Inércia",
+      "definicao": "Tendência de todo corpo de manter o que já está fazendo: ficar parado ou continuar em linha reta com a mesma velocidade."
+    },
+    {
+      "termo": "Aceleração",
+      "definicao": "Rapidez com que a velocidade muda. Uma aceleração de 2 m/s² significa que a velocidade muda 2 m/s a cada segundo."
+    },
+    {
+      "termo": "Massa",
+      "definicao": "Medida da inércia de um corpo, em quilogramas. Quanto maior a massa, mais difícil é mudar a velocidade dele."
+    },
+    {
+      "termo": "Atrito",
+      "definicao": "Força que aparece quando duas superfícies se esfregam e que atua contra o deslizamento."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você está em pé no ônibus, distraído, olhando o celular. De repente o motorista freia. E o seu corpo? Vai pra frente, como se alguém tivesse te empurrado. Só que ninguém te empurrou. Então, o que foi que aconteceu ali? Agora pensa em outra cena. Você dá um chute numa bola na quadra. Ela sai rolando, vai perdendo velocidade e para. Parece óbvio, né? Pra uma coisa continuar andando, alguém precisa ficar empurrando. Parou de empurrar, parou de andar. Muita gente pensou assim por quase dois mil anos. Mas olha o disco de hóquei deslizando no gelo. Ninguém empurra, e ele atravessa a pista inteira quase sem perder velocidade. E uma sonda espacial viaja há décadas com os motores desligados. Tem alguma coisa estranha nessa história. Afinal, a força serve pra manter o movimento ou serve pra outra coisa? Hoje você vai testar isso com um caixote em cima de um skate, numa pista sem nenhum atrito. Você vai empurrar, soltar, trocar a carga e medir. No final, você vai conseguir responder à pergunta que guia esta aula: precisa de força para continuar andando?",
+      "pergunta_norteadora": "Um corpo precisa de uma força empurrando o tempo todo para continuar em movimento, ou a força faz outra coisa?",
+      "contexto": [
+        "Ônibus que freia: os passageiros em pé são lançados para a frente.",
+        "Disco de hóquei no gelo: desliza longe sem ninguém empurrar.",
+        "Sonda espacial: viaja por décadas com os motores desligados."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Força e força resultante",
+          "narracao": "Vamos começar pelo básico. Força é um empurrão ou um puxão. Quando você empurra um carrinho de supermercado, puxa uma gaveta ou chuta uma bola, você está aplicando uma força. A unidade de força se chama newton. Pra ter uma ideia, segurar uma maçã na mão exige mais ou menos um newton. Só que quase nunca existe uma força sozinha. Pensa num cabo de guerra. Um time puxa pra direita, o outro puxa pra esquerda. O que decide pra onde a corda vai não é uma força nem a outra. É o saldo entre as duas. Esse saldo tem nome: força resultante. Forças no mesmo sentido se somam. Forças em sentidos opostos se subtraem. E se os dois times puxam com a mesma intensidade? A resultante é zero. É como se não houvesse força nenhuma.",
+          "resumo": [
+            "Força é um empurrão ou puxão, medido em newtons.",
+            "Mesmo sentido: as forças se somam. Sentidos opostos: se subtraem.",
+            "O que importa para o movimento é a força resultante."
+          ],
+          "formula": {
+            "expressao": "Fr = F1 − F2",
+            "legenda": "Para duas forças em sentidos opostos · Fr: força resultante (N), no sentido da força maior"
+          },
+          "exemplo": "Num cabo de guerra, um time puxa com 300 N para a direita e o outro com 200 N para a esquerda. Resultante: 300 − 200 = 100 N para a direita.",
+          "pare_e_pense": {
+            "pergunta": "Duas pessoas empurram um armário, uma de cada lado, com 150 N cada. Qual é a força resultante?",
+            "resposta": "Zero. As forças têm a mesma intensidade e sentidos opostos, então se cancelam."
+          }
+        },
+        {
+          "titulo": "Inércia: os corpos são teimosos",
+          "narracao": "Agora vem a ideia que derruba aquele pensamento antigo. Todo corpo tem inércia. Inércia é uma espécie de teimosia da matéria. O corpo tende a continuar fazendo o que já estava fazendo. Se está parado, continua parado. Se está em movimento, continua em movimento, em linha reta e com a mesma velocidade. Isso vale sempre que a força resultante for zero. Essa é a primeira lei de Newton. Lembra do ônibus? Quando ele freia, a força atua no ônibus, não em você. O seu corpo só continua andando pra frente, por inércia. É por isso que existe cinto de segurança. E a bola que para na quadra? Ela não para por falta de força. Ela para porque existe uma força contra o movimento: o atrito com o chão. Tirou o atrito, ela seguiria rolando sem parar.",
+          "resumo": [
+            "Inércia é a tendência de manter o estado de movimento.",
+            "Resultante zero: parado fica parado, em movimento segue com velocidade constante.",
+            "As coisas param no dia a dia por causa do atrito, não por falta de força."
+          ],
+          "exemplo": "Um disco de hóquei lançado a 5 m/s sobre gelo quase sem atrito continua praticamente a 5 m/s, em linha reta, sem ninguém empurrar.",
+          "pare_e_pense": {
+            "pergunta": "Um carro freia de repente e uma mochila solta no banco voa para a frente. Que força empurrou a mochila?",
+            "resposta": "Nenhuma. A mochila apenas continuou em movimento por inércia, enquanto o carro perdia velocidade."
+          }
+        },
+        {
+          "titulo": "Força resultante, massa e aceleração",
+          "narracao": "Se a força não serve pra manter o movimento, ela serve pra quê? Pra mudar o movimento. Quando a força resultante não é zero, a velocidade do corpo muda. Ele acelera, freia ou faz curva. Essa mudança de velocidade a cada segundo se chama aceleração. E aqui entra a segunda lei de Newton, que cabe numa linha: força resultante é igual a massa vezes aceleração. Repara no que isso diz. Com a mesma massa, o dobro de força dá o dobro de aceleração. E com a mesma força, o dobro de massa dá metade da aceleração. Você sente isso no supermercado. O carrinho vazio dispara com um empurrãozinho. O carrinho cheio, com o mesmo empurrão, mal sai do lugar. A massa é a medida da inércia. Quanto mais massa, mais o corpo resiste a mudar de velocidade.",
+          "resumo": [
+            "Força resultante diferente de zero muda a velocidade: produz aceleração.",
+            "Mais força, mais aceleração. Mais massa, menos aceleração.",
+            "Massa é a medida da inércia do corpo."
+          ],
+          "formula": {
+            "expressao": "Fr = m · a",
+            "legenda": "Fr: força resultante (N) · m: massa (kg) · a: aceleração (m/s²)"
+          },
+          "exemplo": "Uma força resultante de 100 N sobre um caixote de 50 kg produz a = 100 / 50 = 2 m/s². A velocidade aumenta 2 m/s a cada segundo: depois de 5 s, ele está a 10 m/s.",
+          "pare_e_pense": {
+            "pergunta": "A mesma força de 100 N agora empurra 100 kg. Qual é a aceleração?",
+            "resposta": "1 m/s². A massa dobrou, então a aceleração caiu pela metade."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. No simulador, o caixote fica em cima de um skate, e ali não existe atrito nenhum. Isso muda tudo, então pensa bem. Leia as três perguntas e marque o que você acha que vai acontecer. Errar a previsão não tira ponto. O que vale é comparar, depois, o que você previu com o que você viu acontecer.",
+      "perguntas": [
+        {
+          "pergunta": "Você empurra o caixote sobre o skate por alguns segundos e depois para de empurrar. Sem atrito, o que acontece com ele?",
+          "opcoes": [
+            "Para logo em seguida",
+            "Vai perdendo velocidade aos poucos",
+            "Continua com a mesma velocidade"
+          ],
+          "conferir": "Marque Velocidade e observe o ponteiro do velocímetro depois que a Força Aplicada voltar a 0 newtons."
+        },
+        {
+          "pergunta": "Com a mesma Força Aplicada, você troca um caixote por dois caixotes empilhados. Como a velocidade passa a aumentar?",
+          "opcoes": [
+            "Mais depressa do que antes",
+            "No mesmo ritmo de antes",
+            "Mais devagar do que antes"
+          ],
+          "conferir": "Marque Massas e Cronômetro e compare a leitura do velocímetro depois do mesmo tempo de empurrão."
+        },
+        {
+          "pergunta": "O skate está indo para a direita e você aplica uma força para a esquerda. O que acontece?",
+          "opcoes": [
+            "Ele inverte o sentido na mesma hora",
+            "Ele perde velocidade, para e só depois volta",
+            "Ele continua para a direita sem mudar nada"
+          ],
+          "conferir": "Leve a Força Aplicada para o lado negativo e acompanhe o ponteiro do velocímetro."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula. Na barra de baixo, escolha a tela Movimento. Nela tem um caixote em cima de um skate e um boneco pronto pra empurrar. Siga os passos na ordem, sem pressa. Em cada um, anote o que você viu, com as suas palavras. Se o resultado for diferente do que você previu, melhor ainda. Repita e confira.",
+      "preparo": [
+        "Na barra de baixo do simulador, escolha a tela Movimento.",
+        "Deixe marcada a opção Força e marque também Valores, Massas e Velocidade.",
+        "Confira se a Força Aplicada está em 0 newtons e se o caixote está parado sobre o skate.",
+        "Localize as setas ao lado do valor da Força Aplicada: é com elas que você ajusta a força com precisão."
+      ],
+      "passos": [
+        {
+          "faca": "Com a Força Aplicada em 0 newtons, observe o caixote por alguns segundos. Depois, use as setas ao lado do valor até a Força Aplicada marcar 100 newtons.",
+          "observe": "Veja o ponteiro do velocímetro enquanto a força continua aplicada.",
+          "registre": "Enquanto a força atua, a velocidade fica constante ou continua aumentando?"
+        },
+        {
+          "faca": "Depois de uns cinco segundos, use as setas para trazer a Força Aplicada de volta a 0 newtons.",
+          "observe": "O boneco para de empurrar. Acompanhe o ponteiro do velocímetro e o skate por pelo menos dez segundos.",
+          "registre": "Sem nenhuma força, o caixote parou, perdeu velocidade ou manteve a velocidade? Que nome a Física dá a esse comportamento?"
+        },
+        {
+          "faca": "Com o skate ainda indo para a direita, use as setas para levar a Força Aplicada a 100 newtons negativos, ou seja, para a esquerda.",
+          "observe": "Compare o sentido da seta da força com o sentido em que o skate se move. Acompanhe o ponteiro até ele chegar a zero e veja o que vem depois.",
+          "registre": "O skate inverteu o sentido na hora? Descreva o que aconteceu com a velocidade, passo a passo."
+        },
+        {
+          "faca": "Clique no botão laranja de reiniciar e marque de novo Valores, Massas e Velocidade, além de Cronômetro. Aplique 100 newtons, inicie o Cronômetro e pause a simulação quando ele marcar perto de 5 segundos.",
+          "observe": "Leia a massa indicada no caixote e a velocidade indicada no velocímetro.",
+          "registre": "Qual é a massa do caixote e que velocidade ele atingiu em cerca de 5 segundos?"
+        },
+        {
+          "faca": "Reinicie de novo, marque as mesmas opções e arraste o segundo caixote para cima do primeiro. Repita o teste: 100 newtons durante cerca de 5 segundos.",
+          "observe": "Compare a nova leitura do velocímetro com a do passo anterior.",
+          "registre": "A massa dobrou. O que aconteceu com a velocidade atingida no mesmo tempo? E com a aceleração?"
+        },
+        {
+          "faca": "Reinicie, marque as opções, deixe um só caixote no skate e agora aplique 200 newtons durante cerca de 5 segundos.",
+          "observe": "Compare a leitura do velocímetro com a do passo 4, em que a massa era a mesma e a força era a metade.",
+          "registre": "Com o dobro de força e a mesma massa, o que aconteceu com a aceleração?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Força, massa e velocidade atingida",
+        "colunas": [
+          "Teste",
+          "Massa total (kg)",
+          "Força Aplicada (N)",
+          "Velocidade após cerca de 5 s"
+        ],
+        "linhas": [
+          "Um caixote, 100 newtons",
+          "Dois caixotes, 100 newtons",
+          "Um caixote, 200 newtons"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso pro supermercado. Você já sentiu a diferença entre empurrar o carrinho vazio e o carrinho cheio das compras do mês. Agora você tem a lei que explica essa diferença, e ainda consegue colocar número nela. Use o que você mediu no simulador pra resolver as tarefas. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Num supermercado, um carrinho vazio tem 10 kg. Cheio com as compras do mês, ele passa a ter 40 kg. Uma pessoa empurra o carrinho com uma força resultante de 20 N nas duas situações, em um piso liso.",
+      "tarefas": [
+        "Calcule a aceleração do carrinho vazio e a do carrinho cheio.",
+        "O carrinho cheio está em movimento e você precisa pará-lo antes de bater numa prateleira. Explique por que isso é mais difícil do que parar o carrinho vazio na mesma velocidade.",
+        "Se você soltar o carrinho em movimento, ele acaba parando sozinho. Isso contradiz a lei da inércia? Justifique."
+      ],
+      "dica": "Use Fr = m · a nas duas situações e lembre que frear também é mudar a velocidade. Para a última tarefa, pergunte-se: a força resultante sobre o carrinho solto é mesmo zero?",
+      "resposta_esperada": "Carrinho vazio: a = Fr / m = 20 / 10 = 2 m/s². Carrinho cheio: a = 20 / 40 = 0,5 m/s². Com a mesma força, a massa quatro vezes maior produz uma aceleração quatro vezes menor. Parar o carrinho cheio é mais difícil pelo mesmo motivo: frear é mudar a velocidade, e quanto maior a massa, maior a inércia. Para parar no mesmo tempo é preciso uma força quatro vezes maior; com a mesma força, ele demora quatro vezes mais. O carrinho solto que para sozinho não contradiz a lei da inércia: sobre ele atua o atrito das rodas e do piso, uma força contrária ao movimento. A resultante não é zero, então a velocidade diminui. Sem atrito, como no skate do simulador, ele seguiria com velocidade constante."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas. Faça as contas no papel antes de marcar e leia o comentário de cada uma, até das que você acertar. É no comentário que está o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Inércia é a tendência que todo corpo tem de:",
+          "alternativas": [
+            "parar quando deixa de ser empurrado",
+            "manter o seu estado de repouso ou de movimento em linha reta com velocidade constante",
+            "acelerar sempre que está em movimento",
+            "resistir apenas a sair do repouso"
+          ],
+          "correta": 1,
+          "comentario": "Inércia vale para os dois casos: quem está parado tende a ficar parado e quem está em movimento tende a continuar com a mesma velocidade. Parar ao deixar de ser empurrado é efeito do atrito, não da inércia.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Uma sonda espacial, longe de qualquer planeta, desliga os motores quando está a 15 km/s. A partir daí, ela:",
+          "alternativas": [
+            "perde velocidade aos poucos até parar",
+            "para imediatamente, pois não há mais força",
+            "ganha velocidade, pois não há ar para segurar",
+            "segue em linha reta, praticamente a 15 km/s"
+          ],
+          "correta": 3,
+          "comentario": "Sem motores e sem atrito, a força resultante é praticamente zero. Pela primeira lei de Newton, a sonda mantém a velocidade que tinha, em linha reta. Não é preciso força para continuar em movimento, só para mudar o movimento.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma força resultante de 60 N atua sobre um carrinho de 20 kg. A aceleração do carrinho é:",
+          "alternativas": [
+            "3 m/s²",
+            "1.200 m/s²",
+            "40 m/s²",
+            "0,33 m/s²"
+          ],
+          "correta": 0,
+          "comentario": "Fr = m · a, então a = Fr / m = 60 / 20 = 3 m/s². Quem marcou 1.200 multiplicou força por massa; quem marcou 0,33 dividiu a massa pela força.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Um caixote de 50 kg, sobre um piso sem atrito, é empurrado com 250 N para a direita por uma pessoa e com 150 N para a esquerda por outra. O caixote:",
+          "alternativas": [
+            "fica parado, porque as forças são opostas",
+            "acelera para a direita com 8 m/s²",
+            "acelera para a direita com 2 m/s²",
+            "acelera para a direita com 5 m/s²"
+          ],
+          "correta": 2,
+          "comentario": "Primeiro a resultante: 250 − 150 = 100 N para a direita. Depois a = Fr / m = 100 / 50 = 2 m/s². O erro mais comum é somar as forças, o que daria 400 N e 8 m/s², ou usar só a força maior, o que daria 5 m/s².",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Um carro segue por uma estrada reta e plana com o velocímetro fixo em 80 km/h. Sobre as forças que atuam no carro na direção do movimento, é correto afirmar que:",
+          "alternativas": [
+            "a força do motor é maior que as forças de resistência, senão ele pararia",
+            "não existe nenhuma força atuando no carro",
+            "as forças de resistência são maiores que a força do motor",
+            "a força do motor e as forças de resistência se equilibram, e a resultante é zero"
+          ],
+          "correta": 3,
+          "comentario": "Velocidade constante em linha reta significa aceleração zero e, portanto, força resultante zero. O motor continua fazendo força, mas ela apenas equilibra o atrito e a resistência do ar. Se a força do motor fosse maior, a velocidade estaria aumentando.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. Precisa de força para continuar andando? Não precisa. Você viu isso no skate. Quando a força voltou a zero, o caixote seguiu em frente com a mesma velocidade. Isso é inércia. A força serve pra outra coisa: mudar a velocidade. E quanto ela muda depende da massa. Mais força, mais aceleração. Mais massa, menos aceleração. No dia a dia as coisas param porque existe atrito, uma força contra o movimento. Agora registre a sua investigação. Compare as suas previsões com o que você observou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "O que decide o movimento é a força resultante, a soma de todas as forças.",
+        "Com resultante zero, o corpo mantém a velocidade: parado fica parado, em movimento segue igual.",
+        "Com resultante diferente de zero, o corpo acelera: Fr = m · a."
+      ],
+      "star": {
+        "situacao": "Que situação de força e movimento você investigou no simulador?",
+        "tarefa": "Que pergunta você precisava responder sobre o papel da força?",
+        "acao": "Que testes você fez com o caixote no skate? Cite pelo menos dois, com os valores de força e massa.",
+        "resultado": "O que o velocímetro mostrou quando a força era zero, quando a massa dobrou e quando a força dobrou?",
+        "aprendizado": "O que você aprendeu sobre inércia e aceleração, e onde percebe isso no seu dia a dia?"
+      },
+      "para_casa": "Observe três situações de inércia no seu dia: no ônibus, no carro, na bicicleta ou na cozinha. Para cada uma, escreva em duas linhas o que tendia a continuar em movimento ou parado e que força mudou isso."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe aberta a tela Movimento, a segunda da barra inferior.",
+      "Confira o funcionamento das setas de ajuste da Força Aplicada e do Cronômetro, que os alunos usarão para repetir os testes com os mesmos valores.",
+      "Retome rapidamente a diferença entre velocidade e aceleração com um exemplo de carro arrancando no semáforo."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos justifiquem a previsão da primeira pergunta: é nela que aparece a ideia de que movimento exige força.",
+      "No passo 2, deixe o skate andar por bastante tempo com 0 newtons e pergunte o que seria necessário para ele parar.",
+      "Nos passos 4 a 6, os valores esperados pela teoria são cerca de 10 m/s, 5 m/s e 20 m/s; aceite diferenças causadas pela imprecisão ao pausar e discuta a proporção, não o número exato."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Acreditar que um corpo só se mantém em movimento se houver uma força empurrando.",
+        "como_intervir": "Volte ao passo 2 e mostre o velocímetro parado no mesmo valor com a Força Aplicada em 0 newtons. Pergunte o que faz as coisas pararem fora do simulador."
+      },
+      {
+        "erro": "Confundir força com velocidade, como se força maior significasse sempre velocidade maior naquele instante.",
+        "como_intervir": "No passo 3, destaque o momento em que a força aponta para a esquerda e o skate ainda vai para a direita: a força indica para onde a velocidade está mudando, não para onde o corpo vai."
+      },
+      {
+        "erro": "Somar os valores das forças sem considerar o sentido ao calcular a resultante.",
+        "como_intervir": "Desenhe as setas no quadro, uma para cada lado, e peça que os alunos digam quem ganha o cabo de guerra e por quanto antes de fazer a conta."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, organize trios com funções definidas: um opera, um cronometra e um registra. Sem internet para todos, projete o simulador e faça a experimentação coletiva, com a turma votando a previsão antes de cada passo. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão. Sem nenhum computador, um carrinho de brinquedo e uma mesa lisa permitem discutir os passos 1 a 3 de forma qualitativa.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Compreensão da inércia",
+        "iniciante": "Afirma que o corpo para quando a força acaba.",
+        "proficiente": "Explica que, sem força resultante, o corpo mantém a velocidade.",
+        "avancado": "Usa a inércia e o atrito para explicar por que os objetos param no cotidiano."
+      },
+      {
+        "criterio": "Relação entre força, massa e aceleração",
+        "iniciante": "Reconhece que mais força empurra mais, sem quantificar.",
+        "proficiente": "Usa Fr = m · a para calcular a aceleração em casos simples.",
+        "avancado": "Calcula a resultante de forças opostas e prevê como a aceleração muda ao variar força ou massa."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que fez sem citar as leituras.",
+        "proficiente": "Usa as leituras do velocímetro para justificar uma conclusão.",
+        "avancado": "Compara os três testes da tabela e identifica as proporções entre força, massa e velocidade atingida."
+      }
+    ]
+  }
+}

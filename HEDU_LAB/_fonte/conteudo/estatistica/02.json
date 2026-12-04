@@ -1,0 +1,341 @@
+{
+  "id": "est-02",
+  "lab": "estatistica",
+  "numero": 2,
+  "titulo": "Quando a média engana",
+  "objeto": "Mediana e dispersão",
+  "resumo": "Chutes num campo virtual mostram por que a mediana resiste a valores extremos e como medir o espalhamento dos dados.",
+  "bncc": [
+    "EM13MAT316"
+  ],
+  "objetivos": [
+    "Calcular a mediana de um conjunto de dados com quantidade ímpar ou par de valores.",
+    "Explicar por que um valor discrepante altera a média e a amplitude, mas não a mediana.",
+    "Comparar dois conjuntos de dados usando a amplitude e o intervalo interquartil."
+  ],
+  "sim": {
+    "slug": "center-and-variability",
+    "nome": "Centro e Variabilidade",
+    "tela": "Variabilidade",
+    "tela_numero": 3
+  },
+  "glossario": [
+    {
+      "termo": "Mediana",
+      "definicao": "Valor que fica no centro dos dados colocados em ordem. Metade dos dados fica abaixo dela e metade acima."
+    },
+    {
+      "termo": "Valor discrepante",
+      "definicao": "Dado muito maior ou muito menor que os outros do conjunto. Costuma arrastar a média na direção dele."
+    },
+    {
+      "termo": "Dispersão",
+      "definicao": "O quanto os dados estão espalhados. Dois conjuntos podem ter o mesmo centro e dispersões bem diferentes."
+    },
+    {
+      "termo": "Amplitude",
+      "definicao": "Diferença entre o maior e o menor valor. No simulador aparece com o nome de Faixa."
+    },
+    {
+      "termo": "Quartis",
+      "definicao": "Valores que dividem os dados ordenados em quatro partes. Q1 é a mediana da metade de baixo e Q3 é a mediana da metade de cima."
+    },
+    {
+      "termo": "Intervalo interquartil (IIQ)",
+      "definicao": "Diferença entre o terceiro e o primeiro quartil. Mostra o tamanho do trecho onde está a metade central dos dados."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Imagina uma lanchonete com dez pessoas trabalhando. Nove funcionários ganham dois mil reais por mês. O dono tira trinta e dois mil. Aí alguém anuncia: aqui o salário médio é de cinco mil reais. A conta está certa. Soma tudo, dá cinquenta mil, divide por dez, dá cinco mil. Mas, pensa comigo. Quantas pessoas ali ganham cinco mil? Nenhuma. Nove em cada dez ganham bem menos que isso. A média não mentiu, mas contou só um pedaço da história. E isso acontece o tempo todo. No preço dos aluguéis de um bairro, onde uma mansão puxa a média lá pra cima. Nas notas de uma turma, quando dois ou três tiram dez e o resto vai mal. No tempo de espera do ônibus, que na média é de dez minutos, mas um dia chega em dois e no outro em quarenta. Pra entender um conjunto de dados de verdade, você precisa de duas coisas. Um valor que represente bem o meio do grupo. E uma medida de quanto os dados estão espalhados. Hoje você vai investigar isso chutando bolas num campo de futebol virtual. E no final vai responder à pergunta que guia esta aula: quando a média engana, o que usar no lugar dela, e como medir o espalhamento dos dados?",
+      "pergunta_norteadora": "Quando a média engana, que valor representa melhor o grupo, e como medir o quanto os dados estão espalhados?",
+      "contexto": [
+        "Salários: um único salário muito alto puxa a média da empresa para cima.",
+        "Aluguéis: uma mansão no bairro distorce o preço médio das casas.",
+        "Ônibus: dez minutos de espera em média, mas ora chega em dois, ora em quarenta."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Mediana: o valor do meio",
+          "narracao": "Vamos começar pelo valor do meio. A mediana é exatamente isso: o valor que fica no centro quando você coloca os dados em ordem. Pensa numa fila de cinco amigos, organizada do mais baixo para o mais alto. A mediana é a altura de quem está bem no meio da fila, o terceiro. Dois ficam de um lado, dois do outro. O passo que ninguém pode pular é ordenar os dados primeiro. E se a quantidade for par, como seis amigos? Aí não existe uma pessoa no meio. Você pega as duas do centro, a terceira e a quarta, soma os valores e divide por dois. Lembra da lanchonete? Em ordem, os salários são nove vezes dois mil e, no final, trinta e dois mil. Os dois valores do centro são dois mil e dois mil. Então a mediana é dois mil reais. Muito mais perto da realidade de quem trabalha lá do que a média de cinco mil.",
+          "resumo": [
+            "A mediana é o valor central dos dados em ordem.",
+            "Primeiro ordene; depois procure o meio.",
+            "Quantidade par: some os dois valores centrais e divida por dois."
+          ],
+          "exemplo": "Distâncias de cinco chutes, em metros: 9, 2, 6, 10, 4. Em ordem: 2, 4, 6, 9, 10. A mediana é o terceiro valor: 6 m.",
+          "pare_e_pense": {
+            "pergunta": "Entrou um sexto chute, de 8 m. Qual é a nova mediana?",
+            "resposta": "Em ordem: 2, 4, 6, 8, 9, 10. Os dois valores centrais são 6 e 8, então a mediana é (6 + 8) / 2 = 7 m."
+          }
+        },
+        {
+          "titulo": "Por que a média se deixa arrastar",
+          "narracao": "Agora, por que a média e a mediana às vezes discordam tanto? Porque elas são calculadas de jeitos bem diferentes. A média usa o valor de todo mundo na conta. Então um único número muito grande, ou muito pequeno, arrasta a média na direção dele. Esse número fora do padrão tem nome: valor discrepante. Já a mediana só quer saber quem está no meio da fila. Se o último da fila for um pouco mais alto ou um gigante de três metros, o do meio continua sendo o mesmo. Por isso se diz que a mediana é uma medida resistente. É por essa razão que pesquisas sobre renda e preço de imóveis costumam usar a mediana. Mas atenção: isso não faz da média uma vilã. Quando os dados são equilibrados, sem valores discrepantes, média e mediana ficam bem próximas, e as duas funcionam. O sinal de alerta é quando elas ficam muito diferentes.",
+          "resumo": [
+            "A média usa todos os valores, então um valor extremo a arrasta.",
+            "A mediana só depende de quem está no centro: é resistente.",
+            "Média e mediana muito diferentes indicam valor discrepante ou dados desequilibrados."
+          ],
+          "exemplo": "Chutes de 4, 5, 6, 7 e 8 m: média = 30 / 5 = 6 m e mediana = 6 m. Trocando o chute de 8 m por um de 13 m: média = 35 / 5 = 7 m, mas a mediana continua 6 m.",
+          "pare_e_pense": {
+            "pergunta": "Numa rua, quatro casas custam 200 mil reais e uma custa 2 milhões. Qual medida representa melhor o preço típico de uma casa ali?",
+            "resposta": "A mediana, que é 200 mil reais. A média é 2.800.000 / 5 = 560 mil reais, um valor que nenhuma casa da rua tem."
+          }
+        },
+        {
+          "titulo": "Dispersão: amplitude e intervalo interquartil",
+          "narracao": "Falta a segunda parte da história: o espalhamento. Dois jogadores podem ter a mesma mediana de chute, sete metros, e serem bem diferentes. Um chuta sempre entre seis e oito. O outro chuta dois metros numa vez e quatorze na outra. Para medir isso existe a dispersão. A medida mais simples é a amplitude: o maior valor menos o menor. No simulador ela aparece com o nome de faixa. É rápida, mas tem um ponto fraco: só olha para os dois extremos, então um único valor discrepante muda tudo. Uma medida mais resistente é o intervalo interquartil. Funciona assim. A mediana corta os dados ordenados em duas metades. A mediana da metade de baixo é o primeiro quartil. A mediana da metade de cima é o terceiro quartil. O intervalo interquartil é o terceiro quartil menos o primeiro. Ele mostra o tamanho do trecho onde está a metade central dos dados, ignorando os extremos.",
+          "resumo": [
+            "Amplitude é o maior valor menos o menor.",
+            "Q1 e Q3 são as medianas da metade de baixo e da metade de cima.",
+            "O IIQ mede a metade central dos dados e resiste a valores extremos."
+          ],
+          "formula": {
+            "expressao": "Amplitude = máx - mín    IIQ = Q3 - Q1",
+            "legenda": "máx: maior valor · mín: menor valor · Q1: primeiro quartil · Q3: terceiro quartil"
+          },
+          "exemplo": "Sete chutes em ordem: 2, 4, 5, 7, 8, 9, 14. Mediana = 7. Metade de baixo: 2, 4, 5, então Q1 = 4. Metade de cima: 8, 9, 14, então Q3 = 9. Amplitude = 14 - 2 = 12 m. IIQ = 9 - 4 = 5 m.",
+          "pare_e_pense": {
+            "pergunta": "Se o chute de 14 m tivesse sido de 15 m, o que mudaria: a amplitude, o IIQ ou os dois?",
+            "resposta": "Só a amplitude, que passaria a 15 - 2 = 13 m. Q1 e Q3 continuam 4 e 9, então o IIQ continua 5 m."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de chutar a primeira bola, eu quero a sua previsão. Leia as três perguntas e marque o que você acha que vai acontecer. Use o que você acabou de ouvir sobre média, mediana e espalhamento. Errar a previsão não tira ponto nenhum. O que vale é comparar, lá na frente, o seu palpite com o que o campo de futebol vai mostrar.",
+      "perguntas": [
+        {
+          "pergunta": "Depois de cinco chutes, você arrasta a bola mais distante para o fim do campo. Qual medida de centro muda de lugar?",
+          "opcoes": [
+            "Só a média",
+            "Só a mediana",
+            "As duas, do mesmo jeito"
+          ],
+          "conferir": "Marque Mediana e Média e veja qual dos dois marcadores se desloca quando você arrasta a bola."
+        },
+        {
+          "pergunta": "Nessa mesma situação, o que acontece com a amplitude, que o simulador chama de Faixa?",
+          "opcoes": [
+            "Aumenta",
+            "Fica igual",
+            "Diminui"
+          ],
+          "conferir": "Marque Faixa no quadro do gráfico e compare o valor antes e depois de arrastar a bola."
+        },
+        {
+          "pergunta": "Com quinze chutes, você arrasta a bola mais distante para a marca 15. O que acontece com o intervalo interquartil?",
+          "opcoes": [
+            "Aumenta tanto quanto a Faixa",
+            "Aumenta só um pouco",
+            "Não muda"
+          ],
+          "conferir": "Abra o diagrama de caixa, marque IIQ e acompanhe a caixa e o valor do IIQ enquanto arrasta a bola."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez de entrar em campo. O simulador está aberto aqui na aula, na tela Variabilidade. Siga os passos na ordem e sem pressa. Os chutes são sorteados, então os seus números vão ser diferentes dos números do colega, e está tudo certo. Em cada passo, anote o que você viu com as suas palavras. Se algo surpreender você, repita e confira.",
+      "preparo": [
+        "Use a tela Variabilidade, a terceira na barra de baixo do simulador.",
+        "Confira se a camisa de número 1 está selecionada, à esquerda de quem vai chutar.",
+        "Marque as opções Mediana e Média, à direita do campo.",
+        "Marque a opção Faixa, dentro do quadro do gráfico."
+      ],
+      "passos": [
+        {
+          "faca": "Clique uma vez em Chute 5.",
+          "observe": "Veja onde as cinco bolas caíram, a seta da Mediana, o triângulo da Média e o valor da Faixa no gráfico.",
+          "registre": "Mediana e média ficaram no mesmo ponto ou em pontos diferentes? Quanto vale a Faixa?"
+        },
+        {
+          "faca": "Arraste a bola que caiu mais longe até a marca 15 do campo.",
+          "observe": "Acompanhe a seta da Mediana, o triângulo da Média e o valor da Faixa enquanto arrasta.",
+          "registre": "Qual marcador mudou de lugar e qual ficou parado? O que aconteceu com a Faixa?"
+        },
+        {
+          "faca": "Clique mais duas vezes em Chute 5, até o contador mostrar 15 chutes.",
+          "observe": "Repare em que trecho do campo as bolas se empilham e onde estão as bolas isoladas.",
+          "registre": "Entre quais marcas está a maior parte das bolas? A Faixa descreve bem esse trecho?"
+        },
+        {
+          "faca": "Clique no segundo ícone à esquerda do gráfico, o do diagrama de caixa, e marque a opção IIQ.",
+          "observe": "Veja a caixa desenhada sobre os dados, as posições de Q1 e Q3 e o valor do IIQ.",
+          "registre": "Quanto valem Q1, Q3 e o IIQ? A caixa cobre o trecho onde as bolas se empilham?"
+        },
+        {
+          "faca": "Arraste a bola mais próxima de quem chuta para a marca 1 e confira se a mais distante está na marca 15.",
+          "observe": "Acompanhe a caixa e o valor do IIQ. Depois volte ao primeiro ícone e veja a Faixa.",
+          "registre": "O IIQ mudou quando você mexeu nos extremos? E a Faixa, quanto vale agora?"
+        },
+        {
+          "faca": "Clique na camisa de número 2, dê três vezes Chute 5 e abra de novo o diagrama de caixa com IIQ marcado.",
+          "observe": "Alterne entre as camisas 1 e 2 e compare o tamanho das caixas e a posição da mediana.",
+          "registre": "Qual das duas camisas tem os chutes mais regulares? Que medida você usou para decidir?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Compare as medidas",
+        "colunas": [
+          "Situação",
+          "Mediana",
+          "Faixa",
+          "IIQ"
+        ],
+        "linhas": [
+          "Camisa 1, quinze chutes",
+          "Camisa 1, com extremos nas marcas 1 e 15",
+          "Camisa 2, quinze chutes"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso pra rua. Ou melhor, pro ponto de ônibus. Você viu que dois conjuntos de dados podem ter o mesmo centro e espalhamentos bem diferentes. Agora imagina que você precisa escolher uma linha de ônibus pra chegar no horário de uma prova. Faça as contas, decida e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Uma estudante de Recife anotou, durante sete dias, quantos minutos esperou por duas linhas de ônibus. Linha A: 8, 9, 10, 10, 10, 11 e 12 minutos. Linha B: 2, 3, 5, 10, 12, 13 e 25 minutos.",
+      "tarefas": [
+        "Calcule a média e a mediana do tempo de espera de cada linha.",
+        "Calcule a amplitude e o intervalo interquartil de cada linha.",
+        "Em dia de prova, qual linha você escolheria? Justifique usando as medidas calculadas."
+      ],
+      "dica": "Os dados já estão em ordem. Com sete valores, a mediana é o quarto; Q1 é o valor central dos três primeiros e Q3 é o valor central dos três últimos.",
+      "resposta_esperada": "As duas linhas somam 70 minutos em sete dias, então a média é 70 / 7 = 10 minutos nas duas. A mediana, o quarto valor, também é 10 minutos nas duas. A diferença está na dispersão. Linha A: amplitude = 12 - 8 = 4 minutos; Q1 = 9, Q3 = 11, IIQ = 2 minutos. Linha B: amplitude = 25 - 2 = 23 minutos; Q1 = 3, Q3 = 13, IIQ = 10 minutos. Em dia de prova, a linha A é a escolha mais segura: o tempo de espera é previsível, sempre perto de 10 minutos. Na linha B, a espera pode ser de 2 ou de 25 minutos, e não dá para planejar. Média e mediana iguais não garantem comportamentos iguais."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas. Faça as contas no papel, com calma, e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Para encontrar a mediana de um conjunto de dados, o primeiro passo é:",
+          "alternativas": [
+            "somar todos os valores",
+            "colocar os valores em ordem",
+            "subtrair o menor valor do maior",
+            "contar qual valor mais se repete"
+          ],
+          "correta": 1,
+          "comentario": "A mediana é o valor central dos dados ordenados. Sem ordenar, o valor que está no meio da lista não tem significado. Somar todos os valores é o começo do cálculo da média, não da mediana.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "As notas de seis alunos foram 4, 9, 6, 10, 5 e 2. A mediana dessas notas é:",
+          "alternativas": [
+            "8",
+            "6",
+            "5,5",
+            "5"
+          ],
+          "correta": 2,
+          "comentario": "Em ordem: 2, 4, 5, 6, 9, 10. Como são seis valores, a mediana é a média dos dois centrais: (5 + 6) / 2 = 5,5. Quem marca 8 esqueceu de ordenar e usou o 6 e o 10, que estão no meio da lista original. Quem marca 6 calculou a média, 36 / 6.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Em uma empresa, o maior salário passou de 8 mil para 50 mil reais, e os outros salários não mudaram. O que acontece com a média e a mediana dos salários?",
+          "alternativas": [
+            "A média aumenta e a mediana não muda",
+            "A média e a mediana aumentam",
+            "A mediana aumenta e a média não muda",
+            "Nenhuma das duas muda"
+          ],
+          "correta": 0,
+          "comentario": "A média usa todos os valores na soma, então aumenta. A mediana depende só de quem está no centro da lista ordenada, e o maior salário continua sendo o último da lista. O erro comum é achar que toda medida de centro reage do mesmo jeito a um valor extremo.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Sete chutes, em metros e já em ordem: 1, 3, 4, 6, 8, 9, 11. A amplitude e o intervalo interquartil são, nessa ordem:",
+          "alternativas": [
+            "11 m e 6 m",
+            "10 m e 5 m",
+            "6 m e 10 m",
+            "10 m e 6 m"
+          ],
+          "correta": 3,
+          "comentario": "Amplitude = 11 - 1 = 10 m. A mediana é 6. A metade de baixo é 1, 3, 4, com Q1 = 3; a metade de cima é 8, 9, 11, com Q3 = 9. IIQ = 9 - 3 = 6 m. Quem responde 11 m para a amplitude usou só o maior valor, sem subtrair o menor.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Duas turmas fizeram a mesma prova e tiveram mediana 6. Na turma A o intervalo interquartil foi 1 ponto; na turma B foi 5 pontos. É correto concluir que:",
+          "alternativas": [
+            "a turma B foi melhor, pois tem o número maior",
+            "na turma A a metade central das notas está concentrada perto de 6; na turma B as notas são bem mais espalhadas",
+            "as turmas tiveram desempenho idêntico, pois a mediana é a mesma",
+            "na turma A todos os alunos tiraram exatamente 6"
+          ],
+          "correta": 1,
+          "comentario": "O IIQ mede o espalhamento da metade central dos dados, não o desempenho. IIQ pequeno indica notas parecidas entre si; IIQ grande indica turma heterogênea. Mesma mediana não significa turmas iguais, e IIQ igual a 1 não significa que todos tiraram a mesma nota.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. Quando a média engana, o que usar? A mediana, o valor do meio dos dados em ordem. Ela não se deixa arrastar por um valor discrepante, como você viu ao puxar uma bola para o fim do campo. E como medir o espalhamento? Com a amplitude, que é rápida mas só enxerga os extremos, e com o intervalo interquartil, que mostra onde está a metade central dos dados. Um bom resumo sempre traz as duas coisas: um valor de centro e uma medida de dispersão. Agora registre a sua investigação. Compare as suas previsões com o que aconteceu no campo e escreva o que você aprendeu.",
+      "ideias": [
+        "A mediana é o valor central dos dados ordenados e resiste a valores discrepantes; a média não.",
+        "A amplitude mede o espalhamento total, mas depende só dos dois extremos.",
+        "O intervalo interquartil, Q3 menos Q1, mostra a dispersão da metade central dos dados."
+      ],
+      "star": {
+        "situacao": "Que tipo de dado você investigou no campo de futebol do simulador?",
+        "tarefa": "Que pergunta sobre média, mediana e espalhamento você precisava responder?",
+        "acao": "O que você fez com as bolas para testar as medidas? Cite pelo menos dois testes.",
+        "resultado": "O que aconteceu com a média, a mediana, a Faixa e o IIQ quando você mexeu nos extremos?",
+        "aprendizado": "Em que situação do seu dia a dia você desconfiaria de uma média? O que pediria para ver além dela?"
+      },
+      "para_casa": "Pergunte a idade de sete pessoas da sua família ou vizinhança. Coloque em ordem e calcule a mediana, a amplitude e o intervalo interquartil. Escreva uma frase dizendo o que esses números contam sobre o grupo."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador e deixe aberta a tela Variabilidade; localize os três ícones à esquerda do gráfico (faixa, diagrama de caixa e desvio médio).",
+      "Retome com a turma o cálculo da média aritmética, que é pré-requisito desta aula.",
+      "Prepare no quadro uma lista curta de valores para ordenar em conjunto antes de abrir o simulador."
+    ],
+    "durante": [
+      "Avise que os chutes são aleatórios: cada dupla terá números diferentes, e as conclusões devem ser as mesmas.",
+      "No passo 2, peça que a turma explique em voz alta por que a seta da mediana não saiu do lugar.",
+      "No passo 5, compare no quadro os valores de Faixa e de IIQ de algumas duplas, antes e depois de mexer nos extremos."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Procurar a mediana no meio da lista sem ordenar os dados.",
+        "como_intervir": "Peça que o aluno escreva os valores em ordem e risque um de cada ponta, alternadamente, até sobrar o centro."
+      },
+      {
+        "erro": "Achar que mediana e média são sempre iguais ou muito próximas.",
+        "como_intervir": "Repita o passo 2: arraste uma bola para a marca 15 e mostre os dois marcadores se separando."
+      },
+      {
+        "erro": "Interpretar a amplitude ou o IIQ como medida de desempenho, como se maior fosse melhor.",
+        "como_intervir": "Volte ao desafio dos ônibus: as duas linhas têm o mesmo centro, e a de maior dispersão é a menos confiável."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e chame alunos para dar os chutes e arrastar as bolas, enquanto a turma registra. Sem internet, faça a atividade com dados reais da sala: peça a altura ou o número do calçado de quinze alunos, organize uma fila em ordem e encontrem juntos a mediana, os quartis e a amplitude. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Interpretação de dados e gráficos",
+      "Formulação de hipóteses",
+      "Pensamento crítico",
+      "Resolução de problemas"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Cálculo da mediana e dos quartis",
+        "iniciante": "Encontra o valor do meio sem ordenar os dados.",
+        "proficiente": "Ordena os dados e calcula corretamente a mediana, com quantidade par ou ímpar.",
+        "avancado": "Calcula também Q1, Q3 e o IIQ e explica cada etapa."
+      },
+      {
+        "criterio": "Efeito de valores discrepantes",
+        "iniciante": "Percebe que algo muda, sem dizer qual medida.",
+        "proficiente": "Explica que a média e a amplitude mudam e a mediana não.",
+        "avancado": "Justifica o comportamento de cada medida pelo modo como ela é calculada, incluindo o IIQ."
+      },
+      {
+        "criterio": "Comparação de conjuntos de dados",
+        "iniciante": "Compara apenas as médias.",
+        "proficiente": "Usa uma medida de centro e uma de dispersão para comparar.",
+        "avancado": "Toma uma decisão justificada, como no desafio dos ônibus, relacionando dispersão e previsibilidade."
+      }
+    ]
+  }
+}
