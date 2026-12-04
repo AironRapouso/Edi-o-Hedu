@@ -99,7 +99,7 @@
           ],
           "formula": {
             "expressao": "sobra = quantidade inicial − repetições · coeficiente",
-            "legenda": "Vale para cada reagente; para o limitante, a sobra é menor do que uma repetição da receita"
+            "legenda": "Vale para cada reagente; o limitante é o que não consegue fazer mais nenhuma repetição da receita"
           },
           "exemplo": "N₂ + 3 H₂ → 2 NH₃, com 3 N₂ e 6 H₂. Repetições: N₂ dá 3; H₂ dá 6 ÷ 3 = 2. Limitante: H₂. Formam-se 2 · 2 = 4 NH₃ e sobra 3 − 2 = 1 N₂.",
           "pare_e_pense": {

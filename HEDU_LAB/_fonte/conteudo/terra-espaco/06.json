@@ -1,0 +1,346 @@
+{
+  "id": "ter-06",
+  "lab": "terra-espaco",
+  "numero": 6,
+  "titulo": "Por que a Terra não esquenta sem parar?",
+  "objeto": "Atmosfera e equilíbrio térmico",
+  "resumo": "Monte um planeta do zero, meça a energia que entra e a que sai e descubra o que decide a temperatura em que ele se estabiliza.",
+  "bncc": [
+    "EM13CNT105"
+  ],
+  "objetivos": [
+    "Explicar o equilíbrio térmico de um planeta comparando a energia que chega com a energia que sai.",
+    "Relacionar o albedo da superfície à quantidade de energia absorvida e à temperatura de equilíbrio.",
+    "Analisar, em um modelo de camadas, como uma atmosfera que absorve infravermelho altera a temperatura da superfície."
+  ],
+  "sim": {
+    "slug": "greenhouse-effect",
+    "nome": "Efeito Estufa",
+    "tela": "Modelo de Camada",
+    "tela_numero": 3
+  },
+  "glossario": [
+    {
+      "termo": "Balanço energético",
+      "definicao": "Comparação entre a energia que um planeta recebe e a energia que ele perde para o espaço no mesmo intervalo de tempo."
+    },
+    {
+      "termo": "Equilíbrio térmico",
+      "definicao": "Situação em que a energia que entra é igual à que sai. A temperatura deixa de mudar, embora a energia continue circulando."
+    },
+    {
+      "termo": "Albedo",
+      "definicao": "Fração da luz recebida que uma superfície reflete. Vai de 0 (absorve tudo) a 1 (reflete tudo); a neve tem albedo alto e o asfalto, baixo."
+    },
+    {
+      "termo": "Radiação infravermelha",
+      "definicao": "Radiação invisível emitida por todo corpo aquecido. Quanto mais quente o corpo, mais energia ele emite."
+    },
+    {
+      "termo": "Camada absorvedora",
+      "definicao": "No modelo, uma fatia de atmosfera que deixa passar a luz solar, absorve infravermelho e o reemite metade para cima e metade para baixo."
+    },
+    {
+      "termo": "Fluxo de energia",
+      "definicao": "Quantidade de energia que atravessa uma área a cada segundo. O medidor do simulador mostra o fluxo que sobe e o que desce."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "O Sol brilha em cima da Terra há mais de quatro bilhões de anos. Sem folga, sem feriado. É energia chegando o tempo todo. Agora, pensa comigo. Se você deixa uma panela no fogo aceso e não desliga nunca, ela vai esquentando, esquentando, até queimar tudo. Então por que a Terra não virou uma brasa? Por que a temperatura média do planeta fica mais ou menos estável, ano após ano? Pensa numa caixa de água com a torneira aberta enchendo por cima e um cano vazando por baixo. Se entra a mesma quantidade que sai, o nível não muda. A Terra funciona parecido, só que com energia no lugar da água. E tem mais um mistério. A Lua está praticamente à mesma distância do Sol que a gente, e lá a temperatura vai de mais de cem graus de dia a menos de cem graus negativos à noite. Qual é a diferença? A Lua não tem atmosfera. Hoje você vai montar um planeta do zero. Vai ligar o Sol, medir a energia que entra e a que sai, empilhar camadas de atmosfera e trocar a cor do chão. No final, vai responder à pergunta desta aula: por que a Terra não esquenta sem parar, e o que decide a temperatura em que ela se estabiliza?",
+      "pergunta_norteadora": "Se o Sol manda energia para a Terra o tempo todo, por que o planeta não esquenta sem parar, e o que decide a temperatura em que ele se estabiliza?",
+      "contexto": [
+        "Caixa de água com entrada e saída iguais: o nível não muda.",
+        "Lua, sem atmosfera: dias acima de 100 °C e noites abaixo de -100 °C.",
+        "Camiseta preta esquenta mais no sol do que camiseta branca."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Nem toda luz que chega é absorvida",
+          "narracao": "Vamos começar por uma ideia simples. Tudo que tem temperatura emite radiação. Você, o fogão, o asfalto, o planeta inteiro. E quanto mais quente o corpo, mais energia ele emite por segundo. Chega a mão perto de um ferro de passar ligado no mínimo e depois no máximo: dá pra sentir a diferença na pele, sem encostar. A Terra recebe energia do Sol na forma de luz. Mas nem toda a luz que chega é aproveitada. Uma parte bate e volta, refletida. A fração refletida tem nome: albedo. Neve e nuvens têm albedo alto, refletem quase tudo. Asfalto e mar têm albedo baixo, absorvem quase tudo. Por isso camiseta preta esquenta mais no sol que camiseta branca. A parte da luz que é absorvida aquece a superfície. E a superfície aquecida devolve energia pro espaço como radiação infravermelha, aquela luz invisível que a gente sente como calor.",
+          "resumo": [
+            "Todo corpo aquecido emite radiação; quanto mais quente, mais emite.",
+            "Albedo é a fração da luz que a superfície reflete.",
+            "A luz absorvida aquece a superfície, que emite infravermelho."
+          ],
+          "formula": {
+            "expressao": "Energia absorvida = (1 - albedo) · energia que chega",
+            "legenda": "albedo: fração refletida, entre 0 e 1 · albedo médio da Terra: cerca de 0,3"
+          },
+          "exemplo": "A Terra reflete cerca de 30% da luz solar que recebe (albedo 0,3). De cada 100 unidades de energia que chegam, 30 voltam ao espaço e 100 - 30 = 70 são absorvidas.",
+          "pare_e_pense": {
+            "pergunta": "Se o gelo de uma região derrete e dá lugar a mar escuro, o albedo dali aumenta ou diminui? E a energia absorvida?",
+            "resposta": "O albedo diminui, porque o mar reflete menos que o gelo. A região passa a absorver mais energia e tende a aquecer ainda mais."
+          }
+        },
+        {
+          "titulo": "O ponto de equilíbrio",
+          "narracao": "Agora junta as duas coisas. Entra energia do Sol, sai energia como infravermelho. Imagina um planeta gelado que acabou de ser ligado ao Sol. No começo, ele recebe muito e emite pouco, porque está frio. Sobra energia, e ele esquenta. Só que, ao esquentar, ele passa a emitir mais. E mais. Até que chega um momento em que a energia que sai fica igual à que entra. Aí a temperatura para de subir. Esse é o equilíbrio térmico do planeta. Repara que equilíbrio não quer dizer que nada acontece. A energia continua entrando e saindo o tempo todo, igual à caixa de água com a torneira aberta e o cano vazando. O que fica parado é o nível. E se o Sol ficasse mais forte? Entraria mais energia, o planeta esquentaria até emitir mais, e o equilíbrio aconteceria numa temperatura maior. Quem decide a temperatura é esse acerto de contas.",
+          "resumo": [
+            "Se entra mais energia do que sai, o planeta aquece e passa a emitir mais.",
+            "No equilíbrio térmico, a energia que sai é igual à que entra.",
+            "Mudar a entrada ou a saída desloca o equilíbrio para outra temperatura."
+          ],
+          "formula": {
+            "expressao": "No equilíbrio: energia que entra = energia que sai",
+            "legenda": "Entra mais do que sai: o planeta aquece · Sai mais do que entra: o planeta esfria"
+          },
+          "exemplo": "A Terra absorve, em média, cerca de 240 W de luz solar por metro quadrado. Ela se estabiliza quando também emite 240 W por metro quadrado. Sem uma atmosfera que absorva infravermelho, isso aconteceria a cerca de -18 °C.",
+          "pare_e_pense": {
+            "pergunta": "Um planeta em equilíbrio emite 240 unidades de energia e, de repente, passa a absorver 250. O que acontece com a temperatura?",
+            "resposta": "Sobram 10 unidades, então o planeta aquece. Ao aquecer, emite mais, até chegar a 250. Aí volta ao equilíbrio, só que mais quente."
+          }
+        },
+        {
+          "titulo": "A atmosfera entra na conta",
+          "narracao": "Falta a atmosfera. Pensa nela como uma camada que deixa a luz do Sol passar, mas absorve o infravermelho que sobe do chão. Essa camada esquenta e também emite, metade pra cima, rumo ao espaço, e metade pra baixo, de volta pro chão. Agora a superfície recebe energia de duas fontes: a luz do Sol e o infravermelho que desce da atmosfera. Recebendo mais, ela esquenta além do que esquentaria sozinha, até emitir o suficiente pra equilibrar tudo de novo. E olha que interessante. Visto do espaço, lá no topo da atmosfera, nada mudou: continua saindo exatamente o que entra. O que mudou foi a temperatura lá embaixo. É assim que a Terra, que seria um freezer de dezoito graus negativos, fica com média perto de quinze graus positivos. E a Lua, sem essa camada, não tem quem segure o calor. A atmosfera não cria energia. Ela muda o lugar onde o equilíbrio acontece.",
+          "resumo": [
+            "A atmosfera deixa passar a luz solar e absorve infravermelho.",
+            "A camada reemite para cima e para baixo; a superfície recebe do Sol e da atmosfera.",
+            "No topo da atmosfera a saída continua igual à entrada; quem muda é a temperatura da superfície."
+          ],
+          "exemplo": "Modelo com uma camada que absorve todo o infravermelho: entram 240 unidades. Para o planeta ficar em equilíbrio, a camada manda 240 para o espaço e, por isso, também 240 para baixo. A superfície recebe 240 + 240 = 480 e precisa emitir 480.",
+          "pare_e_pense": {
+            "pergunta": "Depois que se coloca uma camada absorvedora, a energia que sai pelo topo da atmosfera fica para sempre menor do que a que entra?",
+            "resposta": "Não. Ela fica menor só enquanto o planeta está aquecendo. No novo equilíbrio, volta a ser igual à que entra; a superfície é que ficou mais quente."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de ligar o Sol do seu planeta, quero o seu palpite. São três perguntas sobre o que as setas de energia e os termômetros vão mostrar. Pense na caixa de água e na camiseta preta e marque a sua previsão. Errar aqui não tira ponto nenhum. O que conta é voltar depois e comparar o que você previu com o que mediu.",
+      "perguntas": [
+        {
+          "pergunta": "Quando a temperatura do planeta para de mudar, como ficam a energia que chega e a que sai no topo da atmosfera?",
+          "opcoes": [
+            "Chega mais do que sai",
+            "As duas ficam iguais",
+            "Sai mais do que chega"
+          ],
+          "conferir": "Marque Balanço Energético e compare as setas Chega, Sai e Resultante depois que o termômetro estabilizar."
+        },
+        {
+          "pergunta": "Ao colocar uma camada que absorve infravermelho acima do chão, a temperatura da superfície:",
+          "opcoes": [
+            "Cai, porque a camada faz sombra",
+            "Não muda",
+            "Sobe"
+          ],
+          "conferir": "Passe Camadas Absorvedoras de 0 para 1 e acompanhe o termômetro do chão."
+        },
+        {
+          "pergunta": "Se a superfície passar a refletir quase toda a luz que recebe, a temperatura de equilíbrio:",
+          "opcoes": [
+            "Sobe",
+            "Fica igual",
+            "Cai"
+          ],
+          "conferir": "Arraste Albedo da Superfície para perto de 0.9 e espere o termômetro estabilizar."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Modelo de Camada. É um planeta bem simplificado: um chão, um Sol e camadas de atmosfera que você mesmo coloca. Siga os passos na ordem. Depois de cada mudança, espere mais ou menos um minuto, até os termômetros pararem de mudar. Anote o que você mediu com as suas palavras.",
+      "preparo": [
+        "Use a tela Modelo de Camada do simulador.",
+        "Marque as caixas Balanço Energético e Medidor de Fluxo.",
+        "Confira se Camadas Absorvedoras está em 0, Intensidade Solar em Nosso Sol e a unidade de temperatura em °C.",
+        "Só depois disso clique em Iniciar Luz Solar, já de olho no painel Balanço Energético."
+      ],
+      "passos": [
+        {
+          "faca": "Clique em Iniciar Luz Solar e acompanhe os primeiros segundos sem mexer em nada.",
+          "observe": "No painel Balanço Energético, veja as setas Chega, Sai e Resultante enquanto o termômetro do chão sobe.",
+          "registre": "No começo, qual é maior: a energia que chega ou a que sai? Para onde aponta a seta Resultante?"
+        },
+        {
+          "faca": "Espere cerca de um minuto, até a temperatura parar de mudar.",
+          "observe": "Compare de novo as setas Chega e Sai e veja o que aconteceu com a Resultante. Leia o termômetro.",
+          "registre": "Como ficaram as setas no equilíbrio? Em que temperatura o planeta sem camadas estabilizou?"
+        },
+        {
+          "faca": "Em Camadas Absorvedoras, clique na seta para cima e passe de 0 para 1. Espere estabilizar.",
+          "observe": "Veja a seta Resultante reaparecer e depois sumir, os fótons vermelhos sendo devolvidos pela camada e, no Medidor de Fluxo, a seta de Infravermelho que aponta para baixo.",
+          "registre": "Qual é a nova temperatura do chão? E a da camada? O que o medidor mostra agora que não mostrava com 0 camadas?"
+        },
+        {
+          "faca": "Aumente para 2 e depois para 3 camadas, esperando estabilizar em cada caso.",
+          "observe": "Compare o termômetro do chão com o de cada camada. No fim, confira as setas Chega e Sai.",
+          "registre": "O que acontece com a temperatura do chão a cada camada nova? E com a temperatura da camada mais alta?"
+        },
+        {
+          "faca": "Volte para 1 camada e arraste Absorbância no Infravermelho para perto do meio da régua. Espere estabilizar.",
+          "observe": "Veja se todos os fótons vermelhos ainda são barrados pela camada e o que acontece com o termômetro do chão.",
+          "registre": "Uma camada que absorve só parte do infravermelho aquece o chão mais ou menos do que uma que absorve tudo? Por quê?"
+        },
+        {
+          "faca": "Volte para 0 camadas e arraste Albedo da Superfície para perto de 0.9. Espere estabilizar e depois leve o albedo para 0.",
+          "observe": "Repare na cor do chão, nos fótons amarelos que batem e voltam e na temperatura de equilíbrio em cada caso.",
+          "registre": "Com qual albedo o planeta ficou mais frio? O que acontece com a luz que não é absorvida pelo chão?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Temperatura de equilíbrio em cada montagem",
+        "colunas": [
+          "Montagem",
+          "Temperatura do chão (°C)",
+          "Temperatura da camada mais alta (°C)",
+          "Chega e Sai ficaram iguais?"
+        ],
+        "linhas": [
+          "0 camadas",
+          "1 camada",
+          "2 camadas",
+          "3 camadas"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar o balanço de energia pra cidade. Quem mora em capital quente sabe: o centro, cheio de asfalto e telhado escuro, ferve mais que o bairro arborizado. Tem prefeitura pensando em pintar telhado de branco pra aliviar. Será que funciona? Use o que você mediu no simulador pra analisar essa ideia. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Em cidades quentes como Cuiabá, Teresina e Rio de Janeiro, áreas com muito asfalto e telhados escuros ficam mais quentes que áreas arborizadas vizinhas: é a chamada ilha de calor urbana. Uma prefeitura estuda pintar de branco os telhados das escolas.",
+      "tarefas": [
+        "Explique, usando albedo e equilíbrio térmico, por que um telhado branco estabiliza em temperatura mais baixa do que um telhado escuro sob o mesmo sol.",
+        "Ao meio-dia, cada metro quadrado de telhado recebe cerca de 1.000 W de luz solar. Calcule a energia absorvida por um telhado escuro (albedo 0,1) e por um telhado branco (albedo 0,7) e compare.",
+        "Em noites nubladas, a cidade esfria menos do que em noites de céu limpo. Explique usando a ideia de camada absorvedora."
+      ],
+      "dica": "Reveja o passo 6: o que aconteceu com a temperatura quando o chão passou a refletir mais? Para a conta, lembre que a fração absorvida é 1 menos o albedo.",
+      "resposta_esperada": "O telhado branco tem albedo alto: reflete a maior parte da luz e absorve pouca energia. Como entra menos energia, ele precisa emitir menos para equilibrar a conta, e isso acontece em temperatura mais baixa, como no passo 6 do simulador. Cálculo: telhado escuro, (1 - 0,1) · 1.000 = 900 W por metro quadrado; telhado branco, (1 - 0,7) · 1.000 = 300 W por metro quadrado. O branco absorve um terço do que absorve o escuro. Noites nubladas: as nuvens e o vapor de água funcionam como uma camada absorvedora, que absorve o infravermelho emitido pelo chão e devolve parte dele para baixo. Com céu limpo e seco, esse infravermelho escapa mais facilmente para o espaço e a superfície esfria mais depressa."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre balanço de energia. Responda com calma e leia o comentário de cada uma, mesmo das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "O albedo de uma superfície é:",
+          "alternativas": [
+            "a temperatura em que ela entra em equilíbrio",
+            "a fração da luz recebida que ela absorve",
+            "a fração da luz recebida que ela reflete",
+            "a quantidade de infravermelho que ela emite"
+          ],
+          "correta": 2,
+          "comentario": "Albedo é a fração refletida: neve tem albedo alto, asfalto tem albedo baixo. O erro mais comum é trocar refletida por absorvida; a fração absorvida é o que sobra, 1 menos o albedo.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Dizer que um planeta está em equilíbrio térmico significa que:",
+          "alternativas": [
+            "a energia que ele recebe é igual à que ele perde, e a temperatura não muda",
+            "ele deixou de receber energia da estrela",
+            "ele deixou de emitir radiação infravermelha",
+            "ele está na mesma temperatura que o espaço ao redor"
+          ],
+          "correta": 0,
+          "comentario": "No equilíbrio, a energia continua chegando e saindo, mas em quantidades iguais; por isso a temperatura fica estável. No simulador, as setas Chega e Sai ficam do mesmo tamanho e a Resultante some.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um planeta sem atmosfera recebe 400 unidades de energia por segundo e tem albedo 0,25. No equilíbrio térmico, quanto ele emite como infravermelho por segundo?",
+          "alternativas": [
+            "100 unidades",
+            "400 unidades",
+            "75 unidades",
+            "300 unidades"
+          ],
+          "correta": 3,
+          "comentario": "Ele reflete 0,25 · 400 = 100 e absorve 400 - 100 = 300. No equilíbrio, emite o que absorve: 300 unidades. Responder 400 ignora a parte refletida; responder 100 confunde a parte refletida com a emitida.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, o planeta sem camadas estabiliza com o chão perto de -18 °C. Com uma camada absorvedora, o chão vai a cerca de 30 °C e a camada fica perto de -18 °C. Comparando os dois equilíbrios, a energia que sai pelo topo da atmosfera:",
+          "alternativas": [
+            "é menor com a camada, pois ela prende parte da energia para sempre",
+            "é a mesma nos dois casos; o chão ficou mais quente para compensar o que a camada devolve",
+            "é maior com a camada, pois o chão está mais quente",
+            "cai a zero com a camada, pois ela absorve todo o infravermelho"
+          ],
+          "correta": 1,
+          "comentario": "A entrada de luz solar não mudou, então no equilíbrio a saída também é a mesma. Quem emite para o espaço agora é a camada, a -18 °C, a mesma temperatura que o chão tinha antes. A energia só fica retida enquanto o planeta aquece.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Em um modelo com uma camada que absorve todo o infravermelho, o planeta absorve 240 unidades de luz solar. No equilíbrio, quanto a superfície emite?",
+          "alternativas": [
+            "240 unidades",
+            "120 unidades",
+            "480 unidades",
+            "720 unidades"
+          ],
+          "correta": 2,
+          "comentario": "A camada precisa enviar 240 ao espaço para equilibrar a entrada e, como emite igualmente para os dois lados, envia 240 para baixo. A superfície recebe 240 do Sol mais 240 da camada, total de 480, e emite 480. Responder 240 esquece a energia devolvida pela camada.",
+          "nivel": "aplicar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e agora dá pra responder. Por que a Terra não esquenta sem parar? Porque ela também perde energia. Quanto mais quente fica, mais infravermelho emite, até que a energia que sai empata com a que entra. Nesse ponto a temperatura se estabiliza: é o equilíbrio térmico. E o que decide essa temperatura? A intensidade do Sol, o albedo, que diz quanto da luz é refletida, e a atmosfera, que absorve infravermelho e devolve parte pro chão. Mexeu em qualquer um deles, o equilíbrio muda de lugar. Agora registre a sua investigação: compare as previsões com o que observou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Um planeta se estabiliza na temperatura em que a energia que sai é igual à que entra.",
+        "Albedo alto significa mais luz refletida, menos energia absorvida e equilíbrio mais frio.",
+        "Camadas que absorvem infravermelho devolvem energia ao chão: a superfície aquece, mas a saída no topo continua igual à entrada."
+      ],
+      "star": {
+        "situacao": "Que planeta você montou e que fenômeno investigou nesta aula?",
+        "tarefa": "Que pergunta sobre a temperatura do planeta você precisava responder?",
+        "acao": "O que você mudou no simulador? Cite o teste com as camadas e o teste com o albedo.",
+        "resultado": "O que as setas do Balanço Energético e os termômetros mostraram em cada montagem?",
+        "aprendizado": "O que você aprendeu sobre equilíbrio térmico e onde isso aparece na sua cidade ou na sua casa?"
+      },
+      "para_casa": "Em um dia de sol, coloque a mão sobre duas superfícies vizinhas, uma clara e uma escura (muro, calçada, carro, telhado baixo). Anote qual está mais quente e explique em três linhas, usando a palavra albedo."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador na tela Modelo de Camada e veja quanto tempo o equipamento leva para estabilizar a temperatura (cerca de um minuto por montagem).",
+      "Peça que marquem Balanço Energético antes de clicar em Iniciar Luz Solar: a seta Resultante só aparece enquanto o planeta está aquecendo ou esfriando.",
+      "Retome a ideia de que todo corpo aquecido emite radiação e que essa emissão cresce com a temperatura."
+    ],
+    "durante": [
+      "Valores de referência no equilíbrio, com as configurações iniciais: chão a cerca de -18 °C sem camadas, 30 °C com 1 camada, 63 °C com 2 e 87 °C com 3; a camada mais alta fica sempre perto de -18 °C.",
+      "No passo 4, pergunte por que a camada mais alta tem sempre a mesma temperatura: é ela que emite para o espaço, e a saída precisa igualar a mesma entrada.",
+      "Se sobrar tempo, peça que testem Intensidade Solar em 200% com 0 camadas e expliquem o novo equilíbrio com as setas Chega e Sai, que ficam maiores e continuam iguais."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que, no equilíbrio, o planeta parou de receber ou de emitir energia.",
+        "como_intervir": "Mostre os fótons ainda chegando e saindo e as setas Chega e Sai do mesmo tamanho. Compare com a caixa de água de nível constante."
+      },
+      {
+        "erro": "Pensar que a camada absorvedora esfria o chão por bloquear a luz do Sol.",
+        "como_intervir": "Peça que sigam os fótons amarelos: eles atravessam as camadas. Só os vermelhos são absorvidos e reemitidos."
+      },
+      {
+        "erro": "Concluir que a atmosfera prende a energia para sempre e que a saída no topo diminui.",
+        "como_intervir": "Compare o Balanço Energético antes e depois de acrescentar a camada, já no equilíbrio: as setas voltam a ficar iguais."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, divida a turma em grupos e atribua uma montagem a cada um (0, 1, 2 ou 3 camadas); os resultados vão para uma tabela coletiva no quadro. Sem internet para todos, projete o simulador e conduza os passos com a turma, pedindo a previsão antes de cada mudança. Sem simulador, o modelo de uma camada pode ser feito no quadro com setas e os números do bloco 3 (240 entram, 240 saem, 480 emitidos pelo chão).",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Interpretação de dados e gráficos",
+      "Resolução de problemas"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação do equilíbrio térmico",
+        "iniciante": "Diz que a temperatura para de subir, sem relacionar com a energia.",
+        "proficiente": "Explica que a temperatura estabiliza quando a energia que sai iguala a que entra.",
+        "avancado": "Descreve o processo: o planeta aquece, emite mais e alcança um novo equilíbrio quando algo muda."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar setas ou termômetros.",
+        "proficiente": "Usa as temperaturas e as setas do Balanço Energético para justificar uma conclusão.",
+        "avancado": "Compara as montagens e explica por que a camada mais alta mantém a mesma temperatura."
+      },
+      {
+        "criterio": "Aplicação ao cotidiano",
+        "iniciante": "Repete o exemplo da camiseta.",
+        "proficiente": "Explica o caso dos telhados com albedo e faz o cálculo da energia absorvida.",
+        "avancado": "Relaciona nuvens, vapor de água e noites mais quentes à ideia de camada absorvedora."
+      }
+    ]
+  }
+}

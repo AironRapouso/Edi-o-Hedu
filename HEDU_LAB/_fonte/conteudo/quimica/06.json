@@ -145,7 +145,7 @@
       "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela macro. No meio fica um recipiente com meio litro de líquido. Em cima, uma lista para escolher o líquido. À direita, a torneira de água. À esquerda, a escala de pê agá com o medidor, que tem uma ponta roxa presa por um fio. Arraste essa ponta para dentro do líquido e o número aparece. Siga os passos na ordem e anote o que viu.",
       "preparo": [
         "Use a tela macro do simulador.",
-        "Confira se a lista de líquidos, no alto, está em água e se o recipiente marca 0,50 L.",
+        "Confira se a lista de líquidos, no alto, está em água e se o recipiente marca 0,50 L. O simulador escreve os números com ponto no lugar da vírgula: 0.50 L é o mesmo que 0,50 L.",
         "Arraste a ponta roxa do medidor de pH para dentro do líquido e deixe-a lá durante toda a atividade.",
         "Localize a torneira de água, no alto à direita, e a torneira de saída, embaixo à esquerda do recipiente."
       ],
@@ -156,7 +156,7 @@
           "registre": "Qual é o pH da água? Em que região da escala ela fica?"
         },
         {
-          "faca": "Abra a lista de líquidos e escolha suco de laranja. Leia o pH. Depois escolha café e leia de novo.",
+          "faca": "Abra a lista de líquidos e escolha suco de laranja. O recipiente esvazia e o conta-gotas o enche sozinho com o novo líquido; espere o volume voltar a 0,50 L e leia o pH. Depois escolha café e leia de novo.",
           "observe": "Compare os dois valores e a posição de cada um na escala.",
           "registre": "Qual é o pH de cada um? Qual dos dois é mais ácido? Como você sabe?"
         },
@@ -166,7 +166,7 @@
           "registre": "Qual é o pH de cada um? Qual é a base mais forte?"
         },
         {
-          "faca": "Escolha café de novo. Toque várias vezes na torneira de água, no alto à direita, até o recipiente ficar cheio.",
+          "faca": "Escolha café de novo. Toque várias vezes na torneira de água, no alto à direita, até o recipiente ficar cheio, em 1,20 L. Cada toque acrescenta só um pouco de água, então são mais de vinte toques.",
           "observe": "Acompanhe o valor de pH subindo aos poucos, o volume marcado ao lado do recipiente e a cor do líquido.",
           "registre": "Qual era o pH antes e qual ficou depois de encher? O café diluído passou de 7 e virou base?"
         },

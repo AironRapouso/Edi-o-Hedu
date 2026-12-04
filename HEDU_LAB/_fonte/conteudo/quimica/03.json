@@ -101,7 +101,7 @@
             "expressao": "massa dos reagentes = massa dos produtos",
             "legenda": "Vale para qualquer reação em sistema fechado (lei de Lavoisier)"
           },
-          "exemplo": "2 H₂ + O₂ → 2 H₂O. Átomos: 4 H e 2 O de cada lado. Massas: 4 g de hidrogênio + 32 g de oxigênio = 36 g de água.",
+          "exemplo": "2 Mg + O₂ → 2 MgO (queima do magnésio). Átomos: 2 Mg e 2 O de cada lado. Massas: 48 g de magnésio + 32 g de oxigênio = 80 g de óxido de magnésio.",
           "pare_e_pense": {
             "pergunta": "Uma palha de aço queimada fica mais pesada do que antes. Isso contraria a lei de Lavoisier?",
             "resposta": "Não. O ferro se ligou ao oxigênio do ar, que não tinha sido pesado no começo. Somando a massa desse oxigênio, a conta fecha."
@@ -152,7 +152,7 @@
       "passos": [
         {
           "faca": "Sem mexer em nada, olhe as duas balanças: a do N e a do H. O lado esquerdo de cada uma mostra os átomos dos reagentes; o direito, os dos produtos.",
-          "observe": "Leia os números em cima de cada prato e veja para que lado cada balança pende.",
+          "observe": "Leia os números em cima de cada lado da balança e veja para que lado cada balança pende.",
           "registre": "Quantos átomos de N e de H há em cada lado? Por que essa equação ainda não respeita a conservação dos átomos?"
         },
         {
@@ -171,7 +171,7 @@
           "registre": "Quantas moléculas havia antes e quantas há depois? O número de moléculas se conservou? E o de átomos?"
         },
         {
-          "faca": "Marque a reação Hidrólise e, no menu Ver, escolha o desenho das barras. Ajuste os coeficientes até aparecer o aviso balanceada.",
+          "faca": "Marque a reação Hidrólise (é o nome que o simulador dá à decomposição da água em H₂ e O₂) e, no menu Ver, escolha o desenho das barras. Ajuste os coeficientes até aparecer o aviso balanceada.",
           "observe": "Acompanhe os sinais de igual e de diferente entre as barras de H e de O enquanto você mexe nos coeficientes.",
           "registre": "Escreva a equação balanceada da decomposição da água. Qual elemento estava desigual no início?"
         },
@@ -197,15 +197,15 @@
       }
     },
     "desafio": {
-      "narracao": "Hora de voltar para o churrasco. Você viu que nenhum átomo some numa reação. Então o carvão que parecia ter desaparecido tem que estar em algum lugar. Use o que você descobriu nas balanças do simulador para resolver esse mistério, com conta e tudo. Escreva a sua resposta antes de abrir o comentário.",
-      "situacao": "Num churrasco, 3 kg de carvão são colocados na churrasqueira. No fim, restam poucos gramas de cinza. O carvão é formado principalmente de carbono, que na queima completa reage com o oxigênio do ar: C + O₂ → CO₂.",
+      "narracao": "Hora de voltar para o churrasco. Você viu que nenhum átomo some numa reação. Então o carvão que parecia ter desaparecido tem que estar em algum lugar. Use o que você descobriu nas balanças do simulador para resolver esse mistério, com conta e tudo. Antes, um aquecimento: balancear sozinho a reação que forma a água. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Num churrasco, 3 kg de carvão são colocados na churrasqueira. No fim, restam poucos gramas de cinza. O carvão é formado principalmente de carbono, que na queima completa reage com o oxigênio do ar: C + O₂ → CO₂. Outra queima importante é a do gás hidrogênio, combustível de foguetes, que reage com o oxigênio e forma água: H₂ + O₂ → H₂O (equação ainda não balanceada).",
       "tarefas": [
-        "Explique para onde foi a maior parte da massa do carvão, já que ela não está na cinza.",
-        "Sabendo que 12 g de carbono reagem com 32 g de oxigênio, calcule a massa de gás carbônico formada. Depois, calcule quanto gás carbônico se forma na queima completa de 3 kg de carbono.",
+        "Balanceie a equação de formação da água, H₂ + O₂ → H₂O, e justifique mostrando a contagem dos átomos de H e de O em cada lado.",
+        "Explique para onde foi a maior parte da massa do carvão, já que ela não está na cinza. Depois, sabendo que 12 g de carbono reagem com 32 g de oxigênio, calcule a massa de gás carbônico formada nessa proporção e na queima completa de 3 kg de carbono.",
         "O gás carbônico formado pesa mais do que o carvão queimado. Isso contraria a lei de Lavoisier? Justifique."
       ],
-      "dica": "Nem todo produto de uma reação fica onde você consegue ver. Que reagente entrou na reação sem ninguém colocar na churrasqueira?",
-      "resposta_esperada": "Os átomos de carbono do carvão se ligaram ao oxigênio do ar e saíram da churrasqueira na forma de gás carbônico, um gás invisível. A cinza é só a pequena parte do carvão que não queima (sais minerais). Pela conservação da massa: 12 g de C + 32 g de O₂ = 44 g de CO₂. Como 3 kg são 3.000 g, e 3.000 ÷ 12 = 250, formam-se 250 · 44 = 11.000 g, ou seja, 11 kg de CO₂. Isso não contraria Lavoisier: os 11 kg de produto correspondem a 3 kg de carbono mais 8 kg de oxigênio retirado do ar (250 · 32 = 8.000 g). A massa total dos reagentes é igual à massa total dos produtos."
+      "dica": "Na equação da água, mexa só nos coeficientes e comece pelo elemento que está desigual. No churrasco, lembre que nem todo produto de uma reação fica onde você consegue ver. Que reagente entrou na reação sem ninguém colocar na churrasqueira?",
+      "resposta_esperada": "Formação da água: 2 H₂ + O₂ → 2 H₂O. Com os coeficientes em 1, há 2 átomos de O nos reagentes e só 1 nos produtos; com 2 na frente de H₂O e 2 na frente de H₂, ficam 4 H e 2 O de cada lado. Os índices não foram alterados, porque trocar H₂O por H₂O₂ mudaria a substância. Churrasco: os átomos de carbono do carvão se ligaram ao oxigênio do ar e saíram da churrasqueira na forma de gás carbônico, um gás invisível. A cinza é só a pequena parte do carvão que não queima (sais minerais). Pela conservação da massa: 12 g de C + 32 g de O₂ = 44 g de CO₂. Como 3 kg são 3.000 g, e 3.000 ÷ 12 = 250, formam-se 250 · 44 = 11.000 g, ou seja, 11 kg de CO₂. Isso não contraria Lavoisier: os 11 kg de produto correspondem a 3 kg de carbono mais 8 kg de oxigênio retirado do ar (250 · 32 = 8.000 g). A massa total dos reagentes é igual à massa total dos produtos."
     },
     "avaliacao": {
       "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre equações químicas e conservação da massa. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
@@ -291,7 +291,7 @@
   },
   "professor": {
     "antes": [
-      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta, com a reação Síntese de Amônia marcada.",
+      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta, com a reação Síntese de Amônia marcada. Avise a turma de que o rótulo Hidrólise é uma tradução imprecisa do simulador: a reação mostrada é a decomposição da água em H₂ e O₂.",
       "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
       "Retome a leitura de fórmulas químicas simples (H₂, O₂, H₂O, CO₂) e o significado dos símbolos dos elementos."
     ],

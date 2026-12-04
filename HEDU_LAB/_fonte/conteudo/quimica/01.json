@@ -141,7 +141,7 @@
             "Com carga negativa",
             "Continua neutro"
           ],
-          "conferir": "Retire um elétron de um átomo neutro e leia o painel Carga Resultante e o aviso que aparece junto ao nome do elemento."
+          "conferir": "Retire um elétron de um átomo neutro e leia o painel Carga Resultante e o aviso que aparece acima do átomo, à direita."
         }
       ]
     },
@@ -161,7 +161,7 @@
         },
         {
           "faca": "Arraste um elétron do balde Elétrons para perto do núcleo.",
-          "observe": "Acompanhe o painel Carga Resultante e o aviso junto ao nome, que muda de Íon + para Átomo Neutro. Veja também o painel Número de Massa.",
+          "observe": "Acompanhe o painel Carga Resultante e o aviso acima do átomo, à direita, que muda de Íon + para Átomo Neutro. Veja também o painel Número de Massa.",
           "registre": "O que o elétron mudou: o nome do elemento, a carga ou o número de massa?"
         },
         {
@@ -181,7 +181,7 @@
         },
         {
           "faca": "Devolva um elétron do lítio ao balde. Depois coloque de volta esse elétron e acrescente mais um, ficando com 4 elétrons.",
-          "observe": "Em cada caso, leia o painel Carga Resultante e o aviso Íon + ou Íon − junto ao nome. Veja se o nome do elemento muda.",
+          "observe": "Em cada caso, leia o painel Carga Resultante e o aviso Íon + ou Íon − acima do átomo. Veja se o nome do elemento muda.",
           "registre": "Qual foi a carga com 2 elétrons? E com 4 elétrons? O átomo deixou de ser lítio em algum momento?"
         }
       ],

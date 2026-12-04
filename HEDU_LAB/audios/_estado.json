@@ -1,4 +1,40 @@
 {
+"fis-01/1-problematizacao": {
+"motor": "edge",
+"seg": 73.2,
+"texto": "ada2e7055b9d",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 51.1,
+"texto": "9009c12e811c",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.1,
+"texto": "fc488af17dee",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 50.9,
+"texto": "a6212ebd0f0f",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/3-hipoteses": {
+"motor": "edge",
+"seg": 23.0,
+"texto": "722f1a887b0e",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-01/4-experimentacao": {
+"motor": "edge",
+"seg": 24.9,
+"texto": "124cebb8a850",
+"voz": "pt-BR-AntonioNeural"
+},
 "fis-02/1-problematizacao": {
 "motor": "edge",
 "seg": 67.7,

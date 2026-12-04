@@ -147,7 +147,7 @@
         "Abra o simulador Molaridade, que tem uma única tela.",
         "Marque a caixa Ver valores, embaixo, para aparecerem os números.",
         "Em Soluto, deixe selecionado Suco em pó.",
-        "Confira os valores iniciais: 0,500 mol de soluto, 0,500 L de solução e concentração de 1,000 M (M quer dizer mol por litro)."
+        "Confira os valores iniciais: 0,500 mol de soluto, 0,500 L de solução e concentração de 1,000 M (M quer dizer mol por litro). O simulador escreve os números com ponto no lugar da vírgula: 0.500 mol é o mesmo que 0,500 mol."
       ],
       "passos": [
         {
