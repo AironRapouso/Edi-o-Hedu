@@ -1,0 +1,342 @@
+{
+  "id": "est-01",
+  "lab": "estatistica",
+  "numero": 1,
+  "titulo": "E se todo mundo ficasse com o mesmo tanto?",
+  "objeto": "Média aritmética",
+  "resumo": "Maçãs em pratos mostram que a média é o resultado de juntar tudo e repartir por igual, e o que faz esse valor mudar.",
+  "bncc": [
+    "EM13MAT316"
+  ],
+  "objetivos": [
+    "Calcular a média aritmética de um conjunto de dados somando os valores e dividindo pela quantidade.",
+    "Explicar a média como o valor que cada um teria se o total fosse repartido igualmente.",
+    "Prever como a média muda quando um valor aumenta, quando os valores são redistribuídos ou quando entra um novo dado."
+  ],
+  "sim": {
+    "slug": "mean-share-and-balance",
+    "nome": "Média: Distribuição e Equilíbrio",
+    "tela": "Feira Solidária",
+    "tela_numero": 3
+  },
+  "glossario": [
+    {
+      "termo": "Média aritmética",
+      "definicao": "Soma de todos os valores dividida pela quantidade de valores. É quanto cada um teria se o total fosse repartido por igual."
+    },
+    {
+      "termo": "Total",
+      "definicao": "Soma de todos os valores do conjunto. Conhecendo a média e a quantidade de valores, dá para recuperar o total multiplicando um pelo outro."
+    },
+    {
+      "termo": "Conjunto de dados",
+      "definicao": "Grupo de valores sobre a mesma coisa, como as notas de uma turma ou as maçãs em cada prato."
+    },
+    {
+      "termo": "Repartição igualitária",
+      "definicao": "Divisão do total em partes iguais entre todos. O tamanho de cada parte é a média."
+    },
+    {
+      "termo": "Valor extremo",
+      "definicao": "Dado muito maior ou muito menor que os outros. Ele puxa a média na direção dele."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Sexta à noite, você e mais três amigos numa pizzaria. Um pediu só um refrigerante. Outro comeu por dois. Na hora da conta, alguém solta a frase clássica: divide por quatro. A conta deu cento e vinte reais, então ficam trinta para cada um. Pronto. Você acabou de calcular uma média sem nem perceber. Agora, pensa comigo. Ninguém ali consumiu exatamente trinta reais. Mesmo assim, trinta é o número que resume a mesa inteira. É quanto cada um gastaria se o consumo tivesse sido igual para todo mundo. A média aparece o tempo todo na sua vida. Na nota do bimestre, que junta várias provas num número só. No futebol, quando o narrador fala em média de gols por jogo. Na conta de luz, que mostra o consumo médio dos últimos meses. Só que tem um detalhe. Um número sozinho esconde muita coisa. Esconde quem tem muito, quem tem pouco e até quem não tem nada. Hoje você vai investigar isso numa mesa com pratos de maçãs, juntando tudo e repartindo de novo. E no final vai responder à pergunta que guia esta aula: o que a média realmente conta sobre um grupo de números, e o que faz esse valor mudar?",
+      "pergunta_norteadora": "O que a média realmente conta sobre um grupo de números, e o que faz esse valor mudar?",
+      "contexto": [
+        "Conta da pizzaria: dividir por igual dá um valor que talvez ninguém tenha consumido.",
+        "Boletim: a média do bimestre resume várias provas em um número só.",
+        "Futebol: a média de gols por jogo não diz quantos gols saíram em cada partida."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Juntar tudo e repartir por igual",
+          "narracao": "Vamos começar pela ideia mais simples. Calcular a média aritmética é fazer duas coisas, nessa ordem. Primeiro você junta tudo, ou seja, soma todos os valores. Depois reparte esse total em partes iguais, uma para cada valor que entrou na soma. Lembra da pizzaria? O total era cento e vinte reais e eram quatro pessoas. Cento e vinte dividido por quatro dá trinta. Com notas é a mesma coisa. Imagina que você tirou seis, sete, oito e nove em quatro provas. A soma dá trinta. Trinta dividido por quatro dá sete e meio. Essa é a sua média. Repara que sete e meio não é nenhuma das notas que você tirou. E tudo bem. A média não precisa ser um dos valores do grupo. Ela é o valor que cada prova teria se todas tivessem a mesma nota e a soma continuasse igual. Guarda essa ideia de juntar e repartir, porque é ela que você vai ver acontecendo na tela.",
+          "resumo": [
+            "A média é a soma dos valores dividida pela quantidade de valores.",
+            "Ela mostra quanto cada um teria numa repartição por igual.",
+            "A média não precisa ser igual a nenhum dos valores do grupo."
+          ],
+          "formula": {
+            "expressao": "média = soma dos valores ÷ quantidade de valores",
+            "legenda": "soma dos valores: total do conjunto · quantidade de valores: quantos dados entraram na soma"
+          },
+          "exemplo": "Notas de quatro provas: 6, 7, 8 e 9. Soma = 30. Média = 30 ÷ 4 = 7,5.",
+          "pare_e_pense": {
+            "pergunta": "Um time fez 2, 0, 3, 1 e 4 gols em cinco jogos. Qual é a média de gols por jogo?",
+            "resposta": "A soma é 2 + 0 + 3 + 1 + 4 = 10 gols. São cinco jogos, então a média é 10 ÷ 5 = 2 gols por jogo. O jogo sem gols também conta na divisão."
+          }
+        },
+        {
+          "titulo": "A média nivela: quem tem mais cobre quem tem menos",
+          "narracao": "Agora olha a média de outro jeito. Três pessoas têm duas, uma e seis maçãs. O total é nove, e nove dividido por três dá três. Para todo mundo chegar a três, o que precisa acontecer? Quem tem seis está com três a mais. A primeira pessoa tem uma a menos, e a segunda tem duas a menos. Uma mais duas dá três. Ou seja, o que sobra de um lado é exatamente o que falta do outro. A média é esse ponto de nivelamento. Disso saem duas consequências importantes. A primeira: a média sempre fica entre o menor e o maior valor do grupo. Não tem como nivelar e alguém terminar acima do maior. A segunda: se você só passa maçãs de um prato para outro, sem tirar nem pôr nenhuma, a média continua a mesma. O total não mudou e o número de pessoas também não. Só mudou quem estava com o quê.",
+          "resumo": [
+            "O que sobra acima da média é igual ao que falta abaixo dela.",
+            "A média sempre fica entre o menor e o maior valor.",
+            "Redistribuir sem mudar o total não muda a média."
+          ],
+          "exemplo": "Pratos com 2, 1 e 6 maçãs: média = 9 ÷ 3 = 3. Faltas: 1 e 2 maçãs, somando 3. Sobra: 3 maçãs no prato de 6. Sobra e falta se compensam.",
+          "pare_e_pense": {
+            "pergunta": "Sem fazer a conta: a média de 4, 5 e 9 pode ser 10? E pode ser 3?",
+            "resposta": "Não. A média fica sempre entre o menor e o maior valor, ou seja, entre 4 e 9. Fazendo a conta: 18 ÷ 3 = 6."
+          }
+        },
+        {
+          "titulo": "O que faz a média mudar",
+          "narracao": "Se a média depende do total e da quantidade de valores, então só duas coisas mexem com ela. Mudar o total, ou mudar quantos valores entram na divisão. Olha o que isso significa na prática. Se um único valor cresce muito, o total cresce, e a média sobe para o grupo inteiro, mesmo que os outros continuem iguais. Por isso um valor extremo consegue puxar a média. E quando entra alguém novo no grupo? Aí depende do valor que essa pessoa traz. Se ela chega com mais que a média, a média sobe. Se chega com menos, a média desce. E atenção: zero também conta. Um prato vazio entra na divisão do mesmo jeito. Tem mais um truque que resolve muito problema. Se você conhece a média e a quantidade de valores, você recupera o total multiplicando um pelo outro. É assim que se descobre, por exemplo, quanto falta tirar na última prova para fechar a média.",
+          "resumo": [
+            "A média muda quando muda o total ou a quantidade de valores.",
+            "Um novo valor acima da média faz ela subir; abaixo, faz descer. Zero também conta.",
+            "Total = média vezes quantidade de valores."
+          ],
+          "formula": {
+            "expressao": "total = média · quantidade de valores",
+            "legenda": "total: soma de todos os valores · média: valor da repartição por igual"
+          },
+          "exemplo": "Para ter média 6 em quatro provas, o total precisa ser 6 · 4 = 24 pontos. Quem tirou 5, 7 e 4 já somou 16. Faltam 24 - 16 = 8 pontos na última prova.",
+          "pare_e_pense": {
+            "pergunta": "Quatro pessoas têm, em média, 3 maçãs cada. Chega uma quinta pessoa sem nenhuma maçã. Qual é a nova média?",
+            "resposta": "O total era 3 · 4 = 12 maçãs e continua 12. Agora são cinco pessoas: 12 ÷ 5 = 2,4 maçãs por pessoa. A média caiu porque o novo valor, zero, está abaixo da média anterior."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de mexer em qualquer prato, eu quero o seu palpite. Leia as três perguntas e marque o que você acha que vai acontecer. Use o que você acabou de ouvir sobre juntar, repartir e nivelar. Errar a previsão não tira ponto nenhum. O que vale é comparar, lá na frente, o que você pensou com o que as maçãs vão mostrar na mesa.",
+      "perguntas": [
+        {
+          "pergunta": "Três pessoas têm 2, 1 e 6 maçãs. Se você juntar todas e repartir por igual, com quantas cada uma fica?",
+          "opcoes": [
+            "2 maçãs, o valor do meio",
+            "3 maçãs",
+            "6 maçãs, o maior valor"
+          ],
+          "conferir": "Clique em Juntar e depois em Repartir e conte as maçãs de cada pessoa no caderno."
+        },
+        {
+          "pergunta": "Você passa duas maçãs do prato mais cheio para o prato mais vazio. O que acontece com a média?",
+          "opcoes": [
+            "Aumenta",
+            "Diminui",
+            "Fica igual"
+          ],
+          "conferir": "Mude os pratos com as setas, mantendo o Total, e clique de novo em Repartir."
+        },
+        {
+          "pergunta": "Chega uma quarta pessoa com o prato vazio. O que acontece com a média?",
+          "opcoes": [
+            "Não muda, porque ela não trouxe nada",
+            "Diminui",
+            "Aumenta, porque tem mais gente"
+          ],
+          "conferir": "Aumente o Número de Pessoas, deixe o novo prato em 0 e veja o resultado de Repartir."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Feira Solidária. Na mesa ficam os pratos de maçãs, e no caderno de cima aparece o que acontece quando você junta e reparte. Siga os passos na ordem e sem pressa. Em cada um, anote o que você viu com as suas palavras. Se algo surpreender você, volte e repita.",
+      "preparo": [
+        "Use a tela Feira Solidária, a terceira na barra de baixo do simulador.",
+        "Marque a opção Total, no canto de cima à direita.",
+        "Em Número de Pessoas, clique na seta da direita até aparecer 3.",
+        "Com as setinhas embaixo de cada prato, confira se os pratos estão com 2, 1 e 6 maçãs."
+      ],
+      "passos": [
+        {
+          "faca": "Clique no botão Juntar, no caderno.",
+          "observe": "Veja as maçãs dos três pratos irem para um grupo só e confira o valor do Total.",
+          "registre": "Quantas maçãs há ao todo? Que operação matemática o botão Juntar representa?"
+        },
+        {
+          "faca": "Clique no botão Repartir.",
+          "observe": "Veja quantas maçãs o caderno entrega para cada pessoa.",
+          "registre": "Com quantas maçãs cada pessoa ficou? Alguém tinha exatamente essa quantidade no prato?"
+        },
+        {
+          "faca": "Clique em Sincronizar. Com as setinhas, tire duas maçãs do prato de 6 e ponha duas no prato de 1, deixando 2, 3 e 4. Clique em Repartir.",
+          "observe": "Compare o Total e o resultado da repartição com os do passo anterior.",
+          "registre": "A média mudou? Explique por quê, usando o Total e o Número de Pessoas."
+        },
+        {
+          "faca": "Clique em Sincronizar e aumente o terceiro prato até 10, deixando 2, 3 e 10. Clique em Repartir.",
+          "observe": "Veja o novo Total e com quantas maçãs cada pessoa fica.",
+          "registre": "Só um prato mudou. O que aconteceu com a média? Quantas pessoas têm, no prato, menos que a média?"
+        },
+        {
+          "faca": "Clique em Sincronizar, passe o Número de Pessoas para 4 e baixe o prato da nova pessoa até 0. Clique em Repartir e depois no botão azul de informação, à direita.",
+          "observe": "Veja as maçãs cortadas em pedaços no caderno e a conta da média que aparece no quadro.",
+          "registre": "Qual é a nova média? Por que ela diminuiu se o Total continuou o mesmo?"
+        },
+        {
+          "faca": "Feche o quadro, clique em Sincronizar e monte quatro pratos com quantidades diferentes, de modo que a média seja exatamente 5. Confira com Repartir.",
+          "observe": "Veja o Total que você precisou formar para chegar a essa média.",
+          "registre": "Que quantidades você usou? Qual precisa ser o Total para a média de quatro pratos ser 5?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Juntar e repartir",
+        "colunas": [
+          "Situação",
+          "Total de maçãs",
+          "Número de pessoas",
+          "Média"
+        ],
+        "linhas": [
+          "Pratos com 2, 1 e 6",
+          "Pratos com 2, 3 e 4",
+          "Pratos com 2, 3 e 10",
+          "Quatro pessoas, um prato vazio"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de usar a média a seu favor. Sabe aquela pergunta de fim de ano, quanto eu preciso tirar para passar? Ela se resolve com o que você acabou de descobrir na mesa das maçãs: a média depende do total. Leia a situação, faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Em uma escola de Belo Horizonte, a nota final é a média aritmética das notas dos quatro bimestres, e é preciso média 6,0 para ser aprovado. Marina tirou 4,5, 7,0 e 5,5 nos três primeiros bimestres.",
+      "tarefas": [
+        "Calcule a média de Marina nos três primeiros bimestres.",
+        "Calcule a nota mínima que ela precisa tirar no quarto bimestre para fechar o ano com média 6,0.",
+        "Marina quer terminar o ano com média 8,0. Isso ainda é possível? Justifique com uma conta."
+      ],
+      "dica": "Pense primeiro no total de pontos que os quatro bimestres precisam somar para dar a média desejada. Depois veja quanto Marina já tem.",
+      "resposta_esperada": "Nos três bimestres, Marina somou 4,5 + 7,0 + 5,5 = 17 pontos, e a média é 17 ÷ 3, cerca de 5,7. Para ter média 6,0 em quatro bimestres, o total precisa ser 6,0 · 4 = 24 pontos. Faltam 24 - 17 = 7 pontos, então ela precisa de pelo menos 7,0 no quarto bimestre. Para a média 8,0, o total teria de ser 8,0 · 4 = 32 pontos, e faltariam 32 - 17 = 15 pontos, o que é impossível em uma prova que vale 10. Mesmo tirando 10, o total seria 27 e a média final 27 ÷ 4 = 6,75. A média depende do total: cada nota baixa precisa ser compensada por pontos acima da média em outra."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre a média. Faça as contas no papel, sem pressa, e leia o comentário de cada uma, até das que você acertar. É no comentário que aparece o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Para calcular a média aritmética de um conjunto de dados, você deve:",
+          "alternativas": [
+            "escolher o valor que mais se repete",
+            "colocar os valores em ordem e pegar o do meio",
+            "somar todos os valores e dividir pela quantidade de valores",
+            "subtrair o menor valor do maior"
+          ],
+          "correta": 2,
+          "comentario": "A média é o resultado de juntar tudo, somando, e repartir por igual, dividindo pela quantidade de valores. O valor do meio dos dados em ordem é outra medida, a mediana, e o valor que mais se repete é a moda.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Cinco amigos gastaram 12, 18, 25, 10 e 30 reais em uma lanchonete. O gasto médio por pessoa foi de:",
+          "alternativas": [
+            "R$ 18,00",
+            "R$ 25,00",
+            "R$ 23,75",
+            "R$ 19,00"
+          ],
+          "correta": 3,
+          "comentario": "A soma é 12 + 18 + 25 + 10 + 30 = 95 reais. Dividindo por cinco pessoas, a média é 19 reais. Quem marca 23,75 dividiu por 4, e não por 5. Quem marca 25 pegou o valor que está no meio da lista, sem fazer a conta.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Três pessoas têm 2, 1 e 6 maçãs. A que tem 6 dá duas maçãs para a que tem 1. O que acontece com a média de maçãs por pessoa?",
+          "alternativas": [
+            "Aumenta, porque quem tinha menos ficou com mais",
+            "Não muda, porque o total e o número de pessoas continuam os mesmos",
+            "Diminui, porque o maior valor ficou menor",
+            "Não dá para saber sem refazer a divisão"
+          ],
+          "correta": 1,
+          "comentario": "A média depende só do total e da quantidade de valores. O total continua 9 maçãs e as pessoas continuam sendo 3, então a média continua 3. Redistribuir muda quem tem o quê, mas não muda a média.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um aluno precisa de média 7,0 em quatro provas. Nas três primeiras ele tirou 6,0, 8,0 e 5,0. Quanto ele precisa tirar na quarta prova?",
+          "alternativas": [
+            "9,0",
+            "7,0",
+            "8,0",
+            "6,3"
+          ],
+          "correta": 0,
+          "comentario": "Para média 7,0 em quatro provas, o total precisa ser 7 · 4 = 28 pontos. Ele já tem 6 + 8 + 5 = 19. Faltam 28 - 19 = 9 pontos. Quem marca 7,0 esquece que as notas abaixo de 7 precisam ser compensadas. O valor 6,3 é só a média das três primeiras provas.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Cinco jogadores de um time têm média de idade de 20 anos. O técnico, de 50 anos, entra na conta. Qual é a média de idade das seis pessoas?",
+          "alternativas": [
+            "35 anos",
+            "30 anos",
+            "25 anos",
+            "20 anos"
+          ],
+          "correta": 2,
+          "comentario": "O total das idades dos jogadores é 20 · 5 = 100 anos. Com o técnico, o total passa a 150 anos para 6 pessoas: 150 ÷ 6 = 25 anos. Quem marca 35 fez a média entre 20 e 50, como se fossem só duas pessoas. Repare que um único valor extremo subiu a média em 5 anos, e nenhuma das seis pessoas tem 25.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. O que a média realmente conta? Ela conta quanto cada um teria se o total fosse repartido por igual. Foi o que você viu ao juntar as maçãs e repartir de novo. Ela não conta quem tem muito nem quem tem pouco, e pode ser um valor que ninguém do grupo tem. E o que faz a média mudar? Só duas coisas: o total e a quantidade de valores. Passar maçãs de um prato para outro não muda nada. Aumentar um prato sobe a média de todos. E um prato vazio entra na conta e puxa a média para baixo. Agora registre a sua investigação e compare as suas previsões com o que aconteceu na mesa.",
+      "ideias": [
+        "A média é o total dividido pela quantidade de valores: quanto cada um teria numa repartição por igual.",
+        "Redistribuir os valores sem mudar o total não altera a média; mudar o total ou a quantidade de valores, sim.",
+        "A média pode não ser igual a nenhum valor do grupo, e um valor extremo ou um zero mexem com ela."
+      ],
+      "star": {
+        "situacao": "Que situação você investigou na mesa de maçãs do simulador?",
+        "tarefa": "Que pergunta sobre a média você precisava responder?",
+        "acao": "O que você mudou nos pratos e no número de pessoas para testar a média? Cite pelo menos dois testes.",
+        "resultado": "O que aconteceu com a média quando você redistribuiu as maçãs, quando aumentou um prato e quando chegou uma pessoa sem maçãs?",
+        "aprendizado": "Em que situação do seu dia a dia uma média pode esconder diferenças importantes entre as pessoas?"
+      },
+      "para_casa": "Anote quantas horas você dormiu em cada uma das últimas cinco noites. Calcule a média. Depois responda por escrito: em quantas noites você dormiu menos que a média? Esse número resume bem a sua semana?"
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador e deixe aberta a tela Feira Solidária; localize os botões Sincronizar, Juntar e Repartir no caderno e o botão azul de informação, que mostra a conta da média.",
+      "Retome com a turma a divisão com resultado não inteiro e a leitura de frações, pois o simulador mostra a média como número misto.",
+      "Leve uma situação da própria turma para abrir a conversa, como a divisão da conta de um lanche coletivo."
+    ],
+    "durante": [
+      "No passo 2, pergunte quem na mesa tinha exatamente 3 maçãs, para marcar que a média pode não ser um valor do grupo.",
+      "No passo 3, peça que os alunos prevejam o resultado em voz alta antes de clicar em Repartir.",
+      "No passo 5, compare no quadro a conta do simulador com a divisão feita à mão e discuta por que o prato vazio entra na divisão."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Ignorar os valores iguais a zero na hora de dividir, contando só quem tem alguma coisa.",
+        "como_intervir": "Repita o passo 5 e mostre no quadro de informação que o zero aparece na soma e que a divisão é por 4, e não por 3."
+      },
+      {
+        "erro": "Achar que a média tem de ser um dos valores do conjunto ou sempre um número inteiro.",
+        "como_intervir": "Volte ao passo 2, em que ninguém tinha 3 maçãs, e ao passo 5, em que as maçãs aparecem cortadas em pedaços."
+      },
+      {
+        "erro": "Confundir média com o valor do meio da lista ou com o valor mais frequente.",
+        "como_intervir": "Peça que o aluno refaça o caminho do simulador com números: primeiro juntar, somando, depois repartir, dividindo."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e chame alunos para ajustar os pratos enquanto a turma prevê e registra. Sem internet, faça a atividade com material concreto: distribua tampinhas ou feijões em copos com quantidades diferentes, peça que os grupos juntem tudo e repartam por igual, e depois repitam com um copo vazio a mais. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Raciocínio lógico e científico",
+      "Formulação de hipóteses",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Cálculo da média",
+        "iniciante": "Soma os valores, mas erra o divisor ou esquece valores iguais a zero.",
+        "proficiente": "Calcula corretamente a média, inclusive com zero e com resultado não inteiro.",
+        "avancado": "Usa a relação entre média, total e quantidade para encontrar um valor que falta."
+      },
+      {
+        "criterio": "Significado da média",
+        "iniciante": "Trata a média apenas como o resultado de uma conta.",
+        "proficiente": "Explica a média como o valor de uma repartição por igual do total.",
+        "avancado": "Explica também que as sobras acima da média compensam as faltas abaixo dela."
+      },
+      {
+        "criterio": "Previsão de mudanças na média",
+        "iniciante": "Não consegue prever o efeito de uma mudança nos dados.",
+        "proficiente": "Prevê corretamente o efeito de redistribuir valores e de aumentar um deles.",
+        "avancado": "Prevê e justifica o efeito da entrada de um novo dado, acima ou abaixo da média."
+      }
+    ]
+  }
+}

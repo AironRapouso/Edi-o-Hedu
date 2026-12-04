@@ -1,0 +1,342 @@
+{
+  "id": "est-05",
+  "lab": "estatistica",
+  "numero": 5,
+  "titulo": "Quando uma coisa sobe, a outra sobe junto?",
+  "objeto": "Correlação entre variáveis",
+  "resumo": "Pontos num gráfico, uma reta e um número chamado r mostram se duas variáveis andam juntas e o que isso permite ou não concluir.",
+  "bncc": [
+    "EM13MAT510"
+  ],
+  "objetivos": [
+    "Classificar a relação entre duas variáveis em positiva, negativa ou nula a partir de um diagrama de dispersão.",
+    "Interpretar o sinal e o valor do coeficiente de correlação r.",
+    "Usar a reta de melhor ajuste para fazer previsões, reconhecendo que correlação não prova relação de causa."
+  ],
+  "sim": {
+    "slug": "least-squares-regression",
+    "nome": "Regressão por Quadrados Mínimos",
+    "tela": "Regressão por Quadrados Mínimos",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Variável",
+      "definicao": "Característica que pode ser medida e que muda de um caso para outro, como altura, temperatura ou nota."
+    },
+    {
+      "termo": "Diagrama de dispersão",
+      "definicao": "Gráfico em que cada ponto representa um par de valores de duas variáveis, uma no eixo horizontal e outra no vertical."
+    },
+    {
+      "termo": "Correlação",
+      "definicao": "Tendência de duas variáveis mudarem juntas. É positiva quando as duas crescem juntas e negativa quando uma cresce enquanto a outra diminui."
+    },
+    {
+      "termo": "Coeficiente de correlação (r)",
+      "definicao": "Número entre -1 e +1 que mede a direção e a força da relação linear entre duas variáveis. Perto de zero indica que não há relação linear."
+    },
+    {
+      "termo": "Reta de melhor ajuste",
+      "definicao": "Reta que passa o mais perto possível de todos os pontos do diagrama. No simulador aparece como Linha Melhor Ajustada."
+    },
+    {
+      "termo": "Resíduo",
+      "definicao": "Distância vertical entre um ponto e a reta. No simulador, os resíduos aparecem com o nome Residuais."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Olha que dado curioso. Nos meses em que mais se vende sorvete, também acontecem mais afogamentos. Os dois números sobem juntos e descem juntos. Então sorvete causa afogamento? Dá vontade de rir, né? Claro que não. Mas os dois números andam juntos mesmo, e isso pede uma explicação. Agora pega outro caso. Quem estuda mais horas costuma tirar notas maiores. Aqui a ligação parece fazer sentido. E mais um: pessoas mais altas costumam calçar números maiores. Em todos esses exemplos tem duas variáveis, ou seja, duas características que mudam de um caso para outro. E tem uma tendência de as duas mudarem juntas. O nome disso é correlação. Só que ficam várias perguntas no ar. Como saber se duas variáveis estão ligadas de verdade ou se é só impressão? Dá para medir a força dessa ligação com um número? E, se uma sobe junto com a outra, isso quer dizer que uma provoca a outra? Hoje você vai investigar tudo isso colocando pontos num gráfico e explorando dados reais, como a temperatura de cidades e a altura de pessoas. E no final vai responder à pergunta que guia esta aula: como medir se duas variáveis andam juntas, e o que essa medida permite concluir?",
+      "pergunta_norteadora": "Como medir se duas variáveis andam juntas, e o que essa medida permite, ou não permite, concluir?",
+      "contexto": [
+        "Sorvete e afogamentos: os dois aumentam nos mesmos meses, mas um não causa o outro.",
+        "Estudo e nota: quem estuda mais horas costuma tirar notas maiores.",
+        "Altura e calçado: pessoas mais altas tendem a calçar números maiores."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Cada ponto é um par: o diagrama de dispersão",
+          "narracao": "Vamos começar pelo desenho. Para ver se duas variáveis têm relação, você coloca os dados num gráfico chamado diagrama de dispersão. Funciona assim. Cada pessoa, cada cidade, cada dia vira um ponto. A posição do ponto na horizontal mostra o valor de uma variável. A posição na vertical mostra o valor da outra. Imagina quatro colegas. Um estudou uma hora e tirou quatro. Outro estudou quatro horas e tirou oito. Cada um vira um ponto. Aí você olha o conjunto, a nuvem de pontos. Se a nuvem sobe da esquerda para a direita, as duas variáveis crescem juntas. Isso é correlação positiva. Se a nuvem desce, uma variável cresce enquanto a outra diminui. É correlação negativa. Pensa na velocidade do ônibus e no tempo de viagem. E se a nuvem não sobe nem desce, fica espalhada sem direção? Aí não tem correlação. Saber o valor de uma variável não ajuda a adivinhar a outra.",
+          "resumo": [
+            "No diagrama de dispersão, cada ponto é um par de valores.",
+            "Nuvem subindo: correlação positiva. Nuvem descendo: correlação negativa.",
+            "Nuvem sem direção: não há correlação."
+          ],
+          "exemplo": "Horas de estudo e nota de quatro colegas: (1; 4), (2; 5), (3; 7) e (4; 8). Os pontos sobem da esquerda para a direita: correlação positiva.",
+          "pare_e_pense": {
+            "pergunta": "Numa viagem de distância fixa, que tipo de correlação existe entre a velocidade média e o tempo de viagem?",
+            "resposta": "Negativa. Quanto maior a velocidade média, menor o tempo de viagem: os pontos descem da esquerda para a direita."
+          }
+        },
+        {
+          "titulo": "O número r: direção e força",
+          "narracao": "Olhar a nuvem ajuda, mas cada pessoa pode enxergar uma coisa diferente. Por isso existe um número que resume a relação. É o coeficiente de correlação, representado pela letra r. Ele sempre fica entre menos um e mais um, e você lê duas informações nele. A primeira é o sinal. Positivo quer dizer nuvem subindo. Negativo quer dizer nuvem descendo. A segunda é a distância até o zero, que mostra a força. Quanto mais perto de mais um ou de menos um, mais os pontos se parecem com uma linha reta. Quanto mais perto de zero, mais espalhada e sem direção está a nuvem. Cuidado com uma confusão comum. Um r de menos zero vírgula nove indica uma relação mais forte que um r de mais zero vírgula seis. O sinal só mostra a direção. E mais um detalhe: o r não mede se a reta é muito ou pouco inclinada. Ele mede o quanto os pontos estão alinhados.",
+          "resumo": [
+            "O coeficiente r vai de -1 a +1.",
+            "O sinal mostra a direção: positivo sobe, negativo desce.",
+            "Quanto mais longe de zero, mais forte a relação; perto de zero, relação fraca ou inexistente."
+          ],
+          "exemplo": "r = +0,85: relação positiva forte. r = -0,85: relação negativa de mesma força. r = +0,02: praticamente nenhuma relação linear.",
+          "pare_e_pense": {
+            "pergunta": "Qual destes valores indica a relação mais forte entre duas variáveis: r = +0,6 ou r = -0,9?",
+            "resposta": "r = -0,9. A força depende da distância até o zero, e 0,9 é maior que 0,6. O sinal negativo só diz que a nuvem desce."
+          }
+        },
+        {
+          "titulo": "A reta que resume a nuvem, e o cuidado com a causa",
+          "narracao": "Quando a nuvem tem direção, dá para traçar uma reta que resume a tendência. É a reta de melhor ajuste. Ela passa o mais perto possível de todos os pontos ao mesmo tempo. A distância vertical de cada ponto até a reta se chama resíduo. A melhor reta é a que deixa menor a soma dos quadrados desses resíduos. Com a equação da reta, você faz previsões. Coloca um valor de uma variável e calcula o valor esperado da outra. Só não vale exagerar. A previsão é confiável dentro da faixa dos dados, não muito além dela. Agora, a parte mais importante. Correlação não prova causa. Lembra do sorvete e dos afogamentos? Nenhum provoca o outro. Existe um terceiro fator por trás dos dois: o calor. No calor, mais gente toma sorvete e mais gente entra na água. Então, antes de dizer que uma coisa causa a outra, pergunte se não tem um terceiro fator escondido.",
+          "resumo": [
+            "A reta de melhor ajuste resume a tendência dos pontos e permite prever valores.",
+            "Resíduo é a distância vertical de um ponto até a reta.",
+            "Correlação não prova causa: pode haver um terceiro fator por trás das duas variáveis."
+          ],
+          "formula": {
+            "expressao": "y = a · x + b",
+            "legenda": "y: valor previsto · x: valor conhecido · a: inclinação da reta · b: valor de y quando x vale zero"
+          },
+          "exemplo": "Para os quatro colegas do primeiro bloco, a reta de melhor ajuste é y = 1,4 · x + 2,5. Previsão para 5 horas de estudo: y = 1,4 · 5 + 2,5 = 9,5.",
+          "pare_e_pense": {
+            "pergunta": "Uma pesquisa mostra que cidades com mais sorveterias têm mais farmácias. Abrir sorveterias faz surgir farmácias?",
+            "resposta": "Não. As duas quantidades crescem com um terceiro fator, o tamanho da população. Cidades maiores têm mais de tudo."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de colocar o primeiro ponto no gráfico, eu quero o seu palpite. Leia as três perguntas e marque o que você acha que vai acontecer com o coeficiente de correlação. Use o que você ouviu sobre a direção e a força da relação. Errar a previsão não tira ponto nenhum. O que vale é comparar depois com o valor de r que aparecer na tela.",
+      "perguntas": [
+        {
+          "pergunta": "Você coloca cinco pontos formando uma subida, quase em linha reta. O valor de r fica perto de:",
+          "opcoes": [
+            "+1",
+            "0",
+            "-1"
+          ],
+          "conferir": "Arraste cinco pontos do pote para o gráfico e leia o valor no quadro Coeficiente de correlação."
+        },
+        {
+          "pergunta": "Você espalha os mesmos pontos pelo gráfico, sem formar subida nem descida. O valor de r fica:",
+          "opcoes": [
+            "Perto de +1",
+            "Perto de 0",
+            "Perto de -1"
+          ],
+          "conferir": "Arraste os pontos até a nuvem ficar sem direção e acompanhe o valor de r."
+        },
+        {
+          "pergunta": "Nos dados das 50 maiores cidades dos Estados Unidos, a temperatura média de janeiro tem relação mais forte com qual variável?",
+          "opcoes": [
+            "Com a Latitude",
+            "Com a Longitude",
+            "Igual com as duas"
+          ],
+          "conferir": "Na lista do alto do gráfico, escolha Temperatura (ºC) x Latitude e depois Temperatura (ºC) x Longitude e compare os valores de r."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto aqui na aula. Primeiro você vai criar os seus próprios dados, arrastando pontos do pote para o gráfico. Depois vai explorar conjuntos de dados reais que já vêm prontos. Em cada passo, fique de olho em duas coisas: o formato da nuvem de pontos e o valor de r. Anote tudo com as suas palavras.",
+      "preparo": [
+        "Este simulador tem uma tela só. Confira se a lista no alto do gráfico mostra Meus Dados.",
+        "À esquerda, clique no botão verde com o sinal de mais do quadro Coeficiente de correlação, para abri-lo.",
+        "Abra do mesmo jeito o quadro Linha Melhor Ajustada, no canto de cima à esquerda.",
+        "À direita, desmarque a opção Minha Linha, para o gráfico ficar mais limpo."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste cinco pontos do pote para o gráfico, formando uma subida da esquerda para a direita, sem alinhar perfeitamente.",
+          "observe": "Veja o valor de r aparecer no quadro Coeficiente de correlação a partir do segundo ponto.",
+          "registre": "Qual é o valor de r? O sinal é positivo ou negativo?"
+        },
+        {
+          "faca": "Dentro do quadro da esquerda, marque a caixa Linha Melhor Ajustada. Depois arraste os pontos para mais perto da reta vermelha.",
+          "observe": "Acompanhe o valor de r e a equação em vermelho enquanto os pontos se alinham.",
+          "registre": "O que aconteceu com r quando os pontos ficaram mais alinhados? Qual foi o maior valor que você conseguiu?"
+        },
+        {
+          "faca": "Arraste os pontos para formar uma descida da esquerda para a direita.",
+          "observe": "Veja a direção da reta vermelha, o sinal de r e o sinal do número que multiplica x na equação.",
+          "registre": "Qual é o valor de r agora? O que o sinal de r tem a ver com a direção da reta?"
+        },
+        {
+          "faca": "Espalhe os pontos pelo gráfico, sem formar subida nem descida. Depois arraste um único ponto para bem longe dos outros.",
+          "observe": "Acompanhe o valor de r e a inclinação da reta vermelha nas duas situações.",
+          "registre": "Qual foi o valor de r com a nuvem sem direção? Com poucos pontos, quanto um ponto sozinho consegue mudar o r?"
+        },
+        {
+          "faca": "Na lista do alto do gráfico, escolha Temperatura (ºC) x Latitude. Anote o r. Depois escolha Temperatura (ºC) x Longitude.",
+          "observe": "Compare o formato das duas nuvens, a direção das retas vermelhas e os valores de r.",
+          "registre": "Quais foram os dois valores de r? Com qual variável a temperatura tem relação mais forte, e em que direção?"
+        },
+        {
+          "faca": "Escolha na lista o conjunto ALtura x Tamanho do calçado e marque a caixa Residuais do quadro da esquerda.",
+          "observe": "Veja o valor de r, a nuvem de pontos e os tracinhos verticais que ligam cada ponto à reta.",
+          "registre": "Qual é o valor de r? Usar um calçado maior faz a pessoa crescer? O que explica essa correlação?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Correlação em cada conjunto de dados",
+        "colunas": [
+          "Conjunto de dados",
+          "Direção da nuvem",
+          "Valor de r",
+          "Força da relação"
+        ],
+        "linhas": [
+          "Meus pontos em subida",
+          "Meus pontos em descida",
+          "Temperatura (ºC) x Latitude",
+          "Temperatura (ºC) x Longitude"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de usar a correlação para tomar uma decisão de verdade. Imagina que você cuida do estoque de uma sorveteria e precisa saber quanto produzir para amanhã. Os dados dos últimos dias podem ajudar, mas também podem enganar quem exagera na confiança. Leia a situação, faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Uma sorveteria de Salvador anotou, em seis dias, a temperatura máxima e o número de sorvetes vendidos: 24 ºC e 112 sorvetes; 26 ºC e 128; 28 ºC e 151; 30 ºC e 169; 32 ºC e 192; 34 ºC e 208. A reta de melhor ajuste desses dados é, aproximadamente, y = 9,9 · x - 126, em que x é a temperatura e y é o número de sorvetes.",
+      "tarefas": [
+        "Diga se a correlação entre temperatura e vendas é positiva ou negativa, e se parece forte ou fraca. Justifique olhando os dados.",
+        "A previsão para amanhã é de máxima de 31 ºC. Use a reta para estimar quantos sorvetes serão vendidos.",
+        "Use a mesma reta para um dia de 10 ºC. O resultado faz sentido? Explique o que isso ensina sobre previsões."
+      ],
+      "dica": "Veja o que acontece com as vendas cada vez que a temperatura sobe 2 graus. Na última tarefa, compare 10 ºC com a faixa de temperaturas que foi observada.",
+      "resposta_esperada": "A correlação é positiva e forte: sempre que a temperatura sobe, as vendas sobem, e os aumentos são parecidos, entre 16 e 23 sorvetes a cada 2 graus, de modo que os pontos ficam quase alinhados. Para 31 ºC: y = 9,9 · 31 - 126 = 306,9 - 126 = 180,9, ou seja, cerca de 181 sorvetes, valor coerente com os dias de 30 ºC e 32 ºC. Para 10 ºC: y = 9,9 · 10 - 126 = 99 - 126 = -27 sorvetes, o que é impossível. A reta só resume bem os dados na faixa em que eles foram observados, de 24 ºC a 34 ºC. Fazer previsões muito fora dessa faixa pode dar resultados sem sentido."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões sobre correlação. Em cada uma, pense primeiro na direção e na força da relação, e só depois escolha a resposta. Leia o comentário de todas, até das que você acertar.",
+      "questoes": [
+        {
+          "enunciado": "O coeficiente de correlação r sempre é um número:",
+          "alternativas": [
+            "maior que zero",
+            "entre -1 e +1",
+            "entre 0 e 100",
+            "igual à inclinação da reta de melhor ajuste"
+          ],
+          "correta": 1,
+          "comentario": "O coeficiente r varia de -1 a +1. O sinal mostra a direção da relação, e a distância até o zero mostra a força. Ele não é a inclinação da reta: duas retas com inclinações bem diferentes podem ter o mesmo r, se os pontos estiverem igualmente alinhados.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Em uma turma, o coeficiente de correlação entre o número de faltas e a nota final foi r = -0,92. Isso indica que:",
+          "alternativas": [
+            "quanto mais faltas, menores tendem a ser as notas, e a relação é forte",
+            "quanto mais faltas, maiores tendem a ser as notas, e a relação é forte",
+            "praticamente não há relação entre faltas e notas",
+            "92% dos alunos que faltam são reprovados"
+          ],
+          "correta": 0,
+          "comentario": "O sinal negativo indica que uma variável cresce enquanto a outra diminui, e o valor 0,92, perto de 1, indica relação forte. O erro comum é achar que r negativo significa relação fraca ou inexistente. E r não é uma porcentagem de alunos.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "A reta de melhor ajuste entre horas de estudo (x) e nota (y) de um grupo é y = 1,4 · x + 2,5. A nota prevista para quem estuda 3 horas é:",
+          "alternativas": [
+            "4,2",
+            "11,7",
+            "6,7",
+            "3,9"
+          ],
+          "correta": 2,
+          "comentario": "Basta substituir x por 3: y = 1,4 · 3 + 2,5 = 4,2 + 2,5 = 6,7. Quem marca 4,2 esqueceu de somar o 2,5. Quem marca 11,7 somou 1,4 com 2,5 antes de multiplicar por 3, desrespeitando a ordem das operações.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Quatro pesquisas encontraram os seguintes coeficientes de correlação. Qual deles indica a relação mais forte entre as variáveis?",
+          "alternativas": [
+            "r = +0,40",
+            "r = +0,10",
+            "r = -0,20",
+            "r = -0,75"
+          ],
+          "correta": 3,
+          "comentario": "A força da relação é dada pela distância de r até o zero, sem olhar o sinal. As distâncias são 0,40, 0,10, 0,20 e 0,75, então a relação mais forte é a de r = -0,75. Quem marca +0,40 escolheu o maior número, confundindo o sinal com a força.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Em um conjunto de cidades, o número de escolas e o número de farmácias têm correlação r = +0,90. A conclusão mais adequada é:",
+          "alternativas": [
+            "abrir escolas faz surgir farmácias",
+            "as duas quantidades crescem juntas, provavelmente porque ambas dependem do tamanho da população",
+            "abrir farmácias faz surgir escolas",
+            "o valor de r está errado, pois escolas e farmácias não têm nada a ver"
+          ],
+          "correta": 1,
+          "comentario": "A correlação é forte, mas correlação não prova causa. Cidades com mais habitantes têm mais escolas e também mais farmácias: a população é um terceiro fator que explica as duas variáveis. O r não está errado; ele só mostra que as variáveis andam juntas, sem dizer por quê.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. Como medir se duas variáveis andam juntas? Primeiro, olhando a nuvem de pontos no diagrama de dispersão. Depois, com o coeficiente de correlação. O sinal dele mostra a direção, e a distância até o zero mostra a força. Você viu o r chegar perto de um quando os pontos se alinharam, e perto de zero quando a nuvem ficou sem direção. E o que essa medida permite concluir? Que as variáveis mudam juntas, e que dá para prever uma pela outra com a reta de melhor ajuste. O que ela não permite é afirmar que uma causa a outra. Calçado grande não faz ninguém crescer. Agora registre a sua investigação.",
+      "ideias": [
+        "O diagrama de dispersão mostra a direção da relação: nuvem que sobe, que desce ou sem direção.",
+        "O coeficiente r vai de -1 a +1: o sinal indica a direção e a distância até o zero indica a força.",
+        "A reta de melhor ajuste permite prever dentro da faixa dos dados, mas correlação não prova causa."
+      ],
+      "star": {
+        "situacao": "Que conjuntos de dados você investigou no gráfico do simulador?",
+        "tarefa": "Que pergunta sobre a relação entre duas variáveis você precisava responder?",
+        "acao": "O que você fez com os pontos para mudar o valor de r? Que conjuntos de dados prontos você comparou?",
+        "resultado": "Que valores de r você encontrou para nuvens em subida, em descida e sem direção? E para a Latitude e a Longitude?",
+        "aprendizado": "Que notícia ou propaganda você já viu que tratava uma correlação como se fosse causa? O que você perguntaria ao autor?"
+      },
+      "para_casa": "Pergunte a altura e o número do calçado de seis pessoas. Desenhe no caderno um diagrama de dispersão com esses seis pontos e escreva se a nuvem sobe, desce ou não tem direção. Trace a olho uma reta que passe perto de todos os pontos."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador; localize a lista de conjuntos de dados no alto do gráfico, os quadros Linha Melhor Ajustada e Coeficiente de correlação, que começam fechados, o pote de pontos e a borracha.",
+      "Saiba que os conjuntos prontos são dados de fora do Brasil; em ALtura x Tamanho do calçado, a altura está em polegadas e o calçado na numeração dos Estados Unidos. O botão azul de informação ao lado da lista mostra a fonte.",
+      "Retome com a turma a leitura de pontos no plano cartesiano e a equação da reta."
+    ],
+    "durante": [
+      "No passo 2, peça que os alunos tentem chegar a r = +1 e pergunte o que os pontos precisam formar para isso acontecer.",
+      "No passo 5, peça uma explicação geográfica para o resultado: a latitude indica a distância até a linha do Equador, e a longitude não.",
+      "No passo 6, conduza a discussão sobre causa: calçado e altura crescem juntos porque dependem do crescimento do corpo."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que r negativo indica relação fraca ou ausência de relação.",
+        "como_intervir": "Compare os conjuntos da Latitude, com r perto de -0,85, e da Longitude, com r perto de zero, e peça que o aluno diga em qual a nuvem se parece mais com uma reta."
+      },
+      {
+        "erro": "Concluir que uma variável causa a outra sempre que r é alto.",
+        "como_intervir": "Volte ao conjunto do calçado e pergunte se trocar de sapato muda a altura. Depois peça outros exemplos com um terceiro fator."
+      },
+      {
+        "erro": "Confundir o valor de r com a inclinação da reta.",
+        "como_intervir": "No passo 2, peça que o aluno alinhe os pontos em uma subida suave e depois em uma subida forte, e compare os valores de r."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e chame alunos para arrastar os pontos enquanto a turma prevê o valor de r. Sem internet, colete dados da própria sala, como altura e número do calçado ou altura e envergadura dos braços, e peça que cada grupo desenhe o diagrama de dispersão em papel quadriculado, trace a olho uma reta de tendência e classifique a correlação. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Interpretação de dados e gráficos",
+      "Formulação de hipóteses",
+      "Pensamento crítico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Leitura do diagrama de dispersão",
+        "iniciante": "Descreve pontos isolados, sem perceber a tendência do conjunto.",
+        "proficiente": "Classifica corretamente a relação em positiva, negativa ou nula.",
+        "avancado": "Relaciona o formato da nuvem com o valor aproximado de r antes de vê-lo."
+      },
+      {
+        "criterio": "Interpretação do coeficiente r",
+        "iniciante": "Lê o valor de r sem atribuir significado ao sinal ou ao tamanho.",
+        "proficiente": "Interpreta o sinal como direção e a distância até o zero como força.",
+        "avancado": "Compara conjuntos de dados pelo r e explica por que r não mede a inclinação da reta."
+      },
+      {
+        "criterio": "Uso crítico da correlação",
+        "iniciante": "Conclui que toda correlação indica causa.",
+        "proficiente": "Reconhece que correlação não prova causa e aponta um possível terceiro fator.",
+        "avancado": "Usa a reta para prever e discute os limites da previsão fora da faixa dos dados."
+      }
+    ]
+  }
+}

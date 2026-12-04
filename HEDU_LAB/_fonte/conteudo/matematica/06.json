@@ -1,0 +1,346 @@
+{
+  "id": "mat-06",
+  "lab": "matematica",
+  "numero": 6,
+  "titulo": "O que a roda-gigante tem a ver com o seno?",
+  "objeto": "Trigonometria",
+  "resumo": "Um ponto girando num círculo de raio 1 revela de onde vêm o seno, o cosseno e as ondas que se repetem.",
+  "bncc": [
+    "EM13MAT306"
+  ],
+  "objetivos": [
+    "Identificar o seno e o cosseno de um ângulo como coordenadas de um ponto no círculo trigonométrico.",
+    "Determinar o sinal e os valores extremos do seno e do cosseno em cada quadrante.",
+    "Reconhecer a periodicidade das funções trigonométricas e relacioná-la a fenômenos que se repetem."
+  ],
+  "sim": {
+    "slug": "trig-tour",
+    "nome": "Tour Trigonométrico",
+    "tela": "Tour Trigonométrico",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Círculo trigonométrico",
+      "definicao": "Círculo de raio 1 com centro na origem do plano cartesiano. Os ângulos são medidos a partir do eixo x, no sentido anti-horário."
+    },
+    {
+      "termo": "Seno",
+      "definicao": "No triângulo retângulo, cateto oposto dividido pela hipotenusa. No círculo trigonométrico, é a coordenada y do ponto."
+    },
+    {
+      "termo": "Cosseno",
+      "definicao": "No triângulo retângulo, cateto adjacente dividido pela hipotenusa. No círculo trigonométrico, é a coordenada x do ponto."
+    },
+    {
+      "termo": "Tangente",
+      "definicao": "Seno dividido pelo cosseno, ou y dividido por x. Não existe quando o cosseno vale zero."
+    },
+    {
+      "termo": "Quadrante",
+      "definicao": "Cada uma das quatro regiões em que os eixos dividem o plano. Os sinais de seno e cosseno dependem do quadrante."
+    },
+    {
+      "termo": "Período",
+      "definicao": "Intervalo depois do qual os valores de uma função voltam a se repetir. Para seno e cosseno, é de 360 graus."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você já andou de roda-gigante num parque de diversões? A cabine sai lá de baixo, sobe devagar, chega ao topo, de onde dá para ver a cidade inteira, e desce de novo. E aí começa tudo outra vez. Agora, pensa comigo. Se alguém anotasse a altura da sua cabine a cada segundo e colocasse num gráfico, que desenho apareceria? Uma linha reta? Um zigue-zague? Nem uma coisa nem outra. Apareceria uma onda suave, que sobe, desce e se repete. Essa mesma onda aparece no sobe e desce da maré ao longo do dia. Aparece no pedal da bicicleta, que sobe e desce enquanto gira. Aparece até no som que sai do seu fone de ouvido. Tudo o que gira ou vai e volta em ritmo constante esconde esse desenho. E a matemática que descreve isso você já conhece de nome: seno e cosseno. Só que hoje eles vão sair do triângulo e entrar num círculo. Você vai girar um ponto e ver a onda nascer. A pergunta que guia esta aula é: como um ponto que gira em círculo produz valores que sobem, descem e se repetem?",
+      "pergunta_norteadora": "Como um ponto que gira em círculo produz valores de seno e cosseno que sobem, descem e se repetem?",
+      "contexto": [
+        "Roda-gigante: a altura da cabine sobe e desce a cada volta.",
+        "Marés: o nível do mar sobe e desce em ritmo regular ao longo do dia.",
+        "Pedal da bicicleta: gira em círculo, mas a altura dele vai e volta."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Do triângulo ao círculo",
+          "narracao": "Você deve lembrar do triângulo retângulo. O seno de um ângulo é o cateto oposto dividido pela hipotenusa. O cosseno é o cateto adjacente dividido pela hipotenusa. Agora vem o truque. Desenhe um círculo de raio um, com o centro na origem do plano cartesiano. Escolha um ponto na borda e ligue esse ponto ao centro. Essa linha é o raio, e ela faz um ângulo com o eixo x. Se você descer uma linha do ponto até o eixo x, aparece um triângulo retângulo. A hipotenusa dele é o raio, que mede um. E dividir por um não muda nada. Então o seno do ângulo é a própria altura do ponto, a coordenada y. E o cosseno é o quanto ele está para o lado, a coordenada x. Esse é o círculo trigonométrico. Nele, o cosseno é o x e o seno é o y.",
+          "resumo": [
+            "O círculo trigonométrico tem raio 1 e centro na origem.",
+            "O cosseno do ângulo é a coordenada x do ponto.",
+            "O seno do ângulo é a coordenada y do ponto."
+          ],
+          "formula": {
+            "expressao": "cos θ = x   e   sen θ = y",
+            "legenda": "(x, y): coordenadas do ponto no círculo de raio 1 · θ: ângulo medido a partir do eixo x, no sentido anti-horário"
+          },
+          "exemplo": "Para o ângulo de 60°, o ponto do círculo é (1/2, √3/2). Então cos 60° = 1/2 = 0,5 e sen 60° = √3/2, cerca de 0,87. Pelo teorema de Pitágoras, x² + y² = 1/4 + 3/4 = 1, o raio ao quadrado.",
+          "pare_e_pense": {
+            "pergunta": "Qual é o ponto do círculo para o ângulo de 90°? Quanto valem o seno e o cosseno de 90°?",
+            "resposta": "O ponto é (0, 1), no topo do círculo. Então cos 90° = 0 e sen 90° = 1."
+          }
+        },
+        {
+          "titulo": "Sinais, limites e ângulos que se espelham",
+          "narracao": "No triângulo, o ângulo nunca passa de noventa graus. No círculo, o ponto pode continuar girando, e isso muda tudo. Os eixos dividem o plano em quatro regiões, os quadrantes. No primeiro, o ponto está à direita e no alto, então cosseno e seno são positivos. No segundo, ele passou para a esquerda. O x ficou negativo, e o cosseno também. No terceiro, os dois são negativos. No quarto, só o seno. E repara nos limites. O ponto nunca sai do círculo de raio um. Então o seno e o cosseno nunca passam de um nem ficam abaixo de menos um. Tem ainda uma simetria bonita. O ponto de trinta graus e o de cento e cinquenta graus estão na mesma altura, um de cada lado do eixo y. Mesma altura, mesmo seno. Já o cosseno deles tem o mesmo tamanho, com sinais trocados.",
+          "resumo": [
+            "O sinal do seno e do cosseno depende do quadrante em que o ponto está.",
+            "Seno e cosseno variam apenas entre −1 e 1.",
+            "Ângulos espelhados pelo eixo y, como 30° e 150°, têm o mesmo seno e cossenos opostos."
+          ],
+          "exemplo": "sen 30° = 1/2 e sen 150° = 1/2, pois os dois pontos têm a mesma altura. Já cos 30° = √3/2 e cos 150° = −√3/2: mesma distância do eixo y, lados opostos.",
+          "pare_e_pense": {
+            "pergunta": "No ângulo de 200°, quais são os sinais do seno e do cosseno?",
+            "resposta": "Os dois são negativos. O ângulo de 200° fica no terceiro quadrante, onde o ponto está à esquerda e abaixo do eixo x."
+          }
+        },
+        {
+          "titulo": "A volta que se repete e a onda",
+          "narracao": "Agora imagina o ponto dando uma volta completa, trezentos e sessenta graus. Ele volta exatamente ao lugar de onde saiu. Se continuar girando, passa pelos mesmos pontos, com as mesmas coordenadas. Por isso o seno de trezentos e noventa graus é igual ao seno de trinta. É uma volta inteira e mais trinta. Essa repetição se chama periodicidade, e o período do seno e do cosseno é de trezentos e sessenta graus. Se você desenhar num gráfico o valor do seno para cada ângulo, aparece aquela onda da roda-gigante: sobe até um, desce até menos um e recomeça. A onda é o giro do círculo esticado ao longo de um eixo. Falta a tangente. Ela é o seno dividido pelo cosseno, ou o y dividido pelo x. E quando o x vale zero, em noventa graus, essa divisão não existe.",
+          "resumo": [
+            "Depois de 360°, o ponto repete as mesmas posições: seno e cosseno são periódicos.",
+            "O gráfico do seno e do cosseno é uma onda entre −1 e 1.",
+            "Tangente é seno dividido por cosseno e não existe quando o cosseno vale zero."
+          ],
+          "formula": {
+            "expressao": "sen (θ + 360°) = sen θ   ·   cos (θ + 360°) = cos θ   ·   tan θ = sen θ / cos θ",
+            "legenda": "θ: ângulo · 360°: período do seno e do cosseno · tan θ só existe quando cos θ é diferente de zero"
+          },
+          "exemplo": "sen 390° = sen (30° + 360°) = sen 30° = 1/2. E tan 45° = sen 45° / cos 45° = 1, pois nesse ângulo x e y são iguais.",
+          "pare_e_pense": {
+            "pergunta": "Quanto vale o cosseno de 420°?",
+            "resposta": "Vale 1/2. Como 420° = 360° + 60°, o ponto está no mesmo lugar do ângulo de 60°, e cos 60° = 1/2."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de girar o ponto, eu quero o seu palpite. São três perguntas sobre o que acontece com o seno e o cosseno quando o ângulo passa dos noventa graus e continua crescendo. Imagine o ponto andando pela borda do círculo e pense na altura e na posição dele. Marque uma opção em cada pergunta. Depois, o simulador vai mostrar os valores exatos e você confere.",
+      "perguntas": [
+        {
+          "pergunta": "O seno de 30° vale 1/2. Quanto vale o seno de 150°?",
+          "opcoes": [
+            "Também 1/2",
+            "−1/2",
+            "Um valor maior que 1/2"
+          ],
+          "conferir": "Com sen selecionado, leve o ponto vermelho até 30° e depois até 150° e compare os valores no painel Valores."
+        },
+        {
+          "pergunta": "Girando o ponto por toda a volta, qual é o maior valor que o cosseno atinge?",
+          "opcoes": [
+            "1",
+            "2",
+            "Não tem limite, cresce com o ângulo"
+          ],
+          "conferir": "Selecione cos, passe o ponto por 0°, 90°, 180° e 270° e leia os valores no painel Valores."
+        },
+        {
+          "pergunta": "O ponto dá uma volta completa e avança mais um pouco, até 390°. O seno de 390° é:",
+          "opcoes": [
+            "maior que o seno de 30°",
+            "igual ao seno de 30°",
+            "zero, pois a volta já terminou"
+          ],
+          "conferir": "Continue arrastando o ponto depois de completar a volta, até o painel Valores mostrar o ângulo de 390°."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador mostra três coisas ao mesmo tempo. No centro, o círculo com um ponto vermelho que você arrasta. À esquerda, o painel Valores, com o ângulo, as coordenadas do ponto e o valor da função. Embaixo, o gráfico, onde outro ponto vermelho acompanha o primeiro. Siga os passos na ordem, gire sem pressa e anote os valores que o painel mostrar.",
+      "preparo": [
+        "O simulador tem uma tela só. No painel da direita, marque as caixas Ângulos especiais, Rótulos e Grade.",
+        "Ainda no painel da direita, selecione sen.",
+        "No painel Valores, à esquerda, deixe selecionada a opção graus.",
+        "O ponto vermelho do círculo começa no ângulo 0°. Para girar, arraste esse ponto pela borda do círculo, no sentido anti-horário."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste o ponto vermelho pela borda do círculo, no sentido anti-horário, até o painel Valores mostrar o ângulo de 30°.",
+          "observe": "Leia as coordenadas (x, y) e a linha do seno no painel Valores. Veja também a seta vertical verde no círculo.",
+          "registre": "Quanto vale o seno de 30°? Ele é igual a qual das duas coordenadas do ponto?"
+        },
+        {
+          "faca": "Sem mover o ponto, selecione cos no painel da direita.",
+          "observe": "Leia a linha do cosseno no painel Valores e veja a seta azul horizontal no círculo.",
+          "registre": "O cosseno de 30° é igual a qual coordenada do ponto? Em 30°, qual é maior, o seno ou o cosseno?"
+        },
+        {
+          "faca": "Selecione sen de novo e arraste o ponto até 150°. Depois selecione cos, com o ponto no mesmo lugar.",
+          "observe": "Compare o seno e o cosseno de 150° com os valores que você anotou para 30°.",
+          "registre": "O seno de 150° é igual ao de 30°? O que mudou no cosseno, e por quê?"
+        },
+        {
+          "faca": "Leve o ponto a 0°, 90°, 180° e 270°. Em cada parada, leia as coordenadas e alterne entre sen e cos.",
+          "observe": "Anote na tabela o ponto, o seno e o cosseno de cada ângulo.",
+          "registre": "Qual foi o maior e qual foi o menor valor do seno? E do cosseno? Em que ângulos eles aconteceram?"
+        },
+        {
+          "faca": "Selecione sen e continue girando no sentido anti-horário, passando de 360°, até o painel mostrar 390°.",
+          "observe": "Leia o seno no painel Valores e veja onde está o ponto vermelho no gráfico de baixo, em relação à onda.",
+          "registre": "O seno de 390° é igual ao de qual ângulo da primeira volta? O que o gráfico mostra sobre a repetição?"
+        },
+        {
+          "faca": "Selecione tan e continue girando no mesmo sentido até 405°, que é uma volta mais 45°. Leia o valor e depois avance até 450°, uma volta mais 90°.",
+          "observe": "Veja o que o painel Valores mostra para a tangente nas duas posições e a linha tracejada que aparece no gráfico de baixo.",
+          "registre": "Quanto vale a tangente em 405°, a mesma de 45°? O que aconteceu com ela em 450°, a mesma posição de 90°? Explique usando as coordenadas do ponto."
+        }
+      ],
+      "tabela": {
+        "titulo": "Seno e cosseno pela volta",
+        "colunas": [
+          "Ângulo",
+          "Ponto (x, y)",
+          "sen",
+          "cos"
+        ],
+        "linhas": [
+          "0°",
+          "90°",
+          "180°",
+          "270°"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Vamos voltar para a roda-gigante do começo. Agora você tem a ferramenta para calcular a altura da cabine em qualquer momento do giro. O raciocínio é o mesmo do círculo de raio um, só que com um raio maior e com o centro acima do chão. Resolva no caderno, usando os valores que você viu no simulador, e depois abra a resposta.",
+      "situacao": "Uma roda-gigante tem raio de 10 m e o seu centro fica a 12 m do chão. Uma cabine parte do ponto mais à direita da roda, na mesma altura do centro, e gira no sentido anti-horário.",
+      "tarefas": [
+        "Explique por que a altura da cabine, em metros, pode ser calculada por 12 + 10 · sen θ, em que θ é o ângulo girado.",
+        "Calcule a altura da cabine depois de girar 30°, 90° e 270°.",
+        "Depois de passar pelos 30°, em que outro ângulo da primeira volta a cabine volta a ficar na mesma altura? Justifique."
+      ],
+      "dica": "No círculo de raio 1, a altura do ponto em relação ao centro é o seno. Em um círculo de raio 10, essa altura fica 10 vezes maior. E o centro não está no chão.",
+      "resposta_esperada": "No círculo de raio 1, a altura do ponto em relação ao centro é sen θ. Na roda de raio 10 m, essa altura é 10 · sen θ, e como o centro está a 12 m do chão, a altura total é 12 + 10 · sen θ. Para 30°: 12 + 10 · 1/2 = 17 m. Para 90°: 12 + 10 · 1 = 22 m, o ponto mais alto. Para 270°: 12 + 10 · (−1) = 2 m, o ponto mais baixo. A cabine volta à altura de 17 m em 150°, porque sen 150° = sen 30° = 1/2: os dois pontos ficam na mesma altura, um de cada lado do eixo vertical da roda."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões sobre o círculo trigonométrico, os sinais e a repetição do seno e do cosseno. Se ajudar, desenhe o círculo no caderno. Leia o comentário de cada questão, inclusive das que acertar.",
+      "questoes": [
+        {
+          "enunciado": "No círculo trigonométrico, de raio 1, o seno de um ângulo corresponde:",
+          "alternativas": [
+            "à coordenada x do ponto",
+            "ao comprimento do arco percorrido",
+            "à coordenada y do ponto",
+            "ao raio do círculo"
+          ],
+          "correta": 2,
+          "comentario": "Como a hipotenusa do triângulo é o raio, que mede 1, o seno é a própria altura do ponto, a coordenada y. A coordenada x é o cosseno. Trocar os dois é o erro mais comum.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Para o ângulo de 120°, os sinais do seno e do cosseno são, respectivamente:",
+          "alternativas": [
+            "positivo e negativo",
+            "negativo e positivo",
+            "positivo e positivo",
+            "negativo e negativo"
+          ],
+          "correta": 0,
+          "comentario": "O ângulo de 120° fica no segundo quadrante: o ponto está acima do eixo x, então o seno é positivo, e à esquerda do eixo y, então o cosseno é negativo. Os dois só são positivos no primeiro quadrante.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Sabendo que sen 30° = 1/2, o valor de sen 210° é:",
+          "alternativas": [
+            "1/2",
+            "−1/2",
+            "√3/2",
+            "−√3/2"
+          ],
+          "correta": 1,
+          "comentario": "Como 210° = 180° + 30°, o ponto fica no terceiro quadrante, do lado oposto ao ponto de 30° em relação ao centro. A altura tem o mesmo tamanho, mas está abaixo do eixo x: sen 210° = −1/2. Quem marca 1/2 esqueceu o sinal do quadrante.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma escada de 4 m está apoiada em uma parede e forma um ângulo de 30° com o chão. A altura que o topo da escada alcança na parede é:",
+          "alternativas": [
+            "4 m",
+            "cerca de 3,5 m",
+            "8 m",
+            "2 m"
+          ],
+          "correta": 3,
+          "comentario": "A altura é o cateto oposto ao ângulo de 30° e a escada é a hipotenusa. Então altura = 4 · sen 30° = 4 · 1/2 = 2 m. Quem marca 3,5 m usou o cosseno, que dá a distância do pé da escada até a parede. Quem marca 8 m dividiu por 1/2 em vez de multiplicar.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Sobre a função seno, é correto afirmar que seus valores:",
+          "alternativas": [
+            "crescem sem parar quando o ângulo aumenta",
+            "ficam entre −1 e 1 e se repetem a cada 360°",
+            "ficam entre −1 e 1 e se repetem a cada 90°",
+            "ficam entre 0 e 1 e se repetem a cada 360°"
+          ],
+          "correta": 1,
+          "comentario": "O seno é a altura de um ponto que gira num círculo de raio 1: nunca passa de 1 nem fica abaixo de −1, e volta aos mesmos valores a cada volta completa, de 360°. A cada 90° o ponto muda de quadrante, mas os valores não se repetem. E o seno é negativo no terceiro e no quarto quadrantes.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e a pergunta da aula tem resposta. Como um ponto que gira em círculo produz valores que sobem, descem e se repetem? Simples. O seno é a altura do ponto, e o cosseno é a posição dele para os lados. Enquanto o ponto gira, a altura sobe até um, desce até menos um e volta. A cada volta completa, tudo recomeça igual, e é isso que desenha a onda. A cabine da roda-gigante faz exatamente esse caminho. A maré e o pedal da bicicleta também. Agora registre a sua investigação. Compare as suas previsões com os valores que o simulador mostrou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "No círculo de raio 1, o cosseno é a coordenada x e o seno é a coordenada y do ponto.",
+        "Seno e cosseno ficam entre −1 e 1, e seus sinais dependem do quadrante.",
+        "A cada 360° os valores se repetem: é a periodicidade que produz o gráfico em forma de onda."
+      ],
+      "star": {
+        "situacao": "Que movimento de giro e de repetição você investigou nesta aula?",
+        "tarefa": "Que pergunta sobre o seno e o cosseno você precisava responder?",
+        "acao": "Para quais ângulos você levou o ponto no simulador? Cite pelo menos três.",
+        "resultado": "O que o painel Valores e o gráfico mostraram sobre os sinais, os limites e a repetição?",
+        "aprendizado": "O que você aprendeu e em que situação do seu dia a dia aparece algo que gira ou se repete como uma onda?"
+      },
+      "para_casa": "Desenhe um círculo no caderno e marque os ângulos de 0°, 90°, 180°, 270° e 360°. Imagine o ponteiro dos minutos de um relógio girando e anote, para cada uma dessas posições, se a ponta dele está acima, abaixo ou na altura do centro. Depois esboce o gráfico da altura da ponta ao longo de uma volta."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe marcadas as caixas Ângulos especiais, Rótulos e Grade, com a opção graus selecionada.",
+      "Retome as razões trigonométricas no triângulo retângulo e os valores de seno e cosseno de 30°, 45° e 60°.",
+      "Avise que, com Ângulos especiais marcado, o ponto para apenas nos ângulos notáveis e o painel mostra frações e raízes exatas."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos desenhem no ar a posição do ponto em 150° antes de responder.",
+      "No passo 4, monte a tabela no quadro com a turma e pergunte por que nenhum valor passa de 1.",
+      "No passo 6, relacione o símbolo de infinito que aparece na tangente em 450°, mesma posição de 90°, com a divisão por zero."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Trocar seno e cosseno, associando o seno à coordenada x.",
+        "como_intervir": "Refaça os passos 1 e 2 e peça que apontem a seta verde vertical para o seno e a seta azul horizontal para o cosseno."
+      },
+      {
+        "erro": "Achar que seno e cosseno são sempre positivos, como no triângulo retângulo.",
+        "como_intervir": "Repita o passo 3 e leve o ponto ao terceiro quadrante, pedindo o sinal de cada coordenada antes de ler o painel."
+      },
+      {
+        "erro": "Pensar que o seno cresce sempre que o ângulo cresce.",
+        "como_intervir": "No passo 5, peça que acompanhem o ponto vermelho no gráfico de baixo enquanto giram e descrevam o sobe e desce."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme duplas ou trios, com um aluno girando o ponto e os outros anotando. Sem internet para todos, projete o simulador e conduza os passos com a turma, ou construa o círculo trigonométrico em papel quadriculado com raio de 10 quadradinhos, lendo as coordenadas e dividindo por 10. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Interpretação de dados e gráficos",
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Seno e cosseno no círculo",
+        "iniciante": "Lembra as razões no triângulo, mas não as relaciona às coordenadas do ponto.",
+        "proficiente": "Identifica o seno como y e o cosseno como x e indica os sinais em cada quadrante.",
+        "avancado": "Usa simetrias do círculo para obter valores de ângulos fora do primeiro quadrante."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Gira o ponto sem registrar os valores.",
+        "proficiente": "Preenche a tabela e identifica os valores máximo e mínimo.",
+        "avancado": "Relaciona o giro do ponto com o gráfico de baixo e explica a periodicidade."
+      },
+      {
+        "criterio": "Aplicação a um movimento periódico",
+        "iniciante": "Calcula o seno, mas não chega à altura da cabine.",
+        "proficiente": "Calcula as alturas pedidas no problema da roda-gigante.",
+        "avancado": "Justifica a fórmula da altura e encontra o segundo ângulo com a mesma altura."
+      }
+    ]
+  }
+}

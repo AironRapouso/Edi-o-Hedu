@@ -1,0 +1,342 @@
+{
+  "id": "est-06",
+  "lab": "estatistica",
+  "numero": 6,
+  "titulo": "Dá para confiar em uma amostra?",
+  "objeto": "Amostragem e incerteza",
+  "resumo": "Lançando projéteis em grupos pequenos e grandes, você descobre por que amostras variam e como o tamanho delas muda a confiança no resultado.",
+  "bncc": [
+    "EM13MAT102"
+  ],
+  "objetivos": [
+    "Diferenciar população e amostra e reconhecer quando uma amostra não representa a população.",
+    "Explicar por que amostras diferentes da mesma população produzem médias diferentes.",
+    "Relacionar o tamanho da amostra com a variação das médias e interpretar a margem de erro de uma pesquisa."
+  ],
+  "sim": {
+    "slug": "projectile-sampling-distributions",
+    "nome": "Distribuição Amostral de Projéteis",
+    "tela": "Distribuição Amostral de Projéteis",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "População",
+      "definicao": "Conjunto completo de pessoas, objetos ou medidas sobre o qual se quer saber alguma coisa, como todos os alunos de uma escola."
+    },
+    {
+      "termo": "Amostra",
+      "definicao": "Parte da população que é realmente observada ou entrevistada. O tamanho da amostra costuma ser indicado pela letra n."
+    },
+    {
+      "termo": "Amostra aleatória",
+      "definicao": "Amostra escolhida por sorteio, em que todos os elementos da população têm chance de ser escolhidos."
+    },
+    {
+      "termo": "Viés",
+      "definicao": "Distorção que aparece quando a amostra deixa de fora, ou escolhe demais, um tipo de elemento da população."
+    },
+    {
+      "termo": "Variabilidade amostral",
+      "definicao": "Diferença natural entre os resultados de amostras diferentes tiradas da mesma população."
+    },
+    {
+      "termo": "Margem de erro",
+      "definicao": "Faixa para mais e para menos em torno do resultado da amostra, dentro da qual o valor real da população deve estar."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você está fazendo um panelão de feijão para a família inteira. Como saber se o sal está bom? Você não toma a panela toda. Mexe bem, pega uma colher e prova. Uma colherada decide sobre o panelão inteiro. Isso tem nome: amostra. E é assim que funciona muita coisa que aparece no jornal. A pesquisa eleitoral entrevista umas duas mil pessoas e fala sobre milhões de eleitores. A fábrica testa algumas lâmpadas e garante o lote todo. O exame de sangue usa um tubinho e conclui sobre o corpo inteiro. Agora, pensa comigo. Se você provar duas colheradas, uma pode vir com mais caldo e a outra com mais grão. Elas não são idênticas. Então como confiar? E tem a frase que sempre acompanha as pesquisas: a margem de erro é de dois pontos para mais ou para menos. De onde sai isso? Hoje você vai investigar essas perguntas com um lançador de projéteis. Cada lançamento cai num lugar um pouco diferente, e você vai tirar amostras pequenas e grandes para ver o que acontece com a média. E no final vai responder à pergunta que guia esta aula: como uma parte pequena pode falar pelo todo, e quanto dá para confiar no que ela diz?",
+      "pergunta_norteadora": "Como uma amostra pequena pode falar por um grupo enorme, e quanto dá para confiar no que ela diz?",
+      "contexto": [
+        "Pesquisa eleitoral: cerca de duas mil entrevistas para falar de milhões de eleitores.",
+        "Controle de qualidade: a fábrica testa algumas peças e decide sobre o lote inteiro.",
+        "Cozinha: uma colherada bem mexida diz como está o tempero da panela toda."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "População, amostra e sorteio",
+          "narracao": "Vamos dar nome às coisas. População é o grupo inteiro sobre o qual você quer saber algo. Todos os eleitores do país. Todas as lâmpadas do lote. Todo o feijão da panela. Amostra é a parte que você realmente observa. A ideia é simples. Olhar todo mundo é caro, demorado e às vezes impossível. Então você olha uma parte e tira conclusões sobre o todo. Mas isso só funciona se a amostra for parecida com a população. Lembra de mexer a panela antes de provar? Se você pega só o caldo de cima, erra o tempero. Em pesquisa, mexer a panela é fazer um sorteio. Na amostra aleatória, qualquer elemento da população pode ser escolhido. Quando isso não acontece, aparece o viés, que é uma distorção. Pensa numa enquete sobre o melhor time do Brasil feita no perfil de um clube. Só responde quem segue aquele clube. O resultado não vale para o país, por mais gente que participe.",
+          "resumo": [
+            "População é o grupo inteiro; amostra é a parte observada.",
+            "Uma boa amostra é escolhida por sorteio e se parece com a população.",
+            "Amostra com viés leva a conclusões erradas, mesmo sendo grande."
+          ],
+          "exemplo": "Uma escola tem 1.200 alunos. Sortear 60 nomes na lista de matrícula dá uma amostra aleatória. Entrevistar os 60 primeiros que chegam à quadra dá uma amostra com viés, pois quem gosta de esporte chega antes.",
+          "pare_e_pense": {
+            "pergunta": "Um site de jogos faz uma enquete e conclui que 80% dos jovens jogam videogame todos os dias. Qual é o problema dessa conclusão?",
+            "resposta": "A amostra tem viés: só responde quem visita um site de jogos, e esse grupo joga mais que a média dos jovens. O resultado não representa a população de jovens."
+          }
+        },
+        {
+          "titulo": "Amostras diferentes, resultados diferentes",
+          "narracao": "Agora imagina duas equipes fazendo a mesma pesquisa, do jeito certo, com sorteio. Cada uma sorteia cem pessoas da mesma cidade. As duas vão chegar exatamente ao mesmo resultado? Quase nunca. Os sorteados são outros, então o resultado muda um pouco. Isso se chama variabilidade amostral. E atenção: não é erro de ninguém. É consequência natural do sorteio. O mesmo vale para médias. Pensa num lançador que atira bolas sempre do mesmo jeito. Mesmo assim, cada bola cai num lugar um pouco diferente. Se você lança duas e calcula a distância média, encontra um valor. Lança outras duas, e a média já é outra. Por isso, o resultado de uma amostra é sempre uma estimativa do valor real da população. Um chute bem informado. Ele deve estar perto da verdade, mas dificilmente acerta na mosca. A pergunta que interessa passa a ser outra. Perto quanto? É isso que o tamanho da amostra vai responder.",
+          "resumo": [
+            "Amostras diferentes da mesma população dão resultados diferentes.",
+            "Essa variação é natural e se chama variabilidade amostral.",
+            "O resultado de uma amostra é uma estimativa, e não o valor exato da população."
+          ],
+          "exemplo": "Um lançador atira duas bolas, que caem a 44 m e 50 m: média de 47 m. Em outra amostra, as bolas caem a 41 m e 47 m: média de 44 m. O lançador é o mesmo, e as médias são diferentes.",
+          "pare_e_pense": {
+            "pergunta": "Na mesma semana, duas pesquisas bem feitas mostram um candidato com 42% e com 44% das intenções de voto. Alguma delas está errada?",
+            "resposta": "Não necessariamente. Cada pesquisa sorteou pessoas diferentes, e uma pequena diferença entre os resultados é esperada pela variabilidade amostral."
+          }
+        },
+        {
+          "titulo": "Tamanho da amostra, incerteza e margem de erro",
+          "narracao": "Chegou a peça que amarra tudo. O que acontece com a variação quando a amostra cresce? Ela diminui. Numa amostra de dois lançamentos, uma bola que cai muito longe puxa a média lá para cima. Numa amostra de quarenta, essa mesma bola quase não faz diferença, porque as outras trinta e nove equilibram. Então as médias de amostras grandes ficam todas parecidas, bem perto do valor real. As médias de amostras pequenas ficam espalhadas. É daí que vem a margem de erro das pesquisas. Ela diz o quanto o resultado pode estar distante do valor real da população. Quanto maior a amostra, menor a margem de erro. Só que tem um custo. Para cortar a margem pela metade, é preciso mais ou menos quadruplicar a amostra. E um aviso final. Amostra grande não conserta amostra mal escolhida. Se tem viés, entrevistar mais gente do mesmo jeito só repete a distorção com mais confiança.",
+          "resumo": [
+            "Quanto maior a amostra, menos as médias variam de uma amostra para outra.",
+            "A margem de erro indica a faixa em que o valor real deve estar.",
+            "Aumentar a amostra reduz a incerteza, mas não corrige o viés."
+          ],
+          "formula": {
+            "expressao": "faixa provável = resultado da amostra ± margem de erro",
+            "legenda": "resultado da amostra: valor encontrado na pesquisa · margem de erro: quanto ele pode se afastar do valor real, para mais ou para menos"
+          },
+          "exemplo": "Uma pesquisa encontra 40% de aprovação, com margem de erro de 2 pontos percentuais. O valor real deve estar entre 40 - 2 = 38% e 40 + 2 = 42%.",
+          "pare_e_pense": {
+            "pergunta": "Numa pesquisa com margem de erro de 2 pontos, o candidato A tem 46% e o candidato B tem 44%. Dá para afirmar que A está na frente?",
+            "resposta": "Não. A deve estar entre 44% e 48%, e B entre 42% e 46%. As faixas se sobrepõem, então a diferença pode ser efeito da amostra. É o chamado empate técnico."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes do primeiro lançamento, eu quero o seu palpite. No simulador, cada amostra é um grupo de lançamentos do mesmo lançador, e você vai acompanhar a distância média de cada grupo. Leia as três perguntas e marque o que você acha que vai acontecer. Errar a previsão não tira ponto nenhum. O que vale é comparar depois com o que o histograma mostrar.",
+      "perguntas": [
+        {
+          "pergunta": "Você tira várias amostras de 2 lançamentos, sempre com o mesmo lançador. A distância média de cada amostra vai ser:",
+          "opcoes": [
+            "Sempre a mesma",
+            "Diferente de uma amostra para outra",
+            "Diferente só se trocar de lançador"
+          ],
+          "conferir": "Com Tamanho da Amostra (n) em 2, lance cinco amostras e compare as médias mostradas na placa do campo."
+        },
+        {
+          "pergunta": "Você passa o tamanho da amostra de 2 para 40. O histograma das médias vai ficar:",
+          "opcoes": [
+            "Mais largo",
+            "Com a mesma largura",
+            "Mais estreito"
+          ],
+          "conferir": "Gere mais de 100 amostras com n = 2 e com n = 40 e compare as duas miniaturas à direita do histograma."
+        },
+        {
+          "pergunta": "E o centro do histograma, onde as médias mais se acumulam? Com a amostra maior, ele:",
+          "opcoes": [
+            "Vai para a direita",
+            "Fica mais ou menos no mesmo lugar",
+            "Vai para a esquerda"
+          ],
+          "conferir": "Compare, nas miniaturas de n = 2 e n = 40, em que ponto do eixo Distância Média fica o meio de cada histograma."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto aqui na aula. Embaixo fica o campo, onde os projéteis caem. Em cima fica o histograma, que guarda a distância média de cada amostra. Os lançamentos são sorteados, então os seus números vão ser diferentes dos números do colega, e está tudo certo. Siga os passos na ordem e anote o que você viu.",
+      "preparo": [
+        "Este simulador tem uma tela só. No quadro Lançador Mistério, confira se o lançador 1 está selecionado.",
+        "Em Tamanho da Amostra (n), deixe selecionado o 2.",
+        "Ao lado do botão vermelho de lançamento, embaixo, confira se a opção Único está marcada.",
+        "Confira se o quadro Histograma está aberto, no alto da tela, com o eixo Distância Média."
+      ],
+      "passos": [
+        {
+          "faca": "Clique no botão vermelho de lançamento e espere os dois projéteis caírem. Repita até completar cinco amostras.",
+          "observe": "Veja onde os projéteis caem, o triângulo roxo que marca a média e a placa do campo, que mostra o número da amostra e a Média. Use as setas da placa para rever as amostras.",
+          "registre": "Quais foram as cinco médias? Qual é a diferença entre a maior e a menor?"
+        },
+        {
+          "faca": "Marque Contínuo e Rápido e clique no botão vermelho. Quando o Número de amostras, no histograma, passar de 100, clique de novo no botão para parar.",
+          "observe": "Veja o histograma se formando: cada quadradinho é a média de uma amostra de 2 lançamentos.",
+          "registre": "Entre quais valores de Distância Média as médias se espalharam? Onde elas mais se acumulam?"
+        },
+        {
+          "faca": "Em Tamanho da Amostra (n), selecione 40. Marque Único e lance três amostras, uma de cada vez.",
+          "observe": "Veja os 40 projéteis de cada amostra espalhados pelo campo e a Média mostrada na placa.",
+          "registre": "Quais foram as três médias? Elas ficaram mais parecidas entre si do que as médias das amostras de 2?"
+        },
+        {
+          "faca": "Marque Contínuo, clique no botão vermelho e pare quando o Número de amostras passar de 100.",
+          "observe": "Compare a miniatura n = 40 com a miniatura n = 2, à direita do histograma.",
+          "registre": "Qual dos dois histogramas é mais estreito? O centro deles fica no mesmo lugar ou em lugares diferentes?"
+        },
+        {
+          "faca": "Repita o processo para os tamanhos 5 e 15: selecione o tamanho, lance em Contínuo e pare depois de 100 amostras.",
+          "observe": "Compare as quatro miniaturas, de n = 2 até n = 40.",
+          "registre": "O que acontece com a largura do histograma conforme o tamanho da amostra aumenta?"
+        },
+        {
+          "faca": "No quadro Lançador Mistério, escolha outro lançador. Decida que tamanho de amostra usar, marque Único e lance uma única amostra para estimar a distância média desse lançador.",
+          "observe": "Veja a Média mostrada na placa do campo para a amostra que você lançou.",
+          "registre": "Qual é a sua estimativa para a distância média desse lançador? Que tamanho de amostra você escolheu, e por quê?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Médias das amostras do lançador 1",
+        "colunas": [
+          "Tamanho da amostra (n)",
+          "Menor média no histograma",
+          "Maior média no histograma",
+          "Largura aproximada"
+        ],
+        "linhas": [
+          "n = 2",
+          "n = 5",
+          "n = 15",
+          "n = 40"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de usar isso para ler uma pesquisa com olhar crítico. O grêmio de uma escola quer saber a opinião dos alunos e recebeu duas pesquisas com resultados bem diferentes. Em qual confiar? Você já sabe o que olhar: como a amostra foi escolhida e de que tamanho ela é. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Uma escola de Manaus tem 1.200 alunos, e o grêmio quer saber se a maioria é a favor de mudar o horário do intervalo. Pesquisa 1: enquete aberta no perfil do grêmio em uma rede social; 300 alunos responderam e 70% foram a favor. Pesquisa 2: 100 alunos sorteados pela lista de matrícula; 52% foram a favor, com margem de erro de 10 pontos percentuais.",
+      "tarefas": [
+        "Diga qual das duas pesquisas representa melhor a opinião dos 1.200 alunos e explique por quê.",
+        "Usando a pesquisa 2 e a margem de erro, calcule entre quais porcentagens deve estar o apoio real e a quantos alunos isso corresponde.",
+        "Com a pesquisa 2, o grêmio pode afirmar que a maioria dos alunos é a favor? Se não, o que deveria fazer?"
+      ],
+      "dica": "Ter mais respostas não basta: veja quem teve chance de responder em cada pesquisa. Na pesquisa 2, compare a faixa da margem de erro com os 50%.",
+      "resposta_esperada": "A pesquisa 2 representa melhor a escola. Na pesquisa 1 a amostra é maior, mas tem viés: só respondeu quem segue o perfil do grêmio e se interessou pela enquete, provavelmente os alunos mais favoráveis à mudança. Na pesquisa 2 houve sorteio, e qualquer aluno poderia ser escolhido. Com margem de erro de 10 pontos, o apoio real deve estar entre 52 - 10 = 42% e 52 + 10 = 62%. Em número de alunos: 42% de 1.200 = 504 e 62% de 1.200 = 744. O grêmio não pode afirmar que a maioria é a favor, porque a faixa inclui valores abaixo de 50%. Para ter mais certeza, deveria sortear uma amostra maior, o que diminui a margem de erro, ou consultar todos os alunos em uma votação."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões sobre amostras, variação e margem de erro. Leia cada situação com cuidado, como quem lê uma notícia desconfiando um pouco dela. E leia o comentário de todas, até das que você acertar.",
+      "questoes": [
+        {
+          "enunciado": "Em uma pesquisa estatística, a amostra é:",
+          "alternativas": [
+            "o grupo inteiro sobre o qual se quer tirar conclusões",
+            "a diferença entre o resultado da pesquisa e o valor real",
+            "a parte da população que é realmente observada",
+            "o resultado mais frequente da pesquisa"
+          ],
+          "correta": 2,
+          "comentario": "A amostra é a parte da população que foi observada ou entrevistada. O grupo inteiro é a população. A ideia da amostragem é justamente tirar conclusões sobre o todo a partir de uma parte bem escolhida.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Duas amostras aleatórias de mesmo tamanho, tiradas da mesma população, tiveram médias diferentes. A explicação mais provável é:",
+          "alternativas": [
+            "a variação natural entre amostras, pois os elementos sorteados não são os mesmos",
+            "um erro de cálculo em uma das duas médias",
+            "uma mudança na população entre uma amostra e outra",
+            "o uso de uma amostra com viés"
+          ],
+          "correta": 0,
+          "comentario": "Cada sorteio escolhe elementos diferentes, então as médias mudam um pouco de uma amostra para outra. Isso é a variabilidade amostral, e não um erro. Foi o que apareceu no simulador: o mesmo lançador produziu médias diferentes a cada amostra.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma pesquisa aponta que 38% dos moradores de uma cidade aprovam a prefeitura, com margem de erro de 3 pontos percentuais. O valor real da aprovação deve estar entre:",
+          "alternativas": [
+            "38% e 41%",
+            "3% e 38%",
+            "32% e 44%",
+            "35% e 41%"
+          ],
+          "correta": 3,
+          "comentario": "A margem de erro vale para mais e para menos: 38 - 3 = 35% e 38 + 3 = 41%. Quem marca 38% a 41% só somou a margem. Quem marca 32% a 44% aplicou a margem duas vezes.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma pesquisa com margem de erro de 3 pontos percentuais mostra o candidato A com 45% e o candidato B com 41%. A leitura correta é:",
+          "alternativas": [
+            "A está na frente com certeza, pois tem 4 pontos a mais",
+            "Não dá para afirmar quem está na frente, pois as faixas de 42% a 48% e de 38% a 44% se sobrepõem",
+            "B está na frente, pois a margem de erro sempre favorece quem tem menos",
+            "A pesquisa não serve para nada, pois tem margem de erro"
+          ],
+          "correta": 1,
+          "comentario": "Com a margem de erro, A deve estar entre 42% e 48%, e B entre 38% e 44%. Como as faixas têm um trecho em comum, de 42% a 44%, a diferença pode ser apenas efeito da amostra. A pesquisa continua útil: ela mostra que a disputa está apertada.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Um portal de notícias publica: nossa enquete teve 50 mil respostas e mostrou que 85% dos brasileiros preferem ler notícias pela internet. O principal problema dessa afirmação é:",
+          "alternativas": [
+            "a amostra tem viés, pois só respondeu quem já lê notícias pela internet nesse portal",
+            "a amostra é pequena demais para representar o Brasil",
+            "a porcentagem deveria ter sido calculada com média aritmética",
+            "enquetes só valem quando têm mais de 100 mil respostas"
+          ],
+          "correta": 0,
+          "comentario": "O problema não é o tamanho, que é grande, mas a forma de escolha. Só participou quem visita o portal, um grupo que já prefere a internet. Amostra grande não corrige viés: a distorção apenas se repete em mais respostas.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. Como uma parte pequena fala pelo todo? Sendo bem escolhida, por sorteio, como a colherada da panela bem mexida. E quanto dá para confiar? Depende do tamanho da amostra. Você viu que amostras de dois lançamentos dão médias espalhadas, cada hora num lugar. Com quarenta lançamentos, as médias ficaram todas juntinhas, em torno do mesmo centro. Quanto maior a amostra, menor a incerteza. É isso que a margem de erro de uma pesquisa informa. Só não esquece do aviso. Amostra grande com viés continua errada. Agora registre a sua investigação e compare as suas previsões com o que os histogramas mostraram.",
+      "ideias": [
+        "Uma amostra fala pela população quando é escolhida por sorteio; amostra com viés distorce o resultado.",
+        "Amostras diferentes dão resultados diferentes: toda estimativa vem acompanhada de incerteza.",
+        "Quanto maior a amostra, menos as médias variam e menor é a margem de erro."
+      ],
+      "star": {
+        "situacao": "Que tipo de dado você coletou com o lançador do simulador?",
+        "tarefa": "Que pergunta sobre amostras e confiança você precisava responder?",
+        "acao": "Que tamanhos de amostra você testou e quantas amostras gerou em cada caso?",
+        "resultado": "O que aconteceu com a largura e com o centro do histograma das médias quando o tamanho da amostra aumentou?",
+        "aprendizado": "Na próxima pesquisa que você encontrar em uma notícia, que duas perguntas você vai fazer antes de confiar no resultado?"
+      },
+      "para_casa": "Procure em um jornal, site ou telejornal uma notícia que cite uma pesquisa. Anote quantas pessoas foram ouvidas, como elas foram escolhidas e qual é a margem de erro. Se alguma dessas informações não aparecer, escreva por que ela faz falta."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador; localize o quadro Lançador Mistério, os quatro tamanhos de amostra, o botão vermelho de lançamento com as opções Único e Contínuo, as opções Normal e Rápido e as miniaturas à direita do histograma.",
+      "Saiba que, em Único, cada clique gera uma amostra inteira e, em Contínuo, as amostras se sucedem até novo clique no botão; os dados de cada tamanho de amostra ficam guardados nas miniaturas.",
+      "Retome com a turma o cálculo da média aritmética e a leitura de histogramas."
+    ],
+    "durante": [
+      "Avise que os lançamentos são aleatórios: cada dupla terá números diferentes, e as conclusões devem ser as mesmas.",
+      "No passo 4, peça que a turma explique por que uma bola muito distante muda mais a média de 2 lançamentos do que a média de 40.",
+      "No passo 6, compare no quadro as estimativas de duplas que escolheram o mesmo lançador com tamanhos de amostra diferentes."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que uma amostra grande é sempre confiável, mesmo quando foi mal escolhida.",
+        "como_intervir": "Volte ao desafio do grêmio: a enquete com 300 respostas representa pior a escola do que o sorteio de 100 alunos."
+      },
+      {
+        "erro": "Interpretar a diferença entre duas amostras como erro de quem fez a pesquisa.",
+        "como_intervir": "Repita o passo 1 e mostre que o mesmo lançador, sem nenhuma mudança, produz médias diferentes a cada amostra."
+      },
+      {
+        "erro": "Ler o resultado de uma pesquisa como valor exato, ignorando a margem de erro.",
+        "como_intervir": "Peça que o aluno escreva a faixa completa, do menor ao maior valor, antes de comparar dois resultados."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e peça que cada grupo registre os dados de um tamanho de amostra. Sem internet, use um saco com 100 feijões, sendo 40 pretos e 60 de outra cor: cada grupo retira, sem olhar, amostras de 5 e depois de 20 feijões, anota a fração de feijões pretos e devolve tudo ao saco. No quadro, compare o quanto as frações variam com amostras pequenas e com amostras maiores. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Interpretação de dados e gráficos",
+      "Formulação de hipóteses",
+      "Pensamento crítico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "População, amostra e viés",
+        "iniciante": "Confunde população com amostra ou avalia a amostra só pelo tamanho.",
+        "proficiente": "Diferencia população e amostra e identifica uma amostra com viés.",
+        "avancado": "Propõe uma forma de sorteio que corrige o viés em uma situação concreta."
+      },
+      {
+        "criterio": "Variabilidade e tamanho da amostra",
+        "iniciante": "Espera que todas as amostras deem o mesmo resultado.",
+        "proficiente": "Explica que as médias variam e que variam menos em amostras maiores.",
+        "avancado": "Justifica essa relação com os histogramas e com o efeito de um valor distante sobre a média."
+      },
+      {
+        "criterio": "Leitura crítica de pesquisas",
+        "iniciante": "Lê o resultado da pesquisa como valor exato.",
+        "proficiente": "Calcula a faixa dada pela margem de erro e a usa para comparar resultados.",
+        "avancado": "Avalia uma pesquisa divulgada considerando a escolha da amostra, o tamanho e a margem de erro."
+      }
+    ]
+  }
+}

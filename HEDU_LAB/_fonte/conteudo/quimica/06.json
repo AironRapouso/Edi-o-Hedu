@@ -1,0 +1,345 @@
+{
+  "id": "qui-06",
+  "lab": "quimica",
+  "numero": 6,
+  "titulo": "O que o café e a bateria do carro têm em comum?",
+  "objeto": "Ácidos, bases e pH",
+  "resumo": "Um medidor de pH, líquidos do dia a dia e uma torneira de água para descobrir o que a escala de pH mede e por que cada número vale dez vezes o vizinho.",
+  "bncc": [
+    "EM13CNT104"
+  ],
+  "objetivos": [
+    "Classificar soluções do cotidiano como ácidas, neutras ou básicas a partir do valor de pH.",
+    "Interpretar a escala de pH como escala de potências de dez, comparando a acidez de duas soluções.",
+    "Prever o efeito da diluição sobre o pH e avaliar riscos no uso de produtos muito ácidos ou muito básicos."
+  ],
+  "sim": {
+    "slug": "ph-scale",
+    "nome": "Escala de pH",
+    "tela": "macro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Ácido",
+      "definicao": "Substância que, em água, aumenta a concentração de íons H⁺ (também representados como H₃O⁺). Exemplos: suco de limão e vinagre."
+    },
+    {
+      "termo": "Base",
+      "definicao": "Substância que, em água, aumenta a concentração de íons OH⁻. Exemplos: sabão e soda cáustica. Também se diz que a solução é alcalina."
+    },
+    {
+      "termo": "pH",
+      "definicao": "Número que indica a acidez de uma solução. A 25 °C, abaixo de 7 é ácida, igual a 7 é neutra e acima de 7 é básica."
+    },
+    {
+      "termo": "Solução neutra",
+      "definicao": "Solução com quantidades iguais de íons H⁺ e OH⁻, como a água pura. Tem pH 7 a 25 °C."
+    },
+    {
+      "termo": "Escala logarítmica",
+      "definicao": "Escala em que cada unidade corresponde a uma multiplicação por dez. Uma solução de pH 3 tem dez vezes mais H⁺ do que uma de pH 4."
+    },
+    {
+      "termo": "Neutralização",
+      "definicao": "Reação entre um ácido e uma base, que forma água e um sal e leva o pH para mais perto de 7."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Dá uma olhada nos rótulos da sua casa. No xampu está escrito pê agá neutro. No sabonete íntimo, pê agá balanceado. Quem tem piscina ou aquário vive medindo o pê agá da água. Na aula de Biologia, você ouviu que o pê agá do sangue não pode mudar quase nada. E o seu tio, que planta, fala que precisa corrigir o pê agá da terra antes de semear. Todo mundo fala nesse tal de pê agá. Mas o que ele mede, afinal? Agora, pensa comigo. O suco de limão é azedo e faz você fazer careta. O vinagre também. Já o sabão é escorregadio e tem gosto amargo, como você descobriu sem querer no banho. E a água não é nem uma coisa nem outra. Será que existe uma régua capaz de colocar tudo isso em ordem? E mais: nessa régua, o café que você toma de manhã fica do mesmo lado que o ácido de uma bateria de carro. Como pode um ser bebida e o outro queimar a pele? Hoje você vai mergulhar um medidor em vários líquidos e investigar a pergunta que guia esta aula: o que o pê agá mede e o que significa cada número dessa escala?",
+      "pergunta_norteadora": "O que o pH mede, e por que duas soluções ácidas, como o café e o ácido de bateria, podem ser tão diferentes?",
+      "contexto": [
+        "Xampu e sabonete: rótulos anunciam pH neutro ou balanceado.",
+        "Piscina e aquário: o pH da água é medido toda semana.",
+        "Agricultura: o pH do solo é corrigido antes do plantio."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Ácidos e bases estão na sua casa",
+          "narracao": "Vamos começar pela cozinha e pelo banheiro. Tem um grupo de substâncias que deixam tudo azedo. Limão, vinagre, laranja, refrigerante. São os ácidos. Tem outro grupo que deixa a pele escorregadia e tem gosto amargo. Sabão, pasta de dente, leite de magnésia. São as bases, também chamadas de substâncias alcalinas. E o que diferencia uma da outra lá dentro? Na água sempre existem dois tipos de partículas com carga elétrica, em quantidade minúscula. Um é o íon hidrogênio, de carga positiva. O outro é o íon hidróxido, de carga negativa. Na água pura, os dois aparecem em quantidades iguais, e por isso ela é neutra. Quando você dissolve um ácido, sobe a quantidade de íons hidrogênio. Quando dissolve uma base, sobe a quantidade de íons hidróxido. É esse desequilíbrio que faz a solução ser ácida ou básica. E, por favor, nada de provar para conferir.",
+          "resumo": [
+            "Ácidos aumentam os íons H⁺ na água; bases aumentam os íons OH⁻.",
+            "Na água pura, H⁺ e OH⁻ estão em quantidades iguais: ela é neutra.",
+            "Nunca se identifica ácido ou base pelo gosto ou pelo tato."
+          ],
+          "exemplo": "Vinagre na salada: o ácido acético libera íons H⁺ na água, por isso o sabor azedo. Sabão na pia: a solução tem mais OH⁻ do que H⁺, por isso é básica e escorregadia.",
+          "pare_e_pense": {
+            "pergunta": "O leite de magnésia é usado contra a azia, causada pelo ácido do estômago. Ele deve ser um ácido ou uma base?",
+            "resposta": "Uma base. Ela reage com o excesso de ácido do estômago e o neutraliza, aliviando a queimação."
+          }
+        },
+        {
+          "titulo": "A régua da acidez",
+          "narracao": "Para não depender de gosto nem de palpite, os químicos criaram uma régua. É a escala de pê agá. Ela mede a acidez de uma solução e, nas situações mais comuns, vai de zero a catorze. Bem no meio fica o sete, que é o ponto neutro. É onde está a água pura. Abaixo de sete, a solução é ácida. E quanto menor o número, mais ácida ela é. Essa parte confunde muita gente, então guarda bem: número pequeno, acidez grande. Acima de sete, a solução é básica. E quanto maior o número, mais básica. O suco de limão fica perto de dois. O café, perto de cinco. O sabonete comum fica por volta de dez. Para medir, dá para usar papel indicador, que muda de cor, ou um aparelho eletrônico chamado peagâmetro, que mostra o número direto no visor.",
+          "resumo": [
+            "pH menor que 7: solução ácida.",
+            "pH igual a 7: solução neutra.",
+            "pH maior que 7: solução básica."
+          ],
+          "formula": {
+            "expressao": "pH < 7: ácido · pH = 7: neutro · pH > 7: básico",
+            "legenda": "Valores a 25 °C. Quanto menor o pH, mais ácida a solução; quanto maior, mais básica"
+          },
+          "exemplo": "Três rótulos: vinagre com pH 3, água mineral com pH 7 e água sanitária com pH 12. O vinagre é ácido, a água mineral é neutra e a água sanitária é básica.",
+          "pare_e_pense": {
+            "pergunta": "Uma solução tem pH 4 e outra tem pH 6. Qual é a mais ácida?",
+            "resposta": "A de pH 4. Na escala de pH, quanto menor o número, maior a acidez."
+          }
+        },
+        {
+          "titulo": "Cada degrau vale dez",
+          "narracao": "Agora vem o segredo que explica o café e a bateria. A escala de pê agá não é uma régua comum, em que cada passo vale a mesma coisa. Ela é uma escala de potências de dez. Cada degrau que você desce multiplica por dez a concentração de íons hidrogênio. Uma solução de pê agá quatro não é um pouquinho mais ácida que uma de pê agá cinco. Ela é dez vezes mais ácida. Dois degraus, cem vezes. Três degraus, mil vezes. O café tem pê agá cinco. O ácido de bateria tem pê agá um. São quatro degraus de diferença. Dez mil vezes mais íons hidrogênio. Por isso um é bebida e o outro corrói. E o que acontece se você jogar água num ácido? Ele fica mais diluído e o pê agá sobe em direção ao sete. Mas só água nunca faz um ácido virar base.",
+          "resumo": [
+            "Cada unidade de pH corresponde a um fator de dez na concentração de H⁺.",
+            "Diferença de 2 unidades: 100 vezes; de 3 unidades: 1.000 vezes.",
+            "Diluir com água aproxima o pH de 7, sem nunca atravessá-lo."
+          ],
+          "formula": {
+            "expressao": "pH = −log [H⁺]",
+            "legenda": "[H⁺]: concentração de íons H⁺ em mol/L. Exemplo: pH 3 corresponde a [H⁺] = 10⁻³ = 0,001 mol/L"
+          },
+          "exemplo": "Suco com pH 3 e chuva com pH 6: a diferença é de 3 unidades, então o suco tem 10 · 10 · 10 = 1.000 vezes mais íons H⁺ do que a chuva.",
+          "pare_e_pense": {
+            "pergunta": "Um ácido de pH 2 é diluído em água até ficar 10 vezes menos concentrado. Qual é o novo pH?",
+            "resposta": "pH 3. Dividir a concentração de H⁺ por dez faz o pH subir uma unidade."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, quero o seu palpite. Você vai ter um recipiente, uma lista de líquidos do dia a dia, um medidor de pê agá e uma torneira de água. Leia as três perguntas e marque o que você acha que vai acontecer. Use o que acabou de ouvir sobre a régua da acidez. Errar a previsão não tira ponto. O que vale é comparar depois com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "O café que tomamos é:",
+          "opcoes": [
+            "Ácido",
+            "Neutro",
+            "Básico"
+          ],
+          "conferir": "Escolha café na lista de líquidos, mergulhe o medidor e leia o valor de pH."
+        },
+        {
+          "pergunta": "Ao acrescentar água ao café, o pH dele:",
+          "opcoes": [
+            "Diminui",
+            "Não muda",
+            "Aumenta, chegando mais perto de 7"
+          ],
+          "conferir": "Com o medidor dentro do café, abra a torneira de água e acompanhe o valor de pH."
+        },
+        {
+          "pergunta": "E ao acrescentar água a uma base forte, como o desentupidor de ralos, o pH:",
+          "opcoes": [
+            "Aumenta ainda mais",
+            "Diminui, chegando mais perto de 7",
+            "Cai abaixo de 7 e vira ácido"
+          ],
+          "conferir": "Escolha desentupidor de ralos, mergulhe o medidor, encha o recipiente com água e compare os valores."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela macro. No meio fica um recipiente com meio litro de líquido. Em cima, uma lista para escolher o líquido. À direita, a torneira de água. À esquerda, a escala de pê agá com o medidor, que tem uma ponta roxa presa por um fio. Arraste essa ponta para dentro do líquido e o número aparece. Siga os passos na ordem e anote o que viu.",
+      "preparo": [
+        "Use a tela macro do simulador.",
+        "Confira se a lista de líquidos, no alto, está em água e se o recipiente marca 0,50 L.",
+        "Arraste a ponta roxa do medidor de pH para dentro do líquido e deixe-a lá durante toda a atividade.",
+        "Localize a torneira de água, no alto à direita, e a torneira de saída, embaixo à esquerda do recipiente."
+      ],
+      "passos": [
+        {
+          "faca": "Com o medidor mergulhado na água, leia o visor.",
+          "observe": "Veja o valor de pH e a posição da marca na escala colorida, entre as regiões ácido e básico.",
+          "registre": "Qual é o pH da água? Em que região da escala ela fica?"
+        },
+        {
+          "faca": "Abra a lista de líquidos e escolha suco de laranja. Leia o pH. Depois escolha café e leia de novo.",
+          "observe": "Compare os dois valores e a posição de cada um na escala.",
+          "registre": "Qual é o pH de cada um? Qual dos dois é mais ácido? Como você sabe?"
+        },
+        {
+          "faca": "Agora escolha sabonete e leia o pH. Depois escolha desentupidor de ralos e leia de novo.",
+          "observe": "Veja em que região da escala esses dois líquidos ficam e qual está mais longe do 7.",
+          "registre": "Qual é o pH de cada um? Qual é a base mais forte?"
+        },
+        {
+          "faca": "Escolha café de novo. Toque várias vezes na torneira de água, no alto à direita, até o recipiente ficar cheio.",
+          "observe": "Acompanhe o valor de pH subindo aos poucos, o volume marcado ao lado do recipiente e a cor do líquido.",
+          "registre": "Qual era o pH antes e qual ficou depois de encher? O café diluído passou de 7 e virou base?"
+        },
+        {
+          "faca": "Escolha desentupidor de ralos e repita: toque na torneira de água até encher o recipiente.",
+          "observe": "Veja para que lado o pH se moveu desta vez.",
+          "registre": "O pH subiu ou desceu? O que a diluição faz com o pH de um ácido e com o pH de uma base?"
+        },
+        {
+          "faca": "Por último, escolha ácido de bateria e leia o pH.",
+          "observe": "Compare esse valor com o pH do café que você mediu no passo 2 e conte quantas unidades separam os dois.",
+          "registre": "Quantas unidades de pH de diferença? Quantas vezes o ácido de bateria é mais concentrado em íons H⁺ do que o café?"
+        }
+      ],
+      "tabela": {
+        "titulo": "pH dos líquidos e efeito da diluição",
+        "colunas": [
+          "Líquido",
+          "pH inicial",
+          "Ácido, neutro ou básico?",
+          "pH com o recipiente cheio de água"
+        ],
+        "linhas": [
+          "água",
+          "café",
+          "desentupidor de ralos"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar o pê agá para a roça. Grande parte dos solos brasileiros, principalmente no Cerrado, é ácida demais para as plantas. Por isso os agricultores fazem a calagem: espalham calcário na terra antes de plantar. Use o que você descobriu sobre a escala e sobre a diluição para explicar essa prática. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "A análise do solo de uma fazenda em Goiás indicou pH 4,5. Para o plantio de soja, a recomendação é um pH próximo de 6,5. O agricultor aplica calcário, um material de caráter básico, e meses depois o solo atinge o valor desejado.",
+      "tarefas": [
+        "Classifique o solo antes da calagem como ácido, neutro ou básico e compare a acidez dele com a do café, de pH 5.",
+        "Calcule quantas vezes a concentração de íons H⁺ do solo diminuiu ao passar de pH 4,5 para pH 6,5.",
+        "Um vizinho sugere só irrigar bastante, em vez de aplicar calcário, para o pH subir. Avalie essa ideia com base no que você viu ao diluir o café no simulador."
+      ],
+      "dica": "Conte quantas unidades de pH separam 4,5 de 6,5 e lembre quanto vale cada unidade. Depois pense: até onde a água consegue levar o pH de um ácido?",
+      "resposta_esperada": "Com pH 4,5, o solo é ácido, e mais ácido do que o café, pois seu pH é menor do que 5. De 4,5 para 6,5 são 2 unidades de pH; como cada unidade vale um fator de dez, a concentração de íons H⁺ diminuiu 10 · 10 = 100 vezes. A ideia do vizinho não resolve: a água apenas dilui, levando o pH um pouco em direção a 7 (no simulador, encher o recipiente fez o café passar de 5,00 para cerca de 5,4), sem eliminar o que causa a acidez do solo. Para reduzir a acidez de verdade é preciso uma base, como o calcário, que reage com os íons H⁺ e os neutraliza."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre ácidos, bases e a escala de pê agá. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "A 25 °C, uma solução de pH 7 é classificada como:",
+          "alternativas": [
+            "neutra",
+            "ácida",
+            "básica",
+            "saturada"
+          ],
+          "correta": 0,
+          "comentario": "O pH 7 é o ponto neutro da escala, em que as quantidades de íons H⁺ e OH⁻ são iguais, como na água pura. Abaixo de 7 a solução é ácida; acima, é básica. Saturada é outro conceito, ligado ao limite de dissolução.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "No simulador, o suco de laranja tem pH 3,5 e o café tem pH 5. É correto afirmar que:",
+          "alternativas": [
+            "o café é mais ácido, pois tem pH maior",
+            "os dois são básicos, pois não fazem mal à saúde",
+            "o suco de laranja é mais ácido, pois tem pH menor",
+            "os dois têm a mesma acidez, pois ambos são ácidos"
+          ],
+          "correta": 2,
+          "comentario": "Na escala de pH, quanto menor o número, maior a acidez. Os dois são ácidos, mas o suco de laranja, com pH 3,5, é mais ácido do que o café. O erro comum é pensar que número maior significa mais ácido.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma solução de pH 2 tem concentração de íons H⁺ quantas vezes maior do que uma solução de pH 5?",
+          "alternativas": [
+            "3 vezes",
+            "1.000 vezes",
+            "30 vezes",
+            "2,5 vezes"
+          ],
+          "correta": 1,
+          "comentario": "A diferença é de 3 unidades de pH, e cada unidade vale um fator de dez: 10 · 10 · 10 = 1.000 vezes. Responder 3 ou 30 é tratar a escala como se fosse linear; 2,5 vem de dividir 5 por 2.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma pessoa acrescenta cada vez mais água pura a um copo de suco de limão, de pH 2. O pH da mistura:",
+          "alternativas": [
+            "diminui, porque a água espalha o ácido",
+            "não se altera, porque a quantidade de ácido é a mesma",
+            "aumenta sem parar e passa de 7, tornando-se básico",
+            "aumenta e se aproxima de 7, sem ultrapassar esse valor"
+          ],
+          "correta": 3,
+          "comentario": "Diluir reduz a concentração de H⁺, então o pH sobe. Mas a água é neutra e não fornece OH⁻ em excesso: o máximo que a mistura consegue é chegar bem perto de 7. Para passar de 7 seria preciso acrescentar uma base.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "O rótulo de um desentupidor de ralos informa pH 13. A interpretação mais adequada para o uso seguro desse produto é:",
+          "alternativas": [
+            "não oferece perigo, pois só os ácidos são corrosivos",
+            "é quase neutro, pois 13 está perto do fim da escala",
+            "é uma base muito forte e corrosiva; deve ser usado com luvas, sem contato com a pele e os olhos e sem misturar com outros produtos",
+            "é um ácido forte; basta diluir com vinagre antes de usar"
+          ],
+          "correta": 2,
+          "comentario": "pH 13 fica muito longe do 7, do lado básico: é uma base forte, tão corrosiva para a pele quanto um ácido forte. Pensar que só ácidos queimam é um erro perigoso. Produtos assim exigem luvas e nunca devem ser misturados com outros produtos de limpeza.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. O que o pê agá mede? Ele mede a acidez de uma solução, que depende da concentração de íons hidrogênio. Abaixo de sete, ácido. Sete, neutro. Acima de sete, básico. E cada número dessa escala vale dez vezes o vizinho. É por isso que o café e o ácido de bateria ficam do mesmo lado da régua, mas são tão diferentes: quatro degraus são dez mil vezes. Você também viu que a água aproxima qualquer solução do sete, mas não atravessa. Agora registre a sua investigação. Compare as previsões com o que você observou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "O pH indica a acidez: menor que 7 é ácido, 7 é neutro e maior que 7 é básico.",
+        "Cada unidade de pH corresponde a uma concentração de íons H⁺ dez vezes maior ou menor.",
+        "Diluir com água aproxima o pH de 7; só uma reação entre ácido e base muda o lado da escala."
+      ],
+      "star": {
+        "situacao": "Em que situações do seu dia a dia a palavra pH aparece?",
+        "tarefa": "Que pergunta sobre a escala de pH você precisava responder?",
+        "acao": "Que líquidos você mediu no simulador e o que fez com a torneira de água?",
+        "resultado": "Que valores de pH você encontrou? O que aconteceu com o pH do café e do desentupidor de ralos ao diluir?",
+        "aprendizado": "O que você aprendeu sobre ácidos, bases e pH, e como isso ajuda a usar produtos de limpeza com segurança?"
+      },
+      "para_casa": "Sem abrir nenhuma embalagem, leia os rótulos de três produtos de limpeza ou de higiene da sua casa. Anote as advertências de segurança e se há alguma informação sobre pH. Explique em três linhas por que não se deve misturar produtos de limpeza."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala, deixe a tela macro aberta e verifique se o medidor de pH pode ser arrastado para dentro do recipiente.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
+      "Retome as ideias de íon, de concentração em mol por litro e de potências de dez."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos expliquem por que acham que a água muda (ou não) o pH do café.",
+      "Nos passos 4 e 5, pergunte por que o pH mudou tão pouco mesmo com o recipiente cheio de água.",
+      "No passo 6, conduza a conta dos degraus: quatro unidades de pH correspondem a dez mil vezes."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que quanto maior o pH, mais ácida é a solução.",
+        "como_intervir": "Volte ao passo 2 e compare suco de laranja, café e ácido de bateria na escala colorida: os mais ácidos ficam embaixo, com os menores números."
+      },
+      {
+        "erro": "Tratar a escala como linear, dizendo que pH 2 é duas vezes mais ácido que pH 4.",
+        "como_intervir": "Refaça a contagem de degraus do passo 6, multiplicando por dez a cada unidade, e compare com a resposta linear."
+      },
+      {
+        "erro": "Acreditar que só os ácidos são perigosos e que as bases são inofensivas.",
+        "como_intervir": "Mostre o desentupidor de ralos, de pH 13, tão distante do 7 quanto o ácido de bateria, e discuta as advertências dos rótulos."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme trios (quem opera, quem lê o medidor, quem registra) e faça rodízio. Sem internet para todos, projete o simulador e peça previsões da turma antes de cada medida. Sem nenhum equipamento, prepare extrato de repolho roxo como indicador e teste vinagre, água, leite e água com sabão em copos transparentes, sob sua supervisão e sem usar produtos corrosivos. Os áudios e os registros funcionam sem internet.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Raciocínio lógico e científico",
+      "Pensamento crítico"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Classificação e leitura da escala de pH",
+        "iniciante": "Classifica as soluções por palpite ou confunde o sentido da escala.",
+        "proficiente": "Classifica corretamente soluções como ácidas, neutras ou básicas e ordena por acidez.",
+        "avancado": "Compara soluções usando fatores de dez e explica a relação entre pH e concentração de íons H⁺."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Anota valores de pH sem interpretá-los.",
+        "proficiente": "Usa os valores medidos para justificar o efeito da diluição.",
+        "avancado": "Explica por que a diluição aproxima o pH de 7 sem ultrapassá-lo, com os dados do café e do desentupidor de ralos."
+      },
+      {
+        "criterio": "Aplicação a situações reais e segurança",
+        "iniciante": "Repete os exemplos da aula.",
+        "proficiente": "Resolve o desafio do solo e reconhece riscos de produtos muito ácidos ou muito básicos.",
+        "avancado": "Avalia propostas (irrigar ou aplicar calcário) com argumentos químicos e relaciona pH a cuidados no uso de produtos domésticos."
+      }
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "id": "fis-06",
+  "lab": "fisica",
+  "numero": 6,
+  "titulo": "O que faz a lâmpada acender?",
+  "objeto": "Eletricidade: circuitos",
+  "resumo": "Uma bateria, uma lâmpada e dois fios para descobrir o que é corrente elétrica e o que decide o brilho da lâmpada.",
+  "bncc": [
+    "EM13CNT107"
+  ],
+  "objetivos": [
+    "Explicar por que a corrente elétrica só existe em um circuito fechado.",
+    "Diferenciar tensão, corrente e resistência elétrica, com suas unidades.",
+    "Aplicar a lei de Ohm para prever a corrente em um circuito simples."
+  ],
+  "sim": {
+    "slug": "circuit-construction-kit-dc",
+    "nome": "Kit para Montar Circuito DC",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Corrente elétrica",
+      "definicao": "Movimento ordenado de cargas elétricas por um condutor. É medida em amperes (A)."
+    },
+    {
+      "termo": "Tensão elétrica",
+      "definicao": "O empurrão que a fonte dá nas cargas: a energia fornecida a cada unidade de carga. É medida em volts (V)."
+    },
+    {
+      "termo": "Resistência elétrica",
+      "definicao": "Dificuldade que um componente oferece à passagem da corrente. É medida em ohms (Ω)."
+    },
+    {
+      "termo": "Circuito fechado",
+      "definicao": "Caminho completo, sem interrupções, que sai de um lado da fonte e volta pelo outro. Só nele a corrente circula."
+    },
+    {
+      "termo": "Lei de Ohm",
+      "definicao": "Relação entre as três grandezas: a corrente é igual à tensão dividida pela resistência."
+    },
+    {
+      "termo": "Potência elétrica",
+      "definicao": "Energia transformada a cada segundo por um aparelho. É a tensão vezes a corrente, medida em watts (W)."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você entra no quarto, aperta o interruptor e a luz acende. Na hora. Parece mágica, mas pensa comigo. O que foi que aconteceu dentro da parede nesse instante? Alguma coisa saiu correndo lá da rua até a lâmpada? E por que basta um clique pra apagar tudo de novo? Tem outras pistas espalhadas pela casa. No chuveiro elétrico, você gira a chave pro inverno e a água sai bem mais quente. O que mudou lá dentro? E naquele pisca-pisca antigo de Natal, bastava uma lampadinha queimar pra um trecho inteiro apagar. Por que uma só derruba as outras? A gente usa eletricidade o dia inteiro, do carregador do celular à geladeira, mas quase nunca para pra pensar no que acontece dentro do fio. Hoje você vai montar o seu próprio circuito, peça por peça. Uma bateria, uma lâmpada e dois fios. Vai ver as cargas se movendo, medir a corrente e mexer na tensão e na resistência. No final, você vai conseguir responder à pergunta que guia esta aula: o que faz a lâmpada acender, e o que decide se ela brilha muito ou pouco?",
+      "pergunta_norteadora": "O que precisa acontecer dentro dos fios para uma lâmpada acender, e o que decide se ela brilha muito ou pouco?",
+      "contexto": [
+        "Interruptor do quarto: um clique e a luz acende ou apaga na hora.",
+        "Chuveiro elétrico: na posição inverno, a água sai mais quente.",
+        "Pisca-pisca antigo: uma lampadinha queima e o trecho inteiro apaga."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Corrente elétrica precisa de caminho fechado",
+          "narracao": "Vamos começar pelo fio. Um fio de cobre já está cheio de elétrons, partículas com carga elétrica que conseguem passear pelo metal. Enquanto nada empurra esses elétrons, eles ficam por ali, sem rumo. Quando você liga o fio a uma bateria, formando um caminho completo, todos os elétrons começam a andar no mesmo sentido, ao mesmo tempo. Esse movimento organizado de cargas é a corrente elétrica, medida em amperes. Repara num detalhe importante. A bateria não fabrica elétrons. Ela só empurra os que já estavam no fio, como uma bomba que faz circular a água de um aquário. E o caminho precisa ser fechado, saindo de um lado da bateria e voltando pelo outro. Se houver uma interrupção em qualquer ponto, a corrente para no circuito inteiro. É isso que o interruptor da parede faz: ele abre e fecha o caminho. E é por isso que a luz acende na hora.",
+          "resumo": [
+            "Corrente elétrica é o movimento ordenado de cargas, medido em amperes.",
+            "A bateria não cria cargas: ela empurra as que já estão no fio.",
+            "Só há corrente em circuito fechado; aberto em um ponto, para em todos."
+          ],
+          "exemplo": "No pisca-pisca antigo, as lampadinhas ficam uma depois da outra no mesmo caminho. Quando uma queima, o caminho se abre naquele ponto e a corrente para em todas.",
+          "pare_e_pense": {
+            "pergunta": "Uma lâmpada ligada à bateria por um único fio acende?",
+            "resposta": "Não. Com um fio só, o caminho não se fecha: as cargas não têm por onde voltar à bateria e não há corrente."
+          }
+        },
+        {
+          "titulo": "Tensão empurra, resistência segura",
+          "narracao": "Duas coisas decidem o tamanho da corrente. A primeira é a tensão, medida em volts. Tensão é o empurrão que a bateria dá nas cargas, a energia que ela entrega pra cada porção de carga que passa. Uma pilha comum tem um volt e meio. A tomada da sua casa tem cento e vinte e sete ou duzentos e vinte volts, dependendo da região. A segunda é a resistência, medida em ohms. Resistência é a dificuldade que um material oferece à passagem da corrente. O fio de cobre quase não atrapalha. Já o filamento de uma lâmpada atrapalha bastante, e é justamente por isso que ele esquenta e brilha. Uma comparação ajuda. Pensa na caixa d'água de casa. Quanto mais alta a caixa, mais forte a água desce: essa é a tensão. Quanto mais fino ou entupido o cano, menos água passa: essa é a resistência. E a quantidade de água que passa por segundo é a corrente.",
+          "resumo": [
+            "Tensão, em volts, é o empurrão que a fonte dá nas cargas.",
+            "Resistência, em ohms, é a dificuldade para a corrente passar.",
+            "Na comparação com a água: altura da caixa, espessura do cano e vazão."
+          ],
+          "exemplo": "Uma pilha comum fornece 1,5 V. Quatro pilhas em fila num brinquedo somam 4 · 1,5 = 6 V: um empurrão quatro vezes maior nas cargas.",
+          "pare_e_pense": {
+            "pergunta": "Na comparação com a água, o que corresponde a trocar o cano por um mais fino?",
+            "resposta": "A aumentar a resistência: com a mesma altura da caixa (tensão), passa menos água por segundo, ou seja, menos corrente."
+          }
+        },
+        {
+          "titulo": "A lei de Ohm e o brilho da lâmpada",
+          "narracao": "Agora dá pra juntar tudo numa conta só. A corrente é a tensão dividida pela resistência. Essa relação é a lei de Ohm. Ela diz duas coisas bem simples. Se você dobra a tensão e mantém a resistência, a corrente dobra. Se você dobra a resistência e mantém a tensão, a corrente cai pela metade. E o brilho? O brilho depende da potência, que é a energia transformada a cada segundo. Potência é tensão vezes corrente, medida em watts. Mais tensão e mais corrente, lâmpada mais forte. Falta desfazer uma confusão muito comum. A lâmpada não gasta corrente. A corrente que entra por um lado é exatamente a mesma que sai pelo outro. O que a lâmpada consome é a energia que as cargas carregam, transformando em luz e calor. As cargas continuam circulando, voltam pra bateria, ganham energia de novo e repetem a volta.",
+          "resumo": [
+            "Lei de Ohm: corrente = tensão dividida pela resistência.",
+            "O brilho depende da potência: tensão vezes corrente.",
+            "A lâmpada consome energia, não corrente: a corrente é a mesma antes e depois dela."
+          ],
+          "formula": {
+            "expressao": "I = U / R",
+            "legenda": "I: corrente em amperes (A) · U: tensão em volts (V) · R: resistência em ohms (Ω) · potência: P = U · I, em watts (W)"
+          },
+          "exemplo": "Bateria de 9 V ligada a uma lâmpada de 10 Ω: I = 9 / 10 = 0,9 A. A potência é P = 9 · 0,9 = 8,1 W.",
+          "pare_e_pense": {
+            "pergunta": "Com a mesma lâmpada de 10 Ω, a tensão passa para 18 V. Qual é a nova corrente?",
+            "resposta": "1,8 A. A tensão dobrou e a resistência não mudou, então a corrente também dobrou."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de montar o circuito, eu quero o seu palpite. Leia as três perguntas e marque o que você acha que vai acontecer. Vale usar a comparação com a água e a conta que você acabou de ouvir. Errar a previsão não tira ponto. O que importa é conferir, daqui a pouco, se a lâmpada e o medidor de corrente concordam com você.",
+      "perguntas": [
+        {
+          "pergunta": "Bateria e lâmpada ligadas por um fio só, sem fechar o caminho. A lâmpada:",
+          "opcoes": [
+            "Acende fraquinho",
+            "Não acende",
+            "Acende normalmente"
+          ],
+          "conferir": "Ligue apenas um fio e observe a lâmpada e as bolinhas azuis dentro do fio."
+        },
+        {
+          "pergunta": "Com a lâmpada acesa, a corrente no fio depois da lâmpada, comparada com a do fio antes dela, é:",
+          "opcoes": [
+            "Menor, porque a lâmpada gasta corrente",
+            "Igual",
+            "Maior"
+          ],
+          "conferir": "Coloque a mira do Amperímetro sobre um fio, depois sobre o outro, e compare as leituras."
+        },
+        {
+          "pergunta": "Dobrando a tensão da bateria, com a mesma lâmpada, a corrente no circuito:",
+          "opcoes": [
+            "Dobra",
+            "Não muda",
+            "Cai pela metade"
+          ],
+          "conferir": "Toque na bateria, aumente o controle Tensão e leia o Amperímetro."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é mão na massa. O simulador está aberto aqui na aula, na tela Intro. Você vai montar o circuito arrastando as peças da caixa da esquerda para a área azul. Para ligar duas peças, arraste a ponta de uma até encostar na ponta da outra. Siga os passos na ordem e anote o que você viu com as suas palavras. Se algo sair diferente do previsto, desmonte, monte de novo e confira.",
+      "preparo": [
+        "Use a tela Intro do simulador.",
+        "Confira que a caixa Ver Corrente está marcada, com a opção Elétrons selecionada.",
+        "Marque a caixa Valores, no painel do canto superior direito.",
+        "Arraste para a área azul uma Bateria, uma Lâmpada e um Fio, deixando espaço entre eles."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste uma ponta do Fio até encostar em uma ponta da Bateria e a outra ponta do Fio até um dos terminais da Lâmpada (os círculos tracejados). Deixe o outro lado sem ligar.",
+          "observe": "A lâmpada e as bolinhas azuis (os elétrons) dentro do fio e da bateria.",
+          "registre": "A lâmpada acendeu? Os elétrons estão se movendo?"
+        },
+        {
+          "faca": "Arraste um segundo Fio e ligue a ponta livre da Bateria ao terminal livre da Lâmpada, fechando o caminho.",
+          "observe": "A lâmpada e o movimento dos elétrons em todas as partes do circuito.",
+          "registre": "O que mudou ao fechar o caminho? Os elétrons começaram a andar em um trecho de cada vez ou em todos ao mesmo tempo?"
+        },
+        {
+          "faca": "Arraste o Amperímetro para a área azul e coloque a mira dele sobre um dos fios. Depois leve a mira para o outro fio.",
+          "observe": "A leitura de Corrente nos dois fios e os valores que aparecem junto da bateria e da lâmpada.",
+          "registre": "Quanto vale a corrente antes e depois da lâmpada? A lâmpada gasta corrente?"
+        },
+        {
+          "faca": "Toque na Bateria e arraste o controle Tensão até um valor perto de 18 volts.",
+          "observe": "O brilho da lâmpada, a rapidez dos elétrons e a leitura do Amperímetro.",
+          "registre": "Que tensão você escolheu e que corrente apareceu? Divida a tensão pela resistência da lâmpada e compare com a leitura."
+        },
+        {
+          "faca": "Toque na Lâmpada e arraste o controle Resistência até perto de 20 ohms, sem mexer na tensão.",
+          "observe": "O brilho da lâmpada e a leitura do Amperímetro.",
+          "registre": "O que aconteceu com a corrente e com o brilho quando a resistência aumentou? A conta tensão dividida por resistência continua batendo?"
+        },
+        {
+          "faca": "Toque em um dos fios e depois no botão da lixeira para removê-lo.",
+          "observe": "A lâmpada e os elétrons; leve a mira do Amperímetro até o fio que sobrou.",
+          "registre": "O que aconteceu com a corrente no restante do circuito? Como isso explica o funcionamento de um interruptor?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Tensão, resistência e corrente",
+        "colunas": [
+          "Situação",
+          "Tensão (V)",
+          "Resistência (Ω)",
+          "Corrente (A)"
+        ],
+        "linhas": [
+          "Circuito inicial",
+          "Tensão aumentada",
+          "Resistência aumentada"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Agora vamos pro banheiro de casa. O chuveiro elétrico é um circuito bem simples: uma resistência que esquenta quando a corrente passa. A chave verão e inverno só troca o valor dessa resistência. Use a lei de Ohm para descobrir o que muda lá dentro. Faça as contas e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Um chuveiro elétrico está ligado em 220 V. Na posição verão, a resistência dele vale 22 Ω. Na posição inverno, vale 11 Ω. O circuito do banheiro é protegido por um disjuntor que desliga tudo se a corrente passar de 15 A.",
+      "tarefas": [
+        "Calcule a corrente que passa pelo chuveiro em cada posição.",
+        "Na posição inverno a resistência é menor e, mesmo assim, a água esquenta mais. Explique por quê, calculando a potência (P = U · I) nas duas posições.",
+        "Em qual posição o disjuntor desarma? O que isso indica sobre a instalação?"
+      ],
+      "dica": "Resistência menor não significa menos aquecimento. Veja primeiro o que acontece com a corrente quando a resistência diminui e a tensão continua a mesma.",
+      "resposta_esperada": "Verão: I = 220 / 22 = 10 A. Inverno: I = 220 / 11 = 20 A. Com a mesma tensão, a resistência menor deixa passar mais corrente. Potência no verão: P = 220 · 10 = 2.200 W. No inverno: P = 220 · 20 = 4.400 W, o dobro de energia transformada em calor a cada segundo; por isso a água esquenta mais. O disjuntor de 15 A suporta a posição verão (10 A), mas desarma na posição inverno (20 A): a instalação não foi dimensionada para esse chuveiro e precisa de fiação e disjuntor adequados, definidos por um eletricista."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre circuitos. Responda com calma e leia o comentário de cada uma, mesmo das que você acertar. O comentário mostra o raciocínio do começo ao fim.",
+      "questoes": [
+        {
+          "enunciado": "Para que exista corrente elétrica em um circuito com bateria e lâmpada, é preciso que:",
+          "alternativas": [
+            "a bateria tenha tensão acima de 9 V",
+            "o caminho entre os dois lados da bateria esteja fechado",
+            "os fios sejam bem curtos",
+            "a lâmpada esteja ligada a apenas um lado da bateria"
+          ],
+          "correta": 1,
+          "comentario": "A corrente só circula em um caminho completo, que sai de um lado da bateria e volta pelo outro. Qualquer tensão produz corrente em circuito fechado; com o caminho aberto, nenhuma produz.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Em um circuito com uma bateria e uma lâmpada acesa, a corrente no fio que sai da lâmpada, comparada com a do fio que chega a ela, é:",
+          "alternativas": [
+            "menor, porque a lâmpada consome parte da corrente",
+            "nula, porque a lâmpada consome toda a corrente",
+            "igual, porque a lâmpada consome energia, não carga",
+            "maior, porque a lâmpada acelera as cargas"
+          ],
+          "correta": 2,
+          "comentario": "As cargas não somem dentro da lâmpada: todas as que entram, saem. O Amperímetro do simulador mostrou a mesma leitura nos dois fios. O que a lâmpada transforma em luz e calor é a energia que as cargas transportam.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma bateria de 12 V é ligada a um resistor de 4 Ω. A corrente no circuito é:",
+          "alternativas": [
+            "3 A",
+            "48 A",
+            "0,33 A",
+            "8 A"
+          ],
+          "correta": 0,
+          "comentario": "Pela lei de Ohm, I = U / R = 12 / 4 = 3 A. Multiplicar em vez de dividir dá 48; inverter a divisão dá 0,33; subtrair os valores dá 8. Nenhuma dessas operações corresponde à relação entre tensão, resistência e corrente.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma lâmpada é percorrida por uma corrente de 0,5 A quando ligada a 6 V. A resistência dela é:",
+          "alternativas": [
+            "3 Ω",
+            "0,083 Ω",
+            "6,5 Ω",
+            "12 Ω"
+          ],
+          "correta": 3,
+          "comentario": "Da lei de Ohm, R = U / I = 6 / 0,5 = 12 Ω. Dividir por 0,5 é o mesmo que multiplicar por 2. O valor 3 Ω aparece quando se multiplica a tensão pela corrente, o que daria a potência (3 W), não a resistência.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Num circuito com bateria de 9 V, uma lâmpada de 10 Ω é trocada por outra de 30 Ω. O que acontece?",
+          "alternativas": [
+            "A corrente triplica e a lâmpada brilha mais",
+            "A corrente cai para um terço e a potência diminui",
+            "A corrente não muda, pois a bateria é a mesma",
+            "A corrente cai para um terço, mas a potência não muda"
+          ],
+          "correta": 1,
+          "comentario": "Com 10 Ω, I = 9 / 10 = 0,9 A e P = 9 · 0,9 = 8,1 W. Com 30 Ω, I = 9 / 30 = 0,3 A e P = 9 · 0,3 = 2,7 W. A bateria fixa a tensão, não a corrente: com resistência três vezes maior, a corrente e a potência caem para um terço.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você pode responder. O que faz a lâmpada acender? Um caminho fechado, por onde as cargas circulam empurradas pela bateria. Abriu o caminho em qualquer ponto, a corrente para em tudo. E o que decide o brilho? A tensão e a resistência. Você mediu isso: a corrente é a tensão dividida pela resistência. Mais tensão, mais corrente e mais brilho. Mais resistência, menos corrente e menos brilho. E a corrente que entra na lâmpada é a mesma que sai. O que ela consome é energia, não carga. Agora registre a sua investigação. Compare as suas previsões com o que o circuito mostrou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Só existe corrente elétrica em circuito fechado; aberto em um ponto, ela para no circuito inteiro.",
+        "A corrente é a tensão dividida pela resistência (lei de Ohm).",
+        "A lâmpada consome a energia das cargas, não as cargas: a corrente é a mesma antes e depois dela."
+      ],
+      "star": {
+        "situacao": "Que circuito você montou e investigou nesta aula?",
+        "tarefa": "Que pergunta sobre a lâmpada você precisava responder?",
+        "acao": "O que você mudou no circuito? Cite pelo menos dois testes e o que mediu em cada um.",
+        "resultado": "O que o Amperímetro e o brilho da lâmpada mostraram em cada teste?",
+        "aprendizado": "O que você aprendeu e em que aparelho da sua casa isso aparece?"
+      },
+      "para_casa": "Sem abrir nenhum aparelho, leia a etiqueta de três equipamentos da sua casa (chuveiro, ferro de passar, carregador de celular, por exemplo). Anote a tensão e a potência de cada um e calcule a corrente, dividindo a potência pela tensão."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e pratique a montagem: arrastar as peças e encostar as pontas para ligar.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e monte o circuito com a turma.",
+      "Reforce que a aula trata de circuitos de baixa tensão no simulador: nenhuma experiência deve ser feita na tomada de casa."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, registre no quadro quantos alunos acham que a lâmpada gasta corrente, para retomar no passo 3.",
+      "No passo 2, chame a atenção para o fato de todos os elétrons começarem a se mover juntos.",
+      "Nos passos 4 e 5, peça a conta tensão dividida por resistência antes de olharem o Amperímetro."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que a lâmpada consome corrente e que sobra menos corrente depois dela.",
+        "como_intervir": "Repita o passo 3 e compare as duas leituras do Amperímetro; pergunte o que, então, a lâmpada consome."
+      },
+      {
+        "erro": "Pensar que a bateria fornece sempre a mesma corrente.",
+        "como_intervir": "Retome o passo 5: a tensão ficou igual, a resistência mudou e a corrente mudou junto."
+      },
+      {
+        "erro": "Acreditar que um único fio já leva eletricidade até a lâmpada.",
+        "como_intervir": "Refaça o passo 1 e mostre os elétrons parados; depois feche o caminho e compare."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e faça a montagem coletiva, com alunos se revezando. No celular, as peças ficam pequenas: oriente a usar os botões de lupa do canto inferior esquerdo e a deixar as peças bem espaçadas antes de ligar. Sem internet, uma pilha, uma lâmpada de lanterna e dois fios permitem reproduzir os passos 1, 2 e 6. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação do circuito fechado",
+        "iniciante": "Diz que a lâmpada acende porque está ligada à bateria.",
+        "proficiente": "Explica que a corrente só circula em caminho fechado.",
+        "avancado": "Explica o papel da bateria, o movimento simultâneo das cargas e o funcionamento do interruptor."
+      },
+      {
+        "criterio": "Uso das medidas do simulador",
+        "iniciante": "Descreve o brilho sem citar valores.",
+        "proficiente": "Anota tensão, resistência e corrente e confere a lei de Ohm.",
+        "avancado": "Usa as leituras do Amperímetro para refutar a ideia de que a lâmpada gasta corrente."
+      },
+      {
+        "criterio": "Resolução do desafio do chuveiro",
+        "iniciante": "Calcula a corrente em apenas uma posição ou erra a operação.",
+        "proficiente": "Calcula as duas correntes e identifica quando o disjuntor desarma.",
+        "avancado": "Calcula correntes e potências e explica por que a resistência menor aquece mais."
+      }
+    ]
+  }
+}

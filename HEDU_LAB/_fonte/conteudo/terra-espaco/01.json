@@ -1,0 +1,334 @@
+{
+  "id": "ter-01",
+  "lab": "terra-espaco",
+  "numero": 1,
+  "titulo": "Quem segura o Sistema Solar no lugar?",
+  "objeto": "Sistema Solar",
+  "resumo": "Um sol, um planeta e três ajustes para descobrir como a gravidade, a massa e a velocidade organizam o Sistema Solar.",
+  "bncc": [
+    "EM13CNT204"
+  ],
+  "objetivos": [
+    "Descrever o Sistema Solar como um conjunto de corpos ligados pela atração gravitacional mútua.",
+    "Comparar as forças e os movimentos de um corpo muito massivo e de um corpo leve que interagem.",
+    "Prever como a massa da estrela e a velocidade inicial do planeta mudam o caminho que ele percorre."
+  ],
+  "sim": {
+    "slug": "my-solar-system",
+    "nome": "Meu Sistema Solar",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Sistema Solar",
+      "definicao": "Conjunto formado pelo Sol e por tudo o que gira em torno dele: oito planetas, luas, planetas-anões, asteroides e cometas."
+    },
+    {
+      "termo": "Órbita",
+      "definicao": "Caminho que um corpo percorre ao redor de outro por causa da atração gravitacional entre eles."
+    },
+    {
+      "termo": "Força gravitacional",
+      "definicao": "Atração que existe entre quaisquer dois corpos que têm massa. Ela sempre aparece aos pares: um puxa o outro com a mesma intensidade."
+    },
+    {
+      "termo": "Centro de massa",
+      "definicao": "Ponto de equilíbrio de um conjunto de corpos. Fica mais perto do corpo de maior massa, e é em torno dele que todos giram."
+    },
+    {
+      "termo": "Velocidade inicial",
+      "definicao": "Velocidade que o corpo tem no instante em que o movimento começa. Junto com a gravidade, ela decide o formato do caminho."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você já viu uma roda de ciranda? Todo mundo de mãos dadas, girando em volta do centro. Se alguém solta a mão, sai da roda na hora. Agora olha pro céu numa noite sem nuvem. A Lua está lá, como estava ontem. Aquele ponto brilhante que não pisca pode ser Vênus ou Júpiter. E de dia tem o Sol, sempre ele. Tudo isso faz parte de uma ciranda gigante, o Sistema Solar. São oito planetas, mais de uma centena de luas, e uma multidão de asteroides e cometas, todos girando sem parar há bilhões de anos. Só que tem um detalhe estranho nessa roda. Ninguém está de mãos dadas. Não tem corda, não tem trilho, não tem nada encostando em nada. Entre a Terra e o Sol existe um vazio enorme. Então pensa comigo. O que mantém cada planeta no seu caminho? Por que eles não se espalham pelo espaço? E o Sol, fica paradão no meio só assistindo? Hoje você vai montar um sistema solar em miniatura, com um sol e um planeta, e vai mexer nas massas e nas velocidades pra ver o que acontece. No final, você vai responder à pergunta que guia esta aula: quem segura o Sistema Solar no lugar?",
+      "pergunta_norteadora": "Se nada encosta nos planetas, o que mantém cada um no seu caminho em volta do Sol, e do que depende esse caminho?",
+      "contexto": [
+        "A Lua aparece no céu todas as noites do mês, sempre acompanhando a Terra.",
+        "A Terra leva um ano para dar uma volta completa em torno do Sol.",
+        "Cometas passam perto do Sol, somem por décadas e depois voltam."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Uma família com um gigante no meio",
+          "narracao": "Vamos começar conhecendo a família. O Sistema Solar tem uma estrela, o Sol, e oito planetas. Os quatro mais próximos são pequenos e rochosos: Mercúrio, Vênus, Terra e Marte. Os quatro mais distantes são gigantes: Júpiter, Saturno, Urano e Netuno. Junto com eles giram luas, planetas-anões como Plutão, asteroides e cometas. Agora vem o dado que muda tudo. Se você pudesse colocar o Sistema Solar inteiro numa balança, o Sol sozinho responderia por mais de noventa e nove por cento da massa. Todos os planetas, somados, não chegam a um por cento. É como comparar um caminhão carregado com um punhado de moedas no banco. Por isso a gente fala em sistema. Um sistema é um conjunto de partes que agem umas sobre as outras. E aqui, quem tem mais massa tem mais influência sobre o movimento de todo o resto.",
+          "resumo": [
+            "O Sistema Solar tem uma estrela, oito planetas e muitos corpos menores.",
+            "O Sol concentra mais de 99% da massa de todo o conjunto.",
+            "Sistema é um conjunto de corpos que agem uns sobre os outros."
+          ],
+          "exemplo": "A massa do Sol é cerca de mil vezes a de Júpiter, o maior planeta, e mais de 300 mil vezes a da Terra. Por isso os planetas giram em torno do Sol, e não o contrário.",
+          "pare_e_pense": {
+            "pergunta": "Por que dizemos que a Lua faz parte do Sistema Solar, se ela gira em torno da Terra e não do Sol?",
+            "resposta": "Porque, ao acompanhar a Terra, ela também dá a volta em torno do Sol. Tudo o que está preso à gravidade do Sol, direta ou indiretamente, faz parte do sistema."
+          }
+        },
+        {
+          "titulo": "A corda invisível puxa dos dois lados",
+          "narracao": "Lembra da ciranda sem mãos dadas? A mão invisível tem nome: força gravitacional. Todo corpo que tem massa atrai todo outro corpo que tem massa. O Sol puxa a Terra. Mas presta atenção, porque aqui mora uma surpresa. A Terra também puxa o Sol. E puxa com a mesma intensidade, só que no sentido contrário. É como um cabo de guerra em que os dois lados fazem sempre a mesma força. Então por que a Terra dá voltas enormes e o Sol quase não sai do lugar? Por causa da massa. Pensa num adulto e numa criança de patins, se empurrando. A força é igual nos dois, mas a criança sai disparada e o adulto mal se mexe. Com o Sol é assim. Ele se mexe, sim, mas bem pouquinho. Os dois giram em torno de um ponto de equilíbrio chamado centro de massa, que fica coladinho no corpo mais pesado.",
+          "resumo": [
+            "A gravidade é uma atração mútua: os dois corpos se puxam.",
+            "As duas forças têm a mesma intensidade e sentidos opostos.",
+            "O corpo de menor massa se move muito mais; ambos giram em torno do centro de massa."
+          ],
+          "exemplo": "Numa gangorra, um adulto de 80 kg e uma criança de 20 kg só se equilibram se o adulto sentar quatro vezes mais perto do apoio. O centro de massa de dois astros funciona igual: fica mais perto do mais massivo.",
+          "pare_e_pense": {
+            "pergunta": "Se a Terra puxa o Sol com a mesma força com que o Sol puxa a Terra, por que não vemos o Sol girar em torno da Terra?",
+            "resposta": "Porque a mesma força produz um efeito muito menor no corpo de maior massa. O Sol é centenas de milhares de vezes mais massivo, então o movimento dele é minúsculo."
+          }
+        },
+        {
+          "titulo": "O ponto de partida decide o caminho",
+          "narracao": "Agora vamos amarrar tudo. A gravidade puxa o planeta na direção do Sol o tempo todo. Mas o caminho que o planeta faz depende também de como ele começou: com qual velocidade e ao lado de uma estrela de qual massa. Pensa num goleiro cobrando tiro de meta. A gravidade da Terra é a mesma em todo chute. Só que um toque fraquinho cai logo ali, e um chutão atravessa o campo. Com os astros é parecido. Se o planeta começa devagar demais, a atração vence e ele mergulha na direção da estrela. Se começa rápido demais, ele vai embora e não volta. Entre um extremo e outro, ele fica dando voltas, num caminho fechado que a gente chama de órbita. E se a estrela perde massa, a atração enfraquece e ela segura menos. Massa e velocidade inicial: são esses os dois botões que desenham um sistema solar.",
+          "resumo": [
+            "O caminho depende da gravidade e da velocidade com que o corpo começou.",
+            "Devagar demais, o planeta cai; rápido demais, ele escapa.",
+            "Estrela com menos massa atrai menos e segura pior o planeta."
+          ],
+          "exemplo": "Os cometas têm órbitas muito esticadas: passam rápido perto do Sol e depois se afastam por décadas. Já a Terra percorre uma órbita quase circular. A diferença vem da velocidade e da posição com que cada um se move.",
+          "pare_e_pense": {
+            "pergunta": "Dois planetas iguais partem do mesmo ponto, à mesma distância da estrela, mas um deles com velocidade maior. Eles percorrem o mesmo caminho?",
+            "resposta": "Não. O mais rápido se afasta mais da estrela e faz um caminho mais aberto e esticado. Se a velocidade for grande o bastante, ele nem volta."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de dar a partida no seu sistema solar, eu quero o seu palpite. No simulador você vai ter um corpo amarelo, que faz o papel de sol, e um corpo rosa, que faz o papel de planeta. Leia as três perguntas e marque o que você acha que vai acontecer. Não precisa acertar. Precisa pensar e se comprometer com uma previsão. Depois a gente confere tudo na prática.",
+      "perguntas": [
+        {
+          "pergunta": "Enquanto o planeta dá voltas, o que acontece com o sol?",
+          "opcoes": [
+            "Fica totalmente parado",
+            "Também se move, mas bem menos",
+            "Move-se tanto quanto o planeta"
+          ],
+          "conferir": "Marque Valor da Velocidade (km/s) e Centro de Massa e acompanhe o rastro amarelo do corpo 1."
+        },
+        {
+          "pergunta": "Qual seta de Força Gravitacional será maior: a que atua no sol ou a que atua no planeta?",
+          "opcoes": [
+            "A que atua no planeta",
+            "A que atua no sol",
+            "As duas terão o mesmo tamanho"
+          ],
+          "conferir": "Marque Força Gravitacional e compare o comprimento das duas setas azuis."
+        },
+        {
+          "pergunta": "Se o planeta partir com velocidade maior, como fica o caminho dele?",
+          "opcoes": [
+            "Igual ao anterior, só percorrido mais rápido",
+            "Mais aberto, afastando-se mais do sol",
+            "Mais fechado, passando mais perto do sol"
+          ],
+          "conferir": "Estique a seta verde do corpo 2 antes de iniciar e compare o rastro rosa com o do primeiro teste."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Intro. O corpo um, amarelo, é o sol. O corpo dois, rosa, é o planeta. A seta verde mostra a velocidade de cada um. Siga os passos na ordem e anote o que você viu com as suas palavras. Se um corpo sumir da tela, calma: isso também é resultado. Registre e siga em frente.",
+      "preparo": [
+        "Use a tela Intro do simulador.",
+        "Confira se as opções Vetor Velocidade e Caminho estão marcadas.",
+        "Marque também a opção Grade, para comparar distâncias.",
+        "Deixe as massas como estão: 250 para o corpo 1 e 25 para o corpo 2."
+      ],
+      "passos": [
+        {
+          "faca": "Clique no botão azul de iniciar, no alto à direita, e deixe o corpo 2 dar pelo menos duas voltas.",
+          "observe": "Veja o rastro rosa que o planeta desenha e se ele passa de novo pelos mesmos lugares.",
+          "registre": "Que formato tem o caminho do planeta? Ele se repete a cada volta?"
+        },
+        {
+          "faca": "Marque Valor da Velocidade (km/s) e Centro de Massa.",
+          "observe": "Compare os valores de velocidade dos dois corpos e procure o rastro amarelo do corpo 1 em volta do X vermelho.",
+          "registre": "O sol fica parado? Quantas vezes, mais ou menos, o planeta é mais rápido do que ele?"
+        },
+        {
+          "faca": "Marque Força Gravitacional e acompanhe as setas azuis durante uma volta inteira.",
+          "observe": "Veja para onde aponta a seta de cada corpo e compare o comprimento das duas.",
+          "registre": "Para onde apontam as duas setas? Alguma delas é maior do que a outra?"
+        },
+        {
+          "faca": "Clique no botão laranja de reiniciar, no canto inferior direito. Antes de iniciar, arraste o círculo com a letra V do corpo 2 para cima, deixando a seta verde um pouco mais comprida. Inicie. Se aparecerem os botões Seguir Centro de Massa ou Voltar corpos, você pode usá-los.",
+          "observe": "Compare o novo rastro rosa com o caminho quase circular do passo 1. Se o planeta sair da tela, clique na lupa com sinal de menos, no alto à esquerda, e escolha Rápido para acompanhar a volta inteira.",
+          "registre": "Com velocidade inicial maior, o planeta se afastou mais ou menos do sol? O caminho ainda se fecha?"
+        },
+        {
+          "faca": "Clique de novo no botão laranja de reiniciar. Agora arraste o círculo V do corpo 2 para baixo, até a seta verde ficar bem curtinha, e inicie.",
+          "observe": "Acompanhe o planeta até o fim e veja o que acontece com ele e com o painel Massa.",
+          "registre": "O que aconteceu com o planeta que partiu quase sem velocidade? Por quê?"
+        },
+        {
+          "faca": "Reinicie mais uma vez. Sem mexer na seta verde, arraste o controle deslizante de massa do corpo 1 para a esquerda, até perto de 100, e inicie.",
+          "observe": "Compare o rastro rosa com o do passo 1, em que o sol tinha massa 250.",
+          "registre": "Com o sol mais leve, o planeta continuou na mesma órbita? O que isso mostra sobre o papel da massa do sol?"
+        }
+      ],
+      "tabela": {
+        "titulo": "O que muda o caminho do planeta",
+        "colunas": [
+          "Teste",
+          "O que você mudou",
+          "Como ficou o caminho do planeta",
+          "O planeta ficou no sistema?"
+        ],
+        "linhas": [
+          "Ajuste inicial",
+          "Velocidade maior",
+          "Velocidade quase zero",
+          "Sol com menos massa"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de usar o que você descobriu como um astrônomo de verdade. Você viu que o sol do simulador não fica parado: ele balança um pouquinho por causa do planeta. Pois é assim que cientistas, inclusive em observatórios brasileiros, encontram planetas em volta de outras estrelas sem conseguir enxergá-los. Leia a situação, pense e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Planetas que giram em torno de outras estrelas quase nunca aparecem nas imagens dos telescópios, porque o brilho da estrela ofusca tudo. Mesmo assim, astrônomos do Brasil e do mundo já confirmaram milhares deles. Uma das pistas é um pequeno vaivém da estrela, que se repete sempre no mesmo ritmo.",
+      "tarefas": [
+        "Explique, usando o que você viu no simulador, por que uma estrela com um planeta em volta faz esse vaivém.",
+        "No simulador, reinicie, marque Centro de Massa e aumente a massa do corpo 2 de 25 para perto de 100. Compare o rastro amarelo com o do passo 2 e registre o que mudou.",
+        "Decida e justifique: é mais fácil descobrir por esse método um planeta de massa grande ou um planeta de massa pequena?"
+      ],
+      "dica": "As duas forças do par são sempre iguais. O que muda quando o planeta tem mais massa é o tamanho dessas forças e a posição do centro de massa.",
+      "resposta_esperada": "A estrela e o planeta se atraem com forças de mesma intensidade e giram, os dois, em torno do centro de massa do sistema. Como a estrela tem muito mais massa, o movimento dela é pequeno, mas existe: é o vaivém observado. No simulador, com o corpo 2 mais massivo, o centro de massa se afasta do corpo 1 e o rastro amarelo vira uma volta bem maior. Portanto, planetas de massa grande fazem a estrela balançar mais e são mais fáceis de descobrir por esse método; planetas pequenos produzem um vaivém muito discreto."
+    },
+    "avaliacao": {
+      "narracao": "Vamos ver o que ficou. São cinco questões rápidas sobre o Sistema Solar e sobre o que você observou no simulador. Responda com calma e leia o comentário de cada uma, mesmo das que você acertar. É ali que está o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Sobre a distribuição de massa no Sistema Solar, é correto afirmar que:",
+          "alternativas": [
+            "a massa está dividida de forma parecida entre o Sol e os planetas gigantes",
+            "Júpiter concentra a maior parte da massa do sistema",
+            "o Sol concentra mais de 99% da massa de todo o sistema",
+            "os oito planetas, somados, têm mais massa do que o Sol"
+          ],
+          "correta": 2,
+          "comentario": "O Sol responde por mais de 99% da massa do Sistema Solar. Júpiter é o maior planeta, mas tem cerca de um milésimo da massa do Sol. É por isso que o Sol domina o movimento de todos os outros corpos.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "No simulador, as setas de Força Gravitacional do sol e do planeta tinham o mesmo comprimento. Isso acontece porque:",
+          "alternativas": [
+            "a atração gravitacional é mútua: cada corpo puxa o outro com a mesma intensidade, em sentidos opostos",
+            "os dois corpos tinham a mesma massa",
+            "o simulador mostra apenas a força média do sistema",
+            "o planeta estava muito perto do sol"
+          ],
+          "correta": 0,
+          "comentario": "A força gravitacional sempre aparece aos pares, com a mesma intensidade nos dois corpos, mesmo quando as massas são muito diferentes, como 250 e 25. O que muda de um corpo para o outro é o efeito da força, não o tamanho dela.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Se as forças são iguais, por que o planeta do simulador dá voltas grandes enquanto o sol descreve apenas uma voltinha?",
+          "alternativas": [
+            "Porque a gravidade só age de verdade sobre o corpo menor",
+            "Porque o sol é mais quente e por isso resiste ao movimento",
+            "Porque o planeta está mais longe do centro da tela",
+            "Porque a mesma força altera muito menos o movimento do corpo de maior massa"
+          ],
+          "correta": 3,
+          "comentario": "Uma mesma força muda pouco o movimento de um corpo de massa grande e muito o de um corpo de massa pequena. Com dez vezes mais massa, o sol do simulador se movia cerca de dez vezes mais devagar do que o planeta. Pensar que a gravidade só age no menor é o erro mais comum.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma estudante monta no simulador um planeta em órbita quase circular. Depois reinicia e encurta bastante a seta verde do planeta, sem mexer em mais nada. O resultado esperado é:",
+          "alternativas": [
+            "a mesma órbita, percorrida mais devagar",
+            "um caminho que mergulha em direção ao sol, podendo terminar em colisão",
+            "uma órbita mais aberta, mais distante do sol",
+            "o planeta parado no lugar, pois perdeu a velocidade"
+          ],
+          "correta": 1,
+          "comentario": "Com pouca velocidade inicial, a atração do sol domina e curva muito o caminho: o planeta mergulha para perto do sol e pode colidir, como no passo 5. A órbita não fica igual, porque o formato do caminho depende da velocidade de partida.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Imagine que o Sol perdesse, de repente, mais da metade da sua massa, e que os planetas mantivessem a velocidade que têm hoje. Com base no que você testou, o mais provável seria:",
+          "alternativas": [
+            "os planetas caírem no Sol, pois ele ficaria mais leve",
+            "nada mudar, porque a órbita depende só da velocidade do planeta",
+            "os planetas se afastarem, pois a atração ficaria fraca demais para manter as mesmas órbitas",
+            "os planetas pararem, pois a gravidade deixaria de existir"
+          ],
+          "correta": 2,
+          "comentario": "A atração depende da massa do Sol. Com menos massa, a força diminui e deixa de curvar o caminho do planeta como antes: mantendo a mesma velocidade, ele se afasta, como no passo 6. A gravidade não some, apenas fica mais fraca.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e agora você já sabe responder. Quem segura o Sistema Solar no lugar? É a gravidade, uma atração que não precisa encostar em nada. O Sol puxa cada planeta, e cada planeta puxa o Sol com a mesma força. Como o Sol tem quase toda a massa do sistema, ele quase não sai do lugar, e os planetas é que dão as voltas. Mas a gravidade não trabalha sozinha. O caminho de cada corpo depende da massa da estrela e da velocidade com que ele se move. Devagar demais, ele cai. Rápido demais, ele escapa. Agora registre a sua investigação. Compare os seus palpites com o que você observou e escreva, do seu jeito, o que aprendeu.",
+      "ideias": [
+        "O Sistema Solar é um conjunto de corpos ligados pela gravidade, com o Sol concentrando quase toda a massa.",
+        "A atração é mútua e igual nos dois corpos; o de menor massa é o que mais se move.",
+        "A massa da estrela e a velocidade inicial do planeta decidem se ele orbita, cai ou escapa."
+      ],
+      "star": {
+        "situacao": "Que sistema você montou e investigou nesta aula?",
+        "tarefa": "Que pergunta você precisava responder sobre o caminho dos planetas?",
+        "acao": "O que você mudou no simulador? Cite pelo menos dois testes.",
+        "resultado": "O que aconteceu com o caminho do planeta em cada teste? E com o sol?",
+        "aprendizado": "O que você aprendeu sobre o que mantém o Sistema Solar organizado?"
+      },
+      "para_casa": "Numa noite de céu limpo, observe a Lua por três dias seguidos, no mesmo horário. Anote a posição e a forma dela em cada dia e explique em três linhas o que a mantém acompanhando a Terra."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta, com os dois corpos no ajuste inicial.",
+      "Pratique o arraste do círculo V na ponta da seta verde: é o gesto mais delicado da aula, principalmente no celular.",
+      "Avise que as massas 250 e 25 do simulador são um modelo exagerado: no Sistema Solar real, a diferença entre o Sol e os planetas é muito maior."
+    ],
+    "durante": [
+      "No passo 2, peça que os alunos apontem o rastro amarelo do corpo 1 e o X vermelho do centro de massa antes de registrar.",
+      "No passo 3, pergunte por que setas iguais produzem movimentos tão diferentes e deixe a turma discutir antes de responder.",
+      "Nos passos 4 a 6, garanta que os alunos reiniciem com o botão laranja entre um teste e outro, para mudar uma coisa de cada vez."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que só o Sol puxa os planetas, e que os planetas não exercem força sobre o Sol.",
+        "como_intervir": "Volte ao passo 3 e peça que comparem o comprimento das duas setas azuis. Depois mostre o rastro amarelo do corpo 1 como efeito dessa força."
+      },
+      {
+        "erro": "Pensar que o Sol fica perfeitamente imóvel no centro do sistema.",
+        "como_intervir": "Marque Centro de Massa e Valor da Velocidade (km/s) e mostre que o corpo 1 tem velocidade diferente de zero e gira em torno do X vermelho."
+      },
+      {
+        "erro": "Acreditar que um planeta mais rápido faz a mesma órbita, só que em menos tempo.",
+        "como_intervir": "Repita o passo 4 e compare os dois rastros com a Grade: o caminho muda de formato, não só de duração."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme trios com papéis definidos: um opera, um dita os passos e um registra. Sem internet para todos, projete o simulador e conduza os seis passos coletivamente, pedindo a previsão da turma antes de cada início. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão. No celular, oriente o uso na horizontal para facilitar o arraste da seta de velocidade.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Interpretação de dados e gráficos",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Compreensão do Sistema Solar como sistema",
+        "iniciante": "Lista os corpos do Sistema Solar sem relacioná-los.",
+        "proficiente": "Explica que a gravidade do Sol mantém os planetas em órbita.",
+        "avancado": "Explica a atração mútua, o papel da massa do Sol e o movimento em torno do centro de massa."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem relacionar com a mudança feita.",
+        "proficiente": "Relaciona cada mudança de massa ou velocidade ao caminho observado.",
+        "avancado": "Compara os testes entre si e justifica por que mudou uma variável de cada vez."
+      },
+      {
+        "criterio": "Aplicação a uma situação nova",
+        "iniciante": "Repete a explicação da aula sem adaptá-la ao desafio.",
+        "proficiente": "Explica corretamente o vaivém da estrela causado por um planeta.",
+        "avancado": "Justifica, com o centro de massa, por que planetas massivos são mais fáceis de detectar."
+      }
+    ]
+  }
+}

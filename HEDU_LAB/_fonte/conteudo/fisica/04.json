@@ -1,0 +1,345 @@
+{
+  "id": "fis-04",
+  "lab": "fisica",
+  "numero": 4,
+  "titulo": "O que viaja numa onda?",
+  "objeto": "Ondulatória",
+  "resumo": "Uma corda, um oscilador e uma régua para descobrir o que uma onda transporta e o que decide a velocidade dela.",
+  "bncc": [
+    "EM13CNT301"
+  ],
+  "objetivos": [
+    "Explicar que uma onda transporta energia sem transportar matéria.",
+    "Identificar e medir amplitude, frequência, período e comprimento de onda em uma onda numa corda.",
+    "Aplicar a relação entre velocidade, comprimento de onda e frequência, reconhecendo que a velocidade depende do meio."
+  ],
+  "sim": {
+    "slug": "wave-on-a-string",
+    "nome": "Onda em Corda",
+    "tela": "Onda em Corda",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Onda",
+      "definicao": "Perturbação que se propaga transportando energia, sem carregar matéria de um lugar para outro."
+    },
+    {
+      "termo": "Amplitude",
+      "definicao": "Maior afastamento de um ponto da corda em relação à posição de equilíbrio. Está ligada à energia que a onda transporta."
+    },
+    {
+      "termo": "Frequência",
+      "definicao": "Número de oscilações completas por segundo. É medida em hertz (Hz)."
+    },
+    {
+      "termo": "Período",
+      "definicao": "Tempo de uma oscilação completa. É o inverso da frequência."
+    },
+    {
+      "termo": "Comprimento de onda",
+      "definicao": "Distância entre duas cristas vizinhas (ou dois vales vizinhos). É representado pela letra grega lambda (λ)."
+    },
+    {
+      "termo": "Onda transversal",
+      "definicao": "Onda em que os pontos do meio oscilam em direção perpendicular à direção em que a onda avança, como na corda."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Estádio lotado, jogo morno, e de repente alguém puxa a ola. Um bloco da torcida levanta os braços e senta. O bloco do lado faz o mesmo, depois o seguinte, e aquela onda dá a volta inteira na arquibancada. Agora, pensa comigo. Alguém saiu correndo em volta do estádio? Ninguém. Cada torcedor só levantou e sentou no próprio lugar. Então o que foi que deu a volta? A mesma coisa acontece numa lagoa. Você joga uma pedra, as ondas se espalham até a margem, mas a folha que estava boiando só sobe e desce, sem sair do lugar. E acontece na corda do violão, que treme inteira quando você toca só num ponto. Tem mais um mistério aí. Por que uma corda bem esticada soa diferente de uma corda frouxa? O que muda na onda quando a gente aperta a tarraxa? Hoje você vai sacudir uma corda no simulador, mudar a frequência, a amplitude e a tensão, e medir a onda com uma régua. No final, você vai conseguir responder à pergunta que guia esta aula: o que é que viaja numa onda, e o que decide a velocidade dela?",
+      "pergunta_norteadora": "Quando uma onda passa por uma corda, o que é que viaja de uma ponta à outra, e o que decide a velocidade dessa viagem?",
+      "contexto": [
+        "Ola no estádio: a onda dá a volta, mas cada torcedor fica no seu lugar.",
+        "Folha na lagoa: sobe e desce com a onda, sem ir para a margem.",
+        "Corda de violão: apertar a tarraxa muda o som que ela produz."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Onda: energia que viaja, matéria que fica",
+          "narracao": "Vamos começar pela ola. Cada torcedor faz um movimento simples, sobe e desce, e passa a vez pro vizinho. O que percorre o estádio não é gente. É a perturbação, o aviso de que chegou a sua vez de levantar. Onda é exatamente isso: uma perturbação que se espalha levando energia, sem carregar matéria junto. Numa corda, cada pedacinho puxa o pedacinho seguinte, e a sacudida vai passando adiante. Quando o vai e vem é perpendicular ao caminho da onda, como na corda, a onda é chamada de transversal. O ponto mais alto da onda é a crista. O ponto mais baixo é o vale. E a amplitude é a distância entre a posição de descanso da corda e a crista. Amplitude maior quer dizer sacudida mais forte, ou seja, mais energia viajando. Mas atenção: sacudir mais forte não faz a onda chegar mais rápido.",
+          "resumo": [
+            "Onda é uma perturbação que transporta energia, não matéria.",
+            "Na onda transversal, os pontos oscilam de lado em relação ao caminho da onda.",
+            "A amplitude mede o tamanho da oscilação e está ligada à energia."
+          ],
+          "exemplo": "Numa lagoa, uma folha boiando sobe 3 cm e desce 3 cm quando a onda passa, mas continua praticamente no mesmo lugar: a amplitude é 3 cm e a água não foi levada até a margem.",
+          "pare_e_pense": {
+            "pergunta": "Numa ola de estádio, o que corresponde à amplitude?",
+            "resposta": "A altura que cada torcedor sobe em relação à posição sentada. Ela mostra o tamanho da perturbação, não a distância que a onda percorre."
+          }
+        },
+        {
+          "titulo": "Frequência, período e comprimento de onda",
+          "narracao": "Agora imagina que você fica sacudindo a ponta da corda sem parar, sempre no mesmo ritmo. Sai uma fila de cristas e vales, uma atrás da outra. Pra descrever essa fila, a gente usa três medidas. A primeira é a frequência: quantas oscilações completas acontecem a cada segundo. A unidade é o hertz. Dois hertz significam duas sacudidas completas por segundo. A segunda é o período: o tempo de uma única oscilação. Período e frequência são o inverso um do outro. Se cabem duas oscilações num segundo, cada uma dura meio segundo. A terceira é o comprimento de onda: a distância entre duas cristas vizinhas. É o tamanho de um ciclo completo desenhado na corda. Guarda bem a diferença. Frequência e período falam de tempo, do ritmo de quem sacode. Comprimento de onda fala de espaço, do desenho que aparece na corda.",
+          "resumo": [
+            "Frequência: oscilações por segundo, em hertz.",
+            "Período: tempo de uma oscilação; é o inverso da frequência.",
+            "Comprimento de onda: distância entre duas cristas vizinhas."
+          ],
+          "formula": {
+            "expressao": "f = 1 / T",
+            "legenda": "f: frequência em hertz (Hz) · T: período em segundos (s)"
+          },
+          "exemplo": "Uma corda faz 10 oscilações completas em 5 s: f = 10 / 5 = 2 Hz e T = 1 / 2 = 0,5 s.",
+          "pare_e_pense": {
+            "pergunta": "Se a frequência passa de 2 Hz para 4 Hz, o que acontece com o período?",
+            "resposta": "Cai pela metade, de 0,5 s para 0,25 s. Mais oscilações por segundo significa menos tempo para cada uma."
+          }
+        },
+        {
+          "titulo": "A velocidade da onda e quem manda nela",
+          "narracao": "Falta amarrar tudo. Em um período, a onda avança exatamente um comprimento de onda. Então a velocidade dela é o comprimento de onda dividido pelo período. Ou, o que dá no mesmo, comprimento de onda vezes frequência. Essa é a equação fundamental das ondas. Só que tem uma pegadinha. Quem decide a velocidade não é você, sacudindo mais depressa. Quem decide é o meio por onde a onda passa. Numa corda, o que conta é o quanto ela está esticada e o quanto ela é pesada. Corda mais tensa, onda mais rápida. Então, se a corda é a mesma e a tensão é a mesma, a velocidade fica travada. Aí, quando você aumenta a frequência, o comprimento de onda é obrigado a diminuir, pra que o produto dos dois continue igual. Dobrou a frequência, o comprimento de onda cai pela metade.",
+          "resumo": [
+            "Velocidade da onda = comprimento de onda · frequência.",
+            "A velocidade depende do meio: na corda, da tensão e da massa da corda.",
+            "No mesmo meio, frequência maior significa comprimento de onda menor."
+          ],
+          "formula": {
+            "expressao": "v = λ · f",
+            "legenda": "v: velocidade da onda (m/s) · λ: comprimento de onda (m) · f: frequência (Hz)"
+          },
+          "exemplo": "Onda com λ = 0,5 m e f = 4 Hz: v = 0,5 · 4 = 2 m/s. Na mesma corda, com f = 8 Hz, a velocidade continua 2 m/s e λ passa a ser 2 / 8 = 0,25 m.",
+          "pare_e_pense": {
+            "pergunta": "Na mesma corda, com a mesma tensão, você triplica a frequência. O que acontece com a velocidade e com o comprimento de onda?",
+            "resposta": "A velocidade não muda, pois depende só do meio. O comprimento de onda cai para um terço."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de sacudir a corda, eu quero a sua aposta. Leia as três perguntas e marque o que você acha que vai acontecer. Pense na ola do estádio e no que você ouviu sobre frequência e velocidade. Não precisa ter certeza, precisa ter um motivo. Errar a previsão não tira ponto nenhum. O importante é comparar, depois, o seu palpite com o que a corda mostrar.",
+      "perguntas": [
+        {
+          "pergunta": "Quando a onda passa, o que faz uma das bolinhas que formam a corda?",
+          "opcoes": [
+            "Viaja junto com a onda até a janela",
+            "Só sobe e desce no mesmo lugar",
+            "Fica parada o tempo todo"
+          ],
+          "conferir": "Escolha uma das bolinhas de cor clara da corda, selecione Lento e acompanhe só ela."
+        },
+        {
+          "pergunta": "Dobrando a Frequência, na mesma corda, o comprimento de onda:",
+          "opcoes": [
+            "Dobra",
+            "Não muda",
+            "Cai pela metade"
+          ],
+          "conferir": "Meça com a régua a distância entre duas cristas em 1,50 Hz e depois em 3,00 Hz."
+        },
+        {
+          "pergunta": "Diminuindo a tensão da corda, a onda passa a viajar:",
+          "opcoes": [
+            "Mais rápido",
+            "Na mesma velocidade",
+            "Mais devagar"
+          ],
+          "conferir": "Baixe o controle tensão, meça o comprimento de onda e multiplique pela frequência."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora a corda é sua. O simulador está aberto aqui na aula. Siga os passos na ordem, sem pressa. Em cada um, eu digo o que fazer e o que observar. Quando precisar medir, pause a animação e use a régua com calma. Anote tudo com as suas palavras. E se a corda fizer algo diferente do que você previu, ótimo: repita, meça de novo e confira.",
+      "preparo": [
+        "No canto superior esquerdo, selecione Oscilador.",
+        "No canto superior direito, selecione Infinita: a corda atravessa a janela e a onda não volta.",
+        "Arraste o controle amortecimento todo para a esquerda, até marcar 0%.",
+        "Marque a caixa Réguas. As réguas podem ser arrastadas pela tela."
+      ],
+      "passos": [
+        {
+          "faca": "Com a Frequência em 1,50 Hz e a Amplitude em 0,75 cm (valores iniciais), selecione Lento e escolha uma das bolinhas de cor clara da corda.",
+          "observe": "Acompanhe só essa bolinha enquanto as cristas passam por ela em direção à janela.",
+          "registre": "A bolinha viaja junto com a onda ou só sobe e desce? Então, o que é que viaja pela corda?"
+        },
+        {
+          "faca": "Arraste o controle Amplitude para a direita, até o máximo, observe, e depois volte para perto de 0,75 cm.",
+          "observe": "A altura das cristas e a distância entre duas cristas vizinhas, comparando com a régua horizontal.",
+          "registre": "O que a amplitude mudou na onda? Ela alterou a distância entre as cristas?"
+        },
+        {
+          "faca": "Volte para Normal, espere a onda ocupar a corda inteira e clique no botão de pausa. Arraste a régua horizontal até alinhar o zero com uma crista.",
+          "observe": "A distância, na régua, até a crista seguinte: esse é o comprimento de onda.",
+          "registre": "Quanto mede o comprimento de onda em 1,50 Hz? Multiplique esse valor pela frequência e anote o resultado."
+        },
+        {
+          "faca": "Solte a pausa, arraste o controle Frequência até o máximo (3,00 Hz), espere a nova onda ocupar a corda, pause e meça de novo.",
+          "observe": "O ritmo do oscilador e o novo comprimento de onda.",
+          "registre": "O comprimento de onda dobrou, caiu pela metade ou ficou igual? Quanto dá agora o produto comprimento de onda vezes frequência?"
+        },
+        {
+          "faca": "Solte a pausa, volte a Frequência para perto de 1,50 Hz e arraste o controle tensão até perto de 50%. Espere a nova onda ocupar a corda, pause e meça.",
+          "observe": "O comprimento de onda e a rapidez com que as cristas avançam, em comparação com o passo 3.",
+          "registre": "Com a tensão menor, a onda ficou mais rápida ou mais lenta? Como o produto comprimento de onda vezes frequência confirma isso?"
+        },
+        {
+          "faca": "Volte a tensão para 80%, solte a pausa e aumente o amortecimento até perto de 50%.",
+          "observe": "A altura das cristas perto do oscilador e perto da janela.",
+          "registre": "O que acontece com a amplitude ao longo da corda? O que isso diz sobre a energia que a onda transporta?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Meça a onda em três situações",
+        "colunas": [
+          "Situação",
+          "Comprimento de onda (cm)",
+          "Frequência (Hz)",
+          "Comprimento de onda · frequência (cm/s)"
+        ],
+        "linhas": [
+          "Tensão 80%, 1,50 Hz",
+          "Tensão 80%, 3,00 Hz",
+          "Tensão 50%, 1,50 Hz"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Agora vamos sair do simulador e pegar um violão. Você viu que a tensão da corda muda a velocidade da onda. É exatamente isso que um músico faz quando afina o instrumento. Use o que você mediu para explicar o que acontece quando ele gira a tarraxa. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Para afinar o violão, o músico gira a tarraxa e estica mais a corda. O comprimento da corda não muda, mas o som fica mais agudo, isto é, com frequência maior. Uma das cordas, já afinada, vibra a 110 Hz, e o som que ela produz viaja pelo ar a 340 m/s.",
+      "tarefas": [
+        "Explique, usando v = λ · f, por que esticar a corda deixa o som mais agudo, lembrando que o comprimento da corda (e o tamanho da onda que cabe nela) não muda.",
+        "Calcule o comprimento de onda, no ar, do som de 110 Hz.",
+        "Se o músico afrouxar a corda, o que acontece com a velocidade da onda na corda e com a frequência do som?"
+      ],
+      "dica": "Na corda do violão, o comprimento de onda está preso ao tamanho da corda. Se a velocidade muda e o comprimento de onda não pode mudar, o que sobra para mudar?",
+      "resposta_esperada": "Esticar a corda aumenta a tensão e, com ela, a velocidade da onda na corda, como no simulador. Como o comprimento da corda é fixo, o comprimento de onda que cabe nela também é; pela relação v = λ · f, se v aumenta e λ fica igual, a frequência aumenta e o som fica mais agudo. No ar: λ = v / f = 340 / 110 ≈ 3,1 m. Afrouxando a corda, a tensão diminui, a onda na corda fica mais lenta e a frequência cai: o som fica mais grave."
+    },
+    "avaliacao": {
+      "narracao": "Vamos ver o que ficou. São cinco questões rápidas sobre ondas. Responda com calma e leia o comentário de cada uma, mesmo quando acertar. O comentário mostra o caminho completo do raciocínio.",
+      "questoes": [
+        {
+          "enunciado": "Uma onda que se propaga por uma corda transporta:",
+          "alternativas": [
+            "matéria e energia",
+            "apenas matéria",
+            "energia, sem transportar matéria",
+            "nem matéria nem energia"
+          ],
+          "correta": 2,
+          "comentario": "Cada ponto da corda apenas oscila em torno da sua posição e passa a perturbação ao ponto vizinho. O que vai de uma ponta à outra é a energia, não os pedaços da corda.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Na mesma corda, com a mesma tensão e a mesma frequência, você passa a sacudir com amplitude maior. O que muda na onda?",
+          "alternativas": [
+            "A altura das cristas e a energia transportada",
+            "A velocidade de propagação",
+            "O comprimento de onda",
+            "A frequência"
+          ],
+          "correta": 0,
+          "comentario": "A amplitude mede o tamanho da oscilação e está ligada à energia. A velocidade depende do meio, a frequência depende de quem sacode, e o comprimento de onda é a velocidade dividida pela frequência: nenhum deles muda com a amplitude.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma onda numa corda tem comprimento de onda de 0,4 m e frequência de 5 Hz. A velocidade de propagação é:",
+          "alternativas": [
+            "0,08 m/s",
+            "5,4 m/s",
+            "12,5 m/s",
+            "2 m/s"
+          ],
+          "correta": 3,
+          "comentario": "v = λ · f = 0,4 · 5 = 2 m/s. Dividir a frequência pelo comprimento de onda (12,5) ou o comprimento de onda pela frequência (0,08) são trocas de operação; somar os dois valores não tem significado físico.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Numa corda com tensão fixa, a frequência do oscilador passa de 2 Hz para 6 Hz. O que acontece com a onda?",
+          "alternativas": [
+            "A velocidade triplica e o comprimento de onda não muda",
+            "A velocidade não muda e o comprimento de onda cai para um terço",
+            "A velocidade e o comprimento de onda triplicam",
+            "A velocidade não muda e o comprimento de onda triplica"
+          ],
+          "correta": 1,
+          "comentario": "A velocidade depende só do meio (a corda e a tensão), que não mudou. Como v = λ · f precisa continuar igual, triplicar a frequência obriga o comprimento de onda a cair para um terço. Achar que sacudir mais depressa acelera a onda é o erro mais comum.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Uma boia no mar completa 20 oscilações (sobe e desce) em 40 s. A frequência e o período dessas ondas são:",
+          "alternativas": [
+            "2 Hz e 0,5 s",
+            "20 Hz e 40 s",
+            "0,5 Hz e 2 s",
+            "0,5 Hz e 0,5 s"
+          ],
+          "correta": 2,
+          "comentario": "Frequência é o número de oscilações dividido pelo tempo: 20 / 40 = 0,5 Hz. O período é o inverso: 1 / 0,5 = 2 s, ou seja, 40 s divididos por 20 oscilações. Responder 2 Hz e 0,5 s é trocar frequência com período.",
+          "nivel": "aplicar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você pode responder. O que viaja numa onda? Energia. A matéria fica onde está. Cada pedacinho da corda só sobe e desce, igual ao torcedor na ola, e passa a perturbação adiante. E o que decide a velocidade? O meio. Na corda, a tensão. Você mediu isso com a régua: dobrando a frequência, o comprimento de onda caiu pela metade, e o produto dos dois continuou igual. Só quando você mexeu na tensão a velocidade mudou. É por isso que apertar a tarraxa do violão muda o som. Agora registre a sua investigação. Compare as previsões com as medidas e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Uma onda transporta energia; os pontos do meio apenas oscilam em torno do lugar onde estão.",
+        "A velocidade da onda é o comprimento de onda vezes a frequência.",
+        "A velocidade depende do meio: no mesmo meio, aumentar a frequência diminui o comprimento de onda."
+      ],
+      "star": {
+        "situacao": "Que fenômeno você investigou nesta aula?",
+        "tarefa": "Que pergunta sobre as ondas você precisava responder?",
+        "acao": "O que você mudou e mediu na corda do simulador? Cite pelo menos duas medidas.",
+        "resultado": "O que aconteceu com o comprimento de onda e com a velocidade em cada mudança?",
+        "aprendizado": "O que você aprendeu e onde aparecem ondas assim no seu dia a dia?"
+      },
+      "para_casa": "Amarre uma corda ou um barbante grosso na maçaneta de uma porta, estique e dê uma sacudida na ponta livre. Repita com a corda mais frouxa. Descreva em três linhas o que mudou na rapidez do pulso e explique por quê."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe selecionados Oscilador, Infinita e amortecimento em 0%.",
+      "Se puder, leve uma corda de uns cinco metros ou uma mola longa para mostrar um pulso real antes do simulador.",
+      "Retome a ideia de velocidade como distância dividida por tempo."
+    ],
+    "durante": [
+      "No passo 1, peça que os alunos apontem com o dedo uma bolinha da corda e descrevam o movimento dela em voz alta.",
+      "Nos passos 3 e 4, aceite pequenas diferenças de leitura na régua e discuta a incerteza de medida.",
+      "No passo 5, pergunte o que continuou igual (a frequência) e o que mudou (a velocidade e o comprimento de onda)."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que a corda (a matéria) viaja junto com a onda.",
+        "como_intervir": "Retome o passo 1 em Lento e peça que acompanhem uma única bolinha: ela nunca chega à janela."
+      },
+      {
+        "erro": "Pensar que aumentar a frequência ou a amplitude faz a onda viajar mais rápido.",
+        "como_intervir": "Compare os produtos comprimento de onda vezes frequência dos passos 3 e 4: são praticamente iguais."
+      },
+      {
+        "erro": "Confundir comprimento de onda com amplitude.",
+        "como_intervir": "Use as duas réguas: a horizontal mede o comprimento de onda, a vertical mede a amplitude."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e faça as medições coletivamente, com um aluno operando a régua e outro anotando no quadro. Sem internet, uma corda longa ou uma mola presa à parede permite reproduzir os passos 1, 2 e 5 de forma qualitativa. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Raciocínio lógico e científico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação do que a onda transporta",
+        "iniciante": "Diz que a corda ou a matéria viaja com a onda.",
+        "proficiente": "Explica que os pontos oscilam no lugar e a energia é transportada.",
+        "avancado": "Relaciona a energia com a amplitude e usa o passo do amortecimento como evidência."
+      },
+      {
+        "criterio": "Medição e uso dos dados",
+        "iniciante": "Anota valores sem unidade ou sem calcular o produto.",
+        "proficiente": "Mede o comprimento de onda e calcula a velocidade nas três situações.",
+        "avancado": "Compara os três resultados e conclui que só a tensão alterou a velocidade."
+      },
+      {
+        "criterio": "Aplicação ao violão",
+        "iniciante": "Afirma que esticar a corda muda o som, sem explicar.",
+        "proficiente": "Relaciona tensão, velocidade e frequência corretamente.",
+        "avancado": "Faz o cálculo do comprimento de onda no ar e justifica cada passo com a relação entre velocidade, comprimento de onda e frequência."
+      }
+    ]
+  }
+}

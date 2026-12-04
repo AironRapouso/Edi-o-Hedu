@@ -1,0 +1,338 @@
+{
+  "id": "ter-05",
+  "lab": "terra-espaco",
+  "numero": 5,
+  "titulo": "Um cobertor invisível feito de gás",
+  "objeto": "Efeito estufa e clima",
+  "resumo": "Você controla os gases da atmosfera, viaja da Era do Gelo a 2020 e descobre, no termômetro, como eles mudam o clima.",
+  "bncc": [
+    "EM13CNT203"
+  ],
+  "objetivos": [
+    "Explicar como os gases de efeito estufa retêm parte da radiação infravermelha emitida pela superfície da Terra.",
+    "Relacionar a concentração de gases de efeito estufa em diferentes épocas com a temperatura média da superfície.",
+    "Diferenciar o efeito estufa natural da sua intensificação por atividades humanas."
+  ],
+  "sim": {
+    "slug": "greenhouse-effect",
+    "nome": "Efeito Estufa",
+    "tela": "Fótons",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Radiação infravermelha",
+      "definicao": "Radiação invisível emitida por tudo o que está aquecido. É percebida pela pele como calor."
+    },
+    {
+      "termo": "Fóton",
+      "definicao": "Pequeno pacote de energia da luz ou de outra radiação. No simulador, cada ponto amarelo ou vermelho representa fótons."
+    },
+    {
+      "termo": "Gases de efeito estufa",
+      "definicao": "Gases que deixam passar a luz do Sol, mas absorvem radiação infravermelha, como vapor de água, gás carbônico (CO₂), metano (CH₄) e óxido nitroso (N₂O)."
+    },
+    {
+      "termo": "Efeito estufa",
+      "definicao": "Retenção de parte do infravermelho emitido pela superfície por gases da atmosfera, que devolvem uma parcela dessa energia ao solo. É um fenômeno natural."
+    },
+    {
+      "termo": "ppm e ppb",
+      "definicao": "Partes por milhão e partes por bilhão. 400 ppm de CO₂ significam 400 moléculas de CO₂ em cada milhão de moléculas de ar."
+    },
+    {
+      "termo": "Aquecimento global",
+      "definicao": "Aumento da temperatura média do planeta causado pela intensificação do efeito estufa, ligada principalmente a emissões de atividades humanas."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você já entrou num carro que ficou fechado no sol, no estacionamento, ao meio-dia? O banco queima, o volante queima, o ar parece de forno. E lá fora nem está tão quente assim. A luz do Sol entrou pelos vidros com facilidade, mas o calor não conseguiu sair do mesmo jeito. Agora, pensa comigo. A Terra também recebe luz do Sol o dia inteiro e também precisa se livrar do calor. E em volta dela existe uma camada de ar com alguns gases que fazem um papel parecido com o do vidro do carro. Sem eles, o planeta seria um freezer. Com eles na medida certa, temos rios, florestas e praia. O problema é que essa medida vem mudando. Você com certeza já ouviu no jornal sobre ondas de calor, secas na Amazônia, enchentes no Sul, e sempre aparece a expressão efeito estufa. Mas o que é isso, exatamente? Hoje você vai controlar a atmosfera de um planeta. Vai tirar os gases, vai exagerar na dose e vai viajar da Era do Gelo até os dias de hoje, de olho no termômetro. No final, você vai responder à pergunta desta aula: como um punhado de gases no ar consegue mudar a temperatura do planeta inteiro?",
+      "pergunta_norteadora": "Como gases que existem em quantidade tão pequena no ar conseguem mudar a temperatura do planeta inteiro?",
+      "contexto": [
+        "Carro fechado no sol: a luz entra fácil, o calor demora a sair.",
+        "Noite de céu limpo esfria mais depressa que noite abafada e úmida.",
+        "Ondas de calor, secas e enchentes aparecem no noticiário ligadas ao efeito estufa."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Luz que entra, infravermelho que sai",
+          "narracao": "Vamos por partes. A energia que aquece a Terra vem do Sol, principalmente na forma de luz visível. Essa luz atravessa o ar quase sem ser incomodada e chega ao chão. O solo, o mar e as cidades absorvem essa energia e esquentam. Só que tudo que está quente também emite energia. Não como luz que o olho vê, mas como radiação infravermelha, uma espécie de luz invisível que a gente sente como calor. Sabe quando você passa perto de um muro que tomou sol a tarde inteira e sente o calor saindo dele, mesmo à noite? Isso é infravermelho. Então o planeta vive numa troca constante. Entra luz do Sol, sai infravermelho pro espaço. Guarde bem essa diferença, porque ela é a chave de tudo: a energia chega de um jeito e vai embora de outro. E a atmosfera trata esses dois tipos de radiação de maneiras bem diferentes.",
+          "resumo": [
+            "A Terra é aquecida pela luz do Sol.",
+            "A superfície aquecida emite radiação infravermelha.",
+            "A energia chega como luz visível e vai embora como infravermelho."
+          ],
+          "exemplo": "O asfalto absorve luz solar durante o dia e esquenta. À noite, sem receber luz nenhuma, ele continua emitindo infravermelho: dá para sentir o calor ao passar perto.",
+          "pare_e_pense": {
+            "pergunta": "Por que as noites de céu limpo e ar seco, comuns no sertão e no cerrado, esfriam tão depressa?",
+            "resposta": "A superfície continua emitindo infravermelho e, com pouco vapor de água e sem nuvens, quase nada segura essa radiação: ela escapa direto para o espaço."
+          }
+        },
+        {
+          "titulo": "Os gases que seguram o infravermelho",
+          "narracao": "Agora entram os gases de efeito estufa. Os principais são o vapor de água, o gás carbônico, o metano e o óxido nitroso. Eles têm uma propriedade curiosa. Deixam a luz do Sol passar, mas absorvem a radiação infravermelha que sobe da superfície. E o que fazem com essa energia? Emitem de novo, só que pra todos os lados. Uma parte segue pro espaço. Outra parte volta pro chão. É como um cobertor numa noite fria. O cobertor não produz calor nenhum, ele só dificulta a saída do calor do seu corpo. Esse é o efeito estufa, e ele é natural. Existe há bilhões de anos. Sem ele, a temperatura média da Terra seria de uns dezoito graus Celsius abaixo de zero. Com ele, fica perto de quinze graus positivos. Ou seja, o efeito estufa não é o vilão da história. Sem ele, a vida que a gente conhece nem existiria.",
+          "resumo": [
+            "Gases de efeito estufa deixam passar a luz solar e absorvem infravermelho.",
+            "A energia absorvida é reemitida em todas as direções, inclusive de volta ao chão.",
+            "O efeito estufa natural mantém a Terra em uma temperatura habitável."
+          ],
+          "exemplo": "Sem gases de efeito estufa, a média da superfície seria de cerca de -18 °C. Com o efeito estufa natural, é de cerca de 15 °C. A diferença é de 15 + 18 = 33 °C.",
+          "pare_e_pense": {
+            "pergunta": "Os gases de efeito estufa criam energia nova para aquecer o planeta?",
+            "resposta": "Não. Eles apenas dificultam a saída: parte do infravermelho que iria direto para o espaço é devolvida à superfície, que fica mais quente."
+          }
+        },
+        {
+          "titulo": "Quando a dose aumenta",
+          "narracao": "Se o efeito estufa é natural, qual é o problema? O problema é a dose. A quantidade desses gases no ar é medida em partes por milhão. Quatrocentas partes por milhão de gás carbônico quer dizer quatrocentas moléculas dele em cada um milhão de moléculas de ar. É pouquíssimo, e mesmo assim faz diferença. Durante milhares de anos essa quantidade mudou devagar. A partir da Revolução Industrial, por volta de mil setecentos e cinquenta, a humanidade começou a queimar carvão, petróleo e gás em grande escala, e a derrubar florestas. Tudo isso solta gás carbônico. O metano vem, entre outras fontes, da criação de gado e dos lixões. Mais gás no ar significa mais infravermelho segurado, e a temperatura média sobe. Parece pouco, um grau aqui, outro ali. Mas pensa na sua febre: um ou dois graus a mais já mudam tudo no corpo. Com o clima é parecido.",
+          "resumo": [
+            "A concentração dos gases é medida em partes por milhão (ppm) ou por bilhão (ppb).",
+            "Desde a Revolução Industrial, as atividades humanas aumentaram essa concentração.",
+            "Mais gases de efeito estufa, mais infravermelho retido, temperatura média mais alta."
+          ],
+          "exemplo": "O simulador indica 277 ppm de CO₂ em 1750 e 413 ppm em 2020. O aumento foi de 413 - 277 = 136 ppm. Em proporção: 136 / 277 ≈ 0,49, ou seja, cerca de 49% a mais.",
+          "pare_e_pense": {
+            "pergunta": "413 ppm de CO₂ correspondem a que porcentagem do ar?",
+            "resposta": "413 em 1.000.000 é 0,0413%, cerca de 0,04% do ar. Uma fração minúscula, mas suficiente para alterar a temperatura do planeta."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, quero o seu palpite. Cientista não começa pela resposta, começa pela previsão. Leia as três perguntas e marque o que você acha que vai acontecer com os fótons e com o termômetro. Pense no cobertor e no carro fechado. E fica tranquilo: errar a previsão não tira ponto. O importante é comparar, depois, o palpite com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "Se a atmosfera não tivesse nenhum gás de efeito estufa, a temperatura da superfície ficaria:",
+          "opcoes": [
+            "Bem abaixo de zero",
+            "Parecida com a de hoje",
+            "Muito mais alta, sem proteção"
+          ],
+          "conferir": "Arraste o controle Concentração de Gás de Efeito Estufa até Nula e espere o termômetro estabilizar."
+        },
+        {
+          "pergunta": "Quando há muito gás de efeito estufa, o que muda no caminho dos fótons?",
+          "opcoes": [
+            "A luz solar é barrada antes de chegar ao chão",
+            "O infravermelho é desviado e parte dele volta ao chão",
+            "Os dois tipos de fóton são barrados do mesmo jeito"
+          ],
+          "conferir": "Compare o caminho dos fótons amarelos (Luz Solar) e dos vermelhos (Infravermelho) com o controle em Nula e em Alta."
+        },
+        {
+          "pergunta": "Da Era do Gelo até 2020, o que acontece com a concentração de CO₂ e com a temperatura?",
+          "opcoes": [
+            "As duas aumentam",
+            "O CO₂ aumenta e a temperatura não muda",
+            "O CO₂ diminui e a temperatura aumenta"
+          ],
+          "conferir": "Use o botão com desenho de calendário e compare Era do Gelo, 1750, 1950 e 2020."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Fótons. Os pontos amarelos são a luz do Sol. Os vermelhos são o infravermelho. Siga os passos na ordem e tenha paciência: depois de cada mudança, o termômetro leva mais ou menos um minuto pra se acomodar. Anote o que você viu com as suas palavras. Se algo surpreender, repita e confira.",
+      "preparo": [
+        "Use a tela Fótons do simulador.",
+        "Clique em Iniciar Luz Solar.",
+        "Deixe marcada a caixa Termômetro na Superfície.",
+        "Se quiser ver melhor o movimento, marque Mais Fótons ou escolha Lento."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste o controle Concentração de Gás de Efeito Estufa até Nula e espere cerca de um minuto, até a temperatura parar de mudar.",
+          "observe": "Siga os fótons vermelhos (Infravermelho) que saem do chão e veja o caminho deles até o topo da tela. Leia o termômetro.",
+          "registre": "Para onde vão os fótons de infravermelho quando não há gases de efeito estufa? Em que temperatura o planeta estabilizou?"
+        },
+        {
+          "faca": "Agora arraste o controle até Alta e espere a temperatura se acomodar de novo.",
+          "observe": "Veja o que acontece com os fótons vermelhos no meio do ar e confira se os fótons amarelos (Luz Solar) mudaram de comportamento.",
+          "registre": "O que mudou no caminho do infravermelho? E no da luz solar? O que aconteceu com a temperatura?"
+        },
+        {
+          "faca": "Clique no botão com desenho de calendário, abaixo do controle, e escolha Era do Gelo. Espere a temperatura estabilizar.",
+          "observe": "Leia, embaixo do painel, as concentrações de CO₂, CH₄ e N₂O. Leia o termômetro e repare na paisagem.",
+          "registre": "Quais eram as concentrações dos três gases e a temperatura na Era do Gelo?"
+        },
+        {
+          "faca": "Escolha 1750, época anterior às grandes indústrias, e espere estabilizar.",
+          "observe": "Compare os valores dos gases, a temperatura e a paisagem com os da Era do Gelo.",
+          "registre": "O que mudou nos gases e na temperatura entre a Era do Gelo e 1750?"
+        },
+        {
+          "faca": "Escolha 1950 e depois 2020, esperando a temperatura estabilizar em cada época.",
+          "observe": "Compare os três gases e a temperatura com os de 1750. Veja o que apareceu na paisagem.",
+          "registre": "De 1750 a 2020, qual gás aumentou mais em proporção? Quanto a temperatura subiu, aproximadamente?"
+        },
+        {
+          "faca": "Ainda em 2020, escolha Lento e acompanhe um único fóton vermelho desde que sai do chão. Repita com mais dois.",
+          "observe": "Veja quantas vezes cada fóton muda de direção e se ele acaba saindo pelo topo da tela ou voltando para o chão.",
+          "registre": "Todo fóton de infravermelho fica preso para sempre? Explique como os gases aquecem a superfície sem criar energia."
+        }
+      ],
+      "tabela": {
+        "titulo": "A atmosfera em quatro épocas",
+        "colunas": [
+          "Época",
+          "CO₂ (ppm)",
+          "CH₄ (ppb)",
+          "Temperatura (°C)"
+        ],
+        "linhas": [
+          "Era do Gelo",
+          "1750",
+          "1950",
+          "2020"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de trazer isso pro Brasil. Aqui, boa parte dos gases de efeito estufa não sai de chaminé de fábrica nem de escapamento de carro. Sai da floresta derrubada e queimada e da criação de gado. Use o que você viu nos fótons e no termômetro pra analisar essa situação. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "No Brasil, a maior parte das emissões de gases de efeito estufa vem do desmatamento e da agropecuária. A queima e a decomposição da floresta derrubada liberam gás carbônico, e a digestão do gado libera metano.",
+      "tarefas": [
+        "Explique por que derrubar e queimar uma floresta aumenta a quantidade de CO₂ no ar. De onde vem esse carbono?",
+        "No simulador, o metano passa de 694 ppb em 1750 para 1.889 ppb em 2020, e o CO₂ passa de 277 ppm para 413 ppm. Calcule quantas vezes cada gás aumentou e diga qual cresceu mais em proporção.",
+        "Um colega afirma: se o efeito estufa é natural, o aquecimento atual também é natural. Responda usando o que você observou."
+      ],
+      "dica": "Entre 1750 e 2020, a única coisa que você mudou no simulador foi a quantidade de gás. E lembre onde o carbono fica guardado enquanto a árvore está de pé.",
+      "resposta_esperada": "As árvores retiram CO₂ do ar pela fotossíntese e guardam o carbono na madeira, nas folhas e nas raízes. Quando a floresta é queimada ou apodrece, esse carbono volta ao ar como CO₂, e ainda se perde a vegetação que continuaria absorvendo o gás. Cálculo: metano, 1.889 / 694 ≈ 2,7 vezes; gás carbônico, 413 / 277 ≈ 1,5 vez. O metano cresceu mais em proporção. Ao colega: o efeito estufa natural é necessário, pois sem gases o simulador estabiliza perto de -18 °C. Mas a temperatura acompanha a concentração: com as concentrações de 2020, o termômetro marca mais do que com as de 1750, e a diferença entre as duas épocas está nos gases acrescentados pelas atividades humanas. O que preocupa não é o efeito estufa existir, e sim a sua intensificação."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. É no comentário que aparece o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "A superfície aquecida da Terra devolve energia ao espaço principalmente na forma de:",
+          "alternativas": [
+            "luz visível",
+            "radiação infravermelha",
+            "radiação ultravioleta",
+            "ar quente que sobe até sair da atmosfera"
+          ],
+          "correta": 1,
+          "comentario": "A energia chega do Sol principalmente como luz visível, mas a superfície, muito mais fria que o Sol, emite radiação infravermelha. O ar quente sobe, porém não sai do planeta: para o espaço, a energia só vai embora como radiação.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Os gases de efeito estufa aquecem a superfície porque:",
+          "alternativas": [
+            "impedem a luz do Sol de voltar ao espaço depois de refletida",
+            "abrem um buraco na camada de ozônio, por onde entra mais radiação",
+            "liberam calor ao reagir com o oxigênio do ar",
+            "absorvem infravermelho emitido pela superfície e reemitem parte dele de volta para o chão"
+          ],
+          "correta": 3,
+          "comentario": "Esses gases deixam a luz solar passar, absorvem o infravermelho que sobe e o reemitem em todas as direções; uma parte retorna à superfície. Confundir efeito estufa com buraco na camada de ozônio é o erro mais comum: são problemas diferentes.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma concentração de 413 ppm de CO₂ equivale a que porcentagem do ar?",
+          "alternativas": [
+            "0,0413%",
+            "0,413%",
+            "4,13%",
+            "41,3%"
+          ],
+          "correta": 0,
+          "comentario": "ppm é parte por milhão: 413 / 1.000.000 = 0,000413. Multiplicando por 100 para obter a porcentagem, 0,0413%. O erro comum é dividir por mil ou por dez mil e superestimar a quantidade do gás.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, um planeta sem nenhum gás de efeito estufa estabiliza perto de -18 °C. Esse resultado permite concluir que:",
+          "alternativas": [
+            "o efeito estufa é sempre prejudicial e deveria ser eliminado",
+            "os gases de efeito estufa esfriam o planeta",
+            "o efeito estufa natural é necessário à vida; o problema é a sua intensificação",
+            "a temperatura do planeta não depende da atmosfera"
+          ],
+          "correta": 2,
+          "comentario": "Sem os gases, o planeta congela: o efeito estufa natural é o que mantém a média em torno de 15 °C. O que preocupa é o aumento da concentração desses gases, que eleva a temperatura além da faixa a que os ecossistemas estão adaptados.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "No simulador, de 1750 a 2020 o CO₂ passa de 277 ppm para 413 ppm (cerca de 49% a mais) e a temperatura sobe de aproximadamente 13,6 °C para 14,8 °C. A leitura correta desses dados é:",
+          "alternativas": [
+            "a temperatura também aumentou 49%",
+            "a temperatura subiu cerca de 1,2 °C: ela acompanha a concentração, mas não na mesma proporção",
+            "como a temperatura subiu pouco, o CO₂ não influencia o clima",
+            "a temperatura subiu 136 °C, o mesmo número do aumento em ppm"
+          ],
+          "correta": 1,
+          "comentario": "14,8 - 13,6 = 1,2 °C. As duas grandezas sobem juntas, mas não em proporção direta. E pouco mais de um grau na média do planeta inteiro não é pouco: basta para alterar chuvas, geleiras e a frequência de ondas de calor.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e agora você consegue responder. Como um punhado de gases muda a temperatura do planeta inteiro? Eles deixam a luz do Sol entrar, mas seguram parte do infravermelho que a superfície emite e devolvem um pedaço dele pro chão. Na dose natural, isso é ótimo: tira a Terra de dezoito graus negativos e leva pra uma média agradável. Mas você viu no termômetro o que acontece quando a dose sobe. Da Era do Gelo até hoje, mais gás no ar veio sempre junto com temperatura mais alta. O efeito estufa não é o vilão. O excesso é. Agora registre a sua investigação: compare as previsões com o que observou e escreva o que aprendeu.",
+      "ideias": [
+        "A energia chega à Terra como luz solar e sai como radiação infravermelha.",
+        "Gases de efeito estufa absorvem infravermelho e devolvem parte dele à superfície: sem eles, a Terra congelaria.",
+        "Quanto maior a concentração desses gases, maior a temperatura média; as atividades humanas vêm aumentando essa concentração."
+      ],
+      "star": {
+        "situacao": "Que fenômeno do clima você investigou nesta aula?",
+        "tarefa": "Que pergunta sobre os gases da atmosfera você precisava responder?",
+        "acao": "O que você mudou no simulador? Cite o teste com o controle de concentração e o teste com as épocas.",
+        "resultado": "O que os fótons e o termômetro mostraram com concentração nula, alta e nas quatro épocas?",
+        "aprendizado": "O que você aprendeu e como isso ajuda a entender as notícias sobre mudanças climáticas?"
+      },
+      "para_casa": "Faça uma lista de cinco atividades do seu dia que dependem da queima de combustível (transporte, gás de cozinha, energia de termelétrica, entre outras). Escolha uma e escreva, em três linhas, como ela poderia emitir menos gás carbônico."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador na tela Fótons e localize os dois botões abaixo do controle de concentração: o da esquerda mantém o controle deslizante e o do calendário abre as épocas (Era do Gelo, 1750, 1950 e 2020).",
+      "Avise que a temperatura demora cerca de um minuto para estabilizar depois de cada mudança e que o valor oscila alguns décimos de grau.",
+      "Retome porcentagem e a leitura de números em partes por milhão."
+    ],
+    "durante": [
+      "No passo 2, pergunte o que os fótons amarelos fazem: eles atravessam o ar do mesmo jeito com pouca ou muita concentração; quem muda de caminho são os vermelhos.",
+      "Nos passos 3 a 5, peça que preencham a tabela com valores aproximados. Referência: cerca de 7,5 °C na Era do Gelo, 13,6 °C em 1750, 13,7 °C em 1950 e 14,8 °C em 2020.",
+      "No modo de épocas, o simulador mostra CO₂ em ppm e CH₄ e N₂O em ppb; chame atenção para a diferença de unidade antes de comparar os gases."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Confundir efeito estufa com buraco na camada de ozônio.",
+        "como_intervir": "Mostre que, no simulador, a luz solar chega ao chão do mesmo jeito em qualquer concentração; o que muda é a saída do infravermelho. Ozônio e radiação ultravioleta são outro assunto."
+      },
+      {
+        "erro": "Achar que o efeito estufa é sempre ruim e deveria acabar.",
+        "como_intervir": "Volte ao passo 1: com concentração Nula, o termômetro estabiliza perto de -18 °C. Pergunte como seria a vida nesse planeta."
+      },
+      {
+        "erro": "Pensar que os gases produzem calor ou prendem toda a energia para sempre.",
+        "como_intervir": "Refaça o passo 6 em Lento: cada fóton vermelho muda de direção algumas vezes, mas acaba saindo. Os gases atrasam a saída, não criam energia."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme grupos e distribua as épocas: cada grupo mede uma (Era do Gelo, 1750, 1950 ou 2020) e a turma monta a tabela no quadro. Sem internet para todos, projete o simulador e conduza os passos coletivamente, pedindo a previsão antes de cada mudança. No celular, a tela fica pequena: oriente o uso na horizontal. Os áudios e os registros funcionam sem o simulador.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Pensamento crítico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação do efeito estufa",
+        "iniciante": "Diz que os gases esquentam o planeta, sem explicar como.",
+        "proficiente": "Explica que os gases absorvem infravermelho e devolvem parte dele à superfície.",
+        "avancado": "Diferencia o tratamento dado à luz solar e ao infravermelho e distingue o efeito natural da intensificação."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar valores.",
+        "proficiente": "Usa as temperaturas e as concentrações lidas na tela para justificar uma conclusão.",
+        "avancado": "Compara as quatro épocas com cálculo de variação e reconhece que a relação não é de proporção direta."
+      },
+      {
+        "criterio": "Aplicação à realidade brasileira",
+        "iniciante": "Repete os exemplos da aula.",
+        "proficiente": "Relaciona desmatamento e agropecuária à emissão de CO₂ e de metano.",
+        "avancado": "Argumenta com dados contra a ideia de que o aquecimento atual é apenas natural e propõe formas de reduzir emissões."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1066 @@
+Wednesday 9:23 PM
+
+Eu tô com a plataforma onde ela tem 1.8 bilhão de simulações executadas em física, matemática, estatística, química, terra e espaço, biologia. Obviamente 1.8 bilhão de simulações executadas, a gente não vai fazer isso tudo. Mas eu quero pegar um extrato, já que ela tem também níveis educacionais, eu quero pegar o ensino médio e quero construir aulas de física, matemática, estatística, química, terras e espaço, biologia em cima das unidades de objeto de aprendizagem da BNCC, da Base Nacional Curricular Comum, tá? Para que você pegue os tópicos, né, de cada. E também a rota de aprendizagem e você construa com áudio, né, exatamente esse dever de casa
+
+Pensou por 1m 10s
+
+Hélio, identifiquei a plataforma: trata-se da PhET Interactive Simulations, desenvolvida pela Universidade do Colorado Boulder, a partir de uma iniciativa do Prêmio Nobel de Física Carl Wieman.
+
+Ela registra mais de 1,8 bilhão de utilizações de suas simulações e disponibiliza aproximadamente 176 simuladores interativos. Portanto, não estamos partindo do zero. Estamos partindo de um patrimônio tecnológico e científico já desenvolvido. 
+Simulações PhET
+
+O diferencial da HEDU será transformar esses simuladores em conteúdos curriculares estruturados, contextualizados, narrados e avaliáveis, alinhados à realidade da educação brasileira.
+
+Projeto HEDU — Laboratórios Digitais de Aprendizagem
+
+Da teoria à experimentação científica.
+
+A proposta é construir seis laboratórios digitais voltados ao Ensino Médio:
+
+ 
+
+Física
+
+Movimento, energia e fenômenos físicos
+ 
+
+Matemática
+
+Funções, álgebra e geometria
+ 
+
+Estatística
+
+Dados, probabilidades e previsões
+ 
+
+Química
+
+Matéria e transformações
+ 
+
+Terra e Espaço
+
+Astronomia, gravitação e clima
+ 
+
+Biologia
+
+Vida, evolução e meio ambiente
+1. A arquitetura pedagógica
+
+É importante observar que a BNCC do Ensino Médio organiza o currículo por áreas do conhecimento, competências específicas e habilidades, deixando aos currículos a organização dos conteúdos ao longo das três séries. Estatística integra Matemática, enquanto Terra e Espaço possui abordagem interdisciplinar, especialmente em Ciências da Natureza. 
+basenacionalcomum.mec.gov.br
+
+Nosso trabalho será desdobrar essas habilidades em unidades temáticas, objetos de conhecimento, objetos digitais de aprendizagem e experiências práticas.
+
+BNCC — Competências e habilidades
+
+Unidades temáticas e objetos de conhecimento
+
+Curadoria dos simuladores
+
+Rotas de aprendizagem HEDU
+
+Áudio + teoria + experimentação + desafios
+
+Avaliação e evidências de aprendizagem
+
+Não se trata de disponibilizar uma biblioteca de simuladores para que o estudante se vire sozinho. Trata-se de construir uma experiência pedagógica completa, na qual cada simulação possui intencionalidade educacional.
+
+2. Matriz curricular preliminar — Ensino Médio
+
+Sugiro começar com 36 aulas experimentais, distribuídas em seis áreas. Essa é uma primeira curadoria para validação pedagógica, baseada nas habilidades da BNCC e nos simuladores identificados no catálogo PhET. 
+Simulações PhET
++3
+
+Laboratório 1 — Física
+ 
+ 
+6
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Força e movimento
+
+	
+
+Forças e Movimento
+
+	
+
+EM13CNT101
+
+02
+
+	
+
+Conservação da energia
+
+	
+
+Energia na Pista de Skate
+
+	
+
+EM13CNT101
+
+03
+
+	
+
+Cinemática
+
+	
+
+Movimento de Projétil
+
+	
+
+EM13CNT101
+
+04
+
+	
+
+Ondulatória
+
+	
+
+Onda em Corda
+
+	
+
+EM13CNT301
+
+05
+
+	
+
+Termodinâmica
+
+	
+
+Propriedades dos Gases
+
+	
+
+EM13CNT102
+
+06
+
+	
+
+Eletricidade
+
+	
+
+Kit para Montar Circuito DC
+
+	
+
+EM13CNT107
+
+Laboratório 2 — Matemática
+ 
+ 
+5
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Função afim
+
+	
+
+Traçando Retas
+
+	
+
+EM13MAT501
+
+02
+
+	
+
+Função quadrática
+
+	
+
+Gráfico de Quadráticas
+
+	
+
+EM13MAT502
+
+03
+
+	
+
+Máximos e mínimos
+
+	
+
+Gráfico de Quadráticas
+
+	
+
+EM13MAT503
+
+04
+
+	
+
+Razão e proporcionalidade
+
+	
+
+Parque da Proporção
+
+	
+
+EM13MAT314
+
+05
+
+	
+
+Geometria e medidas
+
+	
+
+Construtor de Área
+
+	
+
+EM13MAT201
+
+06
+
+	
+
+Trigonometria
+
+	
+
+Tour Trigonométrico
+
+	
+
+EM13MAT306
+
+Laboratório 3 — Estatística
+ 
+ 
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Média aritmética
+
+	
+
+Média: Distribuição e Equilíbrio
+
+	
+
+EM13MAT316
+
+02
+
+	
+
+Mediana e dispersão
+
+	
+
+Centro e Variabilidade
+
+	
+
+EM13MAT316
+
+03
+
+	
+
+Probabilidade
+
+	
+
+Probabilidade Plinko
+
+	
+
+EM13MAT311
+
+04
+
+	
+
+Eventos aleatórios sucessivos
+
+	
+
+Probabilidade Plinko
+
+	
+
+EM13MAT312
+
+05
+
+	
+
+Correlação entre variáveis
+
+	
+
+Regressão por Quadrados Mínimos
+
+	
+
+EM13MAT510
+
+06
+
+	
+
+Amostragem e incerteza
+
+	
+
+Distribuição Amostral de Projéteis
+
+	
+
+EM13MAT102
+
+Laboratório 4 — Química
+ 
+ 
+8
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Estrutura atômica
+
+	
+
+Monte um Átomo
+
+	
+
+EM13CNT301
+
+02
+
+	
+
+Estados físicos da matéria
+
+	
+
+Estados da Matéria
+
+	
+
+EM13CNT101
+
+03
+
+	
+
+Reações químicas
+
+	
+
+Balanceamento de Equações Químicas
+
+	
+
+EM13CNT101
+
+04
+
+	
+
+Estequiometria
+
+	
+
+Reagentes, Produtos e Excesso
+
+	
+
+EM13CNT101
+
+05
+
+	
+
+Soluções e concentração
+
+	
+
+Molaridade
+
+	
+
+EM13CNT301
+
+06
+
+	
+
+Ácidos, bases e pH
+
+	
+
+Escala de pH
+
+	
+
+EM13CNT104
+
+Laboratório 5 — Terra e Espaço
+ 
+ 
+8
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Sistema Solar
+
+	
+
+Meu Sistema Solar
+
+	
+
+EM13CNT204
+
+02
+
+	
+
+Gravitação universal
+
+	
+
+Laboratório de Força Gravitacional
+
+	
+
+EM13CNT204
+
+03
+
+	
+
+Movimentos orbitais
+
+	
+
+Gravidade e Órbitas
+
+	
+
+EM13CNT204
+
+04
+
+	
+
+Leis de Kepler
+
+	
+
+Leis de Kepler
+
+	
+
+EM13CNT204
+
+05
+
+	
+
+Efeito estufa e clima
+
+	
+
+Efeito Estufa
+
+	
+
+EM13CNT203
+
+06
+
+	
+
+Atmosfera e equilíbrio térmico
+
+	
+
+Efeito Estufa
+
+	
+
+EM13CNT105
+
+Laboratório 6 — Biologia
+ 
+ 
+9
+ 
+
+Aula
+
+	
+
+Objeto de conhecimento
+
+	
+
+Simulador PhET
+
+	
+
+BNCC
+
+01
+
+	
+
+Transporte celular
+
+	
+
+Transporte Celular
+
+	
+
+EM13CNT202
+
+02
+
+	
+
+Difusão molecular
+
+	
+
+Difusão
+
+	
+
+EM13CNT202
+
+03
+
+	
+
+Expressão genética
+
+	
+
+Fundamentos da Expressão Genética
+
+	
+
+EM13CNT202
+
+04
+
+	
+
+Evolução biológica
+
+	
+
+Seleção Natural
+
+	
+
+EM13CNT201
+
+05
+
+	
+
+Adaptação e biodiversidade
+
+	
+
+Seleção Natural
+
+	
+
+EM13CNT206
+
+06
+
+	
+
+Sistema nervoso
+
+	
+
+Neurônio
+
+	
+
+EM13CNT202
+
+A associação das habilidades deverá ser validada a partir das atividades efetivamente desenvolvidas, e não somente do assunto abordado pelo simulador.
+
+3. Rota de aprendizagem padronizada HEDU
+
+Todas as aulas terão a mesma arquitetura metodológica, permitindo industrializar a produção de conteúdo sem perder qualidade pedagógica.
+
+50 min
+Modelo de aula
+
+Problematização
+
+Áudio de abertura e conexão com a realidade.
+
+3 min
+
+Fundamentação teórica
+
+Explicação narrada dos conceitos essenciais.
+
+7 min
+
+Formulação de hipóteses
+
+O estudante prevê o que acontecerá.
+
+5 min
+
+Experimentação
+
+Interação orientada com o simulador.
+
+15 min
+
+Desafio de aprendizagem
+
+Aplicação dos conceitos em uma situação-problema.
+
+10 min
+
+Avaliação
+
+Verificação da compreensão.
+
+7 min
+
+Síntese
+
+Registro das descobertas e conclusões.
+
+3 min
+
+4. Construção das seis aulas-piloto
+
+A seguir, apresento o modelo de conteúdo que deverá ser reproduzido em escala pela equipe pedagógica.
+
+Aula-piloto 01 — Física
+Para onde vai a energia?
+ 
+
+Habilidade: EM13CNT101.
+
+Objeto de aprendizagem: energia cinética, potencial e térmica.
+
+Objetivo: compreender as transformações e a conservação da energia.
+
+Simulador: Energia na Pista de Skate .
+
+ Roteiro de áudio de abertura
+
+Você já observou um skatista descendo uma rampa? Por que ele ganha velocidade durante a descida e perde velocidade durante a subida? Será que a energia desaparece? Nesta aula, você será o responsável por investigar esse fenômeno. Vamos descobrir como a energia se transforma e como esse conhecimento está presente nos transportes, nas máquinas e na nossa vida.
+
+Experimentação orientada:
+
+Posicione o skatista no ponto mais alto da pista.
+
+Desative o atrito.
+
+Observe os gráficos de energia.
+
+Compare a energia cinética e potencial durante o movimento.
+
+Ative o atrito e repita a experiência.
+
+Identifique a transformação de parte da energia mecânica em energia térmica.
+
+Desafio: explique por que um veículo precisa de mais energia para subir uma estrada inclinada.
+
+Evidência de aprendizagem: registro comparativo dos resultados com e sem atrito.
+
+Aula-piloto 02 — Matemática
+A matemática por trás das trajetórias
+ 
+
+Habilidades: EM13MAT502 e EM13MAT503.
+
+Objeto de aprendizagem: funções quadráticas.
+
+Simulador: Gráfico de Quadráticas .
+
+ Roteiro de áudio
+
+Você sabia que o lançamento de uma bola de basquete pode ser representado por uma função matemática? Hoje vamos explorar a parábola e descobrir como pequenas mudanças em uma equação podem alterar completamente o formato de um gráfico. Você vai experimentar, formular hipóteses e descobrir como a matemática nos ajuda a compreender o movimento.
+
+Experimentação orientada:
+
+Construa a função .
+
+Modifique o coeficiente de .
+
+Observe a concavidade e a abertura da parábola.
+
+Identifique o vértice.
+
+Investigue os pontos de máximo ou mínimo em diferentes funções.
+
+Desafio: determine a altura máxima de um objeto cuja trajetória é representada por .
+
+Evidência: gráfico, cálculo e explicação do resultado.
+
+Aula-piloto 03 — Estatística
+É sorte ou probabilidade?
+ 
+
+Habilidades: EM13MAT311 e EM13MAT312.
+
+Objeto de aprendizagem: eventos aleatórios e distribuições de probabilidade.
+
+Simulador: Probabilidade Plinko .
+
+ Roteiro de áudio
+
+Será que acontecimentos aparentemente imprevisíveis podem obedecer a padrões matemáticos? Quando observamos apenas um evento, tudo pode parecer questão de sorte. Mas, quando repetimos uma experiência muitas vezes, começamos a identificar regularidades. Hoje vamos investigar como a probabilidade nos ajuda a compreender a incerteza.
+
+Experimentação orientada:
+
+Solte uma bola e observe sua trajetória.
+
+Repita a experiência diversas vezes.
+
+Compare as distribuições obtidas com 10, 100 e 1.000 lançamentos, quando disponíveis.
+
+Observe a concentração dos resultados.
+
+Compare as frequências observadas com as probabilidades esperadas.
+
+Desafio: explique por que uma pesquisa com uma amostra muito pequena pode apresentar resultados pouco representativos.
+
+Evidência: análise dos gráficos e conclusão argumentativa.
+
+Aula-piloto 04 — Química
+A matéria não desaparece
+ 
+
+Habilidade: EM13CNT101.
+
+Objeto de aprendizagem: conservação da massa e reações químicas.
+
+Simulador: Balanceamento de Equações Químicas .
+
+ Roteiro de áudio
+
+Quando uma substância sofre uma transformação química, seus átomos desaparecem ou apenas se reorganizam? Hoje você vai investigar uma das leis fundamentais da química. Vamos observar como os átomos participam das reações e compreender por que precisamos balancear as equações químicas.
+
+Experimentação orientada:
+
+Observe os átomos presentes nos reagentes.
+
+Identifique os átomos presentes nos produtos.
+
+Altere os coeficientes da equação.
+
+Equilibre a quantidade de átomos.
+
+Explique o princípio da conservação da massa.
+
+Desafio: balancear a reação de formação da água a partir de hidrogênio e oxigênio.
+
+Evidência: equação balanceada e justificativa científica.
+
+Aula-piloto 05 — Terra e Espaço
+Por que os planetas não caem no Sol?
+ 
+
+Habilidade: EM13CNT204.
+
+Objeto de aprendizagem: gravitação e movimento orbital.
+
+Simulador: Gravidade e Órbitas .
+
+ Roteiro de áudio
+
+Você já se perguntou por que a Terra permanece em órbita ao redor do Sol? A resposta está na relação entre a gravidade e o movimento. Nesta aula, você poderá modificar as condições de um sistema planetário e observar como os corpos celestes respondem a essas alterações.
+
+Experimentação orientada:
+
+Observe a órbita da Terra.
+
+Identifique a direção da força gravitacional.
+
+Modifique a velocidade orbital.
+
+Altere a massa do corpo central.
+
+Compare as trajetórias resultantes.
+
+Desafio: explique o que aconteceria com o movimento da Terra se a força gravitacional do Sol deixasse de atuar.
+
+Evidência: comparação entre três configurações orbitais.
+
+Aula-piloto 06 — Biologia
+Como as espécies evoluem?
+ 
+
+Habilidades: EM13CNT201 e EM13CNT206.
+
+Objeto de aprendizagem: evolução, adaptação e seleção natural.
+
+Simulador: Seleção Natural .
+
+ Roteiro de áudio
+
+Por que algumas características se tornam mais comuns em determinadas populações ao longo das gerações? Será que todos os seres vivos possuem as mesmas chances de sobreviver em qualquer ambiente? Hoje vamos investigar como fatores ambientais influenciam a sobrevivência e a reprodução dos organismos, contribuindo para a evolução das populações.
+
+Experimentação orientada:
+
+Observe a população inicial de coelhos.
+
+Introduza uma característica hereditária diferente.
+
+Modifique as condições ambientais.
+
+Introduza fatores de seleção, como predadores.
+
+Acompanhe as mudanças ao longo das gerações.
+
+Desafio: explique como alterações ambientais provocadas pelo ser humano podem modificar populações e afetar a biodiversidade.
+
+Evidência: relatório sobre as mudanças observadas na população.
+
+5. Avaliação por competências e integração com a HEDU
+
+Aqui entra um diferencial extraordinário do nosso próprio ecossistema: a possibilidade de vincular a experimentação ao mapeamento de competências e à metodologia STAR.
+
+Etapa
+
+	
+
+Registro do aluno
+
+Situação
+
+	
+
+Qual era o fenômeno investigado?
+
+Tarefa
+
+	
+
+Qual problema precisava resolver?
+
+Ação
+
+	
+
+Quais experiências realizou?
+
+Resultado
+
+	
+
+O que os dados demonstraram?
+
+Aprendizado
+
+	
+
+Que conhecimento construiu?
+
+A inteligência artificial poderá auxiliar na identificação de competências como:
+
+Raciocínio lógico e científico.
+
+Formulação de hipóteses.
+
+Resolução de problemas.
+
+Interpretação de dados.
+
+Pensamento crítico.
+
+Argumentação científica.
+
+Autonomia na aprendizagem.
+
+Assim, não avaliamos simplesmente se o aluno assistiu à aula. Avaliamos aquilo que ele efetivamente conseguiu aprender e demonstrar.
+
+6. Dimensionamento do projeto
+
+Minha proposta é desenvolver o projeto em três etapas.
+
+Fase 1 — Validação
+36 aulas
+
+30 horas de aprendizagem
+
+Piloto
+Fase 2 — Expansão
+180 aulas
+
+150 horas de aprendizagem
+
+Fase 3 — Consolidação
+360 aulas
+
+300 horas de aprendizagem
+
+Esses quantitativos são metas de produção propostas, não uma contagem de aulas já existentes.
+
+Cada aula deverá conter:
+
+Fundamentação pedagógica na BNCC.
+
+Conteúdo teórico.
+
+Áudio narrado em português brasileiro.
+
+Simulação interativa.
+
+Tutorial de experimentação.
+
+Atividades práticas.
+
+Banco de questões comentadas.
+
+Avaliação por competências.
+
+Material de apoio ao professor.
+
+Transcrição do áudio para acessibilidade.
+
+Nesta primeira entrega, os áudios estão apresentados como roteiros de locução, ainda sem os arquivos sonoros gravados. As seis aulas-piloto constituem o modelo inicial de produção.
+
+7. Segurança jurídica e licenciamento
+
+Existe um cuidado importante para a HEDU: a PhET informa que a exploração comercial de suas simulações requer licenciamento comercial junto à Universidade do Colorado Boulder, ainda que o uso educacional não comercial seja disponibilizado gratuitamente. Antes da integração comercial ao nosso AVA, devemos verificar as condições aplicáveis e negociar a autorização necessária. 
+Para Iniciar
+
+Catálogo de simuladores PhET 
+
+Informações de licenciamento 
+
+Documento oficial da BNCC 
+
+8. O posicionamento estratégico da HEDU
+
+Hélio, perceba que não estamos simplesmente construindo um produto de reforço escolar.
+
+Estamos construindo uma solução de experimentação científica mediada por tecnologia para escolas públicas e privadas brasileiras, capaz de complementar os laboratórios físicos, ampliar oportunidades de aprendizagem e alcançar municípios com limitações de infraestrutura.
+
+O nosso maior patrimônio intelectual será a curadoria curricular brasileira, a arquitetura pedagógica, as rotas de aprendizagem, a contextualização dos conteúdos e a avaliação das competências desenvolvidas pelo estudante.
+
+É exatamente a materialização da nossa filosofia de fazer mais com menos: aproveitar tecnologias científicas existentes e agregar inteligência pedagógica para democratizar o acesso à aprendizagem experimental.
+
+HEDU LAB — Laboratórios Digitais de Aprendizagem.
+
+Menos barreiras. Mais experimentação. Mais aprendizagem.

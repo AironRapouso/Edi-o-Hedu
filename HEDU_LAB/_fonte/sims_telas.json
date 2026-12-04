@@ -1,0 +1,203 @@
+{
+ "area-builder": {
+  "telas": 2
+ },
+ "balancing-chemical-equations": {
+  "telas": 3,
+  "nomes": [
+   "Intro",
+   "Equações",
+   "Jogo"
+  ]
+ },
+ "build-an-atom": {
+  "telas": 3,
+  "nomes": [
+   "Átomo",
+   "Símbolo",
+   "Jogo"
+  ]
+ },
+ "center-and-variability": {
+  "telas": 3,
+  "nomes": [
+   "Mediana",
+   "Média & Mediana",
+   "Variabilidade"
+  ]
+ },
+ "circuit-construction-kit-dc": {
+  "telas": 2,
+  "nomes": [
+   "Intro",
+   "Lab"
+  ]
+ },
+ "diffusion": {
+  "telas": 1,
+  "nomes": [
+   "Difusão"
+  ]
+ },
+ "energy-skate-park": {
+  "telas": 4,
+  "nomes": [
+   "Intro",
+   "Medições",
+   "Gráficos",
+   "Parque"
+  ]
+ },
+ "forces-and-motion-basics": {
+  "telas": 4,
+  "nomes": [
+   "Força Resultante",
+   "Movimento",
+   "Atrito",
+   "Aceleração"
+  ]
+ },
+ "gas-properties": {
+  "telas": 4,
+  "nomes": [
+   "Ideal",
+   "Explorar",
+   "Energia",
+   "Difusão"
+  ]
+ },
+ "gene-expression-essentials": {
+  "telas": 3
+ },
+ "graphing-lines": {
+  "telas": 4,
+  "nomes": [
+   "Inclinação",
+   "Inclinação e Intersecção no Eixo Y",
+   "Inclinação & Ponto",
+   "Jogo das Retas"
+  ]
+ },
+ "graphing-quadratics": {
+  "telas": 4,
+  "nomes": [
+   "Explorar",
+   "Forma Padrão",
+   "Forma Vértice",
+   "Foco e Diretriz"
+  ]
+ },
+ "gravity-and-orbits": {
+  "telas": 2,
+  "nomes": [
+   "Modelo",
+   "Escalar"
+  ]
+ },
+ "gravity-force-lab": {
+  "telas": 1
+ },
+ "greenhouse-effect": {
+  "telas": 3,
+  "nomes": [
+   "Ondas",
+   "Fótons",
+   "Modelo de Camada"
+  ]
+ },
+ "keplers-laws": {
+  "telas": 4,
+  "nomes": [
+   "Primeira Lei",
+   "Segunda Lei",
+   "Terceira Lei",
+   "Todas as Leis"
+  ]
+ },
+ "least-squares-regression": {
+  "telas": 1
+ },
+ "mean-share-and-balance": {
+  "telas": 4,
+  "nomes": [
+   "Nivelar",
+   "Distribuir",
+   "Feira Solidária",
+   "Ponto de Equilíbrio"
+  ]
+ },
+ "membrane-transport": {
+  "telas": 4,
+  "nomes": [
+   "Difusão Simples",
+   "Difusão Facilitada",
+   "Transporte Ativo",
+   "Parque"
+  ]
+ },
+ "molarity": {
+  "telas": 1
+ },
+ "my-solar-system": {
+  "telas": 2,
+  "nomes": [
+   "Intro",
+   "Lab"
+  ]
+ },
+ "natural-selection": {
+  "telas": 2,
+  "nomes": [
+   "Intro",
+   "Lab"
+  ]
+ },
+ "neuron": {
+  "telas": 1
+ },
+ "ph-scale": {
+  "telas": 3,
+  "nomes": [
+   "macro",
+   "micro",
+   "minha solução"
+  ]
+ },
+ "plinko-probability": {
+  "telas": 2
+ },
+ "projectile-motion": {
+  "telas": 4
+ },
+ "projectile-sampling-distributions": {
+  "telas": 1,
+  "nomes": [
+   "Amostragem"
+  ]
+ },
+ "proportion-playground": {
+  "telas": 2
+ },
+ "reactants-products-and-leftovers": {
+  "telas": 3,
+  "nomes": [
+   "Sanduíches",
+   "Moléculas",
+   "Jogo"
+  ]
+ },
+ "states-of-matter": {
+  "telas": 3,
+  "nomes": [
+   "Estados",
+   "Mudança de Fase",
+   "Interação"
+  ]
+ },
+ "trig-tour": {
+  "telas": 1
+ },
+ "wave-on-a-string": {
+  "telas": 1
+ }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "est-03",
+  "lab": "estatistica",
+  "numero": 3,
+  "titulo": "É sorte ou probabilidade?",
+  "objeto": "Probabilidade",
+  "resumo": "Bolas caindo num tabuleiro de pinos mostram que o acaso é imprevisível em um sorteio, mas muito regular em muitos.",
+  "bncc": [
+    "EM13MAT311"
+  ],
+  "objetivos": [
+    "Calcular a probabilidade de um evento como a razão entre casos favoráveis e casos possíveis.",
+    "Calcular a frequência relativa de um resultado a partir das contagens de um experimento.",
+    "Explicar por que a frequência relativa se aproxima da probabilidade quando o número de repetições aumenta."
+  ],
+  "sim": {
+    "slug": "plinko-probability",
+    "nome": "Probabilidade Plinko",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Experimento aleatório",
+      "definicao": "Experimento que, repetido nas mesmas condições, pode dar resultados diferentes, como lançar uma moeda ou soltar uma bola no tabuleiro de pinos."
+    },
+    {
+      "termo": "Espaço amostral",
+      "definicao": "Conjunto de todos os resultados possíveis de um experimento aleatório. No lançamento de um dado, são os números de 1 a 6."
+    },
+    {
+      "termo": "Evento",
+      "definicao": "Resultado ou grupo de resultados que interessa observar, como sair número par no dado."
+    },
+    {
+      "termo": "Probabilidade",
+      "definicao": "Número de 0 a 1 que mede a chance de um evento acontecer. Com resultados igualmente prováveis, é o número de casos favoráveis dividido pelo número de casos possíveis."
+    },
+    {
+      "termo": "Frequência relativa",
+      "definicao": "Número de vezes que um resultado aconteceu dividido pelo total de repetições do experimento."
+    },
+    {
+      "termo": "Lei dos grandes números",
+      "definicao": "Quanto mais vezes o experimento é repetido, mais a frequência relativa tende a ficar perto da probabilidade."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Final do campeonato da escola. O juiz joga a moeda para o alto para decidir quem começa com a bola. Deu cara. No jogo seguinte, cara de novo. E no outro também. Três vezes seguidas. Aí alguém da arquibancada grita: essa moeda está viciada. Será? Ou foi só sorte? Agora, pensa comigo. Ninguém no mundo consegue dizer o que vai sair no próximo lançamento de uma moeda. Mesmo assim, tem muita gente que ganha a vida fazendo previsões sobre o acaso. A meteorologista que avisa que a chance de chuva amanhã é de setenta por cento. A seguradora que calcula o preço do seguro de uma moto. A fábrica que estima quantas peças de um lote vão sair com defeito. Como isso é possível? Como dá para prever alguma coisa sobre o que é imprevisível? Hoje você vai investigar isso com um tabuleiro cheio de pinos. Uma bola cai lá de cima, bate nos pinos, desvia para um lado, para o outro, e termina em algum recipiente lá embaixo. Você vai soltar uma bola, depois dez, depois cem. E no final vai responder à pergunta que guia esta aula: se ninguém consegue prever um sorteio, como a matemática consegue prever o que acontece em muitos?",
+      "pergunta_norteadora": "Se ninguém consegue prever o resultado de um sorteio, como a matemática consegue prever o que acontece em muitos sorteios?",
+      "contexto": [
+        "Cara ou coroa: três caras seguidas no sorteio do jogo é moeda viciada ou acaso?",
+        "Previsão do tempo: chance de chuva de 70% não garante que vai chover amanhã.",
+        "Controle de qualidade: a fábrica não sabe qual peça sai com defeito, mas estima quantas."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Probabilidade: a chance antes de acontecer",
+          "narracao": "Vamos começar pelo começo. Lançar uma moeda, jogar um dado, sortear um nome. Tudo isso é experimento aleatório. Você repete do mesmo jeito e o resultado pode mudar. O conjunto de tudo o que pode sair se chama espaço amostral. No dado, são seis resultados, do um ao seis. E evento é aquilo que você quer observar. Por exemplo, sair um número par. A probabilidade mede a chance de o evento acontecer. Quando todos os resultados têm a mesma chance, a conta é simples. Você divide o número de casos favoráveis pelo número de casos possíveis. No dado, os pares são dois, quatro e seis. Três casos favoráveis em seis possíveis. Três sextos, que é a mesma coisa que um meio, ou cinquenta por cento. A probabilidade sempre fica entre zero e um. Zero é o impossível. Um é a certeza. E repara num detalhe importante: essa conta é feita antes de o dado rolar.",
+          "resumo": [
+            "Espaço amostral é o conjunto de todos os resultados possíveis.",
+            "Com resultados igualmente prováveis, probabilidade é favoráveis dividido por possíveis.",
+            "A probabilidade vai de 0, impossível, a 1, certo."
+          ],
+          "formula": {
+            "expressao": "P = casos favoráveis ÷ casos possíveis",
+            "legenda": "P: probabilidade do evento · vale quando todos os resultados têm a mesma chance"
+          },
+          "exemplo": "Dado comum, evento: sair número maior que 4. Casos favoráveis: 5 e 6. P = 2 ÷ 6 = 1/3, cerca de 33%.",
+          "pare_e_pense": {
+            "pergunta": "Uma caixa tem 3 bolas vermelhas e 7 azuis, todas do mesmo tamanho. Qual é a probabilidade de tirar, sem olhar, uma bola vermelha?",
+            "resposta": "São 3 casos favoráveis em 10 possíveis: P = 3 ÷ 10 = 0,3, ou 30%."
+          }
+        },
+        {
+          "titulo": "Frequência relativa: o que aconteceu de verdade",
+          "narracao": "A probabilidade é a conta feita antes. Mas e depois que o experimento acontece? Aí entra outra medida, a frequência relativa. Ela diz que fração das tentativas deu aquele resultado. Para calcular, você divide o número de vezes que o resultado apareceu pelo total de repetições. Imagina que você lançou uma moeda dez vezes e saíram sete caras. A frequência relativa de cara foi sete dividido por dez, ou seja, setenta por cento. Opa. Mas a probabilidade de cara não é cinquenta por cento? É. E não tem nada errado nisso. A probabilidade é uma previsão. A frequência relativa é um registro do que aconteceu. Com poucas repetições, as duas podem ficar bem diferentes. Se você lançar a moeda mais dez vezes, pode sair quatro caras, ou seis, ou três. A frequência relativa muda de uma rodada para outra. Ela oscila. A probabilidade não. Essa diferença é o coração da aula de hoje.",
+          "resumo": [
+            "Frequência relativa é o número de ocorrências dividido pelo total de repetições.",
+            "A probabilidade é calculada antes; a frequência relativa é medida depois.",
+            "Com poucas repetições, a frequência relativa varia bastante de uma rodada para outra."
+          ],
+          "formula": {
+            "expressao": "frequência relativa = número de ocorrências ÷ total de repetições",
+            "legenda": "número de ocorrências: quantas vezes o resultado apareceu · total de repetições: quantas vezes o experimento foi feito"
+          },
+          "exemplo": "Em 10 lançamentos de uma moeda saíram 7 caras. Frequência relativa de cara = 7 ÷ 10 = 0,7, ou 70%, embora a probabilidade seja 50%.",
+          "pare_e_pense": {
+            "pergunta": "De 100 bolas soltas no tabuleiro, 24 caíram no recipiente do meio. Qual foi a frequência relativa desse recipiente?",
+            "resposta": "24 ÷ 100 = 0,24, ou 24%. Com 100 repetições a conta é direta: a contagem já é a porcentagem."
+          }
+        },
+        {
+          "titulo": "Muitas repetições: o acaso entra na linha",
+          "narracao": "Agora vem a parte que amarra tudo. Quanto mais vezes você repete um experimento, mais a frequência relativa tende a chegar perto da probabilidade. Isso tem nome: lei dos grandes números. Com dez lançamentos de moeda, sair setenta por cento de caras é comum. Com dez mil lançamentos, isso é praticamente impossível. A frequência vai ficar grudada nos cinquenta por cento. Só cuidado com uma armadilha. A moeda não tem memória. Depois de cinco caras seguidas, a chance de coroa continua sendo um meio. Nada precisa ser compensado. O que acontece é que, no meio de milhares de lançamentos, aquelas cinco caras ficam diluídas. No tabuleiro de pinos é igual. Cada pino funciona como uma moeda: a bola vai para a esquerda ou para a direita. Para cair na ponta, ela precisa desviar sempre para o mesmo lado. Para cair no meio, existem muitos caminhos diferentes. Por isso o meio é mais provável, e isso só aparece com muitas bolas.",
+          "resumo": [
+            "Quanto mais repetições, mais a frequência relativa se aproxima da probabilidade.",
+            "O acaso não tem memória: resultados passados não mudam a chance do próximo.",
+            "No tabuleiro, o meio é mais provável porque muitos caminhos levam até ele."
+          ],
+          "exemplo": "No tabuleiro de 12 linhas de pinos existem 4.096 caminhos igualmente prováveis, e 924 deles terminam no recipiente do meio. P = 924 ÷ 4.096, cerca de 0,23, ou 23%. Só 1 caminho termina em cada ponta.",
+          "pare_e_pense": {
+            "pergunta": "Uma moeda comum deu cara cinco vezes seguidas. Qual é a probabilidade de dar coroa no sexto lançamento?",
+            "resposta": "Continua 1/2, ou 50%. Cada lançamento é independente dos anteriores; a moeda não deve nada a ninguém."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de soltar a primeira bola, eu quero o seu palpite. Leia as três perguntas e marque o que você acha que vai acontecer no tabuleiro. Use o que você ouviu sobre probabilidade e frequência relativa. Errar a previsão não tira ponto nenhum. O que vale é comparar, lá na frente, o seu palpite com o que as bolas vão mostrar.",
+      "perguntas": [
+        {
+          "pergunta": "Você solta uma única bola no topo do tabuleiro. Dá para saber em qual recipiente ela vai cair?",
+          "opcoes": [
+            "Sim, sempre no do meio",
+            "Não, mas os do meio são mais prováveis",
+            "Não, e todos têm a mesma chance"
+          ],
+          "conferir": "Solte cinco bolas, uma de cada vez, e compare onde cada uma caiu."
+        },
+        {
+          "pergunta": "Com 100 bolas, que formato o gráfico das contagens vai ter?",
+          "opcoes": [
+            "Um morro, alto no meio e baixo nas pontas",
+            "Barras quase da mesma altura",
+            "Alto nas pontas e baixo no meio"
+          ],
+          "conferir": "Solte todas as bolas com o gráfico de Contagem aberto e observe as barras."
+        },
+        {
+          "pergunta": "Você repete duas vezes a rodada de 10 bolas e duas vezes a de 100 bolas. Em qual caso o formato do gráfico muda mais de uma rodada para a outra?",
+          "opcoes": [
+            "Nas rodadas de 10 bolas",
+            "Nas rodadas de 100 bolas",
+            "Muda igual nos dois casos"
+          ],
+          "conferir": "Compare o gráfico de duas rodadas de 10 bolas e depois o de duas rodadas de 100 bolas."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto aqui na aula, na tela Intro. As bolas caem ao acaso, então os seus números vão ser diferentes dos números do colega, e está tudo certo. Siga os passos na ordem e sem pressa. Em cada um, anote o que você viu com as suas palavras. Se algo surpreender você, apague e repita.",
+      "preparo": [
+        "Use a tela Intro, a primeira na barra de baixo do simulador.",
+        "No quadro do botão verde, confira se a opção ×1 está marcada.",
+        "Confira se o contador mostra N = 0. Se não mostrar, clique na borracha amarela, à esquerda."
+      ],
+      "passos": [
+        {
+          "faca": "Clique no botão verde cinco vezes, esperando cada bola chegar lá embaixo antes de soltar a próxima.",
+          "observe": "Acompanhe o caminho de cada bola pelos pinos e em qual recipiente ela termina.",
+          "registre": "As cinco bolas caíram no mesmo recipiente? Dava para prever onde cada uma ia cair?"
+        },
+        {
+          "faca": "À esquerda, clique no ícone do contador, logo acima do ícone das bolas, e depois na borracha. Marque ×10 e clique no botão verde.",
+          "observe": "Espere o contador marcar N = 10. Veja as barras vermelhas, o eixo Bin, numerado de 0 a 12, e a Contagem escrita em cima de cada um.",
+          "registre": "Qual Bin recebeu mais bolas? Divida a contagem do Bin 6 por 10 e anote a frequência relativa."
+        },
+        {
+          "faca": "Clique na borracha e solte mais 10 bolas com ×10.",
+          "observe": "Compare o formato deste gráfico com o da rodada anterior.",
+          "registre": "O gráfico ficou igual ao anterior? Qual foi agora a frequência relativa do Bin 6?"
+        },
+        {
+          "faca": "Clique na borracha, marque ×Tudo e clique no botão verde. Espere o contador chegar a N = 100.",
+          "observe": "Veja o formato que as barras vão desenhando e onde ficam as mais altas e as mais baixas.",
+          "registre": "Qual é a contagem do Bin 6? E dos Bins 0 e 12? Calcule a frequência relativa do Bin 6."
+        },
+        {
+          "faca": "Clique na borracha e solte mais 100 bolas com ×Tudo.",
+          "observe": "Compare este gráfico com o da primeira rodada de 100 bolas.",
+          "registre": "O formato mudou muito ou pouco? A frequência relativa do Bin 6 ficou perto de 0,23, que é a probabilidade calculada?"
+        },
+        {
+          "faca": "Ainda com as 100 bolas na tela, some as contagens dos Bins 5, 6 e 7 e divida por 100.",
+          "observe": "Repare que são só 3 dos 13 recipientes do tabuleiro.",
+          "registre": "Que fração das bolas caiu nesses três recipientes? A probabilidade calculada é cerca de 0,61. O seu valor ficou perto?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Frequência relativa do recipiente central (Bin 6)",
+        "colunas": [
+          "Rodada",
+          "Número de bolas (N)",
+          "Contagem no Bin 6",
+          "Frequência relativa"
+        ],
+        "linhas": [
+          "Primeira rodada de 10 bolas",
+          "Segunda rodada de 10 bolas",
+          "Primeira rodada de 100 bolas",
+          "Segunda rodada de 100 bolas"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para fora do tabuleiro. Lembra da moeda que parecia viciada? Agora a suspeita caiu sobre a roleta de uma festa da escola. Você vai usar probabilidade e frequência relativa para decidir se a reclamação faz sentido. Faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Na festa junina de uma escola de Goiânia, uma barraca tem uma roleta dividida em 8 partes iguais, e 2 delas dão prêmio. No primeiro recreio, 20 alunos giraram a roleta e 9 ganharam. O responsável pela barraca desconfiou que a roleta estava com defeito, dando prêmio demais. No fim da semana, depois de 400 giros, tinham saído 104 prêmios.",
+      "tarefas": [
+        "Calcule a probabilidade de ganhar um prêmio em um giro da roleta.",
+        "Calcule a frequência relativa de prêmios depois de 20 giros e depois de 400 giros.",
+        "A roleta está com defeito? Justifique comparando as frequências com a probabilidade e diga quantos prêmios eram esperados em 400 giros."
+      ],
+      "dica": "Compare cada frequência relativa com a probabilidade e pense em qual das duas contagens merece mais confiança: a de 20 giros ou a de 400.",
+      "resposta_esperada": "A probabilidade de prêmio em um giro é 2 ÷ 8 = 0,25, ou 25%. Depois de 20 giros, a frequência relativa foi 9 ÷ 20 = 0,45, ou 45%. Depois de 400 giros, foi 104 ÷ 400 = 0,26, ou 26%. Não há sinal de defeito. Com apenas 20 giros, a frequência relativa oscila muito, e ficar longe de 25% é comum. Com 400 giros, ela ficou bem perto da probabilidade, como prevê a lei dos grandes números. Em 400 giros eram esperados cerca de 0,25 · 400 = 100 prêmios, e saíram 104, uma diferença pequena. A conclusão do primeiro recreio foi tirada de uma quantidade pequena demais de repetições."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre probabilidade e frequência relativa. Faça as contas no papel, com calma, e leia o comentário de cada uma, até das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "A frequência relativa de um resultado é:",
+          "alternativas": [
+            "o número de resultados possíveis do experimento",
+            "o número de vezes que o resultado ocorreu dividido pelo total de repetições",
+            "a chance calculada antes de o experimento acontecer",
+            "o resultado que mais se repetiu no experimento"
+          ],
+          "correta": 1,
+          "comentario": "A frequência relativa é medida depois do experimento: quantas vezes o resultado apareceu, dividido pelo total de repetições. A chance calculada antes é a probabilidade, e as duas só tendem a ficar próximas quando há muitas repetições.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Uma caixa tem 4 fichas vermelhas, 6 azuis e 10 verdes, todas iguais ao tato. Uma ficha é retirada sem olhar. A probabilidade de ela ser azul é:",
+          "alternativas": [
+            "60%",
+            "6%",
+            "cerca de 33%",
+            "30%"
+          ],
+          "correta": 3,
+          "comentario": "São 6 casos favoráveis em 4 + 6 + 10 = 20 casos possíveis: 6 ÷ 20 = 0,30, ou 30%. Quem marca 33% pensou que, por serem três cores, cada uma tem um terço de chance, mas as quantidades são diferentes. Quem marca 60% dividiu 6 por 10, sem contar todas as fichas.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma moeda comum foi lançada cinco vezes e deu cara em todas. No sexto lançamento, a probabilidade de dar cara é:",
+          "alternativas": [
+            "1/2, porque cada lançamento não depende dos anteriores",
+            "menor que 1/2, porque já saíram caras demais",
+            "maior que 1/2, porque a moeda está em uma sequência de caras",
+            "zero, porque seis caras seguidas é impossível"
+          ],
+          "correta": 0,
+          "comentario": "A moeda não tem memória: em cada lançamento a probabilidade de cara é 1/2. Achar que a coroa está atrasada é um erro muito comum. A lei dos grandes números fala do que acontece em muitas repetições, e não de uma compensação no próximo lançamento.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um dado comum foi lançado 200 vezes e o número 6 saiu 38 vezes. A frequência relativa do 6 e a probabilidade de sair 6 são, nessa ordem:",
+          "alternativas": [
+            "0,38 e 0,6",
+            "38 e 6",
+            "0,19 e cerca de 0,17",
+            "0,19 e 0,5"
+          ],
+          "correta": 2,
+          "comentario": "Frequência relativa: 38 ÷ 200 = 0,19. Probabilidade: 1 caso favorável em 6 possíveis, 1 ÷ 6, cerca de 0,17. Os dois valores são próximos, como se espera com muitas repetições. Quem marca 0,38 esqueceu que foram 200 lançamentos, e não 100.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No tabuleiro de pinos, Ana soltou 10 bolas e 5 caíram no recipiente do meio. Beto soltou 100 bolas e 23 caíram no meio. Qual resultado dá a melhor estimativa da probabilidade de uma bola cair no meio?",
+          "alternativas": [
+            "O de Ana, 50%, porque é o maior valor",
+            "O de Beto, 23%, porque foi obtido com muito mais repetições",
+            "Os dois valem o mesmo, porque o tabuleiro é igual",
+            "Nenhum, porque o acaso não permite estimar nada"
+          ],
+          "correta": 1,
+          "comentario": "Com poucas repetições, a frequência relativa oscila muito; com muitas, ela fica perto da probabilidade. A estimativa de Beto, 23 ÷ 100 = 0,23, é mais confiável, e de fato a probabilidade calculada é cerca de 0,23. Os 50% de Ana são um resultado possível para apenas 10 bolas.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. Como a matemática prevê o que é imprevisível? Ela não prevê cada sorteio. Você viu isso soltando uma bola de cada vez: não dava para saber onde ela ia cair. O que a matemática prevê é o conjunto. Com dez bolas, o gráfico mudava a cada rodada. Com cem, o morro no meio aparecia sempre, e a frequência relativa ficava perto da probabilidade. Essa é a lei dos grandes números. Então, três caras seguidas é sorte ou probabilidade? As duas coisas. É acaso, e é um resultado que a probabilidade diz que acontece de vez em quando. Agora registre a sua investigação e compare as suas previsões com o que o tabuleiro mostrou.",
+      "ideias": [
+        "Probabilidade é a chance calculada antes; frequência relativa é o que foi observado depois.",
+        "Com poucas repetições, a frequência relativa oscila muito; com muitas, ela se aproxima da probabilidade.",
+        "O acaso não tem memória: um resultado isolado é imprevisível, mas o conjunto de muitos resultados é regular."
+      ],
+      "star": {
+        "situacao": "Que experimento aleatório você investigou no tabuleiro de pinos?",
+        "tarefa": "Que pergunta sobre acaso e previsão você precisava responder?",
+        "acao": "Quantas bolas você soltou em cada rodada e o que você calculou com as contagens?",
+        "resultado": "O que mudou no gráfico e na frequência relativa do Bin 6 quando você passou de 10 para 100 bolas?",
+        "aprendizado": "Em que situação do seu dia a dia alguém tira conclusões a partir de poucas repetições? O que você diria a essa pessoa?"
+      },
+      "para_casa": "Lance uma moeda 10 vezes e anote quantas caras saíram. Depois lance mais 40 vezes, completando 50. Calcule a frequência relativa de cara com 10 e com 50 lançamentos e escreva qual das duas ficou mais perto de 0,5."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador e deixe aberta a tela Intro; localize as opções ×1, ×10 e ×Tudo, a borracha e os dois ícones à esquerda, que alternam entre a vista das bolas e o gráfico de Contagem.",
+      "Saiba que a tela Intro tem no máximo 100 bolas por rodada: quando o contador chega a N = 100, o botão verde fica desativado até clicar na borracha.",
+      "Retome com a turma frações, decimais e porcentagens, usados para escrever probabilidades e frequências relativas."
+    ],
+    "durante": [
+      "Avise que os resultados são aleatórios: cada dupla terá contagens diferentes, e as conclusões devem ser as mesmas.",
+      "Depois do passo 3, anote no quadro a frequência relativa do Bin 6 de várias duplas com 10 bolas, para mostrar o quanto ela varia.",
+      "Depois do passo 5, faça o mesmo com 100 bolas e some as contagens de toda a turma, mostrando que o valor fica ainda mais perto de 0,23."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que, depois de vários resultados iguais, o resultado contrário fica mais provável.",
+        "como_intervir": "Lembre que cada bola encontra os mesmos pinos, sem saber onde as outras caíram. A regularidade vem da quantidade de repetições, e não de uma compensação."
+      },
+      {
+        "erro": "Tratar frequência relativa e probabilidade como a mesma coisa.",
+        "como_intervir": "Compare no quadro as frequências do Bin 6 com 10 bolas, que variam muito, com a probabilidade calculada, que é sempre a mesma."
+      },
+      {
+        "erro": "Pensar que todos os recipientes têm a mesma chance por serem 13 opções.",
+        "como_intervir": "Peça que o aluno descreva um caminho até a ponta e vários caminhos até o meio, e volte ao gráfico de 100 bolas."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e peça que cada grupo registre as contagens de uma rodada diferente. Sem internet, faça o experimento com moedas: cada aluno lança uma moeda 10 vezes e calcula a frequência relativa de cara; depois a turma soma todos os lançamentos e calcula a frequência do conjunto, comparando a variação entre alunos com o valor da turma inteira. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Raciocínio lógico e científico",
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Pensamento crítico"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Cálculo de probabilidade e de frequência relativa",
+        "iniciante": "Confunde casos favoráveis com casos possíveis ou não divide pelo total.",
+        "proficiente": "Calcula corretamente a probabilidade e a frequência relativa em situações simples.",
+        "avancado": "Calcula as duas medidas e expressa os resultados como fração, decimal e porcentagem."
+      },
+      {
+        "criterio": "Relação entre frequência e probabilidade",
+        "iniciante": "Trata as duas medidas como iguais.",
+        "proficiente": "Explica que a frequência relativa se aproxima da probabilidade com muitas repetições.",
+        "avancado": "Usa essa ideia para avaliar se uma conclusão foi tirada de repetições suficientes."
+      },
+      {
+        "criterio": "Interpretação do acaso",
+        "iniciante": "Acredita que resultados passados mudam a chance do próximo.",
+        "proficiente": "Reconhece que cada repetição é independente das anteriores.",
+        "avancado": "Explica por que um resultado isolado é imprevisível e o conjunto de muitos resultados é regular."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Energia na Pista de Skate, na tela Intro. Antes de soltar o skatista, eu vou preparar a tela. Aqui em cima eu marco Gráfico de setores e Velocidade. Lá embaixo, eu ligo a Grade, que vai servir de régua para a altura.",
+      "acoes": [
+        {"a": "esperar", "s": 4.5},
+        {"a": "clicar", "x": 1048, "y": 22},
+        {"a": "clicar", "x": 1048, "y": 49},
+        {"a": "esperar", "s": 1.5},
+        {"a": "clicar", "x": 54, "y": 604}
+      ]
+    },
+    {
+      "fala": "Agora eu abro o painel Energia, clicando no sinal de mais. São quatro barras: Cinética, Potencial, Térmica e Total. E repara no controle Atrito: ele está em Nenhum. É uma pista perfeita, sem perda nenhuma.",
+      "acoes": [
+        {"a": "esperar", "s": 1},
+        {"a": "clicar", "x": 56, "y": 20},
+        {"a": "esperar", "s": 5},
+        {"a": "apontar", "x": 1086, "y": 234, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "Vamos ao primeiro teste. Eu pego o skatista, levo até o alto da pista, do lado esquerdo, e solto. Olha só. Ele desce, passa rápido pelo fundo e sobe do outro lado. Compara com as linhas da Grade: ele chega exatamente na mesma altura de onde saiu. E isso se repete, ida e volta, sem parar.",
+      "acoes": [
+        {"a": "esperar", "s": 2},
+        {"a": "arrastar", "de": [870, 540], "para": [400, 215], "s": 1.8},
+        {"a": "esperar", "s": 8}
+      ]
+    },
+    {
+      "fala": "Agora olha para as barras. No alto, a barra Potencial é a maior. No fundo da pista, ela some e quem cresce é a Cinética. As duas trocam de tamanho o tempo todo. Mas a barra Total não se mexe. A energia só muda de forma.",
+      "acoes": [
+        {"a": "apontar", "x": 150, "y": 150, "s": 3},
+        {"a": "esperar", "s": 6}
+      ]
+    },
+    {
+      "fala": "Segundo teste. Eu clico em Repor Atleta, levo o controle Atrito até a metade e solto o skatista do mesmo ponto. Percebe a diferença? A cada ida e volta ele sobe um pouco menos. E apareceu uma barra nova crescendo: a Térmica.",
+      "acoes": [
+        {"a": "esperar", "s": 1},
+        {"a": "clicar", "x": 1130, "y": 614},
+        {"a": "arrastar", "de": [1086, 234], "para": [1136, 234], "s": 1},
+        {"a": "arrastar", "de": [870, 540], "para": [400, 215], "s": 1.8},
+        {"a": "esperar", "s": 7}
+      ]
+    },
+    {
+      "fala": "Vou deixar ele parar sozinho. Pronto. Agora compara a barra Térmica com a barra Total. Elas têm o mesmo tamanho. Toda a energia que o skatista tinha lá no alto virou energia térmica. Nada sumiu. Agora é com você: repita esses testes, mude a massa e registre o que observar.",
+      "acoes": [
+        {"a": "esperar", "s": 9},
+        {"a": "apontar", "x": 150, "y": 150, "s": 3}
+      ]
+    }
+  ]
+}

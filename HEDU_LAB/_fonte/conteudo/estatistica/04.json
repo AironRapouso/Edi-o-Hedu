@@ -1,0 +1,346 @@
+{
+  "id": "est-04",
+  "lab": "estatistica",
+  "numero": 4,
+  "titulo": "Uma coisa depois da outra: qual é a chance?",
+  "objeto": "Eventos aleatórios sucessivos",
+  "resumo": "Num tabuleiro de poucas linhas, cada desvio da bola é um evento: multiplicando chances e contando caminhos, dá para prever o resultado final.",
+  "bncc": [
+    "EM13MAT312"
+  ],
+  "objetivos": [
+    "Calcular a probabilidade de uma sequência de eventos independentes multiplicando as probabilidades de cada etapa.",
+    "Contar os caminhos que levam a um mesmo resultado e somar as suas probabilidades.",
+    "Comparar as probabilidades calculadas com as frações obtidas em um experimento com muitas repetições."
+  ],
+  "sim": {
+    "slug": "plinko-probability",
+    "nome": "Probabilidade Plinko",
+    "tela": "Lab",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Eventos sucessivos",
+      "definicao": "Eventos que acontecem em sequência, um depois do outro, como dois lançamentos de uma moeda ou os desvios de uma bola em cada linha de pinos."
+    },
+    {
+      "termo": "Eventos independentes",
+      "definicao": "Eventos em que o resultado de um não muda a probabilidade do outro. O segundo lançamento de uma moeda não depende do primeiro."
+    },
+    {
+      "termo": "Regra da multiplicação",
+      "definicao": "A probabilidade de dois eventos independentes acontecerem, um e depois o outro, é o produto das probabilidades de cada um."
+    },
+    {
+      "termo": "Árvore de possibilidades",
+      "definicao": "Esquema em que cada etapa abre ramos para os resultados possíveis. Cada caminho do início ao fim é uma sequência completa de resultados."
+    },
+    {
+      "termo": "Evento complementar",
+      "definicao": "O evento de o outro não acontecer. As probabilidades de um evento e do seu complementar somam 1."
+    },
+    {
+      "termo": "Probabilidade binária",
+      "definicao": "Nome que o simulador dá à chance de a bola desviar para a direita em cada pino. A chance de desviar para a esquerda é o que falta para 1."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Final de campeonato, decisão nos pênaltis. O seu time precisa converter as próximas três cobranças para levar a taça. Os três batedores são bons. Cada um acerta, em média, oito de cada dez pênaltis que bate. Oitenta por cento de chance em cada cobrança. Parece tranquilo, né? Então me responde: qual é a chance de os três acertarem? Muita gente diz oitenta por cento, sem pensar duas vezes. Mas a resposta certa é bem menor. É pouco mais que a metade. Estranho? Pois isso acontece sempre que várias coisas incertas precisam dar certo em sequência. Pegar dois ônibus e os dois chegarem no horário. Acertar no chute três questões seguidas da prova. Passar por quatro semáforos e encontrar todos abertos. Cada etapa tem a sua chance, e alguma coisa acontece com essas chances quando você junta todas. Hoje você vai investigar isso num tabuleiro de pinos bem pequeno, com uma, duas ou três linhas. Em cada linha, a bola desvia para a esquerda ou para a direita. Um evento depois do outro. E no final vai responder à pergunta que guia esta aula: quando vários eventos aleatórios acontecem em sequência, como calcular a chance do resultado final?",
+      "pergunta_norteadora": "Quando vários eventos aleatórios acontecem em sequência, como calcular a chance do resultado final?",
+      "contexto": [
+        "Pênaltis: três batedores com 80% de acerto cada não garantem 80% de chance de três gols.",
+        "Transporte: para chegar na hora, os dois ônibus do trajeto precisam ser pontuais.",
+        "Prova: acertar no chute três questões seguidas é bem mais difícil que acertar uma."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Um evento depois do outro: multiplique",
+          "narracao": "Vamos começar com uma moeda. Você lança uma vez. A chance de sair cara é um meio. Agora lança de novo. O que saiu antes muda alguma coisa? Não muda nada. A chance de cara continua um meio. Quando o resultado de um evento não mexe na chance do outro, eles são chamados de eventos independentes. E para eventos independentes em sequência existe uma regra simples. A chance de acontecer um e depois o outro é o produto das duas chances. Você multiplica. Olha só. Para sair cara nas duas vezes, a primeira precisa dar cara, o que acontece em metade das tentativas. E, dentro dessa metade, a segunda também precisa dar cara, o que acontece em metade delas. Metade da metade. Um meio vezes um meio dá um quarto. Vinte e cinco por cento. Repara que o resultado ficou menor que cada chance sozinha. Faz sentido. Exigir duas coisas é mais difícil que exigir uma só.",
+          "resumo": [
+            "Eventos independentes: o resultado de um não muda a chance do outro.",
+            "A chance de um e depois o outro é o produto das probabilidades.",
+            "Cada exigência a mais deixa a probabilidade do conjunto menor."
+          ],
+          "formula": {
+            "expressao": "P(A e B) = P(A) · P(B)",
+            "legenda": "P(A): probabilidade do primeiro evento · P(B): probabilidade do segundo · vale para eventos independentes"
+          },
+          "exemplo": "Dado lançado duas vezes, sair 6 nas duas: P = 1/6 · 1/6 = 1/36, cerca de 2,8%.",
+          "pare_e_pense": {
+            "pergunta": "Uma moeda comum é lançada três vezes. Qual é a probabilidade de sair cara nas três?",
+            "resposta": "1/2 · 1/2 · 1/2 = 1/8, ou 12,5%."
+          }
+        },
+        {
+          "titulo": "Vários caminhos para o mesmo resultado: some",
+          "narracao": "Agora uma pergunta um pouco diferente. Em dois lançamentos de moeda, qual é a chance de sair exatamente uma cara? Para responder, desenha na cabeça uma árvore de possibilidades. No primeiro lançamento, dois ramos: cara ou coroa. De cada um saem mais dois ramos. No total, quatro caminhos. Cara e cara. Cara e coroa. Coroa e cara. Coroa e coroa. Cada caminho tem chance de um quarto. Agora conta em quantos deles aparece exatamente uma cara. São dois: cara e coroa, ou coroa e cara. Como qualquer um dos dois serve, você soma. Um quarto mais um quarto dá um meio. Guarda a receita. Ao longo de um caminho, você multiplica. Entre caminhos diferentes que levam ao mesmo resultado, você soma. É por isso que, no tabuleiro de pinos, o meio recebe mais bolas. Para chegar na ponta só existe um caminho. Para chegar no meio existem vários.",
+          "resumo": [
+            "A árvore de possibilidades mostra todos os caminhos de uma sequência.",
+            "Ao longo de um caminho, multiplique as probabilidades.",
+            "Se vários caminhos levam ao mesmo resultado, some as probabilidades deles."
+          ],
+          "exemplo": "Três lançamentos de moeda, exatamente duas caras. Caminhos: cara, cara, coroa; cara, coroa, cara; coroa, cara, cara. Cada um tem probabilidade 1/8. P = 3 · 1/8 = 3/8, ou 37,5%.",
+          "pare_e_pense": {
+            "pergunta": "Num tabuleiro de 2 linhas, a bola faz dois desvios. Quantos caminhos levam a cada um dos três recipientes?",
+            "resposta": "Um caminho para a ponta esquerda (esquerda, esquerda), dois para o meio (esquerda, direita ou direita, esquerda) e um para a ponta direita (direita, direita). Com chances iguais: 1/4, 2/4 e 1/4."
+          }
+        },
+        {
+          "titulo": "Quando a chance não é meio a meio",
+          "narracao": "Até aqui era tudo meio a meio. Mas e os pênaltis, com oitenta por cento de acerto? A receita é a mesma. Só mudam os números. Se a chance de acertar é zero vírgula oito, a de errar é o que falta para um: zero vírgula dois. Esse é o evento complementar. Para dois acertos seguidos, você multiplica zero vírgula oito por zero vírgula oito. Dá zero vírgula sessenta e quatro. Para dois erros, zero vírgula dois vezes zero vírgula dois, que dá zero vírgula zero quatro. E um acerto e um erro, em qualquer ordem? São dois caminhos, cada um com zero vírgula dezesseis. Somando, zero vírgula trinta e dois. Confere uma coisa: os três resultados somam exatamente um. E os três pênaltis? Zero vírgula oito, vezes zero vírgula oito, vezes zero vírgula oito. Dá zero vírgula quinhentos e doze. Pouco mais que a metade. Quanto mais longa a sequência, menor a chance de tudo dar certo.",
+          "resumo": [
+            "A chance de não acontecer é o complementar: o que falta para 1.",
+            "Com chances diferentes, a receita é a mesma: multiplique no caminho e some os caminhos.",
+            "As probabilidades de todos os resultados finais somam 1."
+          ],
+          "formula": {
+            "expressao": "P(não A) = 1 - P(A)",
+            "legenda": "P(A): probabilidade de o evento acontecer · P(não A): probabilidade de ele não acontecer"
+          },
+          "exemplo": "Três pênaltis com 0,8 de chance de acerto cada. Três acertos: 0,8 · 0,8 · 0,8 = 0,512, ou 51,2%.",
+          "pare_e_pense": {
+            "pergunta": "Nessa mesma disputa, qual é a probabilidade de pelo menos um dos três batedores errar?",
+            "resposta": "É o complementar de os três acertarem: 1 - 0,512 = 0,488, ou 48,8%. Quase metade das vezes alguém erra."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de soltar as bolas, eu quero o seu palpite. No tabuleiro, cada linha de pinos é um desvio, para a esquerda ou para a direita. Os recipientes de baixo aparecem com o nome Bin e são numerados a partir do zero, da esquerda para a direita. Leia as três perguntas e marque o que você acha. Errar a previsão não tira ponto nenhum.",
+      "perguntas": [
+        {
+          "pergunta": "Tabuleiro com 2 linhas e chance igual para os dois lados. Que fração das bolas vai parar no Bin 1, o do meio?",
+          "opcoes": [
+            "Cerca de um terço, pois são três recipientes",
+            "Cerca de metade",
+            "Cerca de um quarto"
+          ],
+          "conferir": "Com Linhas em 2 e Probabilidade Binária em 0.50, solte muitas bolas e leia a Fração do Bin 1."
+        },
+        {
+          "pergunta": "Tabuleiro com 3 linhas e chance igual para os dois lados. Que fração das bolas vai parar no Bin 3, o da ponta direita?",
+          "opcoes": [
+            "Cerca de 0.250, pois são quatro recipientes",
+            "Cerca de 0.333",
+            "Cerca de 0.125"
+          ],
+          "conferir": "Passe Linhas para 3, solte muitas bolas e leia a Fração do Bin 3."
+        },
+        {
+          "pergunta": "Tabuleiro com 2 linhas e Probabilidade Binária em 0.80. Que fração das bolas vai parar no Bin 2, o da ponta direita?",
+          "opcoes": [
+            "Cerca de 0.80, igual à chance de cada desvio",
+            "Cerca de 0.64",
+            "Mais que 0.80, pois são duas chances"
+          ],
+          "conferir": "Com Linhas em 2, leve a Probabilidade Binária para 0.80, solte muitas bolas e leia a Fração do Bin 2."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto aqui na aula, na tela Lab. Nela você escolhe quantas linhas de pinos o tabuleiro tem e qual é a chance de a bola desviar para a direita. Em cada passo, calcule primeiro no papel e só depois solte as bolas. Os seus números vão ser um pouco diferentes dos números do colega, e está tudo certo.",
+      "preparo": [
+        "Use a tela Lab, a segunda na barra de baixo do simulador.",
+        "No quadro Linhas, clique na seta da esquerda até aparecer 1. Confira se a Probabilidade Binária está em 0.50.",
+        "Marque a opção Caminho, ao lado do topo do tabuleiro.",
+        "À esquerda do gráfico, clique no ícone com o número 0.125, para o eixo mostrar Fração, e marque a caixa Ideal, à direita."
+      ],
+      "passos": [
+        {
+          "faca": "Ao lado do botão verde, marque a opção de baixo, a das várias bolas, e clique no botão verde. Quando o contador N passar de 100, clique de novo no botão para pausar.",
+          "observe": "Veja a Fração escrita em cima do Bin 0 e do Bin 1 e os contornos azuis do Ideal.",
+          "registre": "Que fração das bolas foi para cada lado? Que valor a Probabilidade Binária representa?"
+        },
+        {
+          "faca": "Passe Linhas para 2. Marque a opção de cima, a de uma bola só, e clique no botão verde umas dez vezes, uma bola de cada vez.",
+          "observe": "Acompanhe a linha vermelha do caminho de cada bola: para que lado ela desvia na primeira linha e na segunda.",
+          "registre": "Que sequências de desvios levam ao Bin 0, ao Bin 1 e ao Bin 2? Quantos caminhos diferentes chegam a cada um?"
+        },
+        {
+          "faca": "Ainda com 2 linhas, marque a opção das várias bolas e deixe correr até N passar de 200. Pause.",
+          "observe": "Leia as três Frações e compare a altura das barras vermelhas com os contornos azuis do Ideal.",
+          "registre": "Anote as três Frações. Explique o valor do Bin 1 usando a multiplicação e a contagem de caminhos."
+        },
+        {
+          "faca": "Antes de mexer no simulador, calcule no papel a probabilidade de cada um dos quatro Bins de um tabuleiro de 3 linhas. Depois passe Linhas para 3 e solte mais de 200 bolas.",
+          "observe": "Compare as Frações do simulador com os valores que você calculou.",
+          "registre": "Quais foram as suas previsões e quais foram as Frações? Quantos caminhos levam ao Bin 1?"
+        },
+        {
+          "faca": "Volte Linhas para 2. Arraste o controle deslizante da Probabilidade Binária até 0.80, acertando com as setas se precisar. Solte mais de 200 bolas.",
+          "observe": "Veja para que lado as bolas passam a ir e leia as três Frações.",
+          "registre": "Compare a Fração do Bin 2 com 0,8 · 0,8 e a do Bin 0 com 0,2 · 0,2. Que conta explica o Bin 1?"
+        },
+        {
+          "faca": "Com a Probabilidade Binária em 0.80, calcule a chance de três desvios seguidos para a direita. Depois passe Linhas para 3 e solte mais de 200 bolas.",
+          "observe": "Leia a Fração do Bin 3 e compare com a sua conta.",
+          "registre": "Cada desvio tem chance 0,80. Por que a Fração do Bin 3 ficou perto de 0,51, e não de 0,80?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Fração observada e probabilidade calculada",
+        "colunas": [
+          "Situação",
+          "Conta que você fez",
+          "Probabilidade calculada",
+          "Fração no simulador"
+        ],
+        "linhas": [
+          "2 linhas e 0.50: Bin 1",
+          "3 linhas e 0.50: Bin 3",
+          "2 linhas e 0.80: Bin 2",
+          "3 linhas e 0.80: Bin 3"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de sair do tabuleiro e ir para o ponto de ônibus. Quem depende de duas conduções sabe: para chegar na hora, as duas precisam colaborar. É uma sequência de eventos, igualzinha aos desvios da bola. Use a multiplicação e a contagem de caminhos, faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Uma estudante de Curitiba pega dois ônibus para chegar à escola. Pelas anotações dela, o primeiro passa no horário em 90% dos dias e o segundo em 80% dos dias, e o atraso de um não depende do outro. Ela só chega na hora se os dois forem pontuais.",
+      "tarefas": [
+        "Calcule a probabilidade de os dois ônibus passarem no horário no mesmo dia.",
+        "Calcule a probabilidade de exatamente um dos dois atrasar e a probabilidade de os dois atrasarem.",
+        "Em um mês com 20 dias de aula, em quantos dias ela deve esperar algum atraso? Vale a pena sair mais cedo? Justifique."
+      ],
+      "dica": "Comece pela chance de atraso de cada ônibus, que é o complementar. Para exatamente um atraso existem dois caminhos diferentes.",
+      "resposta_esperada": "Os dois no horário: 0,9 · 0,8 = 0,72, ou 72%. As chances de atraso são os complementares: 0,1 para o primeiro ônibus e 0,2 para o segundo. Exatamente um atraso tem dois caminhos: só o primeiro atrasa, 0,1 · 0,8 = 0,08, ou só o segundo atrasa, 0,9 · 0,2 = 0,18. Somando, 0,26, ou 26%. Os dois atrasam: 0,1 · 0,2 = 0,02, ou 2%. Conferindo: 0,72 + 0,26 + 0,02 = 1. A probabilidade de algum atraso é 1 - 0,72 = 0,28. Em 20 dias de aula, isso dá cerca de 0,28 · 20 = 5,6, ou seja, 5 ou 6 dias com atraso no mês. Mesmo com dois ônibus bastante pontuais, ela se atrasaria em mais de um quarto dos dias, então sair mais cedo é uma decisão razoável."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões sobre eventos em sequência. Em todas, pense primeiro no caminho e só depois faça a conta. Leia o comentário de cada uma, até das que você acertar. É ali que está o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Dois eventos são independentes quando:",
+          "alternativas": [
+            "o resultado de um não altera a probabilidade do outro",
+            "os dois têm sempre a mesma probabilidade",
+            "os dois não podem acontecer na mesma sequência",
+            "as probabilidades dos dois somam 1"
+          ],
+          "correta": 0,
+          "comentario": "Independência quer dizer que saber o resultado de um evento não muda a chance do outro, como em dois lançamentos de uma moeda. Probabilidades que somam 1 são a marca de eventos complementares, que é outra ideia.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Uma moeda comum é lançada três vezes. A probabilidade de sair cara nos três lançamentos é:",
+          "alternativas": [
+            "1/2",
+            "1/6",
+            "1/8",
+            "3/8"
+          ],
+          "correta": 2,
+          "comentario": "Os lançamentos são independentes, então as probabilidades se multiplicam: 1/2 · 1/2 · 1/2 = 1/8. Quem marca 1/6 somou os denominadores em vez de multiplicar. Quem marca 1/2 esqueceu que exigir três caras é mais difícil que exigir uma.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Num tabuleiro de 2 linhas, a bola desvia para a direita com probabilidade 0,7 em cada pino. A probabilidade de ela terminar no recipiente do meio, com um desvio para cada lado, é:",
+          "alternativas": [
+            "0,21",
+            "0,42",
+            "0,49",
+            "0,50"
+          ],
+          "correta": 1,
+          "comentario": "A chance de desviar para a esquerda é 1 - 0,7 = 0,3. Há dois caminhos para o meio: direita e esquerda, 0,7 · 0,3 = 0,21, ou esquerda e direita, 0,3 · 0,7 = 0,21. Somando, 0,42. Quem marca 0,21 calculou só um dos caminhos. O valor 0,49 é a chance de dois desvios para a direita.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Num tabuleiro de 3 linhas com chances iguais para os dois lados, o Bin 1 recebe cerca de três vezes mais bolas que o Bin 0. Isso acontece porque:",
+          "alternativas": [
+            "o Bin 1 fica mais perto do centro e as bolas são atraídas para lá",
+            "cada caminho até o Bin 1 é mais provável que o caminho até o Bin 0",
+            "as bolas que já caíram no Bin 0 diminuem a chance das seguintes",
+            "há três caminhos diferentes até o Bin 1 e só um até o Bin 0, todos com a mesma probabilidade"
+          ],
+          "correta": 3,
+          "comentario": "Com chance de 1/2 em cada desvio, todo caminho de três desvios tem probabilidade 1/8. Ao Bin 0 só se chega com três desvios para a esquerda: 1/8. Ao Bin 1 chega-se com um desvio para a direita, que pode ser o primeiro, o segundo ou o terceiro: 3/8. A diferença está na quantidade de caminhos, não na chance de cada um.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um jogador de basquete acerta 90% dos lances livres, e cada arremesso não depende dos outros. Um colega afirma: ele com certeza acerta os próximos 5. A melhor avaliação dessa frase é:",
+          "alternativas": [
+            "Está errada: a chance de acertar os 5 é cerca de 59%, então há uns 41% de chance de errar pelo menos um",
+            "Está certa: a chance de acertar os 5 é 90%, a mesma de cada arremesso",
+            "Está errada: a chance de acertar os 5 é 50%, pois ou ele acerta todos ou não acerta",
+            "Está certa: como 0,9 · 5 = 4,5, ele acerta mais de quatro"
+          ],
+          "correta": 0,
+          "comentario": "São cinco eventos independentes em sequência: 0,9 · 0,9 · 0,9 · 0,9 · 0,9, cerca de 0,59. O complementar, errar pelo menos um, vale cerca de 0,41. O erro mais comum é achar que a chance da sequência é igual à de cada etapa. Multiplicar 0,9 por 5 dá o número médio de acertos, e não uma probabilidade.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao fim, e você já consegue responder à pergunta da aula. Como calcular a chance do resultado final quando os eventos vêm em sequência? Com duas operações. Ao longo de um caminho, você multiplica a chance de cada etapa. Se mais de um caminho leva ao mesmo resultado, você soma. Foi isso que o tabuleiro mostrou. Com duas linhas, o meio ficou com metade das bolas, porque dois caminhos chegam lá. E com oitenta por cento de chance em cada desvio, só uns cinquenta e um por cento das bolas fizeram três desvios seguidos para a direita. É a conta dos três pênaltis. Quanto mais etapas precisam dar certo, menor a chance do conjunto. Agora registre a sua investigação e compare as suas previsões com as frações do simulador.",
+      "ideias": [
+        "Para eventos independentes em sequência, multiplique as probabilidades de cada etapa.",
+        "Quando vários caminhos levam ao mesmo resultado, some as probabilidades dos caminhos.",
+        "Quanto mais etapas precisam dar certo, menor é a probabilidade de a sequência inteira acontecer."
+      ],
+      "star": {
+        "situacao": "Que sequência de eventos aleatórios você investigou no tabuleiro da tela Lab?",
+        "tarefa": "Que pergunta sobre a chance do resultado final você precisava responder?",
+        "acao": "Que valores de Linhas e de Probabilidade Binária você testou, e o que calculou antes de soltar as bolas?",
+        "resultado": "As Frações do simulador ficaram perto das probabilidades que você calculou? Cite um exemplo com números.",
+        "aprendizado": "Em que situação da sua vida várias coisas precisam dar certo em sequência? Como você estimaria a chance de tudo funcionar?"
+      },
+      "para_casa": "Desenhe no caderno a árvore de possibilidades de três lançamentos de uma moeda. Liste os oito caminhos e calcule a probabilidade de sair nenhuma, uma, duas e três caras. Confira se as quatro probabilidades somam 1."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador e deixe aberta a tela Lab; localize o quadro Linhas, o controle de Probabilidade Binária, as opções Bola, Caminho e Nada, o ícone 0.125, que troca o eixo de Contagem para Fração, e a caixa Ideal.",
+      "Saiba que mudar o número de Linhas ou a Probabilidade Binária zera as contagens, e que a Probabilidade Binária é a chance de a bola desviar para a direita em cada pino.",
+      "Retome com a turma a multiplicação de frações e de decimais, usada em todos os cálculos da aula."
+    ],
+    "durante": [
+      "No passo 2, desenhe no quadro a árvore de possibilidades de dois desvios enquanto os alunos observam os caminhos em vermelho.",
+      "No passo 4, exija a previsão escrita antes de qualquer bola ser solta e só então libere o simulador.",
+      "No passo 5, pergunte por que as três Frações continuam somando 1 e relacione com o evento complementar."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que a probabilidade de uma sequência é igual à probabilidade de cada etapa.",
+        "como_intervir": "Repita o passo 6 e compare a Probabilidade Binária, 0.80, com a Fração do Bin 3, perto de 0,51."
+      },
+      {
+        "erro": "Dividir a probabilidade igualmente entre os recipientes, sem contar os caminhos.",
+        "como_intervir": "Volte ao passo 2, peça que o aluno liste os caminhos até cada Bin e compare com as Frações do passo 3."
+      },
+      {
+        "erro": "Somar as probabilidades das etapas em vez de multiplicar.",
+        "como_intervir": "Mostre que a soma pode passar de 1, como 0,8 + 0,8 = 1,6, o que é impossível para uma probabilidade."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e peça que cada grupo calcule no papel uma das situações antes de a turma conferir junta. Sem internet, use moedas: cada dupla lança duas moedas 20 vezes e conta quantas vezes saíram nenhuma, uma e duas caras; somando os resultados da turma, as frações ficam perto de 1/4, 1/2 e 1/4. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Raciocínio lógico e científico",
+      "Formulação de hipóteses",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Regra da multiplicação",
+        "iniciante": "Usa a probabilidade de uma etapa como se fosse a da sequência inteira, ou soma as probabilidades.",
+        "proficiente": "Multiplica corretamente as probabilidades de eventos independentes em sequência.",
+        "avancado": "Aplica a regra com probabilidades diferentes de 1/2 e usa o complementar quando convém."
+      },
+      {
+        "criterio": "Contagem de caminhos",
+        "iniciante": "Considera apenas um caminho para cada resultado.",
+        "proficiente": "Lista os caminhos que levam ao mesmo resultado e soma as suas probabilidades.",
+        "avancado": "Organiza os caminhos em uma árvore e confere que as probabilidades finais somam 1."
+      },
+      {
+        "criterio": "Comparação entre cálculo e experimento",
+        "iniciante": "Lê as Frações do simulador sem relacioná-las com as contas.",
+        "proficiente": "Compara as Frações com as probabilidades calculadas e reconhece que são próximas.",
+        "avancado": "Explica as pequenas diferenças pela quantidade de bolas soltas e propõe como reduzi-las."
+      }
+    ]
+  }
+}

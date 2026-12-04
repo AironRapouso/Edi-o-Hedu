@@ -1,0 +1,345 @@
+{
+  "id": "qui-03",
+  "lab": "quimica",
+  "numero": 3,
+  "titulo": "A matéria não desaparece",
+  "objeto": "Reações químicas e conservação da massa",
+  "resumo": "Três reações, balanças de átomos e uma regra de Lavoisier: numa reação química, os átomos só trocam de parceiros, nenhum some e nenhum aparece.",
+  "bncc": [
+    "EM13CNT101"
+  ],
+  "objetivos": [
+    "Diferenciar reagentes e produtos e interpretar índices e coeficientes de uma equação química.",
+    "Balancear equações químicas simples, igualando o número de átomos de cada elemento nos dois lados.",
+    "Explicar a conservação da massa nas reações químicas a partir da conservação dos átomos."
+  ],
+  "sim": {
+    "slug": "balancing-chemical-equations",
+    "nome": "Balanceamento de Equações Químicas",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Reação química",
+      "definicao": "Transformação em que substâncias se convertem em outras. Os átomos são os mesmos, mas se ligam de um jeito novo."
+    },
+    {
+      "termo": "Reagentes e produtos",
+      "definicao": "Reagentes são as substâncias que existem antes da reação, escritas à esquerda da seta. Produtos são as que se formam, escritas à direita."
+    },
+    {
+      "termo": "Índice",
+      "definicao": "Número pequeno escrito abaixo e à direita do símbolo. Indica quantos átomos daquele elemento há em cada molécula. Em H₂O, o 2 é o índice do hidrogênio."
+    },
+    {
+      "termo": "Coeficiente",
+      "definicao": "Número grande escrito antes da fórmula. Indica quantas moléculas daquela substância participam da reação."
+    },
+    {
+      "termo": "Equação balanceada",
+      "definicao": "Equação em que cada elemento tem o mesmo número de átomos nos reagentes e nos produtos."
+    },
+    {
+      "termo": "Lei da conservação da massa",
+      "definicao": "Em um sistema fechado, a massa total dos reagentes é igual à massa total dos produtos. Foi enunciada por Lavoisier no século XVIII."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Domingo, churrasco na casa da sua tia. Alguém despeja um saco inteiro de carvão na churrasqueira. Algumas horas depois, sobrou só um punhado de cinza no fundo. Cadê o resto? Um saco de vários quilos virou um montinho que cabe na mão. Parece até que a matéria desapareceu. Agora, pensa comigo em outros casos. Uma vela acesa vai encolhendo até sumir. O gás do botijão acaba, e ninguém vê para onde ele foi. Já um prego esquecido na chuva faz o contrário: enferruja e fica mais pesado do que era. Então a matéria some em alguns casos e aparece do nada em outros? Um químico francês chamado Lavoisier ficou encucado com essa mesma dúvida há mais de duzentos anos. Ele teve uma ideia simples e genial: fechar tudo num recipiente e pesar antes e depois. O que ele descobriu virou uma das leis mais importantes da Química. Hoje você vai chegar à mesma conclusão por outro caminho. Vai contar os átomos, um por um, antes e depois de três reações. E no final vai responder à pergunta que guia esta aula: numa reação química, para onde vai a matéria?",
+      "pergunta_norteadora": "Quando o carvão queima e sobra só um punhado de cinza, a matéria desapareceu, ou os átomos foram parar em outro lugar?",
+      "contexto": [
+        "Carvão do churrasco: um saco inteiro vira um punhado de cinza.",
+        "Vela acesa: a parafina vai sumindo aos poucos.",
+        "Prego enferrujado: fica mais pesado do que o prego novo."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Reação química: os átomos trocam de parceiros",
+          "narracao": "Vamos começar pelo que é uma reação química. É uma transformação em que umas substâncias viram outras. As substâncias do começo se chamam reagentes. As que se formam se chamam produtos. Mas o que acontece lá dentro? Imagina uma festa junina. Os pares da quadrilha se desfazem e cada pessoa forma par com outra. As pessoas são as mesmas. Só os pares mudaram. Na reação química é igual. As ligações entre os átomos se quebram e os mesmos átomos se ligam de outro jeito, formando moléculas novas. Quando o gás hidrogênio reage com o gás oxigênio, os átomos se separam e se juntam de novo, agora formando água. Nenhum átomo foi criado. Nenhum foi destruído. Eles só trocaram de parceiros. E como os átomos são os mesmos, a massa total também tem que ser a mesma.",
+          "resumo": [
+            "Reagentes são o antes; produtos são o depois.",
+            "Na reação, ligações se quebram e novas ligações se formam.",
+            "Os átomos são os mesmos, só mudam de parceiros."
+          ],
+          "exemplo": "Hidrogênio e oxigênio reagindo para formar água: as moléculas H₂ e O₂ deixam de existir, mas todos os átomos de H e de O continuam lá, agora ligados como H₂O.",
+          "pare_e_pense": {
+            "pergunta": "Derreter gelo é uma reação química?",
+            "resposta": "Não. As moléculas de água continuam as mesmas, só mudam de organização. Para ser reação química, é preciso formar substâncias novas."
+          }
+        },
+        {
+          "titulo": "Lendo uma equação: índice e coeficiente",
+          "narracao": "Os químicos escrevem as reações em forma de equação. Os reagentes ficam de um lado, os produtos do outro, e uma seta no meio indica a transformação. Só que nessa escrita aparecem dois tipos de número, e muita gente confunde. O primeiro é o índice, aquele número pequenininho, embaixo, depois do símbolo. Ele faz parte da fórmula e diz quantos átomos há dentro de cada molécula. Na água, o índice dois avisa que cada molécula tem dois átomos de hidrogênio. O segundo é o coeficiente, o número grande na frente da fórmula. Ele diz quantas moléculas participam. Três na frente da água quer dizer três moléculas de água. Para contar os átomos, você multiplica o coeficiente pelo índice. Três moléculas de água têm seis átomos de hidrogênio e três de oxigênio. E atenção: índice não se mexe. Se mudar o índice, muda a substância.",
+          "resumo": [
+            "Índice: quantos átomos há em cada molécula.",
+            "Coeficiente: quantas moléculas participam da reação.",
+            "Átomos de um elemento = coeficiente · índice."
+          ],
+          "formula": {
+            "expressao": "nº de átomos = coeficiente · índice",
+            "legenda": "Exemplo: em 3 H₂O há 3 · 2 = 6 átomos de H e 3 · 1 = 3 átomos de O"
+          },
+          "exemplo": "Em 2 NH₃ há 2 · 1 = 2 átomos de nitrogênio e 2 · 3 = 6 átomos de hidrogênio.",
+          "pare_e_pense": {
+            "pergunta": "Qual é a diferença entre H₂O e H₂O₂? Dá para trocar uma pela outra para acertar uma equação?",
+            "resposta": "Não dá. H₂O é água e H₂O₂ é água oxigenada, outra substância. Mudar o índice muda a substância; por isso só os coeficientes podem ser ajustados."
+          }
+        },
+        {
+          "titulo": "Balancear é fazer a conta dos átomos fechar",
+          "narracao": "Agora a ideia que amarra tudo. Se nenhum átomo some e nenhum aparece, a equação precisa mostrar isso. A quantidade de átomos de cada elemento tem que ser igual dos dois lados da seta. Quando isso acontece, a equação está balanceada. E como se balanceia? Mexendo só nos coeficientes, até a conta fechar. É como acertar uma receita. Você pode fazer duas ou três receitas de bolo, mas não pode trocar a farinha por outra coisa. E daqui sai a lei de Lavoisier. Se os átomos são os mesmos antes e depois, a massa total também é. Na natureza nada se cria, nada se perde, tudo se transforma. Então, e o carvão do churrasco? Os átomos de carbono se ligaram ao oxigênio do ar e foram embora, na forma de um gás invisível. A matéria não sumiu. Ela só saiu de perto de você.",
+          "resumo": [
+            "Equação balanceada: mesmos átomos nos dois lados.",
+            "Só os coeficientes podem ser ajustados, nunca os índices.",
+            "Átomos conservados significam massa conservada."
+          ],
+          "formula": {
+            "expressao": "massa dos reagentes = massa dos produtos",
+            "legenda": "Vale para qualquer reação em sistema fechado (lei de Lavoisier)"
+          },
+          "exemplo": "2 H₂ + O₂ → 2 H₂O. Átomos: 4 H e 2 O de cada lado. Massas: 4 g de hidrogênio + 32 g de oxigênio = 36 g de água.",
+          "pare_e_pense": {
+            "pergunta": "Uma palha de aço queimada fica mais pesada do que antes. Isso contraria a lei de Lavoisier?",
+            "resposta": "Não. O ferro se ligou ao oxigênio do ar, que não tinha sido pesado no começo. Somando a massa desse oxigênio, a conta fecha."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Você vai ver três reações escritas com coeficientes que podem ser ajustados, e uma balança para cada tipo de átomo. Leia as três perguntas e marque o que você acha que vai acontecer. Pense no que acabou de ouvir sobre átomos que trocam de parceiros. Errar a previsão não tira ponto. O importante é comparar depois com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "Na reação que forma amônia a partir de N₂ e H₂, quantas moléculas de H₂ são necessárias para cada molécula de N₂?",
+          "opcoes": [
+            "Uma",
+            "Duas",
+            "Três"
+          ],
+          "conferir": "Em Síntese de Amônia, ajuste os coeficientes até aparecer o aviso balanceada."
+        },
+        {
+          "pergunta": "Numa equação balanceada, o número de átomos de cada elemento antes e depois da reação é:",
+          "opcoes": [
+            "Sempre igual",
+            "Maior nos produtos",
+            "Maior nos reagentes"
+          ],
+          "conferir": "Use as balanças e o gráfico de barras do menu Ver para comparar os dois lados."
+        },
+        {
+          "pergunta": "E o número de moléculas antes e depois da reação, também é sempre igual?",
+          "opcoes": [
+            "Sim, sempre igual",
+            "Não, pode mudar",
+            "Sempre aumenta"
+          ],
+          "conferir": "Com a equação balanceada, conte as moléculas desenhadas nas duas caixas, a dos reagentes e a dos produtos."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Intro. Embaixo você escolhe uma de três reações. No meio aparece a equação, e cada fórmula tem setinhas para aumentar ou diminuir o coeficiente. Lá em cima, o menu Ver mostra balanças ou barras que contam os átomos. Siga os passos na ordem e anote o que viu. Se a conta não fechar de primeira, tente de novo. É assim mesmo que se balanceia.",
+      "preparo": [
+        "Use a tela Intro do simulador.",
+        "Na barra azul, deixe marcada a reação Síntese de Amônia.",
+        "Abra o menu Ver, no alto, e escolha o desenho da balança.",
+        "Confira se os três coeficientes da equação estão em 1."
+      ],
+      "passos": [
+        {
+          "faca": "Sem mexer em nada, olhe as duas balanças: a do N e a do H. O lado esquerdo de cada uma mostra os átomos dos reagentes; o direito, os dos produtos.",
+          "observe": "Leia os números em cima de cada prato e veja para que lado cada balança pende.",
+          "registre": "Quantos átomos de N e de H há em cada lado? Por que essa equação ainda não respeita a conservação dos átomos?"
+        },
+        {
+          "faca": "Use a setinha de cima do coeficiente do NH₃ para passar de 1 para 2.",
+          "observe": "Veja o que aconteceu com a balança do N e com a balança do H.",
+          "registre": "Que elemento ficou equilibrado? Quantos átomos de H existem agora em cada lado?"
+        },
+        {
+          "faca": "Agora ajuste o coeficiente do H₂ até a balança do H também ficar reta.",
+          "observe": "Repare na carinha e no aviso balanceada que aparecem no alto. Leia os três coeficientes.",
+          "registre": "Escreva a equação balanceada. Quantas moléculas de H₂ reagem com cada molécula de N₂?"
+        },
+        {
+          "faca": "No menu Ver, escolha o primeiro desenho, o das moléculas. Aparecem duas caixas: a da esquerda com os reagentes, a da direita com os produtos.",
+          "observe": "Conte as moléculas desenhadas em cada caixa, com a equação da amônia balanceada.",
+          "registre": "Quantas moléculas havia antes e quantas há depois? O número de moléculas se conservou? E o de átomos?"
+        },
+        {
+          "faca": "Marque a reação Hidrólise e, no menu Ver, escolha o desenho das barras. Ajuste os coeficientes até aparecer o aviso balanceada.",
+          "observe": "Acompanhe os sinais de igual e de diferente entre as barras de H e de O enquanto você mexe nos coeficientes.",
+          "registre": "Escreva a equação balanceada da decomposição da água. Qual elemento estava desigual no início?"
+        },
+        {
+          "faca": "Marque a reação Queima de Metano e balanceie do mesmo jeito, acompanhando as barras de C, H e O.",
+          "observe": "Com a equação balanceada, leia nas barras quantos átomos de cada elemento há de cada lado.",
+          "registre": "Escreva a equação balanceada. Quantos átomos de C, de H e de O existem antes e depois da queima?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Contagem de átomos nas equações balanceadas",
+        "colunas": [
+          "Reação",
+          "Equação balanceada",
+          "Átomos nos reagentes",
+          "Átomos nos produtos"
+        ],
+        "linhas": [
+          "Síntese de Amônia",
+          "Hidrólise",
+          "Queima de Metano"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de voltar para o churrasco. Você viu que nenhum átomo some numa reação. Então o carvão que parecia ter desaparecido tem que estar em algum lugar. Use o que você descobriu nas balanças do simulador para resolver esse mistério, com conta e tudo. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Num churrasco, 3 kg de carvão são colocados na churrasqueira. No fim, restam poucos gramas de cinza. O carvão é formado principalmente de carbono, que na queima completa reage com o oxigênio do ar: C + O₂ → CO₂.",
+      "tarefas": [
+        "Explique para onde foi a maior parte da massa do carvão, já que ela não está na cinza.",
+        "Sabendo que 12 g de carbono reagem com 32 g de oxigênio, calcule a massa de gás carbônico formada. Depois, calcule quanto gás carbônico se forma na queima completa de 3 kg de carbono.",
+        "O gás carbônico formado pesa mais do que o carvão queimado. Isso contraria a lei de Lavoisier? Justifique."
+      ],
+      "dica": "Nem todo produto de uma reação fica onde você consegue ver. Que reagente entrou na reação sem ninguém colocar na churrasqueira?",
+      "resposta_esperada": "Os átomos de carbono do carvão se ligaram ao oxigênio do ar e saíram da churrasqueira na forma de gás carbônico, um gás invisível. A cinza é só a pequena parte do carvão que não queima (sais minerais). Pela conservação da massa: 12 g de C + 32 g de O₂ = 44 g de CO₂. Como 3 kg são 3.000 g, e 3.000 ÷ 12 = 250, formam-se 250 · 44 = 11.000 g, ou seja, 11 kg de CO₂. Isso não contraria Lavoisier: os 11 kg de produto correspondem a 3 kg de carbono mais 8 kg de oxigênio retirado do ar (250 · 32 = 8.000 g). A massa total dos reagentes é igual à massa total dos produtos."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre equações químicas e conservação da massa. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Na equação 2 H₂ + O₂ → 2 H₂O, o número 2 escrito na frente de H₂O é:",
+          "alternativas": [
+            "um índice, que indica dois átomos de oxigênio",
+            "um coeficiente, que indica duas moléculas de água",
+            "a carga elétrica da molécula de água",
+            "a massa da água, em gramas"
+          ],
+          "correta": 1,
+          "comentario": "O número grande na frente da fórmula é o coeficiente e indica a quantidade de moléculas. O índice é o número pequeno dentro da fórmula, como o 2 de H₂, que indica quantos átomos há em cada molécula.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Para balancear uma equação química, só os coeficientes podem ser alterados, e não os índices, porque:",
+          "alternativas": [
+            "os índices são sempre iguais a 2",
+            "os coeficientes são mais fáceis de apagar",
+            "mudar um índice não altera a contagem de átomos",
+            "mudar um índice transforma a fórmula em outra substância"
+          ],
+          "correta": 3,
+          "comentario": "O índice faz parte da identidade da substância: H₂O é água, H₂O₂ é água oxigenada. Mudar o índice até alteraria a contagem de átomos, mas a equação passaria a descrever outra reação, com outras substâncias.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "A equação balanceada da queima do metano é CH₄ + 2 O₂ → CO₂ + 2 H₂O. Quantos átomos de oxigênio há em cada lado?",
+          "alternativas": [
+            "4 de cada lado",
+            "2 de cada lado",
+            "3 de cada lado",
+            "2 nos reagentes e 3 nos produtos"
+          ],
+          "correta": 0,
+          "comentario": "Reagentes: 2 O₂ têm 2 · 2 = 4 átomos de O. Produtos: CO₂ tem 2 e 2 H₂O têm 2 · 1 = 2, total 4. Quem responde 2 e 3 contou a equação sem os coeficientes, ainda desbalanceada.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Em um recipiente fechado, 28 g de nitrogênio reagem completamente com 6 g de hidrogênio, formando apenas amônia. A massa de amônia obtida é:",
+          "alternativas": [
+            "22 g",
+            "17 g",
+            "34 g",
+            "68 g"
+          ],
+          "correta": 2,
+          "comentario": "Pela lei de Lavoisier, a massa dos produtos é igual à dos reagentes: 28 + 6 = 34 g. Subtrair as massas (22 g) ou dividir por causa do coeficiente 2 (17 g) são erros: o coeficiente conta moléculas, não altera a massa total.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Uma vela acesa sobre uma balança de cozinha vai marcando massa cada vez menor. A melhor explicação é:",
+          "alternativas": [
+            "a queima destrói parte dos átomos da parafina",
+            "a chama deixa a parafina mais leve sem mudar seus átomos",
+            "a lei de Lavoisier só vale para reações sem fogo",
+            "os produtos da queima são gases que saem para o ar e não são pesados pela balança"
+          ],
+          "correta": 3,
+          "comentario": "A queima da parafina produz gás carbônico e vapor de água, que se espalham pelo ar. Os átomos não foram destruídos: saíram de cima da balança. Num sistema fechado, com os gases presos, a massa total não mudaria.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. Para onde vai a matéria numa reação química? Ela não vai embora do universo. Numa reação, os átomos só trocam de parceiros. Você viu isso nas balanças: com a equação balanceada, cada elemento tem a mesma quantidade de átomos antes e depois. O número de moléculas pode mudar, mas o de átomos, nunca. E se os átomos são os mesmos, a massa também é. Essa é a lei de Lavoisier. O carvão do churrasco não sumiu. Ele virou um gás e foi para o ar. Agora registre a sua investigação. Compare as previsões com o que você observou e escreva o que aprendeu.",
+      "ideias": [
+        "Numa reação química, os átomos se reorganizam: nenhum é criado e nenhum é destruído.",
+        "Balancear é ajustar os coeficientes, nunca os índices, até cada elemento ter o mesmo número de átomos nos dois lados.",
+        "Como os átomos se conservam, a massa total dos reagentes é igual à massa total dos produtos."
+      ],
+      "star": {
+        "situacao": "Que situação do dia a dia parecia mostrar a matéria desaparecendo?",
+        "tarefa": "Que pergunta você precisava responder sobre os átomos numa reação?",
+        "acao": "O que você fez no simulador para balancear as três equações? Que recurso do menu Ver mais ajudou?",
+        "resultado": "O que as balanças e as barras mostraram quando cada equação ficou balanceada? E o número de moléculas?",
+        "aprendizado": "O que você aprendeu sobre conservação da massa e onde isso aparece no seu cotidiano?"
+      },
+      "para_casa": "Escolha uma transformação que pareça fazer a matéria sumir ou aparecer (um comprimido efervescente na água, um fósforo queimado, um bolo que cresce no forno). Escreva em três linhas para onde foram ou de onde vieram os átomos."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta, com a reação Síntese de Amônia marcada.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
+      "Retome a leitura de fórmulas químicas simples (H₂, O₂, H₂O, CO₂) e o significado dos símbolos dos elementos."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos justifiquem a previsão sobre o número de moléculas antes de testar.",
+      "Durante a experimentação, circule perguntando o que cada balança está contando: átomos ou moléculas?",
+      "No passo 4, destaque que quatro moléculas viraram duas na síntese da amônia, mas a contagem de átomos não mudou."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Querer alterar os índices das fórmulas para fazer a conta fechar.",
+        "como_intervir": "Mostre que o simulador só oferece setinhas nos coeficientes e compare H₂O com H₂O₂: mudar o índice muda a substância."
+      },
+      {
+        "erro": "Achar que o número de moléculas precisa ser igual nos dois lados da equação.",
+        "como_intervir": "Refaça o passo 4 e peça a contagem de moléculas e de átomos nas duas caixas: só os átomos se conservam."
+      },
+      {
+        "erro": "Concluir que a massa diminui nas queimas porque sobra pouco resíduo sólido.",
+        "como_intervir": "Use a Queima de Metano: todos os produtos são gases. Pergunte onde eles ficam numa cozinha e se alguém os pesou."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme trios (quem ajusta os coeficientes, quem lê as balanças, quem registra) e faça rodízio a cada reação. Sem internet para todos, projete o simulador e balanceie coletivamente, com um aluno operando por vez. Sem nenhum equipamento, use tampinhas ou grãos de cores diferentes para representar os átomos e monte as moléculas sobre a carteira, antes e depois da reação. Os áudios e os registros funcionam sem internet.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Leitura e balanceamento de equações",
+        "iniciante": "Confunde índice com coeficiente e balanceia por tentativa, sem conferir.",
+        "proficiente": "Balanceia as três equações ajustando só os coeficientes e conferindo os átomos.",
+        "avancado": "Explica a estratégia usada e justifica por que os índices não podem ser alterados."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Informa a resposta final sem citar balanças ou barras.",
+        "proficiente": "Usa as balanças e as barras para justificar que a equação está balanceada.",
+        "avancado": "Diferencia, com dados das caixas e das barras, a conservação dos átomos da não conservação do número de moléculas."
+      },
+      {
+        "criterio": "Conservação da massa em situações reais",
+        "iniciante": "Afirma que a matéria some ou é destruída nas queimas.",
+        "proficiente": "Explica o desafio do carvão apontando o gás carbônico como destino dos átomos.",
+        "avancado": "Faz os cálculos do desafio e explica ganhos e perdas aparentes de massa considerando os gases envolvidos."
+      }
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "qui-04",
+  "lab": "quimica",
+  "numero": 4,
+  "titulo": "Quem acaba primeiro manda na reação?",
+  "objeto": "Estequiometria",
+  "resumo": "Moléculas contadas uma a uma para descobrir que toda reação segue uma receita, e que o reagente que acaba primeiro decide quanto produto se forma.",
+  "bncc": [
+    "EM13CNT101"
+  ],
+  "objetivos": [
+    "Interpretar os coeficientes de uma equação balanceada como a proporção em que as substâncias reagem e se formam.",
+    "Identificar o reagente limitante e o reagente em excesso a partir das quantidades disponíveis.",
+    "Calcular a quantidade de produto formado e de reagente que sobra em reações simples."
+  ],
+  "sim": {
+    "slug": "reactants-products-and-leftovers",
+    "nome": "Reagentes, Produtos e Excesso",
+    "tela": "Moléculas",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Estequiometria",
+      "definicao": "Parte da Química que calcula as quantidades de reagentes e de produtos em uma reação, com base na equação balanceada."
+    },
+    {
+      "termo": "Proporção estequiométrica",
+      "definicao": "Proporção entre as substâncias indicada pelos coeficientes da equação. Em 2 H₂ + O₂ → 2 H₂O, são 2 de hidrogênio para 1 de oxigênio."
+    },
+    {
+      "termo": "Reagente limitante",
+      "definicao": "Reagente que acaba primeiro. É ele que determina a quantidade máxima de produto."
+    },
+    {
+      "termo": "Reagente em excesso",
+      "definicao": "Reagente que sobra depois que o limitante acaba, porque havia mais dele do que a receita pedia."
+    },
+    {
+      "termo": "Mol",
+      "definicao": "Unidade usada para contar partículas em pacotes enormes, como a dúzia conta ovos. Os coeficientes da equação valem tanto para moléculas quanto para mols."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Sábado à tarde, a turma inteira vai lanchar na sua casa. Você resolve fazer misto-quente. Abre o armário e encontra dez fatias de pão. Abre a geladeira e encontra oito fatias de queijo. Quantos mistos dá para montar? Se você pensou em oito, por causa do queijo, ou em dezoito, somando tudo, pensa de novo. Cada misto leva duas fatias de pão e uma de queijo. Com dez fatias de pão, você monta cinco. E acabou. Sobram três fatias de queijo olhando para você, sem pão para acompanhar. Repara que quem decidiu o número de lanches não foi o ingrediente que estava em maior quantidade. Foi o que acabou primeiro. Agora, pensa comigo. Uma fábrica de fertilizantes, uma padaria e uma indústria de remédios vivem exatamente esse problema, todos os dias, só que com moléculas. Se colocarem ingrediente de menos, falta produto. Se colocarem demais, sobra, e sobra custa dinheiro. Hoje você vai trocar o pão e o queijo por moléculas de verdade e investigar a pergunta que guia esta aula: numa reação química, o que decide quanto produto se forma e quanto reagente sobra?",
+      "pergunta_norteadora": "Se misturarmos quantidades quaisquer de dois reagentes, o que decide quanto produto se forma e o que sobra no final?",
+      "contexto": [
+        "Misto-quente: 10 pães e 8 queijos rendem só 5 lanches.",
+        "Receita de bolo: com um único ovo, não adianta ter um quilo de farinha.",
+        "Fábrica de fertilizantes: reagente sobrando é dinheiro parado."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "A equação balanceada é uma receita",
+          "narracao": "Toda reação química tem uma receita, e ela está escrita na equação balanceada. Os números grandes na frente das fórmulas, os coeficientes, dizem a proporção entre os ingredientes e o que sai do forno. Olha a formação da água. A equação diz: duas moléculas de gás hidrogênio reagem com uma molécula de gás oxigênio e formam duas moléculas de água. Dois para um, formando dois. Essa é a receita. E receita pode ser multiplicada. Se você fizer a reação duas vezes, usa quatro de hidrogênio, duas de oxigênio e forma quatro de água. Se fizer dez vezes, multiplica tudo por dez. A proporção nunca muda. É igual ao brigadeiro. Uma lata de leite condensado para uma colher de manteiga. Quer dobrar a receita? Dobra tudo. Não adianta dobrar só o leite condensado.",
+          "resumo": [
+            "Os coeficientes indicam a proporção entre reagentes e produtos.",
+            "A receita pode ser multiplicada, mas a proporção é fixa.",
+            "2 H₂ para 1 O₂ formam 2 H₂O."
+          ],
+          "formula": {
+            "expressao": "2 H₂ + 1 O₂ → 2 H₂O",
+            "legenda": "Proporção 2 : 1 : 2, em moléculas ou em mols"
+          },
+          "exemplo": "Com 6 moléculas de H₂ e 3 de O₂, a receita é repetida 3 vezes: formam-se 3 · 2 = 6 moléculas de H₂O e não sobra nada.",
+          "pare_e_pense": {
+            "pergunta": "Quantas moléculas de O₂ são necessárias para reagir com 8 moléculas de H₂?",
+            "resposta": "4 moléculas. A proporção é de 2 H₂ para 1 O₂, então o oxigênio é sempre a metade do hidrogênio."
+          }
+        },
+        {
+          "titulo": "Reagente limitante: quem acaba primeiro",
+          "narracao": "Na vida real, quase nunca os ingredientes estão na proporção certinha. E aí acontece o que você viu no misto-quente. Um dos ingredientes acaba antes, e a produção para. Na Química, esse ingrediente se chama reagente limitante. É ele quem manda na reação, porque é ele quem limita a quantidade de produto. O outro, que sobra, é o reagente em excesso. E aqui mora a pegadinha. O limitante não é necessariamente o que está em menor quantidade. O que importa é a comparação com a receita. Pensa de novo no lanche. Eram dez pães e oito queijos. Tinha mais pão do que queijo, e mesmo assim foi o pão que acabou, porque cada misto consome dois pães de uma vez. Para descobrir o limitante, a pergunta certa é: quantas vezes cada ingrediente consegue repetir a receita? Quem repetir menos vezes é o limitante.",
+          "resumo": [
+            "Limitante é o reagente que acaba primeiro.",
+            "Ele determina a quantidade máxima de produto.",
+            "Nem sempre é o que está em menor quantidade."
+          ],
+          "formula": {
+            "expressao": "repetições possíveis = quantidade disponível ÷ coeficiente",
+            "legenda": "Calcule para cada reagente; o menor resultado indica o reagente limitante"
+          },
+          "exemplo": "Com 10 H₂ e 8 O₂: o hidrogênio permite 10 ÷ 2 = 5 repetições; o oxigênio permite 8 ÷ 1 = 8. O limitante é o H₂, mesmo estando em maior quantidade.",
+          "pare_e_pense": {
+            "pergunta": "Com 4 moléculas de H₂ e 4 de O₂, qual é o reagente limitante?",
+            "resposta": "O H₂. Ele permite 4 ÷ 2 = 2 repetições, enquanto o O₂ permitiria 4. Quantidades iguais não significam proporção certa."
+          }
+        },
+        {
+          "titulo": "Fazendo a conta completa: produto e sobra",
+          "narracao": "Agora vamos juntar tudo num passo a passo. Primeiro, olhe a receita, que é a equação balanceada. Segundo, descubra quantas vezes cada reagente consegue repetir a receita. O menor número aponta o limitante e diz quantas vezes a reação acontece de verdade. Terceiro, multiplique esse número pelos coeficientes. Assim você descobre quanto de cada reagente foi usado e quanto produto se formou. Por último, a sobra: é o que havia menos o que foi usado. E uma boa notícia. Os coeficientes valem para moléculas soltas e valem também para pacotes de moléculas. O pacote que os químicos usam se chama mol, um número gigantesco de partículas. Então a mesma conta que você faz com cinco moléculas serve para cinco mols, que já é uma quantidade que dá para pesar numa balança de laboratório.",
+          "resumo": [
+            "O limitante define quantas vezes a reação se repete.",
+            "Produto = repetições · coeficiente do produto.",
+            "Sobra = quantidade inicial − quantidade usada."
+          ],
+          "formula": {
+            "expressao": "sobra = quantidade inicial − repetições · coeficiente",
+            "legenda": "Vale para cada reagente; para o limitante, a sobra é menor do que uma repetição da receita"
+          },
+          "exemplo": "N₂ + 3 H₂ → 2 NH₃, com 3 N₂ e 6 H₂. Repetições: N₂ dá 3; H₂ dá 6 ÷ 3 = 2. Limitante: H₂. Formam-se 2 · 2 = 4 NH₃ e sobra 3 − 2 = 1 N₂.",
+          "pare_e_pense": {
+            "pergunta": "Na mesma reação, com 2 mol de N₂ e 6 mol de H₂, quanto sobra de cada reagente?",
+            "resposta": "Nada. Os dois permitem exatamente 2 repetições. Formam-se 4 mol de NH₃ e os reagentes estão na proporção exata da receita."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, quero o seu palpite. Você vai escolher quantas moléculas de cada reagente entram na reação, e o simulador mostra o que sai e o que sobra. Leia as três perguntas e marque a sua previsão. Lembra do misto-quente e da receita. Errar agora não tira ponto. O que vale é comparar depois o que você previu com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "Na reação 2 H₂ + 1 O₂ → 2 H₂O, com 5 moléculas de H₂ e 1 de O₂, quantas moléculas de água se formam?",
+          "opcoes": [
+            "5 moléculas",
+            "2 moléculas",
+            "1 molécula"
+          ],
+          "conferir": "Em Prepare Água, ajuste os reagentes para 5 e 1 e leia o número em Produtos."
+        },
+        {
+          "pergunta": "O reagente que está em maior número de moléculas é sempre o que sobra?",
+          "opcoes": [
+            "Sim, sempre",
+            "Não, depende da receita",
+            "Nunca sobra reagente"
+          ],
+          "conferir": "Em Prepare Amônia, coloque 2 moléculas de N₂ e 3 de H₂ e veja qual dos dois aparece em Excesso."
+        },
+        {
+          "pergunta": "Se você dobrar a quantidade dos dois reagentes ao mesmo tempo, a quantidade de produto:",
+          "opcoes": [
+            "Fica igual",
+            "Dobra",
+            "Quadruplica"
+          ],
+          "conferir": "Compare o número de moléculas de água formadas com 2 H₂ e 1 O₂ e depois com 4 H₂ e 2 O₂."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto aqui na aula, na tela Moléculas. No alto fica a receita, que é a equação balanceada. Na caixa Antes de Reagir, você escolhe quantas moléculas de cada reagente coloca, usando as setinhas ao lado de cada número. A caixa Após Reagir mostra os Produtos e o Excesso. Siga os passos na ordem e anote o que viu. Tente prever cada resultado antes de olhar.",
+      "preparo": [
+        "Use a tela Moléculas do simulador (segunda tela, na barra de baixo).",
+        "No alto, à direita, deixe marcada a reação Prepare Água.",
+        "Leia a equação no alto da tela: 2 H₂ + 1 O₂ → 2 H₂O.",
+        "Confira se os dois reagentes começam em zero."
+      ],
+      "passos": [
+        {
+          "faca": "Com as setinhas embaixo da caixa Antes de Reagir, coloque 2 moléculas de H₂ e 1 de O₂.",
+          "observe": "Veja as moléculas desenhadas nas duas caixas e leia os números em Produtos e em Excesso.",
+          "registre": "Quantas moléculas de água se formaram? Sobrou algum reagente? Por quê?"
+        },
+        {
+          "faca": "Dobre a quantidade dos dois reagentes: 4 moléculas de H₂ e 2 de O₂.",
+          "observe": "Compare o número de moléculas de água com o do passo anterior e confira o Excesso.",
+          "registre": "O que aconteceu com a quantidade de produto quando você dobrou os dois reagentes?"
+        },
+        {
+          "faca": "Agora coloque 5 moléculas de H₂ e apenas 1 de O₂.",
+          "observe": "Leia quantas moléculas de água se formaram e quantas de cada reagente ficaram em Excesso.",
+          "registre": "Qual reagente acabou primeiro? Por que as outras moléculas de H₂ não viraram água?"
+        },
+        {
+          "faca": "Mude para 4 moléculas de H₂ e 4 de O₂: a mesma quantidade dos dois.",
+          "observe": "Veja qual reagente aparece em Excesso e quantas moléculas dele sobraram.",
+          "registre": "Com quantidades iguais, por que ainda sobrou reagente? Qual foi o limitante?"
+        },
+        {
+          "faca": "Marque a reação Prepare Amônia. Leia a nova equação no alto e coloque 2 moléculas de N₂ e 3 de H₂.",
+          "observe": "Leia o número de moléculas de NH₃ em Produtos e veja qual reagente ficou em Excesso.",
+          "registre": "Havia mais H₂ do que N₂. Mesmo assim, qual deles foi o limitante? Explique usando a equação."
+        },
+        {
+          "faca": "Marque a reação Queime Metano. Leia a equação e coloque 3 moléculas de CH₄ e 4 de O₂.",
+          "observe": "Leia os números dos dois produtos, CO₂ e H₂O, e o que ficou em Excesso.",
+          "registre": "Quantas vezes a reação aconteceu? Que reagente limitou a queima e quanto sobrou do outro?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Formação da água: o que entra, o que sai e o que sobra",
+        "colunas": [
+          "Reagentes colocados",
+          "Moléculas de H₂O formadas",
+          "Excesso de H₂",
+          "Excesso de O₂"
+        ],
+        "linhas": [
+          "2 H₂ e 1 O₂",
+          "5 H₂ e 1 O₂",
+          "4 H₂ e 4 O₂"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de sair do lanche e ir para o campo. O Brasil é um dos maiores produtores de alimentos do mundo, e boa parte dos fertilizantes usados nas lavouras vem da amônia. A reação é a mesma que você montou no simulador, só que em escala gigante. Use a receita para resolver o problema da fábrica. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Uma fábrica de fertilizantes produz amônia pela reação N₂ + 3 H₂ → 2 NH₃. Em um teste, o reator recebe 10 mol de N₂ e 24 mol de H₂. Considere que a reação acontece até um dos reagentes acabar.",
+      "tarefas": [
+        "Descubra qual é o reagente limitante, mostrando a comparação com a receita.",
+        "Calcule quantos mols de amônia se formam e quantos mols do outro reagente sobram.",
+        "O técnico quer aproveitar todo o N₂, sem deixar sobra. Quantos mols de H₂ ele deveria colocar no reator? Justifique."
+      ],
+      "dica": "Pergunte a cada reagente: quantas vezes você consegue repetir a receita? Lembre que cada repetição gasta 3 de H₂.",
+      "resposta_esperada": "Repetições possíveis: o N₂ permite 10 ÷ 1 = 10; o H₂ permite 24 ÷ 3 = 8. O menor valor é o do H₂, então ele é o reagente limitante, mesmo estando em maior quantidade. A reação acontece 8 vezes: formam-se 8 · 2 = 16 mol de NH₃, são usados 8 mol de N₂ e sobram 10 − 8 = 2 mol de N₂. Para aproveitar os 10 mol de N₂, seriam necessários 10 · 3 = 30 mol de H₂, na proporção exata de 1 para 3; aí se formariam 20 mol de amônia, sem sobra."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre proporções, reagente limitante e excesso. Faça as contas no caderno, responda com calma e leia o comentário de cada uma. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Reagente limitante é aquele que:",
+          "alternativas": [
+            "está sempre em menor quantidade no início",
+            "sobra no final da reação",
+            "acaba primeiro e determina a quantidade de produto",
+            "tem o maior coeficiente na equação"
+          ],
+          "correta": 2,
+          "comentario": "O limitante é o reagente totalmente consumido primeiro; quando ele acaba, a reação para. Ele não é necessariamente o de menor quantidade inicial: é preciso comparar as quantidades com a proporção da equação.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Na reação 2 H₂ + O₂ → 2 H₂O, os coeficientes indicam que:",
+          "alternativas": [
+            "para cada molécula de O₂ que reage, são consumidas 2 moléculas de H₂",
+            "a massa de H₂ usada é o dobro da massa de O₂",
+            "a reação só acontece com exatamente 2 moléculas de H₂",
+            "sempre sobram 2 moléculas de água"
+          ],
+          "correta": 0,
+          "comentario": "Os coeficientes dão a proporção em número de moléculas (ou de mols): 2 de H₂ para 1 de O₂, formando 2 de H₂O. Eles não indicam proporção em massa, pois cada molécula tem massa diferente.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Misturam-se 6 moléculas de H₂ e 2 moléculas de O₂ (2 H₂ + O₂ → 2 H₂O). Depois da reação, haverá:",
+          "alternativas": [
+            "6 H₂O e nenhuma sobra",
+            "2 H₂O e sobra de 4 H₂",
+            "4 H₂O e sobra de 1 O₂",
+            "4 H₂O e sobra de 2 H₂"
+          ],
+          "correta": 3,
+          "comentario": "Repetições: H₂ permite 6 ÷ 2 = 3; O₂ permite 2 ÷ 1 = 2. O limitante é o O₂ e a reação acontece 2 vezes: formam-se 2 · 2 = 4 H₂O, são usados 4 H₂ e sobram 6 − 4 = 2 H₂. Achar que se formam 6 H₂O é ignorar que o oxigênio acabou antes.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Na síntese da amônia, N₂ + 3 H₂ → 2 NH₃, foram colocados 4 mol de N₂ e 9 mol de H₂. A quantidade máxima de NH₃ formada é:",
+          "alternativas": [
+            "8 mol",
+            "6 mol",
+            "13 mol",
+            "3 mol"
+          ],
+          "correta": 1,
+          "comentario": "Repetições: N₂ permite 4; H₂ permite 9 ÷ 3 = 3. O limitante é o H₂, e a reação acontece 3 vezes: 3 · 2 = 6 mol de NH₃ (sobra 1 mol de N₂). Quem responde 8 mol usou o N₂ como limitante sem conferir o hidrogênio.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Um estudante afirma: \"na queima do metano, CH₄ + 2 O₂ → CO₂ + 2 H₂O, com 3 moléculas de CH₄ e 4 de O₂, o metano é o limitante, porque está em menor quantidade\". A afirmação está:",
+          "alternativas": [
+            "correta, pois o reagente em menor quantidade sempre acaba primeiro",
+            "correta, pois o metano tem o menor coeficiente",
+            "incorreta, pois o O₂ só permite 2 repetições da reação e acaba primeiro",
+            "incorreta, pois nessa mistura nenhum reagente sobra"
+          ],
+          "correta": 2,
+          "comentario": "Cada repetição gasta 2 O₂. O oxigênio permite 4 ÷ 2 = 2 repetições; o metano permitiria 3. O limitante é o O₂: formam-se 2 CO₂ e 4 H₂O e sobra 1 CH₄. Ter mais moléculas não garante excesso; é a proporção da equação que decide.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. O que decide quanto produto se forma? A receita e o reagente limitante. A equação balanceada diz a proporção em que as substâncias reagem. O reagente que acaba primeiro para a reação e define o total de produto. O que havia a mais do outro reagente simplesmente sobra. E você viu que o limitante nem sempre é o que está em menor quantidade. É o que consegue repetir a receita menos vezes. Vale para o misto-quente, para a água e para uma fábrica inteira de fertilizantes. Agora registre a sua investigação. Compare as previsões com o que você observou e escreva o que aprendeu.",
+      "ideias": [
+        "Os coeficientes da equação balanceada são a receita: a proporção fixa entre reagentes e produtos.",
+        "O reagente limitante acaba primeiro e determina a quantidade máxima de produto.",
+        "Para achar o limitante, compare cada quantidade com o seu coeficiente; o que sobra é o excesso."
+      ],
+      "star": {
+        "situacao": "Que problema do dia a dia serviu de ponto de partida para esta aula?",
+        "tarefa": "Que pergunta sobre reagentes e produtos você precisava responder?",
+        "acao": "Que combinações de reagentes você testou no simulador? Cite pelo menos duas.",
+        "resultado": "O que os números de Produtos e de Excesso mostraram em cada caso? Quando não sobrou nada?",
+        "aprendizado": "O que você aprendeu sobre reagente limitante e onde essa ideia aparece fora da escola?"
+      },
+      "para_casa": "Escolha uma receita da sua casa (bolo, vitamina, sanduíche) e anote a proporção dos ingredientes. Depois confira o que há na cozinha: qual ingrediente seria o limitante e quantas receitas daria para fazer?"
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe aberta a tela Moléculas, com a reação Prepare Água marcada.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
+      "Retome o balanceamento de equações e o significado dos coeficientes, vistos na aula anterior."
+    ],
+    "durante": [
+      "Peça que os alunos prevejam no caderno o resultado de cada passo antes de ajustar os reagentes.",
+      "No passo 4, explore o fato de quantidades iguais não significarem proporção certa.",
+      "No passo 5, pergunte por que o H₂, mesmo em maior número, foi o reagente que acabou."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que o reagente limitante é sempre o que está em menor quantidade.",
+        "como_intervir": "Refaça o passo 5 (2 N₂ e 3 H₂) e peça que dividam cada quantidade pelo coeficiente antes de olhar o resultado."
+      },
+      {
+        "erro": "Somar as quantidades dos reagentes para obter a quantidade de produto.",
+        "como_intervir": "Volte ao passo 1: 2 H₂ mais 1 O₂ formam 2 H₂O, não 3. Mostre que o que se conserva são os átomos, não o número de moléculas."
+      },
+      {
+        "erro": "Esquecer de multiplicar pelo coeficiente do produto ao calcular quanto se forma.",
+        "como_intervir": "Use a tabela de registro e peça que escrevam, para cada linha, quantas vezes a receita foi repetida antes de calcular o produto."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme trios (quem ajusta os reagentes, quem prevê o resultado, quem registra) e faça rodízio. Se a turma tiver dificuldade com as fórmulas, comece pela tela Sanduíches do mesmo simulador, que usa pão e queijo no lugar das moléculas, e só depois passe para a tela Moléculas. Sem internet para todos, projete o simulador e conduza coletivamente. Sem nenhum equipamento, use clipes e tampinhas de duas cores para montar as moléculas sobre a carteira. Os áudios e os registros funcionam sem internet.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Interpretação da equação como proporção",
+        "iniciante": "Lê os coeficientes como números soltos, sem relacioná-los.",
+        "proficiente": "Usa os coeficientes para prever a quantidade de produto em proporções exatas.",
+        "avancado": "Aplica a proporção a moléculas e a mols e explica por que a receita pode ser multiplicada."
+      },
+      {
+        "criterio": "Identificação do limitante e do excesso",
+        "iniciante": "Aponta como limitante o reagente em menor quantidade, sem comparar com a equação.",
+        "proficiente": "Identifica corretamente o limitante e calcula o produto formado.",
+        "avancado": "Calcula também a sobra e determina a quantidade de reagente necessária para não haver excesso."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Copia os números da tela sem interpretá-los.",
+        "proficiente": "Usa os valores de Produtos e de Excesso para justificar qual é o limitante.",
+        "avancado": "Prevê os resultados antes de testar e explica as diferenças entre a previsão e o observado."
+      }
+    ]
+  }
+}

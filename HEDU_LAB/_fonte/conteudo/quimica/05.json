@@ -1,0 +1,346 @@
+{
+  "id": "qui-05",
+  "lab": "quimica",
+  "numero": 5,
+  "titulo": "Suco forte ou suco aguado?",
+  "objeto": "Soluções e concentração",
+  "resumo": "Um béquer, suco em pó e dois controles para descobrir que concentração é uma divisão: quantidade de soluto pelo volume da solução.",
+  "bncc": [
+    "EM13CNT301"
+  ],
+  "objetivos": [
+    "Identificar soluto, solvente e solução em misturas do cotidiano.",
+    "Calcular a concentração em mol por litro a partir da quantidade de soluto e do volume da solução.",
+    "Prever o efeito da diluição e reconhecer o limite de solubilidade em uma solução saturada."
+  ],
+  "sim": {
+    "slug": "molarity",
+    "nome": "Molaridade",
+    "tela": "Molaridade",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Solução",
+      "definicao": "Mistura homogênea, em que não se distinguem os componentes a olho nu. Exemplo: água com açúcar bem dissolvido."
+    },
+    {
+      "termo": "Soluto e solvente",
+      "definicao": "Soluto é o que se dissolve, como o pó do suco. Solvente é o que dissolve, geralmente em maior quantidade, como a água."
+    },
+    {
+      "termo": "Concentração",
+      "definicao": "Relação entre a quantidade de soluto e o volume da solução. Indica se a solução é mais forte ou mais fraca."
+    },
+    {
+      "termo": "Molaridade",
+      "definicao": "Concentração expressa em mol de soluto por litro de solução (mol/L). No simulador, aparece com o símbolo M."
+    },
+    {
+      "termo": "Diluição",
+      "definicao": "Acréscimo de solvente a uma solução. O volume aumenta, a quantidade de soluto não muda e a concentração diminui."
+    },
+    {
+      "termo": "Solução saturada",
+      "definicao": "Solução que já dissolveu o máximo de soluto possível naquela temperatura. O que for colocado a mais fica no fundo, sem dissolver."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Almoço de domingo, e sobrou para você fazer o suco. Você pega um envelope de suco em pó, despeja na jarra e completa com água. Aí chega a sua avó, prova e reclama: está aguado. Seu primo prova e diz que está forte demais. Mesmo pó, mesma água, e ninguém se entende. Agora, pensa comigo. O que faz um suco ser forte ou fraco? É a quantidade de pó? Mas um envelope num copinho fica fortíssimo, e o mesmo envelope numa caixa d'água nem muda a cor. É a quantidade de água, então? Também não é só isso. O segredo está na relação entre as duas coisas. E essa ideia vai muito além da cozinha. O soro que o hospital coloca na veia tem que ter a quantidade exata de sal. O cloro da piscina, se ficar fraco, não mata os germes, e se ficar forte, arde o olho. Remédio em gotas, água sanitária, álcool em gel: tudo depende de acertar essa relação. Hoje você vai preparar soluções num béquer virtual e medir tudo com números. E vai responder à pergunta que guia esta aula: o que determina se uma solução é concentrada ou diluída, e como se calcula isso?",
+      "pergunta_norteadora": "O que faz uma solução ficar mais forte ou mais fraca: a quantidade de soluto, a quantidade de água, ou a relação entre as duas?",
+      "contexto": [
+        "Suco em pó: o mesmo envelope fica forte no copo e fraco na jarra grande.",
+        "Soro fisiológico: a quantidade de sal precisa ser exata.",
+        "Cloro da piscina: fraco não desinfeta, forte demais irrita os olhos."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Soluto, solvente e solução",
+          "narracao": "Vamos dar nome às coisas. Quando você mistura o pó do suco na água e mexe bem, o pó some de vista. Ele não desapareceu. As partículas dele se espalharam por igual no meio da água. Essa mistura toda por igual, em que você não consegue mais ver os componentes separados, se chama solução. Quem foi dissolvido é o soluto. No nosso caso, o pó. Quem dissolveu é o solvente. No nosso caso, a água. Soluções estão por toda parte. A água do mar é uma solução de sais em água. O vinagre é uma solução de um ácido em água. O soro caseiro é sal e açúcar dissolvidos em água. Até o ar que você respira é uma solução, só que de gases. E repara num detalhe importante. Numa solução bem misturada, qualquer gole tem o mesmo gosto. O primeiro copo da jarra é igual ao último.",
+          "resumo": [
+            "Solução é uma mistura homogênea.",
+            "Soluto é o que se dissolve; solvente é o que dissolve.",
+            "Numa solução, qualquer porção tem a mesma composição."
+          ],
+          "exemplo": "No soro caseiro, a água é o solvente e há dois solutos: o sal e o açúcar. Depois de bem mexido, cada colher do soro tem a mesma proporção de sal, açúcar e água.",
+          "pare_e_pense": {
+            "pergunta": "Água com areia, depois de mexida, é uma solução?",
+            "resposta": "Não. A areia não se dissolve: continua visível e vai para o fundo. É uma mistura heterogênea, não uma solução."
+          }
+        },
+        {
+          "titulo": "Concentração é uma divisão",
+          "narracao": "Agora a ideia central. Concentração é quanto soluto existe em cada pedacinho da solução. Para calcular, você divide a quantidade de soluto pelo volume da solução. Só isso. Os químicos costumam contar o soluto em mol, que é um pacote com um número gigantesco de partículas, do mesmo jeito que a dúzia é um pacote de doze. E medem o volume em litros. Então a concentração sai em mol por litro. Esse jeito de medir tem nome próprio: molaridade. Olha como a divisão explica o suco. Se você aumenta o soluto e mantém o volume, o resultado da divisão cresce. Suco mais forte. Se você aumenta o volume e mantém o soluto, o resultado diminui. Suco aguado. E um cuidado: o volume da conta é o da solução pronta, em litros. Se estiver em mililitros, converta antes. Quinhentos mililitros são meio litro.",
+          "resumo": [
+            "Concentração = quantidade de soluto ÷ volume da solução.",
+            "Em mol por litro, a concentração se chama molaridade.",
+            "Mais soluto concentra; mais volume dilui."
+          ],
+          "formula": {
+            "expressao": "M = n / V",
+            "legenda": "M: concentração (mol/L) · n: quantidade de soluto (mol) · V: volume da solução (L)"
+          },
+          "exemplo": "Dissolvendo 0,6 mol de soluto até completar 2 L de solução: M = 0,6 / 2 = 0,3 mol/L.",
+          "pare_e_pense": {
+            "pergunta": "Qual é a concentração de uma solução com 0,5 mol de soluto em 250 mL de solução?",
+            "resposta": "2 mol/L. Primeiro converta: 250 mL = 0,25 L. Depois divida: 0,5 / 0,25 = 2."
+          }
+        },
+        {
+          "titulo": "Diluir, concentrar e o limite da saturação",
+          "narracao": "Com a divisão na cabeça, dá para entender três situações. A primeira é a diluição. Quando você coloca mais água num suco forte, o soluto continua todo lá. Nenhuma partícula saiu. O que mudou foi o volume. Como o mesmo soluto agora está espalhado em mais líquido, a concentração cai. Se o volume dobra, a concentração cai pela metade. A segunda situação é o contrário. Se a água evapora, o volume diminui, o soluto fica, e a solução se concentra. É assim que se tira sal da água do mar nas salinas. A terceira é o limite. A água não dissolve soluto para sempre. Chega uma hora em que ela não aguenta mais, e o que você puser a mais vai parar no fundo. A solução ficou saturada. A partir daí, a concentração para de subir, por mais soluto que você jogue. Cada substância tem o seu limite.",
+          "resumo": [
+            "Na diluição, o soluto se conserva e a concentração diminui.",
+            "Evaporar o solvente concentra a solução.",
+            "Na solução saturada, a concentração não aumenta mais."
+          ],
+          "formula": {
+            "expressao": "M₁ · V₁ = M₂ · V₂",
+            "legenda": "Diluição: a quantidade de soluto é a mesma antes (1) e depois (2) de acrescentar solvente"
+          },
+          "exemplo": "0,5 L de solução 2 mol/L são diluídos até 2 L. A quantidade de soluto é 2 · 0,5 = 1 mol. Depois: M₂ = 1 / 2 = 0,5 mol/L.",
+          "pare_e_pense": {
+            "pergunta": "Você põe três colheres de açúcar num copo de café e, mesmo mexendo, sobra açúcar no fundo. O que isso indica?",
+            "resposta": "Que a solução ficou saturada: o café já dissolveu todo o açúcar que conseguia naquela temperatura. O excesso fica no fundo."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, quero o seu palpite. Você vai controlar duas coisas num béquer: a quantidade de soluto e o volume da solução. Um medidor ao lado mostra a concentração. Leia as três perguntas e marque o que você acha que vai acontecer. Pense na divisão que você acabou de ouvir. Errar a previsão não tira ponto. O que importa é comparar depois com o que você observou.",
+      "perguntas": [
+        {
+          "pergunta": "Mantendo o volume, você dobra a quantidade de soluto. O que acontece com a concentração?",
+          "opcoes": [
+            "Continua a mesma",
+            "Dobra",
+            "Cai pela metade"
+          ],
+          "conferir": "Com Ver valores marcado, leve a Quantidade de Soluto de 0,500 mol para 1,000 mol e leia a Concentração da Solução."
+        },
+        {
+          "pergunta": "Mantendo o soluto, você dobra o volume da solução. O que acontece com a concentração?",
+          "opcoes": [
+            "Dobra",
+            "Continua a mesma",
+            "Cai pela metade"
+          ],
+          "conferir": "Leve o Volume da Solução de 0,500 L para 1,000 L, sem mexer no soluto, e leia a concentração."
+        },
+        {
+          "pergunta": "Dá para aumentar a concentração de qualquer soluto sem limite, bastando colocar mais?",
+          "opcoes": [
+            "Sim, sempre",
+            "Não, existe um limite",
+            "Só se a água for retirada"
+          ],
+          "conferir": "Troque o Soluto para Permanganato de potássio, aumente a Quantidade de Soluto e veja se aparece algum aviso no béquer."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula. À esquerda ficam dois controles deslizantes: Quantidade de Soluto e Volume da Solução. No meio, o béquer. À direita, a barra Concentração da Solução, com uma seta que sobe e desce. Embaixo, você escolhe o soluto. Siga os passos na ordem, repare na cor do líquido e nos números, e anote tudo com as suas palavras. Tente prever cada valor antes de olhar.",
+      "preparo": [
+        "Abra o simulador Molaridade, que tem uma única tela.",
+        "Marque a caixa Ver valores, embaixo, para aparecerem os números.",
+        "Em Soluto, deixe selecionado Suco em pó.",
+        "Confira os valores iniciais: 0,500 mol de soluto, 0,500 L de solução e concentração de 1,000 M (M quer dizer mol por litro)."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste o controle Quantidade de Soluto até o topo, em 1,000 mol, sem mexer no volume.",
+          "observe": "Veja a cor do líquido no béquer e o valor apontado pela seta em Concentração da Solução.",
+          "registre": "Qual é a nova concentração? O que aconteceu com ela quando o soluto dobrou?"
+        },
+        {
+          "faca": "Agora arraste o controle Volume da Solução até o topo, em 1,000 L, mantendo 1,000 mol de soluto.",
+          "observe": "Compare a cor do líquido com a do passo anterior e leia a concentração.",
+          "registre": "A quantidade de soluto mudou? Por que a concentração caiu e a cor ficou mais clara?"
+        },
+        {
+          "faca": "Arraste o Volume da Solução até o ponto mais baixo, em 0,200 L, ainda com 1,000 mol de soluto. É como se a água tivesse evaporado.",
+          "observe": "Veja a cor do líquido e o valor da concentração.",
+          "registre": "Que concentração você obteve? Confira com a conta: quantidade de soluto dividida pelo volume."
+        },
+        {
+          "faca": "Deixe o volume em 1,000 L e ajuste o soluto até a concentração ficar bem perto de 0,500 M. Depois, consiga essa mesma concentração com o volume em 0,500 L.",
+          "observe": "Anote quanto soluto foi preciso em cada caso e compare a cor do líquido nas duas soluções.",
+          "registre": "Quanto soluto você usou em cada volume? O que as duas soluções têm de igual e o que têm de diferente?"
+        },
+        {
+          "faca": "Em Soluto, abra a lista e escolha Permanganato de potássio. Deixe o volume em 0,500 L e leve a Quantidade de Soluto até 1,000 mol.",
+          "observe": "Procure o aviso Saturado! no béquer, o que aparece no fundo e em que valor a seta da concentração parou.",
+          "registre": "Pela conta, a concentração deveria chegar a quanto? Em que valor ela parou? Para onde foi o soluto que não dissolveu?"
+        },
+        {
+          "faca": "Ainda com o Permanganato de potássio, vá diminuindo a Quantidade de Soluto bem devagar, até o aviso Saturado! desaparecer.",
+          "observe": "Veja o que acontece com o sólido no fundo do béquer e com a seta da concentração a partir desse ponto.",
+          "registre": "A partir de que quantidade de soluto todo o sólido ficou dissolvido? O que é uma solução saturada?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Suco em pó: soluto, volume e concentração",
+        "colunas": [
+          "Situação",
+          "Quantidade de soluto (mol)",
+          "Volume da solução (L)",
+          "Concentração (mol/L)"
+        ],
+        "linhas": [
+          "Início",
+          "Soluto dobrado",
+          "Soluto e volume dobrados",
+          "Volume mínimo"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para um lugar onde errar a concentração é coisa séria: o hospital. O soro fisiológico é uma solução de sal de cozinha em água, com uma concentração bem definida. Use a divisão que você testou no simulador para fazer as contas de quem prepara esse soro. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "O soro fisiológico contém 9 g de cloreto de sódio (NaCl, o sal de cozinha) em cada litro de solução. A massa de 1 mol de NaCl é 58,5 g.",
+      "tarefas": [
+        "Calcule a concentração do soro fisiológico em mol por litro.",
+        "Calcule a massa de NaCl necessária para preparar 250 mL de soro fisiológico.",
+        "Por engano, um estagiário dissolveu 18 g de NaCl para fazer 1 L de solução. Sem acrescentar nem retirar sal, como ele pode transformar essa solução em soro fisiológico? Justifique."
+      ],
+      "dica": "Primeiro transforme gramas em mols, dividindo pela massa de 1 mol. Na última tarefa, pense no que acontece com a concentração quando o volume dobra.",
+      "resposta_esperada": "Quantidade de soluto em 1 L: n = 9 / 58,5 ≈ 0,154 mol. Concentração: M = 0,154 / 1 ≈ 0,15 mol/L. Para 250 mL (0,25 L), basta um quarto do sal de 1 L: 9 · 0,25 = 2,25 g de NaCl (ou 0,154 · 0,25 ≈ 0,038 mol). A solução do estagiário tem 18 g por litro, o dobro da concentração correta. Como a quantidade de soluto não muda na diluição, ele deve acrescentar água até o volume dobrar, completando 2 L: 18 g em 2 L correspondem a 9 g por litro, a concentração do soro fisiológico."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre soluções e concentração. Faça as contas no caderno, responda com calma e leia o comentário de cada uma, inclusive das que você acertar.",
+      "questoes": [
+        {
+          "enunciado": "A concentração em mol por litro (molaridade) de uma solução é calculada:",
+          "alternativas": [
+            "multiplicando a quantidade de soluto pelo volume da solução",
+            "dividindo o volume da solução pela quantidade de soluto",
+            "dividindo a quantidade de soluto, em mol, pelo volume da solução, em litros",
+            "somando a quantidade de soluto com o volume de solvente"
+          ],
+          "correta": 2,
+          "comentario": "Molaridade é a quantidade de soluto, em mol, dividida pelo volume da solução, em litros: M = n / V. Inverter a divisão é o erro mais comum; lembre que a unidade, mol por litro, já mostra a ordem da conta.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Ao acrescentar água a um copo de suco muito forte, a quantidade de soluto e a concentração, respectivamente:",
+          "alternativas": [
+            "não muda e diminui",
+            "diminui e diminui",
+            "não muda e não muda",
+            "aumenta e diminui"
+          ],
+          "correta": 0,
+          "comentario": "Na diluição, nenhuma partícula de soluto sai do copo: a quantidade de soluto é a mesma. Como o volume aumenta, o mesmo soluto fica mais espalhado e a concentração diminui. Achar que o soluto diminui é confundir quantidade com concentração.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma solução contém 0,8 mol de soluto em 400 mL de solução. Sua concentração é:",
+          "alternativas": [
+            "0,32 mol/L",
+            "0,5 mol/L",
+            "0,002 mol/L",
+            "2 mol/L"
+          ],
+          "correta": 3,
+          "comentario": "Converta o volume: 400 mL = 0,4 L. Depois divida: M = 0,8 / 0,4 = 2 mol/L. Quem multiplica chega a 0,32; quem inverte a divisão chega a 0,5; quem esquece de converter os mililitros chega a 0,002.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "200 mL de uma solução de concentração 3 mol/L recebem água até o volume chegar a 600 mL. A nova concentração é:",
+          "alternativas": [
+            "9 mol/L",
+            "1 mol/L",
+            "1,5 mol/L",
+            "0,6 mol/L"
+          ],
+          "correta": 1,
+          "comentario": "A quantidade de soluto se conserva: n = 3 · 0,2 = 0,6 mol. No novo volume: M = 0,6 / 0,6 = 1 mol/L. O volume triplicou, então a concentração caiu para um terço. O valor 0,6 é a quantidade de soluto em mol, não a concentração.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, com Permanganato de potássio, o aviso Saturado! aparece e a concentração para de subir, mesmo aumentando a quantidade de soluto. Isso acontece porque:",
+          "alternativas": [
+            "o simulador não consegue mostrar valores maiores",
+            "o soluto acrescentado evapora junto com a água",
+            "o volume da solução aumenta sozinho e compensa o soluto",
+            "a solução já dissolveu o máximo possível, e o soluto a mais fica sólido no fundo"
+          ],
+          "correta": 3,
+          "comentario": "Cada soluto tem um limite de solubilidade. Atingido esse limite, a solução está saturada: o soluto extra não se dissolve e se acumula no fundo, sem entrar na conta da concentração. Com o Suco em pó, a mesma barra chegou a valores bem maiores.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder à pergunta da aula. O que faz uma solução ser forte ou fraca? Não é só o soluto, nem só a água. É a relação entre os dois. Concentração é a quantidade de soluto dividida pelo volume da solução. Mais soluto no mesmo volume, concentra. Mais volume com o mesmo soluto, dilui. E existe um limite: na solução saturada, o soluto a mais fica no fundo e a concentração não sobe. É essa conta que garante o soro certo no hospital e o cloro certo na piscina. Agora registre a sua investigação. Compare as previsões com o que você observou e escreva, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Concentração é a quantidade de soluto dividida pelo volume da solução; em mol por litro, chama-se molaridade.",
+        "Diluir aumenta o volume sem mudar a quantidade de soluto, por isso a concentração diminui.",
+        "Toda solução tem um limite: depois de saturada, o soluto a mais não se dissolve."
+      ],
+      "star": {
+        "situacao": "Que situação do dia a dia motivou a investigação desta aula?",
+        "tarefa": "Que pergunta sobre soluções você precisava responder?",
+        "acao": "O que você mudou no simulador? Cite pelo menos dois testes com o soluto e com o volume.",
+        "resultado": "O que aconteceu com a cor e com o valor da concentração em cada teste? O que mostrou o aviso Saturado!?",
+        "aprendizado": "O que você aprendeu sobre concentração e onde isso é importante fora da escola?"
+      },
+      "para_casa": "Procure em casa três rótulos que informem concentração (água sanitária, álcool, vinagre, soro, suco concentrado). Anote o valor e a unidade de cada um e explique, em duas linhas, o que um desses números quer dizer."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe marcada a caixa Ver valores.",
+      "Se houver poucos computadores, organize duplas ou projete o simulador e conduza os passos com a turma.",
+      "Retome a ideia de mol como unidade de contagem e a conversão de mililitros para litros."
+    ],
+    "durante": [
+      "Peça que os alunos calculem a concentração no caderno antes de conferir o valor na barra do simulador.",
+      "No passo 4, destaque que soluções com quantidades diferentes de soluto podem ter a mesma concentração e a mesma cor.",
+      "No passo 5, pergunte por que o valor calculado não bate com o valor mostrado quando aparece o aviso Saturado!."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Confundir quantidade de soluto com concentração, como se mais soluto sempre significasse solução mais concentrada.",
+        "como_intervir": "Refaça o passo 4: 0,500 mol em 1 L e 0,250 mol em 0,5 L têm a mesma concentração e a mesma cor."
+      },
+      {
+        "erro": "Achar que, ao diluir, parte do soluto desaparece.",
+        "como_intervir": "No passo 2, peça que leiam o valor do soluto antes e depois de aumentar o volume: ele continua em 1,000 mol."
+      },
+      {
+        "erro": "Usar o volume em mililitros diretamente na fórmula.",
+        "como_intervir": "Mostre que o simulador trabalha em litros e resolva um exemplo convertendo 250 mL para 0,25 L antes de dividir."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme trios (quem opera os controles, quem calcula, quem registra) e faça rodízio. Sem internet para todos, projete o simulador e peça que a turma calcule cada concentração antes de você revelar o valor. Sem nenhum equipamento, prepare três copos transparentes com a mesma quantidade de suco em pó e volumes diferentes de água, e outros três com o mesmo volume e quantidades diferentes de pó; compare as cores. Os áudios e os registros funcionam sem internet.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Interpretação de dados e gráficos"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Conceito de concentração",
+        "iniciante": "Associa concentração apenas à quantidade de soluto ou apenas à cor.",
+        "proficiente": "Explica a concentração como relação entre soluto e volume da solução.",
+        "avancado": "Prevê corretamente o efeito de mudar soluto, volume ou os dois e explica a saturação."
+      },
+      {
+        "criterio": "Cálculos de molaridade e diluição",
+        "iniciante": "Faz a divisão com apoio e se confunde com as unidades.",
+        "proficiente": "Calcula a molaridade com conversão de unidades e resolve diluições simples.",
+        "avancado": "Resolve o desafio completo, passando de gramas para mol e justificando a correção por diluição."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve as mudanças de cor sem citar valores.",
+        "proficiente": "Usa os valores de soluto, volume e concentração para justificar uma conclusão.",
+        "avancado": "Compara o valor calculado com o valor mostrado e explica a diferença no caso da solução saturada."
+      }
+    ]
+  }
+}

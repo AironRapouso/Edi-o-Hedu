@@ -1,0 +1,346 @@
+{
+  "id": "mat-02",
+  "lab": "matematica",
+  "numero": 2,
+  "titulo": "A matemática por trás das trajetórias",
+  "objeto": "Função quadrática",
+  "resumo": "Três números, uma curva: mexa nos coeficientes a, b e c e descubra como cada um molda a parábola de um arremesso.",
+  "bncc": [
+    "EM13MAT502"
+  ],
+  "objetivos": [
+    "Reconhecer a função quadrática na forma y = ax² + bx + c e a parábola como seu gráfico.",
+    "Descrever o efeito de cada coeficiente sobre a concavidade, a abertura e a posição da parábola.",
+    "Determinar as raízes de uma função quadrática e interpretá-las em uma trajetória."
+  ],
+  "sim": {
+    "slug": "graphing-quadratics",
+    "nome": "Gráfico de Quadráticas",
+    "tela": "Forma Padrão",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Função quadrática",
+      "definicao": "Função do tipo y = ax² + bx + c, com a diferente de zero. Também chamada de função do segundo grau."
+    },
+    {
+      "termo": "Parábola",
+      "definicao": "Curva simétrica que é o gráfico de toda função quadrática. Tem dois ramos espelhados."
+    },
+    {
+      "termo": "Coeficientes",
+      "definicao": "Os números a, b e c da função. Cada um controla uma característica da parábola."
+    },
+    {
+      "termo": "Concavidade",
+      "definicao": "O lado para onde a parábola abre: para cima quando a é positivo, para baixo quando a é negativo."
+    },
+    {
+      "termo": "Raízes",
+      "definicao": "Valores de x para os quais y vale zero. No gráfico, são os pontos em que a parábola toca o eixo x."
+    },
+    {
+      "termo": "Discriminante (delta)",
+      "definicao": "O número b² − 4ac. Seu sinal indica quantas raízes reais a função tem."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Sabe aquele arremesso de três pontos que sobe, parece parar no ar por um instante e cai certinho na cesta? Agora pensa num chute de falta que passa por cima da barreira. Pensa na água que sai do bebedouro da escola e faz aquele arco antes de cair. E no salto de uma pessoa pulando de uma pedra no rio. São situações bem diferentes, mas o desenho no ar é sempre o mesmo: sobe, faz a curva e desce, com um lado espelhando o outro. Será coincidência? Não é. Essa curva tem nome, parábola, e por trás dela existe uma fórmula com apenas três números. Mude um deles e a curva abre ou fecha. Mude outro e ela sobe ou desce. Mude o terceiro e ela escorrega para o lado. Quem entende esses três números consegue prever onde a bola vai cair antes mesmo de ela sair do chão. Hoje você vai mexer em cada um deles num simulador e ver a curva obedecer. No final, você vai conseguir responder à pergunta que guia esta aula: o que cada número de uma função quadrática faz com a curva que ela desenha?",
+      "pergunta_norteadora": "O que cada número de uma função quadrática faz com a curva que ela desenha?",
+      "contexto": [
+        "Arremesso de basquete: a bola sobe, faz a curva e desce até a cesta.",
+        "Chute de falta: a bola passa por cima da barreira e cai atrás dela.",
+        "Bebedouro: o jato de água desenha um arco antes de cair."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "A fórmula que desenha uma curva",
+          "narracao": "Vamos começar pela fórmula mais simples de todas, em que y é x ao quadrado. Faz a conta comigo. Se x vale um, y vale um. Se x vale dois, y vale quatro. Se x vale três, y vale nove. Agora testa os negativos. Menos dois ao quadrado também dá quatro. Menos três ao quadrado também dá nove. Percebeu? Valores opostos de x chegam na mesma altura. É por isso que a curva tem dois lados iguais, como se houvesse um espelho no meio. Essa curva é a parábola, e toda função com x elevado ao quadrado desenha uma. A forma completa, chamada de forma padrão, é assim: a vezes x ao quadrado, mais b vezes x, mais c. Os números a, b e c são os coeficientes. Só existe uma exigência: o a não pode ser zero, senão o quadrado some e sobra uma reta.",
+          "resumo": [
+            "Função quadrática tem x elevado ao quadrado.",
+            "Seu gráfico é uma parábola, curva com dois lados espelhados.",
+            "Na forma padrão há três coeficientes, a, b e c, e o a não pode ser zero."
+          ],
+          "formula": {
+            "expressao": "y = a · x² + b · x + c",
+            "legenda": "a, b, c: coeficientes (a ≠ 0) · x: variável independente · y: valor da função"
+          },
+          "exemplo": "Em y = x²: para x = −3, −2, −1, 0, 1, 2, 3 temos y = 9, 4, 1, 0, 1, 4, 9. Os valores se repetem dos dois lados do zero.",
+          "pare_e_pense": {
+            "pergunta": "Em y = x², qual é o valor de y para x = −5 e para x = 5?",
+            "resposta": "Nos dois casos, y = 25. Números opostos têm o mesmo quadrado, e é isso que deixa a parábola simétrica."
+          }
+        },
+        {
+          "titulo": "O coeficiente a: para onde a curva abre",
+          "narracao": "Agora o primeiro coeficiente, o a, que multiplica o x ao quadrado. Ele manda em duas coisas. A primeira é o lado para onde a parábola abre, a concavidade. Se o a é positivo, ela abre para cima, como uma tigela. Se o a é negativo, ela abre para baixo, como um arco. É o caso de toda trajetória de bola: sobe, vira e desce. Dá para entender o motivo. Com o a negativo, quanto mais o x se afasta do zero, mais negativo fica o termo ao quadrado, e a curva despenca dos dois lados. A segunda coisa é a abertura. Um a grande, como três, estica a curva para cima e a parábola fica fechada, magrinha. Um a pequeno, como um meio, deixa a parábola aberta, espalhada. O sinal decide o lado. O tamanho decide a largura.",
+          "resumo": [
+            "Com a positivo, a parábola abre para cima; com a negativo, para baixo.",
+            "Quanto maior o tamanho de a, mais fechada é a parábola.",
+            "Trajetórias de objetos lançados têm a negativo."
+          ],
+          "exemplo": "Para x = 2: em y = x², y = 4; em y = 3x², y = 12; em y = −x², y = −4. O 3 estica a curva para cima e o sinal de menos vira a curva para baixo.",
+          "pare_e_pense": {
+            "pergunta": "Entre y = 2x² e y = −5x², qual parábola abre para baixo? E qual é a mais fechada?",
+            "resposta": "A segunda nos dois casos. Ela abre para baixo porque a = −5 é negativo, e é mais fechada porque 5 é maior do que 2."
+          }
+        },
+        {
+          "titulo": "O c, o b e as raízes",
+          "narracao": "Faltam dois coeficientes e os pontos mais procurados da parábola. O c é o mais fácil. Quando x vale zero, os dois primeiros termos somem e sobra só o c. Então o c é a altura em que a curva corta o eixo y. Na trajetória de uma bola, é a altura de onde ela sai. Já o b empurra a curva para os lados, sem mexer no ponto de corte com o eixo y. E as raízes? São os valores de x em que y vale zero, ou seja, onde a parábola toca o eixo x. Para a bola, é onde ela encosta no chão. Uma parábola pode ter duas raízes, uma só ou nenhuma. Quem decide é o discriminante, o famoso delta: b ao quadrado, menos quatro vezes a vezes c. Delta positivo, duas raízes. Delta zero, uma. Delta negativo, nenhuma.",
+          "resumo": [
+            "O c é o ponto em que a parábola corta o eixo y.",
+            "O b desloca a curva para os lados, mantendo o corte no eixo y.",
+            "As raízes são os cortes no eixo x; o sinal do delta diz quantas existem."
+          ],
+          "formula": {
+            "expressao": "Δ = b² − 4 · a · c",
+            "legenda": "Δ > 0: duas raízes reais · Δ = 0: uma raiz real · Δ < 0: nenhuma raiz real"
+          },
+          "exemplo": "Em y = x² − 4: a = 1, b = 0, c = −4. Δ = 0² − 4 · 1 · (−4) = 16, positivo, então há duas raízes. De x² = 4 saem x = −2 e x = 2. A curva corta o eixo y em −4.",
+          "pare_e_pense": {
+            "pergunta": "A função y = x² + 1 tem raízes reais?",
+            "resposta": "Não. Δ = 0² − 4 · 1 · 1 = −4, negativo. Faz sentido: x² nunca é negativo, então x² + 1 vale no mínimo 1 e a curva nunca chega ao eixo x."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, registre o seu palpite. São três perguntas sobre o que acontece com a parábola quando um coeficiente muda. Pense no que você ouviu sobre o a, o c e as raízes e marque uma opção em cada uma. Não precisa ter certeza. Previsão é isso mesmo, uma aposta com motivo. Daqui a pouco a curva na tela vai dizer se você acertou.",
+      "perguntas": [
+        {
+          "pergunta": "Você aumenta o coeficiente a de 1 para 3, sem mexer em b e c. O que acontece com a parábola?",
+          "opcoes": [
+            "Fica mais aberta",
+            "Fica mais fechada",
+            "Sobe inteira, com o mesmo formato"
+          ],
+          "conferir": "Guarde a curva com o botão da câmera, aumente o a e compare a parábola nova com a cópia cinza."
+        },
+        {
+          "pergunta": "A função y = x² + 3 corta o eixo x em quantos pontos?",
+          "opcoes": [
+            "Em dois pontos",
+            "Em um ponto",
+            "Em nenhum ponto"
+          ],
+          "conferir": "Com a caixa Raízes marcada, leve o c até 3 e veja o que aparece sobre o eixo x."
+        },
+        {
+          "pergunta": "Em y = x² + 4, você troca o a de 1 para −1. O que acontece com a parábola?",
+          "opcoes": [
+            "Vira de cabeça para baixo e continua cortando o eixo y no 4",
+            "Vira de cabeça para baixo e passa a cortar o eixo y no −4",
+            "Muda de lado, indo para a esquerda do eixo y"
+          ],
+          "conferir": "Baixe o a de 1 até −1 com a setinha e acompanhe o ponto em que a curva corta o eixo y."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é a sua vez. O simulador está aberto na tela Forma Padrão. Lá no alto fica a equação, com uma setinha para cima e outra para baixo em cada coeficiente. Cada clique muda o número em uma unidade, e a parábola responde na hora. Siga os passos na ordem, mexendo em um coeficiente de cada vez. Anote o que você viu. Se a curva surpreender você, melhor ainda.",
+      "preparo": [
+        "Use a tela Forma Padrão, a segunda da barra de baixo.",
+        "Marque as caixas Raízes e Equações e deixe marcada a caixa Coordenadas.",
+        "Confira se a equação está com a igual a 1, b igual a 0 e c igual a 0.",
+        "O botão amarelo com a câmera guarda uma cópia cinza da curva atual. O botão com a borracha, ao lado, apaga as cópias."
+      ],
+      "passos": [
+        {
+          "faca": "Com y = x² na tela, clique no botão da câmera. Depois aumente o a para 2 e para 3.",
+          "observe": "Compare a parábola laranja com a cópia cinza a cada clique.",
+          "registre": "Quando o a aumenta, a parábola abre ou fecha? O ponto mais baixo saiu do lugar?"
+        },
+        {
+          "faca": "Clique na borracha e volte o a para 1. Clique na câmera, aumente o c até 3 e depois baixe o c até −4.",
+          "observe": "Veja onde a curva corta o eixo y em cada caso e o que a caixa Raízes mostra sobre o eixo x.",
+          "registre": "O formato da curva mudou? O que apareceu no eixo x com c igual a 3? E quais são as raízes com c igual a −4?"
+        },
+        {
+          "faca": "Clique na borracha e leve o c para 4. Agora baixe o a, um clique de cada vez: de 1 para 0 e de 0 para −1.",
+          "observe": "Repare no que a curva vira quando o a vale 0 e para onde ela abre quando o a vale −1.",
+          "registre": "O que aconteceu com a parábola em a igual a 0? E em a igual a −1, onde ela corta o eixo y e quais são as raízes?"
+        },
+        {
+          "faca": "Com y = −x² + 4 na tela, clique na câmera e aumente o b até 3.",
+          "observe": "Acompanhe para que lado a curva se desloca, o ponto em que ela corta o eixo y e as novas raízes.",
+          "registre": "O que o b mudou na parábola? O que ficou igual à cópia cinza?"
+        },
+        {
+          "faca": "Clique na borracha e monte uma trajetória: a igual a −1, b igual a 4 e c igual a 0. Pense no eixo x como o chão.",
+          "observe": "Leia as coordenadas das duas raízes: uma é o ponto de onde a bola sai e a outra é onde ela cai.",
+          "registre": "Em que valor de x a bola sai do chão e em que valor ela volta? Qual é a distância entre esses dois pontos?"
+        },
+        {
+          "faca": "Desafio de pontaria: ajuste os três coeficientes para obter uma parábola que abre para baixo, corta o eixo y no 5 e tem raízes em −1 e 5.",
+          "observe": "Comece pelo a e pelo c, que você já sabe escolher, e depois vá mudando o b até as raízes ficarem no lugar.",
+          "registre": "Qual equação você encontrou? Como decidiu o valor de cada coeficiente?"
+        }
+      ],
+      "tabela": {
+        "titulo": "O que cada função desenha",
+        "colunas": [
+          "Função",
+          "Abre para cima ou para baixo?",
+          "Onde corta o eixo y",
+          "Raízes"
+        ],
+        "linhas": [
+          "y = x² − 4",
+          "y = −x² + 4",
+          "y = −x² + 3x + 4",
+          "y = −x² + 4x"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Agora vamos para o campo. Num treino de futebol, alguém filmou um chute e descobriu a função que descreve o caminho da bola. Com o que você aprendeu sobre os coeficientes e as raízes, dá para saber onde ela cai e se passa por cima de um jogador. Faça as contas no caderno antes de abrir a resposta.",
+      "situacao": "Em um treino, a trajetória de uma bola chutada do chão foi modelada pela função y = −0,05x² + x, em que x é a distância horizontal desde o ponto do chute e y é a altura da bola, ambas em metros.",
+      "tarefas": [
+        "Sem fazer o gráfico, diga para onde abre essa parábola e de que altura a bola sai. Justifique com os coeficientes.",
+        "Calcule a que distância do ponto do chute a bola volta a tocar o chão.",
+        "Um jogador de 1,80 m de altura está parado a 4 m do ponto do chute. A bola passa por cima dele? Justifique com um cálculo."
+      ],
+      "dica": "A bola está no chão quando y vale zero. Coloque o x em evidência para resolver a equação sem precisar da fórmula completa.",
+      "resposta_esperada": "O coeficiente a vale −0,05, negativo, então a parábola abre para baixo, como toda trajetória. O c vale 0, então a bola sai da altura zero, do chão. Para achar onde ela cai, fazemos y = 0: −0,05x² + x = 0, ou x · (−0,05x + 1) = 0. As raízes são x = 0, o ponto do chute, e x = 1 / 0,05 = 20. A bola toca o chão a 20 m do chute. Para x = 4: y = −0,05 · 16 + 4 = −0,8 + 4 = 3,2 m. Como 3,2 m é maior que 1,80 m, a bola passa por cima do jogador com folga."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões sobre parábolas, coeficientes e raízes. Faça as contas com calma e leia o comentário de cada questão, inclusive das que você acertar. É ali que o raciocínio aparece completo.",
+      "questoes": [
+        {
+          "enunciado": "O gráfico de uma função quadrática, do tipo y = ax² + bx + c com a diferente de zero, é sempre:",
+          "alternativas": [
+            "uma reta inclinada",
+            "uma parábola",
+            "uma circunferência",
+            "uma reta horizontal"
+          ],
+          "correta": 1,
+          "comentario": "O termo com x ao quadrado faz o gráfico ser uma parábola, curva com dois lados espelhados. Reta é o gráfico da função afim, que aparece quando o a vale zero, como você viu no simulador.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Sobre a parábola da função y = −2x² + 3x + 1, é correto afirmar que ela:",
+          "alternativas": [
+            "abre para cima e corta o eixo y no 1",
+            "abre para baixo e corta o eixo y no 3",
+            "abre para cima e corta o eixo y no −2",
+            "abre para baixo e corta o eixo y no 1"
+          ],
+          "correta": 3,
+          "comentario": "O a vale −2, negativo, então a parábola abre para baixo. O corte no eixo y é o c, que vale 1, pois é o valor de y quando x vale zero. Quem marca 3 confundiu o c com o b.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "As raízes da função y = x² − 5x + 6 são:",
+          "alternativas": [
+            "2 e 3",
+            "−2 e −3",
+            "1 e 6",
+            "5 e 6"
+          ],
+          "correta": 0,
+          "comentario": "Δ = (−5)² − 4 · 1 · 6 = 25 − 24 = 1. Então x = (5 + 1) / 2 = 3 ou x = (5 − 1) / 2 = 2. Conferindo: 2² − 5 · 2 + 6 = 0. Quem marca −2 e −3 errou o sinal de −b na fórmula.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Quantas vezes a parábola da função y = x² + 2x + 5 corta o eixo x?",
+          "alternativas": [
+            "Duas vezes, pois toda parábola tem duas raízes",
+            "Uma vez, no ponto de abscissa 5",
+            "Nenhuma vez, pois o discriminante é negativo",
+            "Uma vez, pois o discriminante é zero"
+          ],
+          "correta": 2,
+          "comentario": "Δ = 2² − 4 · 1 · 5 = 4 − 20 = −16. Com delta negativo não há raízes reais: a parábola abre para cima e fica inteira acima do eixo x. O 5 é o corte no eixo y, não no eixo x.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "A trajetória de uma bola lançada do chão é descrita por y = −x² + 4x, com x e y em metros. A que distância do ponto de lançamento a bola volta ao chão?",
+          "alternativas": [
+            "2 m",
+            "4 m",
+            "8 m",
+            "16 m"
+          ],
+          "correta": 1,
+          "comentario": "No chão, y = 0: −x² + 4x = 0, ou x · (−x + 4) = 0. As raízes são 0, o lançamento, e 4, a queda. A bola cai a 4 m. Quem marca 2 m encontrou o meio do caminho, onde a bola está no ponto mais alto.",
+          "nivel": "aplicar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e você já sabe responder à pergunta da aula. O que cada número de uma função quadrática faz com a curva? O a decide para onde a parábola abre e se ela é fechada ou aberta. O c marca a altura em que ela corta o eixo y. O b empurra a curva para os lados. E as raízes mostram onde ela toca o eixo x, o chão da trajetória. É por isso que o arremesso, o chute e o jato do bebedouro têm o mesmo desenho: todos seguem uma função quadrática com o a negativo. Agora registre a sua investigação. Compare as suas previsões com o que a curva mostrou e escreva o que aprendeu.",
+      "ideias": [
+        "O gráfico de y = ax² + bx + c é uma parábola: o sinal de a define a concavidade e o tamanho de a define a abertura.",
+        "O c é o corte no eixo y, e o b desloca a curva para os lados sem mudar esse corte.",
+        "As raízes são os cortes no eixo x; o sinal do delta diz se existem duas, uma ou nenhuma."
+      ],
+      "star": {
+        "situacao": "Que tipo de curva e de movimento você investigou nesta aula?",
+        "tarefa": "Que pergunta sobre os coeficientes da função quadrática você precisava responder?",
+        "acao": "Que coeficientes você mudou no simulador e em que ordem? Cite pelo menos dois testes.",
+        "resultado": "O que aconteceu com a parábola e com as raízes em cada mudança?",
+        "aprendizado": "O que você aprendeu e em que situação do seu dia a dia aparece uma trajetória em forma de parábola?"
+      },
+      "para_casa": "Observe um lançamento de verdade: uma bola arremessada, o jato de uma mangueira ou de um bebedouro. Desenhe a trajetória no caderno, marque de onde ela sai e onde ela cai e responda: o coeficiente a dessa curva é positivo ou negativo? Por quê?"
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe aberta a tela Forma Padrão, a segunda, com as caixas Raízes e Equações marcadas.",
+      "Retome o cálculo de potências com base negativa e a resolução de equações do segundo grau.",
+      "Esta aula trata de coeficientes e raízes. O vértice e os problemas de máximo e mínimo ficam para a aula seguinte, que usa outra tela do mesmo simulador."
+    ],
+    "durante": [
+      "Na etapa de hipóteses, peça que os alunos justifiquem a segunda previsão com uma conta simples: x² + 3 pode valer zero?",
+      "No passo 3, pare a turma no a igual a 0 e pergunte por que a curva virou reta.",
+      "No passo 6, deixe os alunos tentarem por ajuste e só depois mostre a conferência algébrica: −(x + 1)(x − 5) = −x² + 4x + 5."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que um a maior deixa a parábola mais aberta.",
+        "como_intervir": "Refaça o passo 1 com a cópia cinza e peça que calculem y para x = 2 com a igual a 1 e com a igual a 3."
+      },
+      {
+        "erro": "Confundir o c com uma raiz, dizendo que a curva corta o eixo x no valor de c.",
+        "como_intervir": "No passo 2, peça que apontem na tela o corte no eixo y e as raízes e digam qual deles muda quando o c muda uma unidade."
+      },
+      {
+        "erro": "Acreditar que toda função quadrática tem duas raízes.",
+        "como_intervir": "Monte y = x² + 3 com a caixa Raízes marcada, mostre o aviso Sem Raízes Reais e calcule o delta com a turma."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, forme duplas ou trios, com um aluno operando as setinhas e os outros registrando. Sem internet para todos, projete o simulador e faça a experimentação coletiva, ou use papel quadriculado: cada grupo monta a tabela de valores e desenha duas das funções da tabela. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Papel dos coeficientes",
+        "iniciante": "Reconhece a parábola, mas não associa os coeficientes às mudanças na curva.",
+        "proficiente": "Explica o efeito de a e de c sobre a concavidade e o corte no eixo y.",
+        "avancado": "Explica os três coeficientes e monta uma parábola com características pedidas."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Muda os coeficientes sem registrar o resultado.",
+        "proficiente": "Registra concavidade, corte no eixo y e raízes de cada função.",
+        "avancado": "Compara as curvas guardadas e justifica as mudanças com a equação."
+      },
+      {
+        "criterio": "Raízes e interpretação da trajetória",
+        "iniciante": "Calcula as raízes com erros de sinal ou sem interpretá-las.",
+        "proficiente": "Calcula as raízes e identifica onde a bola sai e onde cai.",
+        "avancado": "Usa a função para decidir uma situação nova, como a bola passar por um obstáculo."
+      }
+    ]
+  }
+}
