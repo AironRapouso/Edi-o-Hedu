@@ -1,1 +1,64 @@
-{"cenas":[{"fala":"Oi.","acoes":[]}]}
+{
+  "tela": 2,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Probabilidade Plinko, na tela Lab. Cada bola que cai bate nos pinos e desvia para a esquerda ou para a direita. Para começar simples, no quadro Linhas eu clico na seta da esquerda e seguro até aparecer um. A Probabilidade Binária fica em zero vírgula cinquenta. Agora eu marco Caminho, clico no ícone da Fração e marco a caixa Ideal.",
+      "acoes": [
+        {"a": "arrastar", "de": [999, 152], "para": [999, 152], "s": 2, "em": 10.5},
+        {"a": "apontar", "x": 1039, "y": 290, "s": 2, "em": 16},
+        {"a": "clicar", "x": 653, "y": 58, "em": 20},
+        {"a": "clicar", "x": 159, "y": 520, "em": 21.6},
+        {"a": "clicar", "x": 1083, "y": 524, "em": 23.6}
+      ]
+    },
+    {
+      "fala": "Primeiro teste. Ao lado do botão verde, eu marco a opção de baixo, a das várias bolas, e clico no botão verde. Com uma linha só, cada bola faz um único desvio. Olha o contador N subindo. Passou de cem, eu clico de novo para pausar. Repara na Fração em cima de cada Bin: as duas ficam perto de metade, mas não exatamente. O contorno azul do Ideal mostra a metade certinha.",
+      "acoes": [
+        {"a": "clicar", "x": 1037, "y": 70, "em": 3},
+        {"a": "clicar", "x": 974, "y": 54, "em": 6.5},
+        {"a": "apontar", "x": 968, "y": 408, "s": 2, "em": 11.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 15.5},
+        {"a": "apontar", "x": 554, "y": 396, "s": 3, "em": 19.5}
+      ]
+    },
+    {
+      "fala": "Agora eu passo Linhas para dois. Marco a opção de cima, a de uma bola só, e solto uma bola de cada vez. Acompanha a linha vermelha: ela mostra para que lado a bola desviou na primeira linha e na segunda. Cada bola faz dois desvios, um depois do outro. E repara que, para cair no Bin do meio, existe mais de um caminho.",
+      "acoes": [
+        {"a": "clicar", "x": 1078, "y": 152, "em": 1},
+        {"a": "clicar", "x": 1037, "y": 38, "em": 3.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 6.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 9.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 12.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 15.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 18.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 21.5}
+      ]
+    },
+    {
+      "fala": "Agora, muitas bolas. Eu marco a opção das várias bolas e clico no botão verde. Enquanto elas caem, pensa comigo. Para cair no Bin zero, a bola precisa desviar para a esquerda duas vezes seguidas. A chance é meio vezes meio, que dá um quarto. Para o Bin dois, é a mesma conta. Passou de duzentos, eu pauso. Olha as três Frações: as das pontas ficam perto de um quarto, e a do meio, perto de metade. O Bin um ganha porque tem dois caminhos, cada um com um quarto de chance.",
+      "acoes": [
+        {"a": "clicar", "x": 1037, "y": 70, "em": 2},
+        {"a": "clicar", "x": 974, "y": 54, "em": 4.2},
+        {"a": "clicar", "x": 974, "y": 54, "em": 19.5},
+        {"a": "apontar", "x": 340, "y": 396, "s": 1.5, "em": 23},
+        {"a": "apontar", "x": 768, "y": 396, "s": 1.5},
+        {"a": "apontar", "x": 554, "y": 396, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "E se a chance mudar? Eu arrasto o controle da Probabilidade Binária até zero vírgula oitenta. Agora cada desvio tem oitenta por cento de chance de ir para a direita. Eu solto mais de duzentas bolas. Olha para que lado elas vão: quase todas para a direita. A Fração do Bin dois fica perto de zero vírgula sessenta e quatro, que é zero vírgula oito vezes zero vírgula oito.",
+      "acoes": [
+        {"a": "arrastar", "de": [1039, 350], "para": [1094, 350], "s": 1.2, "em": 2.5},
+        {"a": "clicar", "x": 974, "y": 54, "em": 11.5},
+        {"a": "apontar", "x": 768, "y": 396, "s": 3, "em": 20},
+        {"a": "clicar", "x": 974, "y": 54, "em": 27}
+      ]
+    },
+    {
+      "fala": "Agora é com você. Repita esses testes, sempre calculando no papel antes de soltar as bolas. Depois passe Linhas para três e descubra: com zero vírgula oitenta em cada desvio, qual é a chance de três desvios seguidos para a direita? Registre as suas contas e as Frações do simulador.",
+      "acoes": [
+        {"a": "clicar", "x": 1078, "y": 152, "em": 8}
+      ]
+    }
+  ]
+}

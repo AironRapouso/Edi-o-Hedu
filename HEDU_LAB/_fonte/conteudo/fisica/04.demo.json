@@ -26,18 +26,18 @@
         {"a": "esperar", "s": 0.8},
         {"a": "arrastar", "de": [214, 627], "para": [285, 627], "s": 1.2},
         {"a": "apontar", "x": 640, "y": 152, "s": 3, "em": 8},
-        {"a": "arrastar", "de": [270, 627], "para": [214, 627], "s": 1.2, "em": 13}
+        {"a": "arrastar", "de": [270, 627], "para": [209, 627], "s": 1.2, "em": 13}
       ]
     },
     {
-      "fala": "Hora de medir. Eu volto para Normal, espero a onda ocupar a corda inteira e clico na pausa. Uma crista está bem no zero da régua, junto do oscilador. A crista seguinte está um pouco depois do quatro. Esse é o comprimento de onda.",
+      "fala": "Hora de medir. Eu volto para Normal, espero a onda ocupar a corda inteira e clico na pausa. Uma crista está bem no zero da régua, junto do oscilador. A crista seguinte está um pouco depois do quatro. Essa distância é o comprimento de onda: perto de quatro vírgula dois centímetros.",
       "acoes": [
         {"a": "esperar", "s": 1},
         {"a": "clicar", "x": 677, "y": 462},
-        {"a": "esperar", "s": 4},
+        {"a": "esperar", "s": 4.4},
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "apontar", "x": 251, "y": 152, "s": 2.5, "em": 9.5},
-        {"a": "apontar", "x": 695, "y": 152, "s": 3, "em": 13}
+        {"a": "apontar", "x": 702, "y": 152, "s": 3, "em": 13}
       ]
     },
     {
@@ -45,7 +45,7 @@
       "acoes": [
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "arrastar", "de": [404, 627], "para": [490, 627], "s": 1.2},
-        {"a": "esperar", "s": 7},
+        {"a": "esperar", "s": 7.3},
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "apontar", "x": 251, "y": 152, "s": 2},
         {"a": "apontar", "x": 476, "y": 152, "s": 3}
@@ -57,7 +57,7 @@
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "arrastar", "de": [476, 627], "para": [404, 627], "s": 1.2},
         {"a": "arrastar", "de": [880, 627], "para": [808, 627], "s": 1.2, "em": 5.5},
-        {"a": "esperar", "s": 6},
+        {"a": "esperar", "s": 6.6},
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "apontar", "x": 640, "y": 152, "s": 2.5}
       ]

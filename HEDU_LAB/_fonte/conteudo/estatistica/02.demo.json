@@ -1,1 +1,7 @@
-{"tela": 3, "cenas": [{"fala": "Tela inicial.", "acoes": []}]}
+{"tela": 3, "cenas": [
+{"fala": "a", "acoes": [{"a":"clicar","x":1011,"y":382},{"a":"clicar","x":1011,"y":418},{"a":"clicar","x":1065,"y":184}]},
+{"fala": "a", "acoes": [{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5}]},
+{"fala": "a", "acoes": [{"a":"arrastar","de":[686,540],"para":[967,540],"s":2},{"a":"esperar","s":1}]},
+{"fala": "a", "acoes": [{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5},{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5}]},
+{"fala": "a", "acoes": [{"a":"clicar","x":124,"y":142},{"a":"esperar","s":1}]}
+]}

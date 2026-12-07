@@ -1,1 +1,6 @@
-{"tela": 1, "cenas": [{"fala": "Tela inicial.", "acoes": []}]}
+{"tela": 1, "cenas": [
+{"fala": "a", "acoes": [{"a":"clicar","x":967,"y":70},{"a":"esperar","s":5.5}]},
+{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]},
+{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]},
+{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]}
+]}

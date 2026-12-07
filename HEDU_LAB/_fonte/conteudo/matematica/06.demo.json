@@ -2,12 +2,13 @@
  "tela": 1,
  "cenas": [
   {
-   "fala": "a",
+   "fala": "Este é o simulador Tour Trigonométrico. Ele tem uma tela só. No centro, o círculo com um ponto vermelho. À esquerda, o painel Valores. Embaixo, o gráfico. No painel da direita, eu marco Ângulos especiais, Rótulos e Grade, e seleciono sen. No painel Valores, a opção graus já está selecionada.",
    "acoes": [
     {
      "a": "clicar",
      "x": 993,
-     "y": 186
+     "y": 186,
+     "em": 10
     },
     {
      "a": "clicar",
@@ -22,12 +23,20 @@
     {
      "a": "clicar",
      "x": 993,
-     "y": 90
+     "y": 90,
+     "em": 15
+    },
+    {
+     "a": "apontar",
+     "x": 225,
+     "y": 297,
+     "s": 2,
+     "em": 17.5
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "O ponto vermelho começa no ângulo zero. Eu arrasto ele pela borda do círculo, no sentido anti-horário, até o painel mostrar trinta graus. Olha as coordenadas do ponto e a linha do seno: o seno de trinta graus vale um meio. É a altura do ponto, a seta verde vertical. No gráfico de baixo, outro ponto vermelho acompanhou.",
    "acoes": [
     {
      "a": "arrastar",
@@ -39,41 +48,101 @@
       790,
       145
      ],
-     "s": 1.2,
+     "s": 2.5,
      "via": [
+      [
+       812,
+       216
+      ],
+      [
+       810,
+       201
+      ],
       [
        807,
        186
+      ],
+      [
+       803,
+       172
+      ],
+      [
+       797,
+       158
       ]
-     ]
+     ],
+     "em": 3.5
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 325,
+     "y": 180,
+     "s": 2,
+     "em": 9.5
+    },
+    {
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 12.5
+    },
+    {
+     "a": "apontar",
+     "x": 800,
+     "y": 190,
+     "s": 2,
+     "em": 17
+    },
+    {
+     "a": "apontar",
+     "x": 672,
+     "y": 512,
+     "s": 2.5,
+     "em": 20.5
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Sem mover o ponto, eu seleciono cos. A seta agora é azul e horizontal, e o painel mostra raiz de três sobre dois, mais ou menos zero vírgula oitenta e sete. Compara com as coordenadas: o cosseno é igual a qual delas? Anota aí.",
    "acoes": [
     {
      "a": "clicar",
      "x": 993,
-     "y": 51
+     "y": 51,
+     "em": 2
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 715,
+     "y": 243,
+     "s": 2,
+     "em": 4.5
+    },
+    {
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 3,
+     "em": 8
+    },
+    {
+     "a": "apontar",
+     "x": 325,
+     "y": 180,
+     "s": 3,
+     "em": 14.5
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Eu volto para sen e arrasto o ponto até cento e cinquenta graus. O seno é um meio de novo, igual ao de trinta. O ponto está na mesma altura, só que do outro lado. Agora eu seleciono cos, com o ponto parado. Olha: o cosseno ficou negativo. Por que será? Repara para que lado a seta azul aponta.",
    "acoes": [
     {
      "a": "clicar",
      "x": 993,
-     "y": 90
+     "y": 90,
+     "em": 0.8
     },
     {
      "a": "arrastar",
@@ -85,7 +154,7 @@
       492,
       145
      ],
-     "s": 2.5,
+     "s": 3,
      "via": [
       [
        763,
@@ -115,30 +184,40 @@
        519,
        109
       ]
-     ]
+     ],
+     "em": 2.5
     },
     {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 3,
+     "em": 7.5
+    },
     {
      "a": "clicar",
      "x": 993,
-     "y": 51
+     "y": 51,
+     "em": 14.5
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 17
+    },
+    {
+     "a": "apontar",
+     "x": 565,
+     "y": 243,
+     "s": 2.5,
+     "em": 21
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Agora as paradas nos eixos. Eu levo o ponto até cento e oitenta graus. As coordenadas são menos um e zero, e o cosseno vale menos um, o menor valor possível. Seleciono sen e sigo até duzentos e setenta graus. O ponto está lá embaixo, e o seno vale menos um. As paradas em zero e noventa graus ficam para você completar a tabela.",
    "acoes": [
     {
      "a": "arrastar",
@@ -150,27 +229,50 @@
       469,
       231
      ],
-     "s": 1,
+     "s": 1.2,
      "via": [
+      [
+       485,
+       158
+      ],
+      [
+       479,
+       172
+      ],
       [
        475,
        186
+      ],
+      [
+       472,
+       201
+      ],
+      [
+       470,
+       216
       ]
-     ]
+     ],
+     "em": 2.5
     },
     {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
+     "a": "apontar",
+     "x": 325,
+     "y": 180,
+     "s": 2,
+     "em": 6.5
+    },
+    {
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 9.5
+    },
     {
      "a": "clicar",
      "x": 993,
-     "y": 90
+     "y": 90,
+     "em": 13.5
     },
     {
      "a": "arrastar",
@@ -182,7 +284,7 @@
       641,
       403
      ],
-     "s": 2,
+     "s": 2.5,
      "via": [
       [
        475,
@@ -204,16 +306,20 @@
        596,
        397
       ]
-     ]
+     ],
+     "em": 15
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 20.5
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Continuo girando no sentido anti-horário, passando de trezentos e sessenta, até o painel mostrar trezentos e noventa graus. É uma volta inteira mais trinta. E o seno? Um meio, igual ao de trinta graus. Olha o gráfico de baixo: o ponto vermelho está na segunda subida da onda, na mesma altura de antes. A onda se repete a cada volta.",
    "acoes": [
     {
      "a": "arrastar",
@@ -225,7 +331,7 @@
       790,
       145
      ],
-     "s": 3,
+     "s": 4,
      "via": [
       [
        686,
@@ -255,21 +361,40 @@
        807,
        186
       ]
-     ]
+     ],
+     "em": 1.5
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 280,
+     "y": 108,
+     "s": 2.5,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 12
+    },
+    {
+     "a": "apontar",
+     "x": 906,
+     "y": 512,
+     "s": 4,
+     "em": 16.5
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Por último, a tangente. Eu seleciono tan e avanço até quatrocentos e cinco graus, uma volta mais quarenta e cinco. A tangente vale um, porque x e y são iguais nesse ponto. Agora é com você: avance até quatrocentos e cinquenta graus, veja o que o painel mostra para a tangente e descubra o porquê. Repita os testes e registre o que observar.",
    "acoes": [
     {
      "a": "clicar",
      "x": 993,
-     "y": 130
+     "y": 130,
+     "em": 2.5
     },
     {
      "a": "arrastar",
@@ -281,43 +406,32 @@
       763,
       109
      ],
-     "s": 1,
-     "via": []
-    },
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "arrastar",
-     "de": [
-      763,
-      109
-     ],
-     "para": [
-      641,
-      59
-     ],
-     "s": 1,
+     "s": 1.2,
      "via": [
       [
-       727,
-       82
+       782,
+       132
       ],
       [
-       686,
-       65
+       773,
+       120
       ]
-     ]
+     ],
+     "em": 4.5
     },
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 310,
+     "y": 240,
+     "s": 2.5,
+     "em": 10.5
+    },
+    {
+     "a": "apontar",
+     "x": 325,
+     "y": 180,
+     "s": 2.5,
+     "em": 13.5
     }
    ]
   }
