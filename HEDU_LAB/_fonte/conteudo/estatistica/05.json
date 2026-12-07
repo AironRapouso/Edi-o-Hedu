@@ -47,10 +47,10 @@
   ],
   "etapas": {
     "problematizacao": {
-      "narracao": "Olha que dado curioso. Nos meses em que mais se vende sorvete, também acontecem mais afogamentos. Os dois números sobem juntos e descem juntos. Então sorvete causa afogamento? Dá vontade de rir, né? Claro que não. Mas os dois números andam juntos mesmo, e isso pede uma explicação. Agora pega outro caso. Quem estuda mais horas costuma tirar notas maiores. Aqui a ligação parece fazer sentido. E mais um: pessoas mais altas costumam calçar números maiores. Em todos esses exemplos tem duas variáveis, ou seja, duas características que mudam de um caso para outro. E tem uma tendência de as duas mudarem juntas. O nome disso é correlação. Só que ficam várias perguntas no ar. Como saber se duas variáveis estão ligadas de verdade ou se é só impressão? Dá para medir a força dessa ligação com um número? E, se uma sobe junto com a outra, isso quer dizer que uma provoca a outra? Hoje você vai investigar tudo isso colocando pontos num gráfico e explorando dados reais, como a temperatura de cidades e a altura de pessoas. E no final vai responder à pergunta que guia esta aula: como medir se duas variáveis andam juntas, e o que essa medida permite concluir?",
+      "narracao": "Tem um exemplo clássico das aulas de estatística. Imagina que alguém compara, mês a mês, a venda de sorvetes e o número de afogamentos, e percebe que os dois sobem juntos e descem juntos. Então sorvete causa afogamento? Dá vontade de rir, né? Claro que não. Mas, se dois números andam juntos, isso pede uma explicação. Agora pega outro caso. Quem estuda mais horas costuma tirar notas maiores. Aqui a ligação parece fazer sentido. E mais um: pessoas mais altas costumam calçar números maiores. Em todos esses exemplos tem duas variáveis, ou seja, duas características que mudam de um caso para outro. E tem uma tendência de as duas mudarem juntas. O nome disso é correlação. Só que ficam várias perguntas no ar. Como saber se duas variáveis estão ligadas de verdade ou se é só impressão? Dá para medir a força dessa ligação com um número? E, se uma sobe junto com a outra, isso quer dizer que uma provoca a outra? Hoje você vai investigar tudo isso colocando pontos num gráfico e explorando dados reais, como a temperatura de cidades e a altura de pessoas. E no final vai responder à pergunta que guia esta aula: como medir se duas variáveis andam juntas, e o que essa medida permite concluir?",
       "pergunta_norteadora": "Como medir se duas variáveis andam juntas, e o que essa medida permite, ou não permite, concluir?",
       "contexto": [
-        "Sorvete e afogamentos: os dois aumentam nos mesmos meses, mas um não causa o outro.",
+        "Sorvete e afogamentos: exemplo clássico de duas coisas que podem subir juntas sem que uma cause a outra.",
         "Estudo e nota: quem estuda mais horas costuma tirar notas maiores.",
         "Altura e calçado: pessoas mais altas tendem a calçar números maiores."
       ]
@@ -87,7 +87,7 @@
         },
         {
           "titulo": "A reta que resume a nuvem, e o cuidado com a causa",
-          "narracao": "Quando a nuvem tem direção, dá para traçar uma reta que resume a tendência. É a reta de melhor ajuste. Ela passa o mais perto possível de todos os pontos ao mesmo tempo. A distância vertical de cada ponto até a reta se chama resíduo. A melhor reta é a que deixa menor a soma dos quadrados desses resíduos. Com a equação da reta, você faz previsões. Coloca um valor de uma variável e calcula o valor esperado da outra. Só não vale exagerar. A previsão é confiável dentro da faixa dos dados, não muito além dela. Agora, a parte mais importante. Correlação não prova causa. Lembra do sorvete e dos afogamentos? Nenhum provoca o outro. Existe um terceiro fator por trás dos dois: o calor. No calor, mais gente toma sorvete e mais gente entra na água. Então, antes de dizer que uma coisa causa a outra, pergunte se não tem um terceiro fator escondido.",
+          "narracao": "Quando a nuvem tem direção, dá para traçar uma reta que resume a tendência. É a reta de melhor ajuste. Ela passa o mais perto possível de todos os pontos ao mesmo tempo. A distância vertical de cada ponto até a reta se chama resíduo. A melhor reta é a que deixa menor a soma dos quadrados desses resíduos. Com a equação da reta, você faz previsões. Coloca um valor de uma variável e calcula o valor esperado da outra. Só não vale exagerar. A previsão é confiável dentro da faixa dos dados, não muito além dela. Agora, a parte mais importante. Correlação não prova causa. Lembra do sorvete e dos afogamentos? Nenhum provoca o outro. A explicação estaria num terceiro fator, por trás dos dois: o calor. No calor, mais gente toma sorvete e mais gente entra na água. Então, antes de dizer que uma coisa causa a outra, pergunte se não tem um terceiro fator escondido.",
           "resumo": [
             "A reta de melhor ajuste resume a tendência dos pontos e permite prever valores.",
             "Resíduo é a distância vertical de um ponto até a reta.",
@@ -99,7 +99,7 @@
           },
           "exemplo": "Para os quatro colegas do primeiro bloco, a reta de melhor ajuste é y = 1,4 · x + 2,5. Previsão para 5 horas de estudo: y = 1,4 · 5 + 2,5 = 9,5.",
           "pare_e_pense": {
-            "pergunta": "Uma pesquisa mostra que cidades com mais sorveterias têm mais farmácias. Abrir sorveterias faz surgir farmácias?",
+            "pergunta": "Imagine uma pesquisa mostrando que cidades com mais sorveterias têm mais farmácias. Abrir sorveterias faz surgir farmácias?",
             "resposta": "Não. As duas quantidades crescem com um terceiro fator, o tamanho da população. Cidades maiores têm mais de tudo."
           }
         }
@@ -288,8 +288,8 @@
   },
   "professor": {
     "antes": [
-      "Teste o simulador; localize a lista de conjuntos de dados no alto do gráfico, os quadros Linha Melhor Ajustada e Coeficiente de correlação, que começam fechados, o pote de pontos e a borracha.",
-      "Saiba que os conjuntos prontos são dados de fora do Brasil; em ALtura x Tamanho do calçado, a altura está em polegadas e o calçado na numeração dos Estados Unidos. O botão azul de informação ao lado da lista mostra a fonte.",
+      "Teste o simulador; localize a lista de conjuntos de dados no alto do gráfico, os quadros Linha Melhor Ajustada e Coeficiente de correlação, que começam fechados, o pote de pontos e a borracha, que apaga de uma vez todos os pontos de Meus Dados.",
+      "Saiba que os conjuntos prontos são dados de fora do Brasil; em ALtura x Tamanho do calçado, a altura está em polegadas e o calçado na numeração dos Estados Unidos. O botão azul de informação, que aparece ao lado da lista quando um conjunto pronto está escolhido, mostra a descrição e a fonte dos dados.",
       "Retome com a turma a leitura de pontos no plano cartesiano e a equação da reta."
     ],
     "durante": [

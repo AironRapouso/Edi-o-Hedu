@@ -1,1 +1,342 @@
-{"tela": 2, "cenas": [{"fala": "Teste.", "acoes": []}]}
+{
+  "tela": 2,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Traçando Retas, na segunda tela, Inclinação e Intersecção no Eixo Y. No painel da direita fica a equação da reta. A inclinação aparece como uma fração, e o b é o número depois do sinal de mais. Com as setinhas, eu deixo a fração em um sobre um e o b em zero.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134,
+          "em": 16.9
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 209
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 209
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172,
+          "em": 20.0
+        },
+        {
+          "a": "mover",
+          "x": 1062,
+          "y": 150
+        }
+      ]
+    },
+    {
+      "fala": "Olha a reta que ficou. O ponto roxo mostra onde ela corta o eixo y: bem no zero. E as duas setas azuis contam a inclinação: a reta avança um para a direita e sobe um. É isso que a fração um sobre um está dizendo.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 417,
+          "y": 313,
+          "s": 2.5,
+          "em": 1.9
+        },
+        {
+          "a": "apontar",
+          "x": 430,
+          "y": 290,
+          "s": 3,
+          "em": 6.9
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu clico em Salvar Reta, que deixa uma cópia cinza no gráfico. E subo o b, três cliques, até ele valer três. A reta inteira subiu, e o ponto roxo foi parar no três do eixo y. Compara com a cópia cinza: a inclinação mudou?",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 860,
+          "y": 247,
+          "em": 2.3
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119,
+          "em": 5.0
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "mover",
+          "x": 1062,
+          "y": 150
+        },
+        {
+          "a": "apontar",
+          "x": 417,
+          "y": 238,
+          "s": 2.5,
+          "em": 14.6
+        }
+      ]
+    },
+    {
+      "fala": "Salvo de novo e agora baixo o b até menos quatro. Repara que o ponto roxo acompanha o b: agora ele está no menos quatro. São três retas no gráfico. Procura um ponto em que elas se cruzem. Elas têm alguma coisa igual e alguma coisa diferente. Guarda essa pergunta para o seu registro.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 860,
+          "y": 247,
+          "em": 1.2
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172,
+          "em": 4.2
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 172
+        },
+        {
+          "a": "mover",
+          "x": 1062,
+          "y": 150
+        }
+      ]
+    },
+    {
+      "fala": "Hora de mexer na fração. Eu clico em Apagar Retas e volto o b para zero. Mantenho um embaixo e aumento o número de cima para dois, e depois para três. A reta ficou bem mais em pé. Agora cada passo para a direita vale três para cima.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 995,
+          "y": 247,
+          "em": 3.8
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119,
+          "em": 6.2
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82,
+          "em": 10.4
+        },
+        {
+          "a": "mover",
+          "x": 950,
+          "y": 75
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82,
+          "em": 11.9
+        },
+        {
+          "a": "mover",
+          "x": 950,
+          "y": 75
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu inverto: um em cima e três embaixo. Olha a diferença. A reta deitou. As setas azuis mostram que ela precisa avançar três para subir só um. O número de cima é a subida, o de baixo é o avanço.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134,
+          "em": 2.3
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 156,
+          "em": 3.5
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 156
+        },
+        {
+          "a": "mover",
+          "x": 950,
+          "y": 200
+        },
+        {
+          "a": "apontar",
+          "x": 455,
+          "y": 300,
+          "s": 3,
+          "em": 10.8
+        }
+      ]
+    },
+    {
+      "fala": "Volto o de baixo para um e vou baixando o de cima. No zero, a reta fica horizontal: não sobe nem desce. Continuo até menos dois. E agora, indo da esquerda para a direita, a reta desce. A seta azul da subida agora aponta para baixo.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 209,
+          "em": 2.3
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 209
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134,
+          "em": 4.6
+        },
+        {
+          "a": "mover",
+          "x": 950,
+          "y": 75
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134,
+          "em": 8.5
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 134
+        },
+        {
+          "a": "mover",
+          "x": 950,
+          "y": 75
+        }
+      ]
+    },
+    {
+      "fala": "Para fechar, a reta de uma corrida: tarifa inicial de quatro reais e dois reais por quilômetro. Fração dois sobre um e b igual a quatro. Use a grade para achar o ponto em que x vale três e descubra quanto custa essa corrida. Agora é com você: repita os testes e registre o que observar.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82,
+          "em": 6.5
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82
+        },
+        {
+          "a": "clicar",
+          "x": 906,
+          "y": 82
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119,
+          "em": 8.1
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "clicar",
+          "x": 1013,
+          "y": 119
+        },
+        {
+          "a": "mover",
+          "x": 1062,
+          "y": 150
+        },
+        {
+          "a": "apontar",
+          "x": 492,
+          "y": 313,
+          "s": 2.5,
+          "em": 14.6
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
  "tela": 1,
  "cenas": [
   {
-   "fala": "Este é o simulador Escala de pê agá, na tela macro. No meio fica o recipiente, com meio litro de água. Em cima, a lista de líquidos. À direita, a torneira de água. E à esquerda, a escala de pê agá com o medidor. Eu arrasto a ponta roxa para dentro do líquido e deixo lá. Apareceu o número: sete. A água é neutra, bem no meio da escala.",
+   "fala": "Este é o simulador Escala de pê agá, na tela macro. No meio fica o recipiente, com meio litro de água. Em cima, a lista de líquidos. À direita, a torneira de água. Embaixo, a torneira de saída. E à esquerda, a escala de pê agá com o medidor. Eu arrasto a ponta roxa para dentro do líquido e deixo lá. Apareceu o número: sete. A água é neutra, bem no meio da escala.",
    "acoes": [
     {
      "a": "apontar",
@@ -27,10 +27,17 @@
     },
     {
      "a": "apontar",
+     "x": 545,
+     "y": 497,
+     "s": 1.3,
+     "em": 11.5
+    },
+    {
+     "a": "apontar",
      "x": 287,
      "y": 285,
      "s": 1.8,
-     "em": 12
+     "em": 14
     },
     {
      "a": "arrastar",
@@ -43,14 +50,14 @@
       490
      ],
      "s": 1.6,
-     "em": 16
+     "em": 18
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 300,
+     "x": 425,
+     "y": 314,
      "s": 2.5,
-     "em": 21
+     "em": 23
     }
    ]
   },
@@ -78,8 +85,8 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 394,
+     "x": 425,
+     "y": 408,
      "s": 2,
      "em": 10.5
     },
@@ -100,8 +107,8 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 355,
+     "x": 425,
+     "y": 368,
      "s": 2.5
     }
    ]
@@ -126,8 +133,8 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 222,
+     "x": 425,
+     "y": 235,
      "s": 2
     },
     {
@@ -147,8 +154,8 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 142,
+     "x": 425,
+     "y": 168,
      "s": 2.5
     }
    ]
@@ -251,14 +258,14 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 345,
+     "x": 425,
+     "y": 358,
      "s": 3
     }
    ]
   },
   {
-   "fala": "Agora a mesma coisa com uma base. Eu escolho desentupidor de ralos, pê agá treze, e toco na torneira até encher. Olha para que lado o número anda desta vez. Ele desceu. A água puxa o ácido para cima e a base para baixo, sempre na direção do sete.",
+   "fala": "Agora a mesma coisa com uma base. Eu escolho desentupidor de ralos, pê agá treze, e toco na torneira até encher. Olha para que lado o número anda desta vez. Ele desceu. E a cor clareou, do mesmo jeito que no café. A água puxa o pê agá do ácido para cima e o da base para baixo, sempre na direção do sete.",
    "acoes": [
     {
      "a": "clicar",
@@ -349,8 +356,8 @@
     },
     {
      "a": "apontar",
-     "x": 387,
-     "y": 150,
+     "x": 425,
+     "y": 178,
      "s": 3
     }
    ]

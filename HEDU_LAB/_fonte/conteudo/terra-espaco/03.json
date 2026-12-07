@@ -130,7 +130,7 @@
       ]
     },
     "experimentacao": {
-      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Modelo, com o Sol e o planeta já escolhidos. O plano é simples. Primeiro você observa a órbita normal. Depois tira a gravidade. Depois tira a velocidade. E no fim troca o Sol pela Terra e o planeta por um satélite. Siga os passos na ordem e anote com as suas palavras o que você viu.",
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Modelo, com o Sol e o planeta já escolhidos. O plano é simples. Primeiro você observa a órbita normal. Depois tira a gravidade. Depois tira a velocidade. Depois deixa o Sol mais pesado. E no fim troca o Sol pela Terra e o planeta por um satélite. Siga os passos na ordem e anote com as suas palavras o que você viu.",
       "preparo": [
         "Use a tela Modelo do simulador.",
         "No painel da direita, deixe selecionada a primeira linha de figuras, com o Sol e o planeta.",
@@ -159,6 +159,11 @@
           "registre": "O que aconteceu com o planeta que tinha gravidade, mas quase nenhuma velocidade?"
         },
         {
+          "faca": "Pause, se a animação estiver rodando, e clique de novo no botão com a seta curva: o planeta volta ao início, com a seta verde do tamanho original. Arraste o controle Massa da Estrela de Nosso Sol até 2.0, no fim da escala, e inicie.",
+          "observe": "Compare o tamanho da seta azul com o do passo 1 e o novo rastro com a órbita normal. A velocidade de partida é a mesma de antes.",
+          "registre": "Com o Sol duas vezes mais massivo e a mesma velocidade, o caminho ficou mais aberto ou mais fechado? O planeta passou mais perto ou mais longe do Sol?"
+        },
+        {
           "faca": "No painel da direita, selecione a última linha de figuras, com a Terra e o satélite, e confira se Gravidade está em com. Inicie, se a animação estiver parada, deixe o satélite dar uma volta e então mude Gravidade para sem.",
           "observe": "Compare as setas e o rastro do satélite com o que você viu no planeta, antes e depois de tirar a gravidade.",
           "registre": "O satélite se comporta como o planeta? O que ele precisa ter para continuar em volta da Terra?"
@@ -175,20 +180,21 @@
         "linhas": [
           "Órbita normal",
           "Gravidade desligada",
-          "Velocidade quase zero"
+          "Velocidade quase zero",
+          "Sol com o dobro da massa"
         ]
       }
     },
     "desafio": {
-      "narracao": "Hora de trazer a órbita aqui pra perto. O Brasil tem satélites de verdade dando voltas no planeta agora mesmo, como os que fotografam a Amazônia para acompanhar o desmatamento. Eles foram levados por foguetes e depois ficaram anos lá em cima, sem motor empurrando. Use o que você descobriu para explicar como isso é possível. Escreva antes de abrir o comentário.",
+      "narracao": "Hora de trazer a órbita aqui pra perto. O Brasil tem satélites de verdade dando voltas no planeta agora mesmo, como os que fotografam a Amazônia para acompanhar o desmatamento. Eles ficam anos lá em cima, sem motor empurrando. Use o que você descobriu para explicar como isso é possível. Depois encare a pergunta maior: o que seria da Terra se a gravidade do Sol deixasse de atuar? Escreva antes de abrir o comentário.",
       "situacao": "O Amazonia 1, satélite projetado e montado no Brasil, foi lançado em 2021 e observa a floresta amazônica a centenas de quilômetros de altitude. Como outros satélites de órbita baixa, ele se move a cerca de 27 mil quilômetros por hora e não usa motor para se manter girando em torno da Terra.",
       "tarefas": [
         "Explique por que o satélite não cai na Terra, mesmo sendo atraído por ela o tempo todo, e por que não precisa de motor para continuar em movimento.",
-        "Converta 27.000 km/h para quilômetros por segundo e compare com o valor de cerca de 8 km/s citado na aula.",
-        "Decida e justifique: o foguete que leva um satélite precisa só subir até a altitude certa, ou precisa também dar ao satélite uma grande velocidade de lado?"
+        "Converta 27.000 km/h para quilômetros por segundo e compare com o valor de cerca de 8 km/s citado na aula. Depois decida e justifique: o foguete que leva um satélite precisa só subir até a altitude certa, ou precisa também dar a ele uma grande velocidade de lado?",
+        "Explique o que aconteceria com o movimento da Terra se a força gravitacional do Sol deixasse de atuar de repente. Use como evidência o teste do passo 3."
       ],
       "dica": "Lembre os dois testes do simulador: o que aconteceu com o corpo que tinha gravidade e nenhuma velocidade? E com o que tinha velocidade e nenhuma gravidade?",
-      "resposta_esperada": "O satélite está caindo o tempo todo em direção à Terra, mas tem uma velocidade de lado tão grande que, enquanto cai, a superfície se curva sob ele: ele contorna o planeta em vez de atingi-lo. Ele não precisa de motor porque, sem ar para freá-lo, mantém a velocidade por inércia; a gravidade só muda a direção do movimento. Conversão: 27.000 km/h ÷ 3.600 s = 7,5 km/s, valor próximo dos cerca de 8 km/s necessários perto da superfície. O foguete precisa fazer as duas coisas: subir e, principalmente, dar velocidade de lado. Se apenas levasse o satélite até a altitude e o soltasse parado, ele cairia de volta, como o planeta sem velocidade no passo 4."
+      "resposta_esperada": "O satélite está caindo o tempo todo em direção à Terra, mas tem uma velocidade de lado tão grande que, enquanto cai, a superfície se curva sob ele: ele contorna o planeta em vez de atingi-lo. Ele não precisa de motor porque, sem ar para freá-lo, mantém a velocidade por inércia; a gravidade só muda a direção do movimento. Conversão: 27.000 km/h ÷ 3.600 s = 7,5 km/s, valor próximo dos cerca de 8 km/s necessários perto da superfície. O foguete precisa fazer as duas coisas: subir e, principalmente, dar velocidade de lado. Se apenas levasse o satélite até a altitude e o soltasse parado, ele cairia de volta, como o planeta sem velocidade no passo 4. Por fim, se a força gravitacional do Sol deixasse de atuar, a Terra não cairia nem pararia: sem força para curvar o caminho, ela seguiria em linha reta, por inércia, na direção que a velocidade tinha naquele instante e com o mesmo valor, cerca de 30 km/s, afastando-se do Sol para sempre. Foi o que o planeta fez no passo 3, quando a Gravidade passou para sem."
     },
     "avaliacao": {
       "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre órbitas. Responda com calma, lembrando do que as setas verde e azul mostraram, e leia o comentário de cada uma, inclusive das que você acertar.",
@@ -265,7 +271,7 @@
       "star": {
         "situacao": "Que movimento você investigou e com quais astros?",
         "tarefa": "Que pergunta você precisava responder sobre os planetas e o Sol?",
-        "acao": "O que você ligou, desligou ou alterou no simulador? Cite pelo menos dois testes.",
+        "acao": "O que você ligou, desligou ou alterou no simulador? Compare pelo menos três situações.",
         "resultado": "O que aconteceu com o planeta sem gravidade? E quase sem velocidade?",
         "aprendizado": "Como você explicaria a um amigo por que a Lua e os satélites não caem na Terra?"
       },
@@ -281,7 +287,7 @@
     "durante": [
       "No passo 2, peça que os alunos desenhem no caderno o planeta com as duas setas em um dos pontos de pausa.",
       "No passo 3, pergunte antes do clique para onde o planeta vai; depois peça que comparem a direção do rastro reto com a da seta verde.",
-      "No passo 5, destaque que a mesma explicação vale para o Sol e o planeta e para a Terra e o satélite: é a mesma física em escalas diferentes."
+      "No passo 6, destaque que a mesma explicação vale para o Sol e o planeta e para a Terra e o satélite: é a mesma física em escalas diferentes."
     ],
     "erros_comuns": [
       {
@@ -290,14 +296,14 @@
       },
       {
         "erro": "Pensar que no espaço não há gravidade e que por isso os satélites não caem.",
-        "como_intervir": "Repita o passo 5 e desligue a gravidade: o satélite vai embora em linha reta. Conclua com a turma que órbita é sinal de que a gravidade está atuando."
+        "como_intervir": "Repita o passo 6 e desligue a gravidade: o satélite vai embora em linha reta. Conclua com a turma que órbita é sinal de que a gravidade está atuando."
       },
       {
         "erro": "Achar que o planeta precisa de uma força na direção do movimento para continuar girando.",
         "como_intervir": "Volte ao passo 2 e peça que procurem alguma seta de força ao longo do caminho. Como não há, retome a ideia de inércia com o exemplo do ônibus na curva."
       }
     ],
-    "adaptacoes": "Com poucos computadores, forme trios: um opera, um dita os passos e um registra. Sem internet para todos, projete o simulador e conduza os cinco passos com a turma, pedindo a previsão em voz alta antes de desligar a gravidade e antes de zerar a velocidade. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão. A demonstração com barbante e borracha pode substituir parte da experimentação em salas sem equipamento.",
+    "adaptacoes": "Com poucos computadores, forme trios: um opera, um dita os passos e um registra. Sem internet para todos, projete o simulador e conduza os seis passos com a turma, pedindo a previsão em voz alta antes de desligar a gravidade e antes de zerar a velocidade. Os áudios e os registros funcionam sem internet; apenas o simulador precisa de conexão. A demonstração com barbante e borracha pode substituir parte da experimentação em salas sem equipamento.",
     "competencias": [
       "Formulação de hipóteses",
       "Raciocínio lógico e científico",
@@ -321,7 +327,7 @@
         "criterio": "Aplicação a satélites reais",
         "iniciante": "Afirma que o satélite não cai porque não há gravidade no espaço.",
         "proficiente": "Explica por que o satélite brasileiro se mantém em órbita sem motor.",
-        "avancado": "Faz a conversão de unidades e justifica a necessidade de velocidade de lado no lançamento."
+        "avancado": "Faz a conversão de unidades, justifica a velocidade de lado no lançamento e prevê o movimento em linha reta da Terra sem a gravidade do Sol."
       }
     ]
   }

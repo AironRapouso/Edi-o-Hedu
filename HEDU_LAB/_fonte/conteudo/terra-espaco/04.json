@@ -47,7 +47,7 @@
   ],
   "etapas": {
     "problematizacao": {
-      "narracao": "Você já ouviu falar do cometa Halley? Ele passou pertinho da Terra em mil novecentos e oitenta e seis, e muita gente no Brasil acordou de madrugada pra tentar ver. Depois ele sumiu. E só volta em dois mil e sessenta e um. Agora, pensa comigo. Como alguém consegue marcar um encontro com um cometa com décadas de antecedência? E mais: por que ele passa voando perto do Sol e depois fica anos e anos se arrastando lá longe, no escuro? Com os planetas acontece algo parecido. Mercúrio dá uma volta no Sol em menos de três meses. A Terra leva um ano. Netuno demora mais de cento e sessenta anos. Parece bagunça, mas não é. Há uns quatrocentos anos, um astrônomo alemão chamado Johannes Kepler passou anos debruçado sobre medidas da posição de Marte, feitas a olho nu por outro astrônomo, e encontrou três regras simples que todo corpo em órbita obedece. Hoje é você quem vai redescobrir essas regras. Você vai esticar e achatar órbitas, comparar áreas e tempos e montar um gráfico. No final, vai conseguir responder à pergunta que guia esta aula: que regras os planetas seguem enquanto giram em torno do Sol?",
+      "narracao": "Você já ouviu falar do cometa Halley? Ele passou pela vizinhança da Terra em mil novecentos e oitenta e seis, e muita gente no Brasil acordou de madrugada pra tentar ver. Depois ele sumiu. E só volta em dois mil e sessenta e um. Agora, pensa comigo. Como alguém consegue marcar um encontro com um cometa com décadas de antecedência? E mais: por que ele passa voando perto do Sol e depois fica anos e anos se arrastando lá longe, no escuro? Com os planetas acontece algo parecido. Mercúrio dá uma volta no Sol em menos de três meses. A Terra leva um ano. Netuno demora mais de cento e sessenta anos. Parece bagunça, mas não é. Há uns quatrocentos anos, um astrônomo alemão chamado Johannes Kepler passou anos debruçado sobre medidas da posição de Marte, feitas a olho nu por outro astrônomo, e encontrou três regras simples que todo corpo em órbita obedece. Hoje é você quem vai redescobrir essas regras. Você vai esticar e achatar órbitas, comparar áreas e tempos e montar um gráfico. No final, vai conseguir responder à pergunta que guia esta aula: que regras os planetas seguem enquanto giram em torno do Sol?",
       "pergunta_norteadora": "Que regras os planetas e os cometas seguem enquanto giram em torno do Sol, e como elas permitem prever onde cada um vai estar?",
       "contexto": [
         "Cometa Halley: visto em 1986, só retorna em 2061.",
@@ -297,7 +297,7 @@
     "durante": [
       "No passo 1, chame atenção para o fato de a órbita inicial já ter excentricidade 0,33: o Sol aparece claramente fora do centro.",
       "No passo 3, peça que mudem Divisões de Período (de 2 a 6) e confirmem que as áreas continuam iguais entre si com qualquer número de fatias.",
-      "Nos passos 5 e 6, explore a diferença entre a linha curva de T por a e a reta de T² por a³; a razão mostrada acima do gráfico fica em 1,00 para o Nosso Sol."
+      "Nos passos 5 e 6, explore a diferença entre a linha curva de T por a e a reta de T² por a³; a razão mostrada acima do gráfico fica em 1,00 para o Nosso Sol e cai para 0,50 com a Massa Estelar em 2.0."
     ],
     "erros_comuns": [
       {

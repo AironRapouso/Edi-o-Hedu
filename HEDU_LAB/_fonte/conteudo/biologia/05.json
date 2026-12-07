@@ -1,0 +1,341 @@
+{
+  "id": "bio-05",
+  "lab": "biologia",
+  "numero": 5,
+  "titulo": "Por que a variedade salva uma população?",
+  "objeto": "Adaptação e biodiversidade",
+  "resumo": "Mude a comida, solte predadores e combine mutações de dentes, pelo e orelhas para descobrir por que populações variadas resistem melhor às mudanças do ambiente.",
+  "bncc": [
+    "EM13CNT206"
+  ],
+  "objetivos": [
+    "Explicar adaptação como característica hereditária que aumenta a sobrevivência em um ambiente específico.",
+    "Comparar o destino de uma população sem variação e de uma população com variação diante da mesma mudança ambiental.",
+    "Diferenciar fatores que selecionam características de fatores que apenas limitam o tamanho da população e relacionar variedade genética à conservação da biodiversidade."
+  ],
+  "sim": {
+    "slug": "natural-selection",
+    "nome": "Seleção Natural",
+    "tela": "Lab",
+    "tela_numero": 2
+  },
+  "glossario": [
+    {
+      "termo": "Adaptação",
+      "definicao": "Característica hereditária que aumenta a chance de sobreviver e se reproduzir em determinado ambiente."
+    },
+    {
+      "termo": "Variedade genética",
+      "definicao": "Conjunto das diferentes versões de genes presentes em uma população. Quanto maior, mais diferentes são os indivíduos entre si."
+    },
+    {
+      "termo": "Pressão seletiva",
+      "definicao": "Fator do ambiente, como um predador ou um tipo de alimento, que favorece indivíduos com certas características."
+    },
+    {
+      "termo": "Capacidade de suporte",
+      "definicao": "Número máximo de indivíduos que um ambiente consegue sustentar com os recursos disponíveis."
+    },
+    {
+      "termo": "Biodiversidade",
+      "definicao": "Variedade da vida em todos os níveis: de genes dentro de uma população, de espécies e de ambientes."
+    },
+    {
+      "termo": "Extinção",
+      "definicao": "Desaparecimento de todos os indivíduos de uma população ou de uma espécie."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Sabia que a banana que você come quase não tem semente? Por isso, a bananeira não é plantada com semente. O agricultor tira uma muda da planta mãe e planta de novo. Resultado: um bananal inteiro pode ser formado por cópias da mesma planta, todas praticamente idênticas. Parece ótimo, né? Todas as bananas saem do mesmo tamanho e com o mesmo sabor. Mas tem um risco enorme escondido aí. No Brasil, a banana maçã praticamente sumiu de muitas regiões por causa de um fungo do solo, que causa o chamado mal do Panamá. Como as plantas eram todas iguais, a doença que derrubava uma derrubava todas. Agora, pensa comigo. E se algumas bananeiras fossem diferentes? Será que alguma resistiria? A mesma pergunta vale para os animais. Quando sobra só um grupinho de uma espécie, isolado num pedaço de mata, todos acabam aparentados e muito parecidos. Isso preocupa bastante quem trabalha com conservação. Hoje você vai testar essa ideia com coelhos. Vai mudar a comida, soltar predadores e ver quem aguenta. No final, você vai responder à pergunta que guia esta aula: por que a variedade salva uma população?",
+      "pergunta_norteadora": "Quando o ambiente muda, por que uma população com indivíduos variados tem mais chance de continuar existindo do que uma população de indivíduos iguais?",
+      "contexto": [
+        "Bananal de mudas: plantas quase idênticas podem ser derrubadas pela mesma doença.",
+        "Mico-leão-dourado: grupos pequenos e isolados na Mata Atlântica têm pouca variedade genética.",
+        "Bancos de sementes: instituições de pesquisa guardam variedades antigas de plantas cultivadas."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Adaptação tem endereço",
+          "narracao": "Vamos começar por uma palavra que todo mundo usa: adaptação. No dia a dia, a gente diz que alguém se adaptou à escola nova. Na Biologia, o sentido é outro. Adaptação é uma característica herdada, que aumenta a chance de sobreviver e deixar filhotes em um certo ambiente. O bico longo do beija-flor é uma adaptação para alcançar o néctar no fundo da flor. Os espinhos do mandacaru, na caatinga, ajudam a planta a perder menos água. Repara que eu disse em um certo ambiente. Toda adaptação tem endereço. Dentes compridos são ótimos para roer planta dura e seca. Num campo de folhas macias, eles não fazem diferença nenhuma. E tem outro detalhe importante. O indivíduo não ganha a adaptação por esforço. Ele nasce com ela ou não nasce. Quem se adapta, ao longo das gerações, é a população.",
+          "resumo": [
+            "Adaptação é uma característica hereditária que aumenta a sobrevivência e a reprodução.",
+            "Ela só é vantagem em relação a um ambiente específico.",
+            "O indivíduo não se adapta por esforço: a população muda ao longo das gerações."
+          ],
+          "exemplo": "Os espinhos do mandacaru são folhas modificadas que reduzem a perda de água. São uma vantagem na caatinga, onde chove pouco; em uma mata úmida e sombreada, folhas largas captam mais luz e levam vantagem.",
+          "pare_e_pense": {
+            "pergunta": "Um coelho de dentes curtos consegue fazer os próprios dentes crescerem se a comida ficar dura?",
+            "resposta": "Não. O tamanho dos dentes, nesse caso, é hereditário. A população só passa a ter dentes longos se já existirem indivíduos com essa característica e eles deixarem mais descendentes."
+          }
+        },
+        {
+          "titulo": "Cada ambiente cobra uma coisa",
+          "narracao": "Agora pensa no ambiente como uma prova. Só que cada ambiente cobra uma matéria diferente. Onde tem predador que caça pela visão, a matéria da prova é a camuflagem. Onde a comida é dura, a prova cobra dentes. A isso a gente chama pressão seletiva. E repara: um predador que enxerga a cor do pelo não está nem aí para o tamanho dos dentes. Cada pressão age sobre uma característica. Por isso, num mesmo animal, pode existir característica que é vantagem, característica que é desvantagem e característica neutra, que não ajuda nem atrapalha. E tem mais uma coisa. Nem todo aperto do ambiente seleciona alguém. Quando simplesmente falta comida para todos, sem diferença entre os indivíduos, a população para de crescer, mas ninguém leva vantagem. Esse limite tem nome: capacidade de suporte do ambiente.",
+          "resumo": [
+            "Cada pressão seletiva age sobre uma característica específica.",
+            "Uma característica pode ser vantajosa, desvantajosa ou neutra, conforme o ambiente.",
+            "Alguns fatores só limitam o tamanho da população, sem favorecer ninguém."
+          ],
+          "exemplo": "Um pasto sustenta cerca de 100 coelhos. Se nascerem 250, a falta de alimento reduz a população de volta para perto de 100, atingindo coelhos de todos os tipos por igual: as proporções das características quase não mudam.",
+          "pare_e_pense": {
+            "pergunta": "Lobos que caçam pela visão chegam a uma região. Eles mudam a proporção de dentes longos e curtos entre os coelhos?",
+            "resposta": "Não diretamente. Os lobos selecionam pela cor do pelo. O tamanho dos dentes só mudaria por acaso ou se, por coincidência, estivesse junto com a cor favorecida nos mesmos coelhos."
+          }
+        },
+        {
+          "titulo": "Variedade é o seguro da população",
+          "narracao": "Agora vamos amarrar tudo. O ambiente muda. Chega uma doença, um predador novo, uma seca. E ninguém avisa antes. A pergunta é: a população tem alguém preparado para a nova prova? Se todos os indivíduos são iguais, a resposta é tudo ou nada. Ou todos passam, ou todos caem. Já numa população variada, sempre existe a chance de alguns indivíduos terem, por acaso, a característica certa. Eles sobrevivem, têm filhotes, e a população continua. Variedade genética funciona como um seguro. Você paga sem saber se vai usar, mas agradece quando precisa. É por isso que populações muito pequenas preocupam tanto. Com poucos indivíduos, todos aparentados, a variedade cai e o risco de extinção sobe. E é por isso que proteger a biodiversidade não é só salvar espécies bonitas. É guardar as diferenças que permitem à vida continuar quando o mundo muda.",
+          "resumo": [
+            "Em uma população uniforme, a mudança do ambiente atinge todos do mesmo jeito.",
+            "Em uma população variada, alguns indivíduos podem ter a característica que permite sobreviver.",
+            "Populações pequenas perdem variedade genética e correm mais risco de extinção."
+          ],
+          "formula": {
+            "expressao": "proporção = indivíduos com a característica / total da população",
+            "legenda": "Multiplique por 100 para obter a porcentagem. Compare a proporção antes e depois da mudança do ambiente."
+          },
+          "exemplo": "Uma população tem 50 coelhos: 40 de dentes curtos e 10 de dentes longos (20% de longos). A comida fica dura e elimina 80% dos curtos e 40% dos longos. Sobram 8 curtos e 6 longos, total de 14. Os de dentes longos passam a ser 6 / 14, cerca de 43%.",
+          "pare_e_pense": {
+            "pergunta": "No exemplo, e se os 50 coelhos tivessem todos dentes curtos? Quantos sobrariam?",
+            "resposta": "Sobrariam 20% de 50, isto é, 10 coelhos, todos ainda mal equipados para a comida dura. Se o problema continuar, a população tende a diminuir a cada geração."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Você vai criar populações de coelhos e trocar a comida macia por arbustos duros e secos. Em uma população, todos têm dentes curtos. Na outra, alguns nascem com dentes longos. Leia as três perguntas e marque o que você acha que vai acontecer. E fica tranquilo, errar a previsão não tira ponto. O que vale é comparar depois com os gráficos.",
+      "perguntas": [
+        {
+          "pergunta": "Todos os coelhos têm dentes curtos e a comida macia é trocada por arbustos duros. O que acontece com a população?",
+          "opcoes": [
+            "Os coelhos se acostumam e a população segue crescendo",
+            "A população diminui e pode até desaparecer",
+            "Os dentes dos coelhos crescem com o uso"
+          ],
+          "conferir": "Sem adicionar mutação, marque Comida Escassa e acompanhe a linha Total no gráfico População."
+        },
+        {
+          "pergunta": "E se, antes de a comida mudar, a mutação dos dentes longos já existir em alguns coelhos?",
+          "opcoes": [
+            "A população desaparece do mesmo jeito",
+            "A população sobrevive e os dentes longos viram maioria",
+            "A população sobrevive e os dentes curtos continuam maioria"
+          ],
+          "conferir": "Adicione a mutação de Dentes, marque Comida Escassa e compare as linhas Dentes Curtos e Dentes Longos."
+        },
+        {
+          "pergunta": "O fator Comida Limitada, que deixa menos alimento para todos, muda a proporção entre dentes curtos e dentes longos?",
+          "opcoes": [
+            "Sim, favorece os dentes longos",
+            "Sim, favorece os dentes curtos",
+            "Não, só segura o tamanho da população"
+          ],
+          "conferir": "Marque Comida Limitada e compare, no gráfico Proporções, as barras de Dentes no Início da Geração e Agora."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. No simulador, escolha a tela Lab, na barra de baixo. Ela tem três características para os coelhos e três fatores ambientais. O relógio redondo no alto da paisagem marca as gerações. Elas passam rápido, então use o botão de pausa sempre que for ler ou escrever. Siga os passos na ordem e anote o que viu. Se aparecer um aviso encerrando a rodada, feche o aviso, clique em Reiniciar e repita o passo.",
+      "preparo": [
+        "Escolha a tela Lab, a segunda da barra de baixo do simulador.",
+        "No alto da paisagem, deixe selecionado o botão do sol, que mostra o ambiente de chão de terra.",
+        "Deixe escolhido o gráfico População, com a linha Total marcada.",
+        "Em Fatores Ambientais, deixe Lobos, Comida Escassa e Comida Limitada desmarcados."
+      ],
+      "passos": [
+        {
+          "faca": "Sem adicionar nenhuma mutação, clique em Formar Casal. Quando o relógio marcar Geração 3, marque Comida Escassa em Fatores Ambientais.",
+          "observe": "Veja as plantas macias darem lugar a arbustos secos e acompanhe a linha Total até o simulador encerrar a rodada.",
+          "registre": "O que aconteceu com a população em que todos tinham dentes curtos? Em quantas gerações?"
+        },
+        {
+          "faca": "Feche o aviso e clique em Reiniciar. Clique em Formar Casal e, em Adicionar Mutações, na linha Dentes, clique no botão da coluna Dominante. Quando o relógio marcar Geração 3, marque Comida Escassa.",
+          "observe": "Acompanhe, no gráfico População, as linhas Total, Dentes Curtos e Dentes Longos por pelo menos três gerações.",
+          "registre": "Desta vez a população desapareceu? Que tipo de dente aumentou e que tipo diminuiu?"
+        },
+        {
+          "faca": "Sem esperar muito, marque também Comida Limitada. Se as linhas saírem pelo alto do gráfico, clique no botão de menos ao lado dele para afastar a escala.",
+          "observe": "Veja até onde a linha Total sobe a cada geração e para quanto ela volta em seguida.",
+          "registre": "Em torno de que valor a população passou a oscilar? A Comida Limitada fez a população desaparecer?"
+        },
+        {
+          "faca": "Troque o gráfico para Proporções e deixe passar duas gerações. Use as setinhas ao lado da palavra Geração para rever as gerações anteriores.",
+          "observe": "Compare, nas barras de Dentes, as porcentagens do Início da Geração com as de Agora, e compare o número de coelhos nesses dois momentos.",
+          "registre": "Qual é a porcentagem de Dentes Longos agora? Entre Comida Escassa e Comida Limitada, qual fator mudou a proporção e qual só reduziu o total?"
+        },
+        {
+          "faca": "Em Adicionar Mutações, clique no botão da coluna Dominante nas linhas Pelo e Orelhas. Deixe passar três gerações. Depois desmarque Comida Escassa e marque Lobos, mantendo Comida Limitada.",
+          "observe": "Acompanhe, no gráfico Proporções, as barras de Pelo, Orelhas e Dentes por pelo menos quatro gerações com os lobos.",
+          "registre": "Qual característica mudou mais com a chegada dos lobos? Anote a porcentagem de Pelo Marrom antes dos lobos e quatro gerações depois."
+        },
+        {
+          "faca": "Ainda no gráfico Proporções, use as setinhas ao lado da palavra Geração para comparar as barras de Orelhas e de Pelo desde que as mutações apareceram.",
+          "observe": "Compare o tamanho da mudança em Orelhas Caídas com o tamanho da mudança em Pelo Marrom.",
+          "registre": "A proporção de Orelhas Caídas mudou tanto quanto a de Pelo Marrom? Algum fator ambiental que você usou age sobre as orelhas?"
+        }
+      ],
+      "tabela": {
+        "titulo": "O que cada fator ambiental fez",
+        "colunas": [
+          "Fator ambiental",
+          "Característica que mudou de proporção",
+          "Efeito no total de coelhos"
+        ],
+        "linhas": [
+          "Comida Escassa, sem mutação",
+          "Comida Escassa, com mutação de Dentes",
+          "Comida Limitada",
+          "Lobos"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para a roça. Você viu que a população de coelhos iguais desapareceu quando a comida mudou, e que a população variada sobreviveu. Agora pensa num bananal em que todas as plantas vieram de mudas da mesma bananeira. Chega um fungo no solo. O que você espera que aconteça? Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Um agricultor tem 2.000 bananeiras, todas originadas de mudas da mesma planta e, por isso, geneticamente quase idênticas. Um fungo do solo chega à propriedade, e essa variedade não tem resistência a ele. O vizinho cultiva, na mesma área, quatro variedades diferentes de banana, 500 pés de cada, e apenas uma delas é sensível ao fungo.",
+      "tarefas": [
+        "Compare o que deve acontecer nas duas propriedades, usando o que você observou nos passos 1 e 2.",
+        "Calcule a porcentagem máxima de bananeiras que cada agricultor pode perder para o fungo.",
+        "Decida e justifique: vale a pena manter variedades menos produtivas guardadas em bancos de mudas e de sementes?"
+      ],
+      "dica": "No simulador, o que diferenciava a população que desapareceu da que sobreviveu à Comida Escassa? A diferença já existia antes da mudança ou surgiu depois?",
+      "resposta_esperada": "Na primeira propriedade, todas as plantas são iguais e sensíveis: o fungo pode atingir as 2.000 bananeiras, ou 100% do bananal, como aconteceu com os coelhos de dentes curtos diante da Comida Escassa. Na propriedade do vizinho, só a variedade sensível é atingida: no máximo 500 das 2.000 plantas, ou 25%; as outras três variedades continuam produzindo, como os coelhos de dentes longos que mantiveram a população. Manter variedades guardadas vale a pena: uma variedade pouco produtiva hoje pode carregar a resistência a uma doença ou a uma seca que ainda vai chegar. Como no simulador, a característica que salva precisa existir antes da mudança; ela não aparece porque passou a ser necessária."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre adaptação e variedade. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Em Biologia, uma adaptação é:",
+          "alternativas": [
+            "uma mudança que o indivíduo faz no próprio corpo quando precisa",
+            "qualquer característica que aparece por mutação",
+            "uma característica hereditária que aumenta a sobrevivência e a reprodução em certo ambiente",
+            "um costume que os filhotes aprendem com os pais"
+          ],
+          "correta": 2,
+          "comentario": "Adaptação é hereditária e é vantagem em relação a um ambiente. Nem toda mutação é adaptação: muitas são neutras ou prejudiciais. E o indivíduo não cria a característica por necessidade, ideia que é o erro mais comum neste assunto.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "No simulador, a população sem mutação desapareceu com a Comida Escassa, e a população com a mutação de Dentes sobreviveu. Isso aconteceu porque:",
+          "alternativas": [
+            "na segunda população já existiam coelhos de dentes longos, que sobreviveram mais e se reproduziram",
+            "os coelhos da segunda população aprenderam a roer os arbustos",
+            "a comida dura fez os dentes dos coelhos crescerem",
+            "a mutação deixou todos os coelhos mais fortes"
+          ],
+          "correta": 0,
+          "comentario": "A diferença já existia antes de a comida mudar: alguns coelhos tinham dentes longos. Eles morreram menos, tiveram filhotes e mantiveram a população. Na população uniforme, não havia ninguém com a característica favorável, e o ambiente não a cria.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma população tem 200 coelhos: 160 de dentes curtos e 40 de dentes longos. A comida fica dura e elimina 75% dos curtos e 25% dos longos. Entre os sobreviventes, a proporção de dentes longos é de:",
+          "alternativas": [
+            "20%",
+            "25%",
+            "50%",
+            "cerca de 43%"
+          ],
+          "correta": 3,
+          "comentario": "Sobram 25% dos curtos, 0,25 · 160 = 40, e 75% dos longos, 0,75 · 40 = 30. Total: 70 sobreviventes. Longos: 30 / 70, cerca de 43%. Antes eram 40 em 200, ou 20%. Quem marca 20% não refez a conta com os sobreviventes.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, com Comida Limitada, o número de coelhos caiu bastante dentro de cada geração, mas as porcentagens de dentes curtos e longos quase não mudaram por causa dela. A melhor interpretação é:",
+          "alternativas": [
+            "a Comida Limitada favorece os dentes longos, só que devagar",
+            "a Comida Limitada reduz a população sem escolher característica: limita, mas não seleciona",
+            "os coelhos de dentes curtos comem menos",
+            "o gráfico Proporções não funciona quando há pouca comida"
+          ],
+          "correta": 1,
+          "comentario": "A falta geral de alimento atinge todos os tipos de coelho por igual, então o total cai e as proporções se mantêm. Esse limite é a capacidade de suporte do ambiente. Só há seleção quando o fator atinge mais os indivíduos com uma característica do que com outra.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Restam 40 indivíduos de uma espécie de macaco, isolados em um fragmento de mata e todos aparentados. Do ponto de vista da variedade genética, o maior risco é:",
+          "alternativas": [
+            "os macacos pararem de sofrer mutações",
+            "a seleção natural deixar de agir sobre eles",
+            "uma única doença ou mudança do ambiente atingir todos do mesmo jeito, sem que haja indivíduos resistentes",
+            "a população crescer demais e esgotar a mata"
+          ],
+          "correta": 2,
+          "comentario": "Em uma população pequena e aparentada, os indivíduos são geneticamente parecidos. Se chegar uma doença ou uma seca, é provável que ninguém tenha a característica que permitiria sobreviver. Mutações continuam ocorrendo e a seleção continua agindo; o que falta é variedade para ela atuar.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder. Por que a variedade salva uma população? Porque o ambiente muda sem avisar, e a característica que resolve o novo problema precisa já estar lá. Você viu isso com os coelhos. Quando a comida ficou dura, a população de dentes curtos desapareceu. A que tinha alguns coelhos de dentes longos seguiu em frente. Você viu também que cada fator cobra uma coisa. A comida dura mexeu com os dentes. Os lobos mexeram com o pelo. E a comida limitada só segurou o total. Variedade genética é o seguro da população. Agora compare as suas previsões com o que os gráficos mostraram e registre, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Adaptação é uma característica hereditária vantajosa em um ambiente específico; não surge porque o indivíduo precisa.",
+        "Cada pressão seletiva age sobre uma característica; alguns fatores apenas limitam o tamanho da população.",
+        "Quanto maior a variedade genética, maior a chance de alguns indivíduos sobreviverem a uma mudança do ambiente."
+      ],
+      "star": {
+        "situacao": "Que populações você comparou e que problema real elas ajudam a entender?",
+        "tarefa": "Que pergunta você precisava responder sobre variedade e sobrevivência?",
+        "acao": "Que mutações e que fatores ambientais você combinou na tela Lab? Em que ordem?",
+        "resultado": "O que os gráficos População e Proporções mostraram com Comida Escassa, Comida Limitada e Lobos?",
+        "aprendizado": "O que você aprendeu sobre adaptação e por que isso importa para conservar a biodiversidade?"
+      },
+      "para_casa": "Na feira ou no mercado, anote quantas variedades diferentes de um mesmo alimento você encontra, como banana, feijão, batata ou manga. Escreva em três linhas por que pode ser importante que essas variedades continuem sendo plantadas."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe aberta a tela Lab, a segunda da barra de baixo. As gerações duram poucos segundos: combine o uso do botão de pausa.",
+      "Avise a turma de que, nesta tradução do simulador, o fator Comida Escassa troca as plantas macias por arbustos duros e secos, e o fator Comida Limitada apenas reduz a quantidade de alimento.",
+      "Se a turma já fez a aula sobre evolução na tela Intro, retome em dois minutos a ideia de que a seleção muda a proporção das características na população."
+    ],
+    "durante": [
+      "No passo 1, deixe a rodada chegar ao aviso de que todos os coelhos morreram antes de comentar: o impacto da extinção é o ponto de partida da discussão.",
+      "No passo 2, se a população crescer demais, o simulador encerra a rodada com o aviso de que os coelhos dominaram o mundo. Oriente a marcar Comida Limitada logo, como pede o passo 3.",
+      "No passo 6, explique que nenhum fator do simulador age sobre as orelhas. Se a proporção de Orelhas Caídas mudar, é por acaso ou porque a mutação estava nos mesmos coelhos que tinham a característica favorecida."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Dizer que os dentes dos coelhos cresceram por causa da comida dura.",
+        "como_intervir": "Compare os passos 1 e 2: com a mesma comida dura, só houve dentes longos na população em que a mutação foi adicionada antes."
+      },
+      {
+        "erro": "Achar que todo fator que mata indivíduos é seleção natural.",
+        "como_intervir": "Retome o passo 4 e peça que o aluno compare o número de coelhos e as porcentagens de Dentes no Início da Geração e Agora, com Comida Limitada."
+      },
+      {
+        "erro": "Pensar que toda característica de um ser vivo é uma adaptação.",
+        "como_intervir": "Use as orelhas do passo 6: uma característica pode existir e variar na população sem dar vantagem nem desvantagem."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e conduza os passos com a turma, pausando a cada geração; peça a previsão antes de marcar cada fator ambiental. Sem internet, os áudios e os registros continuam funcionando; apenas o simulador precisa de conexão. Nesse caso, simule com feijões de duas cores em um pote: retire, a cada rodada, uma fração maior de uma das cores, reponha dobrando os sobreviventes e registre as proporções na tabela. Repita com um pote de uma cor só para discutir o que acontece sem variedade.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Pensamento crítico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação de adaptação e variedade",
+        "iniciante": "Diz que os seres vivos mudam quando o ambiente exige.",
+        "proficiente": "Explica que a característica vantajosa já existia e ficou mais comum por seleção.",
+        "avancado": "Relaciona variedade genética, mudança do ambiente e risco de extinção, diferenciando seleção de simples limitação da população."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar os gráficos.",
+        "proficiente": "Usa as linhas ou as porcentagens para comparar a população com e sem mutação.",
+        "avancado": "Atribui cada mudança de proporção ao fator ambiental correto e reconhece a característica que nenhum fator seleciona."
+      },
+      {
+        "criterio": "Aplicação à conservação e à agricultura",
+        "iniciante": "Repete o exemplo dos coelhos.",
+        "proficiente": "Resolve o desafio do bananal, com o cálculo das perdas.",
+        "avancado": "Argumenta a favor da conservação de variedades e de populações grandes, usando a ideia de variedade como seguro."
+      }
+    ]
+  }
+}

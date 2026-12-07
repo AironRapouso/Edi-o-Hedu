@@ -1,1 +1,333 @@
-{"tela": 3, "cenas": [{"fala": "Teste.", "acoes": []}]}
+{
+  "tela": 3,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Gráfico de Quadráticas, agora na terceira tela, Forma Vértice. A equação lá em cima tem três números para ajustar com as setinhas: o a, o h e o k. A bolinha roxa é o vértice, com as coordenadas escritas ao lado. Eu marco também Eixos de Simetria e Equações.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 848,
+          "y": 272,
+          "em": 19.6
+        },
+        {
+          "a": "clicar",
+          "x": 848,
+          "y": 323,
+          "em": 20.4
+        }
+      ]
+    },
+    {
+      "fala": "Vou mexer só no h. Um clique de cada vez, até três. A parábola andou para a direita, e a bolinha roxa foi junto: o vértice agora está em três, zero. A reta pontilhada é o eixo de simetria, e ao lado dela aparece a equação x igual a três.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87,
+          "em": 4.6
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "apontar",
+          "x": 492,
+          "y": 313,
+          "s": 2,
+          "em": 11.9
+        },
+        {
+          "a": "apontar",
+          "x": 492,
+          "y": 120,
+          "s": 2.5
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu baixo o h até menos dois. A parábola foi para a esquerda. Leia a equação escrita junto à curva. Dentro dos parênteses apareceu um sinal de mais. Estranho, né? O h é negativo e a conta mostra mais. Pensa no porquê e registra.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 132,
+          "em": 3.1
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 132
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        },
+        {
+          "a": "apontar",
+          "x": 954,
+          "y": 110,
+          "s": 2.5,
+          "em": 8.1
+        }
+      ]
+    },
+    {
+      "fala": "Volto o h para três e passo para o k. Subo o k até dois. A parábola subiu, e o vértice está em três, dois. Agora baixo o k até menos quatro. Ela desceu, e o vértice foi para três, menos quatro. O vértice é o ponto mais baixo da curva: a coordenada y dele é o menor valor da função.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87,
+          "em": 1.9
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87,
+          "em": 5.8
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132,
+          "em": 12.3
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 132
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        }
+      ]
+    },
+    {
+      "fala": "Deixo o k em dois de novo e mexo no a. Aumento para dois e para três. A parábola ficou mais fechada. Mas olha a etiqueta do vértice: continua em três, dois. O a muda o formato, não o lugar do vértice.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87,
+          "em": 2.7
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 87,
+          "em": 5.4
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        },
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 87,
+          "em": 6.5
+        },
+        {
+          "a": "apontar",
+          "x": 492,
+          "y": 263,
+          "s": 2.5,
+          "em": 10.8
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu baixo o a, um clique de cada vez. No zero, a curva vira uma reta horizontal e a bolinha do vértice some. Mais um clique, a igual a menos um. A parábola voltou, abrindo para baixo. E o vértice agora é o ponto mais alto: virou um máximo.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 132,
+          "em": 3.8
+        },
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 132
+        },
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 132
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        },
+        {
+          "a": "clicar",
+          "x": 862,
+          "y": 132,
+          "em": 9.2
+        },
+        {
+          "a": "mover",
+          "x": 1015,
+          "y": 165
+        }
+      ]
+    },
+    {
+      "fala": "Para fechar, a função do lucro dos brigadeiros: a igual a menos um, h igual a quatro e k igual a nove. Pensa no x como o preço e no y como o lucro. O vértice mostra o melhor preço e o lucro máximo. Use a grade para ver onde a curva corta o eixo x. Agora é com você: repita os testes e registre o que observar.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 954,
+          "y": 87,
+          "em": 6.5
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87,
+          "em": 8.5
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "clicar",
+          "x": 1040,
+          "y": 87
+        },
+        {
+          "a": "apontar",
+          "x": 517,
+          "y": 88,
+          "s": 2.5,
+          "em": 16.9
+        }
+      ]
+    }
+  ]
+}

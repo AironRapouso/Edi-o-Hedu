@@ -1,0 +1,83 @@
+{
+  "tela": 2,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Forças e Movimento, na tela Movimento. Tem um caixote em cima de um skate, e aqui não existe atrito. A opção Força já vem marcada. Eu marco também Valores, Massas e Velocidade. E a força eu ajusto por estas setas, ao lado do valor.",
+      "acoes": [
+        {"a": "esperar", "s": 8.5},
+        {"a": "clicar", "x": 962, "y": 60},
+        {"a": "clicar", "x": 962, "y": 94},
+        {"a": "clicar", "x": 962, "y": 131},
+        {"a": "apontar", "x": 750, "y": 525, "s": 2.5, "em": 14.5}
+      ]
+    },
+    {
+      "fala": "Primeiro teste. A Força Aplicada está em zero e o caixote fica parado. Agora eu clico na seta dupla, duas vezes, até marcar cem newtons. O boneco empurra, e olha o velocímetro: o ponteiro não para num valor. Enquanto a força atua, a velocidade continua aumentando.",
+      "acoes": [
+        {"a": "esperar", "s": 6.5},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "apontar", "x": 431, "y": 120, "s": 3, "em": 12}
+      ]
+    },
+    {
+      "fala": "Agora eu trago a força de volta a zero. O boneco solta o caixote e fica para trás. E o caixote? Não para e não perde velocidade. Olha o velocímetro: o valor ficou cravado. Sem força nenhuma, o skate segue em frente, sempre igual. A Física chama isso de inércia.",
+      "acoes": [
+        {"a": "esperar", "s": 0.8},
+        {"a": "clicar", "x": 528, "y": 525},
+        {"a": "clicar", "x": 528, "y": 525},
+        {"a": "apontar", "x": 431, "y": 120, "s": 3, "em": 9}
+      ]
+    },
+    {
+      "fala": "Com o skate ainda indo para a direita, eu levo a força a cem newtons negativos, para a esquerda. Repara: a seta da força aponta para a esquerda, mas o skate continua indo para a direita, cada vez mais devagar. O ponteiro desce até zero. Só depois o skate volta, ganhando velocidade para o outro lado.",
+      "acoes": [
+        {"a": "esperar", "s": 2.5},
+        {"a": "clicar", "x": 528, "y": 525},
+        {"a": "clicar", "x": 528, "y": 525},
+        {"a": "apontar", "x": 655, "y": 306, "s": 2.5, "em": 8},
+        {"a": "apontar", "x": 431, "y": 120, "s": 3, "em": 14},
+        {"a": "esperar", "s": 6}
+      ]
+    },
+    {
+      "fala": "Hora de medir. Eu clico no botão laranja de reiniciar e marco de novo Valores, Massas e Velocidade, e também Cronômetro. Aplico cem newtons, inicio o Cronômetro e pauso perto de cinco segundos. Agora é só ler: a massa do caixote é cinquenta quilos, e o velocímetro mostra a velocidade que ele atingiu.",
+      "acoes": [
+        {"a": "esperar", "s": 1.2},
+        {"a": "clicar", "x": 1141, "y": 229},
+        {"a": "clicar", "x": 962, "y": 60},
+        {"a": "clicar", "x": 962, "y": 94},
+        {"a": "clicar", "x": 962, "y": 131},
+        {"a": "clicar", "x": 962, "y": 170},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "clicar", "x": 889, "y": 68},
+        {"a": "esperar", "s": 4.08},
+        {"a": "clicar", "x": 959, "y": 229},
+        {"a": "apontar", "x": 640, "y": 350, "s": 2},
+        {"a": "apontar", "x": 431, "y": 120, "s": 3}
+      ]
+    },
+    {
+      "fala": "Reinicio, marco as mesmas opções e arrasto o segundo caixote para cima do primeiro. Repito o teste: cem newtons, Cronômetro, e pauso perto de cinco segundos. A massa agora é o dobro. Compara o velocímetro com o do teste anterior.",
+      "acoes": [
+        {"a": "clicar", "x": 1141, "y": 229},
+        {"a": "clicar", "x": 962, "y": 60},
+        {"a": "clicar", "x": 962, "y": 94},
+        {"a": "clicar", "x": 962, "y": 131},
+        {"a": "clicar", "x": 962, "y": 170},
+        {"a": "arrastar", "de": [383, 590], "para": [640, 215], "s": 1.3},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "clicar", "x": 750, "y": 525},
+        {"a": "clicar", "x": 889, "y": 68},
+        {"a": "esperar", "s": 4.08},
+        {"a": "clicar", "x": 959, "y": 229},
+        {"a": "apontar", "x": 431, "y": 120, "s": 3}
+      ]
+    },
+    {
+      "fala": "Falta um teste, e esse é seu: um caixote só, com duzentos newtons. Será que a velocidade dobra? Agora é com você: repita os testes, preencha a tabela e registre o que observar.",
+      "acoes": []
+    }
+  ]
+}

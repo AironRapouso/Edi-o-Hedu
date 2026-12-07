@@ -1,1 +1,378 @@
-{"tela": 1, "cenas": [{"fala": "Este é o simulador.", "acoes": []}]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Parque da Proporção, na tela Explorar. Lá no alto existem quatro botões de cena. Eu clico no da maçã, que é o último, e aparece um caixote. Agora o preparo: eu marco a caixa Preço por Maçã, aqui embaixo, e clico na chave entre uma maçã e duas. Pronto, dois caixotes lado a lado.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 790,
+     "y": 41,
+     "em": 6.5
+    },
+    {
+     "a": "clicar",
+     "x": 112,
+     "y": 639,
+     "em": 13.5
+    },
+    {
+     "a": "clicar",
+     "x": 640,
+     "y": 627,
+     "em": 17.5
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste, no caixote da esquerda. Com as setinhas, eu subo o Preço Total até seis reais e as Maçãs até três. Olha a etiqueta na frente do caixote: dois reais por maçã. O simulador dividiu o preço total pela quantidade de maçãs. E o ponteiro subiu na escala Preço da Maçã.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 188,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 447,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 447,
+     "y": 476
+    },
+    {
+     "a": "apontar",
+     "x": 426,
+     "y": 345,
+     "s": 2.5,
+     "em": 13.5
+    },
+    {
+     "a": "apontar",
+     "x": 631,
+     "y": 441,
+     "s": 2,
+     "em": 19
+    }
+   ]
+  },
+  {
+   "fala": "Agora o caixote da direita. Eu vou colocar o dobro de tudo. O Preço Total sobe de zero até doze reais, clique por clique. Enquanto isso, acompanha a etiqueta da direita mudando e o ponteiro dela andando na escala. Depois, as Maçãs sobem de uma até seis. Pronto. Dobro de dinheiro e dobro de maçãs. E a etiqueta marca dois reais por maçã, igual à da esquerda. Na escala, os dois ponteiros ficaram juntinhos, na mesma altura.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 476
+    },
+    {
+     "a": "apontar",
+     "x": 983,
+     "y": 345,
+     "s": 2.5,
+     "em": 23
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 441,
+     "s": 2.5,
+     "em": 27.5
+    }
+   ]
+  },
+  {
+   "fala": "E se eu somar em vez de multiplicar? Vou deixar a direita com duas maçãs a mais e dois reais a mais que a esquerda: cinco maçãs por oito reais. Olha a etiqueta: um real e sessenta por maçã. Somar o mesmo número dos dois lados não manteve o preço, e os ponteiros se separaram. Qual dos dois caixotes vale mais a pena? Essa você registra.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1004,
+     "y": 572,
+     "em": 5
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 572
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 572
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 572
+    },
+    {
+     "a": "clicar",
+     "x": 745,
+     "y": 572
+    },
+    {
+     "a": "apontar",
+     "x": 983,
+     "y": 345,
+     "s": 2.5,
+     "em": 12.5
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 441,
+     "s": 2.5,
+     "em": 19
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu vou para a cena das tintas, o segundo botão lá do alto. Ela abre com uma mistura só, então eu clico na chave de baixo para ter duas. Na esquerda, eu coloco uma medida de azul e três de amarelo. Na direita, duas de azul e seis de amarelo, o dobro de cada cor. Acompanha as manchas crescendo e os ponteiros na faixa de cores do centro.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 589,
+     "y": 41,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 640,
+     "y": 627,
+     "em": 8.5
+    },
+    {
+     "a": "clicar",
+     "x": 385,
+     "y": 476,
+     "em": 12.5
+    },
+    {
+     "a": "clicar",
+     "x": 472,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 472,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 472,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 807,
+     "y": 476,
+     "em": 18.5
+    },
+    {
+     "a": "clicar",
+     "x": 807,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 476
+    }
+   ]
+  },
+  {
+   "fala": "Compara as duas manchas. A da direita é maior, porque tem mais tinta, mas o tom de verde é o mesmo. E na faixa de cores, os dois ponteiros apontam para o mesmo lugar. Dobrar as duas quantidades manteve a razão entre azul e amarelo.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 425,
+     "y": 268,
+     "s": 2,
+     "em": 0.5
+    },
+    {
+     "a": "apontar",
+     "x": 845,
+     "y": 268,
+     "s": 2.5,
+     "em": 3.5
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 348,
+     "s": 3,
+     "em": 10
+    }
+   ]
+  },
+  {
+   "fala": "Último teste. Eu mudo a mistura da direita para três de azul e cinco de amarelo. São duas medidas a mais de cada cor em relação à esquerda. Olha o ponteiro da direita: ele saiu do lugar, e o tom da mancha mudou. Ficou mais azulada ou mais amarelada? Explicar isso com a razão entre azul e amarelo é tarefa sua.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 807,
+     "y": 476,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 894,
+     "y": 572,
+     "em": 5.5
+    },
+    {
+     "a": "apontar",
+     "x": 650,
+     "y": 308,
+     "s": 2.5,
+     "em": 13.5
+    },
+    {
+     "a": "apontar",
+     "x": 845,
+     "y": 268,
+     "s": 2.5,
+     "em": 17.5
+    }
+   ]
+  },
+  {
+   "fala": "Então repara no que apareceu duas vezes: multiplicar os dois números pelo mesmo valor mantém a razão, e somar o mesmo valor não mantém. Agora é com você: repita os testes, procure as combinações que igualam o preço de seis reais por quatro maçãs e registre o que observar.",
+   "acoes": []
+  }
+ ]
+}
