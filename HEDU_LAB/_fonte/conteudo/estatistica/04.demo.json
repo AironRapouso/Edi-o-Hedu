@@ -46,7 +46,7 @@
       ]
     },
     {
-      "fala": "E se a chance mudar? Eu arrasto o controle da Probabilidade Binária até zero vírgula oitenta. Agora cada desvio tem oitenta por cento de chance de ir para a direita. Eu solto mais de duzentas bolas. Olha para que lado elas vão: quase todas para a direita. A Fração do Bin dois fica perto de zero vírgula sessenta e quatro, que é zero vírgula oito vezes zero vírgula oito.",
+      "fala": "E se a chance mudar? Eu arrasto o controle da Probabilidade Binária até zero vírgula oitenta. Agora cada desvio tem oitenta por cento de chance de ir para a direita. Eu solto mais de duzentas bolas. Olha para que lado elas vão: a maioria vai parar na direita. A Fração do Bin dois fica perto de zero vírgula sessenta e quatro, que é zero vírgula oito vezes zero vírgula oito.",
       "acoes": [
         {"a": "arrastar", "de": [1039, 350], "para": [1094, 350], "s": 1.2, "em": 2.5},
         {"a": "clicar", "x": 974, "y": 54, "em": 11.5},

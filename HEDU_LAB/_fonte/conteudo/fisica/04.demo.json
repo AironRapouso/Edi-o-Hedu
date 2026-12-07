@@ -52,14 +52,14 @@
       ]
     },
     {
-      "fala": "Solto a pausa, volto a Frequência para perto de um vírgula cinco e arrasto o controle tensão até cinquenta por cento. Repara como as cristas avançam agora. Espero a onda ocupar a corda, pauso, e é só medir do mesmo jeito.",
+      "fala": "Solto a pausa, volto a Frequência para perto de um vírgula cinco e arrasto o controle tensão até cinquenta por cento. Repara como as cristas avançam agora: mais depressa ou mais devagar? Espero a onda ocupar a corda, pauso, e é só medir do mesmo jeito, do zero até a crista seguinte.",
       "acoes": [
         {"a": "clicar", "x": 559, "y": 475},
         {"a": "arrastar", "de": [476, 627], "para": [404, 627], "s": 1.2},
         {"a": "arrastar", "de": [880, 627], "para": [808, 627], "s": 1.2, "em": 5.5},
         {"a": "esperar", "s": 6.6},
         {"a": "clicar", "x": 559, "y": 475},
-        {"a": "apontar", "x": 640, "y": 152, "s": 2.5}
+        {"a": "apontar", "x": 551, "y": 152, "s": 2.5}
       ]
     },
     {

@@ -298,7 +298,7 @@
     "durante": [
       "Na etapa de hipóteses, peça que os alunos justifiquem a previsão da primeira pergunta: é nela que aparece a ideia de que movimento exige força.",
       "No passo 2, deixe o skate andar por bastante tempo com 0 newtons e pergunte o que seria necessário para ele parar.",
-      "Nos passos 4 a 6, os valores esperados pela teoria são cerca de 10 m/s, 5 m/s e 20 m/s; aceite diferenças causadas pela imprecisão ao pausar e discuta a proporção, não o número exato."
+      "Nos passos 4 a 6, os valores esperados pela teoria são cerca de 10 m/s, 5 m/s e 20 m/s; aceite diferenças causadas pela imprecisão ao pausar e discuta a proporção, não o número exato. Se a força for aplicada alguns instantes antes de o Cronômetro ser iniciado, as leituras saem maiores (por exemplo, cerca de 13 m/s e 6,5 m/s), mas a proporção entre os testes se mantém."
     ],
     "erros_comuns": [
       {

@@ -13,17 +13,17 @@
       "fala": "Primeiro, eu só observo. As partículas voam para todo lado e batem nas paredes. Cada batida dá um empurrãozinho, e a soma de todas elas é a pressão. O termômetro marca trezentos kelvin, a largura é de dez nanômetros, e o ponteiro da pressão treme perto de seis atmosferas.",
       "acoes": [
         {"a": "mover", "x": 560, "y": 330, "em": 2},
-        {"a": "apontar", "x": 733, "y": 40, "s": 2, "em": 10.5},
-        {"a": "apontar", "x": 720, "y": 528, "s": 2, "em": 13.5},
-        {"a": "apontar", "x": 853, "y": 209, "s": 3, "em": 16.5}
+        {"a": "apontar", "x": 736, "y": 57, "s": 2, "em": 10.5},
+        {"a": "apontar", "x": 722, "y": 541, "s": 2, "em": 13.5},
+        {"a": "apontar", "x": 845, "y": 226, "s": 3, "em": 16.5}
       ]
     },
     {
       "fala": "Segundo teste. Eu clico mais uma vez na seta dupla, e agora são cem partículas. Olha o termômetro: continua em trezentos kelvin. Mas o medidor Pressão mudou. Com o dobro de partículas, tem o dobro de batidas nas paredes. Anote o valor novo e compare com o anterior.",
       "acoes": [
         {"a": "clicar", "x": 1096, "y": 114, "em": 1.5},
-        {"a": "apontar", "x": 733, "y": 40, "s": 2, "em": 6.5},
-        {"a": "apontar", "x": 853, "y": 209, "s": 4, "em": 10.5}
+        {"a": "apontar", "x": 736, "y": 57, "s": 2, "em": 6.5},
+        {"a": "apontar", "x": 845, "y": 226, "s": 4, "em": 10.5}
       ]
     },
     {
@@ -39,14 +39,14 @@
       "fala": "Terceiro teste: aquecer. Eu seguro o controle do balde para cima, em Aquecer, e não solto. Olha as partículas: elas ficam cada vez mais rápidas e batem com mais força. O termômetro vai subindo, e a pressão sobe junto. Quando chega perto de seiscentos kelvin, eu solto. A temperatura dobrou. E a pressão?",
       "acoes": [
         {"a": "arrastar", "de": [638, 597], "via": [[638, 570], [638, 569], [638, 570], [638, 569]], "para": [638, 570], "s": 10, "em": 4.5},
-        {"a": "apontar", "x": 853, "y": 209, "s": 3, "em": 18.5}
+        {"a": "apontar", "x": 845, "y": 226, "s": 3, "em": 18.5}
       ]
     },
     {
       "fala": "Agora eu faço o contrário. Seguro o controle para baixo, em Esfriar, até o termômetro voltar a cerca de trezentos kelvin. As partículas vão ficando mais lentas, e a pressão desce de novo. Repara que, com o volume travado, temperatura e pressão sobem e descem juntas.",
       "acoes": [
         {"a": "arrastar", "de": [638, 597], "via": [[638, 624], [638, 625], [638, 624], [638, 625]], "para": [638, 624], "s": 10, "em": 2.5},
-        {"a": "apontar", "x": 733, "y": 40, "s": 2}
+        {"a": "apontar", "x": 736, "y": 57, "s": 2}
       ]
     },
     {
@@ -54,15 +54,15 @@
       "acoes": [
         {"a": "clicar", "x": 952, "y": 323, "em": 2.5},
         {"a": "arrastar", "de": [330, 322], "para": [546, 322], "s": 3, "em": 6},
-        {"a": "apontar", "x": 720, "y": 528, "s": 2, "em": 11.5},
-        {"a": "apontar", "x": 853, "y": 209, "s": 4, "em": 15.5}
+        {"a": "apontar", "x": 722, "y": 541, "s": 2, "em": 11.5},
+        {"a": "apontar", "x": 845, "y": 226, "s": 4, "em": 15.5}
       ]
     },
     {
       "fala": "Ficou faltando um teste, e ele é seu. Selecione a primeira opção Pressão, a que tem a letra V, aqueça até perto de seiscentos kelvin e descubra o que o gás faz com a parede. Agora é com você: repita os testes, mudando uma coisa de cada vez, e registre o que observar.",
       "acoes": [
         {"a": "apontar", "x": 1015, "y": 354, "s": 3, "em": 3.5},
-        {"a": "apontar", "x": 733, "y": 40, "s": 2, "em": 8.5}
+        {"a": "apontar", "x": 736, "y": 57, "s": 2, "em": 8.5}
       ]
     }
   ]

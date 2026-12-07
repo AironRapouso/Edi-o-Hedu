@@ -1,1 +1,75 @@
-{"cenas":[{"fala":"Oi.","acoes":[]}]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Regressão por Quadrados Mínimos. Ele tem uma tela só, e a lista lá em cima mostra Meus Dados. Antes de começar, eu abro o quadro Coeficiente de correlação, clicando no botão verde com o sinal de mais. Abro do mesmo jeito o quadro Linha Melhor Ajustada. E, aqui na direita, eu desmarco Minha Linha, para o gráfico ficar mais limpo.",
+      "acoes": [
+        {"a": "apontar", "x": 640, "y": 38, "s": 2, "em": 5},
+        {"a": "clicar", "x": 127, "y": 309, "em": 11.5},
+        {"a": "clicar", "x": 126, "y": 41, "em": 17},
+        {"a": "clicar", "x": 985, "y": 43, "em": 20.5}
+      ]
+    },
+    {
+      "fala": "Agora eu crio os meus dados. Eu arrasto cinco pontos do pote para o gráfico, formando uma subida da esquerda para a direita, mas sem alinhar direitinho. Repara no quadro da esquerda: a partir do segundo ponto, aparece o valor de r. Com os cinco pontos, ele ficou em zero vírgula setenta e um, com sinal positivo.",
+      "acoes": [
+        {"a": "arrastar", "de": [ 220, 512 ], "para": [ 470, 511 ], "s": 1, "em": 2.5},
+        {"a": "arrastar", "de": [ 220, 512 ], "para": [ 548, 356 ], "s": 1},
+        {"a": "arrastar", "de": [ 220, 512 ], "para": [ 625, 459 ], "s": 1},
+        {"a": "arrastar", "de": [ 220, 512 ], "para": [ 728, 228 ], "s": 1},
+        {"a": "arrastar", "de": [ 220, 512 ], "para": [ 805, 331 ], "s": 1},
+        {"a": "apontar", "x": 215, "y": 366, "s": 3, "em": 16.5}
+      ]
+    },
+    {
+      "fala": "Dentro do quadro da esquerda, eu marco a caixa Linha Melhor Ajustada. Apareceu uma reta vermelha, a que passa mais perto de todos os pontos, e a equação dela. Agora eu arrasto os pontos para mais perto da reta. Olha o r: quanto mais alinhados os pontos, mais perto de um ele chega.",
+      "acoes": [
+        {"a": "clicar", "x": 129, "y": 80, "em": 2},
+        {"a": "apontar", "x": 200, "y": 117, "s": 1.5, "em": 6.5},
+        {"a": "arrastar", "de": [ 548, 356 ], "para": [ 548, 421 ], "s": 0.9, "em": 9.5},
+        {"a": "arrastar", "de": [ 625, 459 ], "para": [ 625, 382 ], "s": 0.9},
+        {"a": "arrastar", "de": [ 728, 228 ], "para": [ 728, 292 ], "s": 0.9},
+        {"a": "arrastar", "de": [ 805, 331 ], "para": [ 805, 253 ], "s": 0.9},
+        {"a": "apontar", "x": 215, "y": 366, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "E se for uma descida? Eu levo os pontos da esquerda para cima e os da direita para baixo. A reta vermelha virou, agora ela desce. O r ficou negativo, e na equação o número que multiplica x também ficou negativo. O sinal de r acompanha a direção da reta.",
+      "acoes": [
+        {"a": "arrastar", "de": [ 470, 511 ], "para": [ 470, 228 ], "s": 1, "em": 2},
+        {"a": "arrastar", "de": [ 548, 421 ], "para": [ 548, 279 ], "s": 1},
+        {"a": "arrastar", "de": [ 728, 292 ], "para": [ 728, 434 ], "s": 1},
+        {"a": "arrastar", "de": [ 805, 253 ], "para": [ 805, 537 ], "s": 1},
+        {"a": "apontar", "x": 215, "y": 366, "s": 2, "em": 12.5},
+        {"a": "apontar", "x": 200, "y": 117, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "Agora, dados reais. Na lista do alto do gráfico, eu escolho Temperatura em graus Celsius por Latitude. Olha a nuvem: ela desce, bem perto da reta, e o r é negativo e forte. Nessas cidades, quanto maior a latitude, menor a temperatura em janeiro. Agora eu troco para Temperatura por Longitude. A nuvem ficou bem diferente, não ficou? Compare os dois valores de r e anote.",
+      "acoes": [
+        {"a": "clicar", "x": 804, "y": 38, "em": 2},
+        {"a": "clicar", "x": 595, "y": 449, "em": 4.5},
+        {"a": "apontar", "x": 215, "y": 366, "s": 2, "em": 11},
+        {"a": "clicar", "x": 804, "y": 38, "em": 17},
+        {"a": "clicar", "x": 595, "y": 422, "em": 18.6},
+        {"a": "apontar", "x": 215, "y": 366, "s": 2.5, "em": 22.5}
+      ]
+    },
+    {
+      "fala": "Último conjunto: Altura por Tamanho do calçado. Eu marco a caixa Residuais, no quadro da esquerda. Os tracinhos verticais ligam cada ponto à reta e mostram o quanto ele escapa dela. O r aqui é alto e positivo. Mas será que usar um calçado maior faz a pessoa crescer? Pensa nisso antes de responder.",
+      "acoes": [
+        {"a": "clicar", "x": 804, "y": 38, "em": 0.5},
+        {"a": "clicar", "x": 595, "y": 101, "em": 2.5},
+        {"a": "clicar", "x": 129, "y": 153, "em": 6},
+        {"a": "apontar", "x": 215, "y": 366, "s": 2, "em": 13.5}
+      ]
+    },
+    {
+      "fala": "Agora é com você. Repita esses testes com os seus próprios pontos. Depois faça um que eu não mostrei: espalhe os pontos sem direção nenhuma e arraste um único ponto para bem longe dos outros. Veja o que acontece com o r e registre tudo com as suas palavras.",
+      "acoes": [
+        {"a": "clicar", "x": 804, "y": 38, "em": 3},
+        {"a": "clicar", "x": 595, "y": 74, "em": 4.5}
+      ]
+    }
+  ]
+}

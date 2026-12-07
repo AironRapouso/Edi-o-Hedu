@@ -1,1 +1,3 @@
-{"tela":1,"cenas":[{"fala":"Este é o simulador.","acoes":[]}]}
+{"tela":1,"cenas":[
+{"fala":"a","acoes":[{"a":"clicar","x":1076,"y":131},{"a":"arrastar","de":[78,160],"para":[560,470],"s":1.5},{"a":"arrastar","de":[78,250],"para":[560,230],"s":1.5},{"a":"arrastar","de":[78,82],"para":[330,340],"s":1.5},{"a":"clicar","x":900,"y":560}]}
+]}

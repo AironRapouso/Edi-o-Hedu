@@ -1,9 +1,80 @@
-{"tela": 3, "cenas": [
-{"fala": "a", "acoes": [{"a":"clicar","x":967,"y":124},{"a":"clicar","x":1044,"y":534},{"a":"esperar","s":2}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":529,"y":348},{"a":"esperar","s":3}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":622,"y":348},{"a":"esperar","s":3}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":432,"y":348},{"a":"esperar","s":1},{"a":"clicar","x":631,"y":631},{"a":"clicar","x":631,"y":631},{"a":"clicar","x":524,"y":582},{"a":"clicar","x":524,"y":582},{"a":"esperar","s":1}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":622,"y":348},{"a":"esperar","s":3}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":432,"y":348},{"a":"esperar","s":1},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":631,"y":582},{"a":"clicar","x":622,"y":348},{"a":"esperar","s":3}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":432,"y":348},{"a":"esperar","s":1},{"a":"clicar","x":1044,"y":534},{"a":"esperar","s":2}]}
-]}
+{
+  "tela": 3,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Média: Distribuição e Equilíbrio, na tela Feira Solidária. Na mesa ficam os pratos de maçãs, e o caderno aqui em cima mostra as mesmas maçãs em desenho. Para preparar, eu marco a opção Total. Depois, em Número de Pessoas, clico na seta da direita até aparecer três. Os pratos ficaram com duas, uma e seis maçãs.",
+      "acoes": [
+        {"a": "apontar", "x": 520, "y": 548, "s": 1.5, "em": 5.5},
+        {"a": "apontar", "x": 470, "y": 306, "s": 1.5, "em": 8.5},
+        {"a": "clicar", "x": 967, "y": 124, "em": 13.3},
+        {"a": "clicar", "x": 1044, "y": 534, "em": 17.5},
+        {"a": "apontar", "x": 524, "y": 607, "s": 2, "em": 20.5}
+      ]
+    },
+    {
+      "fala": "Primeiro teste. Eu clico no botão Juntar. Olha só: as maçãs dos três pratos foram para um grupo só. E o Total mostra nove maçãs. Juntar é o mesmo que somar: dois mais um mais seis.",
+      "acoes": [
+        {"a": "clicar", "x": 529, "y": 348, "em": 1.0},
+        {"a": "apontar", "x": 840, "y": 165, "s": 2.5, "em": 7.5}
+      ]
+    },
+    {
+      "fala": "Agora eu clico em Repartir. O caderno divide o grupo em partes iguais, uma para cada pessoa. Cada uma fica com três maçãs. Essa é a média: o total dividido pelo número de pessoas. E repara que ninguém tinha três maçãs no prato.",
+      "acoes": [
+        {"a": "clicar", "x": 622, "y": 348, "em": 0.6},
+        {"a": "apontar", "x": 524, "y": 300, "s": 2, "em": 7},
+        {"a": "apontar", "x": 524, "y": 607, "s": 2.5, "em": 13.5}
+      ]
+    },
+    {
+      "fala": "Vamos mudar os pratos. Eu clico em Sincronizar, e o caderno volta a copiar a mesa. Com as setinhas, tiro duas maçãs do prato de seis e ponho duas no prato de uma. Ficou dois, três e quatro. Clico em Repartir. Olha o Total: continua nove. E cada pessoa continua com três.",
+      "acoes": [
+        {"a": "clicar", "x": 432, "y": 348, "em": 1.2},
+        {"a": "clicar", "x": 631, "y": 631, "em": 6.3},
+        {"a": "clicar", "x": 631, "y": 631},
+        {"a": "clicar", "x": 524, "y": 582, "em": 9.3},
+        {"a": "clicar", "x": 524, "y": 582},
+        {"a": "clicar", "x": 622, "y": 348, "em": 13.8},
+        {"a": "apontar", "x": 840, "y": 165, "s": 2, "em": 15.6},
+        {"a": "apontar", "x": 524, "y": 300, "s": 2}
+      ]
+    },
+    {
+      "fala": "Outro teste. Sincronizar de novo, e agora eu aumento só o terceiro prato, até dez maçãs. Dois, três e dez. Clico em Repartir. O Total subiu para quinze, e a média foi para cinco. Só um prato mudou, e a média de todo mundo subiu junto. Compara essa média com cada prato da mesa.",
+      "acoes": [
+        {"a": "clicar", "x": 432, "y": 348, "em": 0.8},
+        {"a": "clicar", "x": 631, "y": 582, "em": 2.8},
+        {"a": "clicar", "x": 631, "y": 582},
+        {"a": "clicar", "x": 631, "y": 582},
+        {"a": "clicar", "x": 631, "y": 582},
+        {"a": "clicar", "x": 631, "y": 582},
+        {"a": "clicar", "x": 631, "y": 582},
+        {"a": "clicar", "x": 622, "y": 348, "em": 9.2},
+        {"a": "apontar", "x": 836, "y": 165, "s": 2, "em": 11},
+        {"a": "apontar", "x": 524, "y": 290, "s": 2},
+        {"a": "apontar", "x": 524, "y": 607, "s": 2.5, "em": 19}
+      ]
+    },
+    {
+      "fala": "Agora eu clico em Sincronizar e passo o Número de Pessoas para quatro. Chegou mais uma pessoa, e eu baixo o prato dela até zero. Clico em Repartir. Olha as maçãs cortadas em pedaços: quinze maçãs para quatro pessoas não dá conta exata.",
+      "acoes": [
+        {"a": "clicar", "x": 432, "y": 348, "em": 0.5},
+        {"a": "clicar", "x": 1044, "y": 534, "em": 2.6},
+        {"a": "clicar", "x": 686, "y": 631, "em": 7.5},
+        {"a": "clicar", "x": 686, "y": 631},
+        {"a": "clicar", "x": 622, "y": 348, "em": 10.6},
+        {"a": "apontar", "x": 524, "y": 290, "s": 3, "em": 12.5}
+      ]
+    },
+    {
+      "fala": "Para ver a conta, eu clico no botão azul de informação. O quadro mostra a divisão: quinze dividido por quatro. O Total é o mesmo de antes, mas a média caiu. Por que será? Pensa em quem entrou na divisão.",
+      "acoes": [
+        {"a": "clicar", "x": 977, "y": 363, "em": 1.5}
+      ]
+    },
+    {
+      "fala": "Fecho o quadro e pronto. Agora é com você: repita os testes, registre o Total e a média de cada situação e encare o desafio final. Monte quatro pratos diferentes com média exatamente cinco.",
+      "acoes": []
+    }
+  ]
+}

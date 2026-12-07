@@ -1,7 +1,75 @@
-{"tela": 3, "cenas": [
-{"fala": "a", "acoes": [{"a":"clicar","x":1011,"y":382},{"a":"clicar","x":1011,"y":418},{"a":"clicar","x":1065,"y":184}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5}]},
-{"fala": "a", "acoes": [{"a":"arrastar","de":[686,540],"para":[967,540],"s":2},{"a":"esperar","s":1}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5},{"a":"clicar","x":198,"y":632},{"a":"esperar","s":5}]},
-{"fala": "a", "acoes": [{"a":"clicar","x":124,"y":142},{"a":"esperar","s":1}]}
-]}
+{
+  "tela": 3,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Centro e Variabilidade, na tela Variabilidade. A jogadora vai chutar bolas, e a gente mede a distância de cada chute. A camisa de número um já está selecionada. À direita do campo, eu marco Mediana e Média. E dentro do quadro do gráfico, eu marco a opção Faixa.",
+      "acoes": [
+        {"a": "apontar", "x": 126, "y": 362, "s": 2, "em": 9.5},
+        {"a": "clicar", "x": 1011, "y": 382, "em": 13.6},
+        {"a": "clicar", "x": 1011, "y": 418},
+        {"a": "clicar", "x": 1065, "y": 184, "em": 18.2}
+      ]
+    },
+    {
+      "fala": "Eu clico uma vez em Chute cinco. Lá vão as bolas. Cada uma cai numa marca do campo, e o gráfico marca um xis para cada chute. A seta vermelha é a Mediana, o triângulo roxo é a Média. Aqui as duas ficaram na marca oito. E a Faixa, a distância entre o chute mais curto e o mais longo, vale dois metros.",
+      "acoes": [
+        {"a": "clicar", "x": 198, "y": 632, "em": 0.5},
+        {"a": "apontar", "x": 640, "y": 215, "s": 1.5, "em": 8},
+        {"a": "apontar", "x": 640, "y": 458, "s": 1.5, "em": 11},
+        {"a": "apontar", "x": 640, "y": 562, "s": 1.5, "em": 13.2},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 21}
+      ]
+    },
+    {
+      "fala": "Agora eu pego a bola que caiu mais longe e arrasto até a marca quinze. Fica de olho nos marcadores. O triângulo da Média andou para a direita. A seta da Mediana nem se mexeu. E a Faixa pulou de dois para oito metros. Uma bola só mudou tudo isso.",
+      "acoes": [
+        {"a": "arrastar", "de": [686, 540], "para": [967, 540], "s": 3, "em": 1.3},
+        {"a": "apontar", "x": 696, "y": 562, "s": 1.8, "em": 8.2},
+        {"a": "apontar", "x": 640, "y": 458, "s": 1.8, "em": 11.2},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 14}
+      ]
+    },
+    {
+      "fala": "Vamos juntar mais dados. Eu clico mais duas vezes em Chute cinco, até o contador mostrar quinze chutes. Repara onde as bolas se empilham: bem em cima da marca oito. Só que a Faixa vale dez metros, por causa das bolas isoladas lá nas pontas.",
+      "acoes": [
+        {"a": "clicar", "x": 198, "y": 632, "em": 2.2},
+        {"a": "clicar", "x": 198, "y": 632, "em": 7.6},
+        {"a": "apontar", "x": 1030, "y": 530, "s": 1.5, "em": 12.6},
+        {"a": "apontar", "x": 640, "y": 440, "s": 1.8},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2}
+      ]
+    },
+    {
+      "fala": "Para olhar o miolo dos dados, eu clico no segundo ícone à esquerda do gráfico, o do diagrama de caixa, e marco a opção do intervalo interquartil. Apareceu uma caixa. A borda esquerda marca o primeiro quartil, e a borda direita, o terceiro quartil. O intervalo interquartil é a largura dessa caixa, que guarda a metade central dos chutes.",
+      "acoes": [
+        {"a": "clicar", "x": 124, "y": 142, "em": 3.5},
+        {"a": "clicar", "x": 1065, "y": 184, "em": 8.8},
+        {"a": "apontar", "x": 640, "y": 172, "s": 1.8, "em": 13.5},
+        {"a": "apontar", "x": 733, "y": 172, "s": 1.8},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 19}
+      ]
+    },
+    {
+      "fala": "Agora o teste dos extremos. Eu arrasto a bola mais próxima da jogadora até a marca um. A mais distante já está na marca quinze. Olha a caixa: ela mudou? Compara o valor do intervalo interquartil com o de antes.",
+      "acoes": [
+        {"a": "arrastar", "de": [499, 540], "para": [313, 540], "s": 2.5, "em": 2},
+        {"a": "apontar", "x": 967, "y": 540, "s": 1.5, "em": 7.5},
+        {"a": "apontar", "x": 686, "y": 172, "s": 2, "em": 10},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2}
+      ]
+    },
+    {
+      "fala": "Depois eu volto ao primeiro ícone para ver a Faixa. Ela vale catorze metros agora. Anota e compara: qual das duas medidas sentiu a mudança nos extremos?",
+      "acoes": [
+        {"a": "clicar", "x": 124, "y": 90, "em": 1},
+        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 4}
+      ]
+    },
+    {
+      "fala": "Agora é com você: repita esses testes com a camisa um. Depois clique na camisa dois, dê três vezes Chute cinco e compare as caixas. Qual das duas tem os chutes mais regulares?",
+      "acoes": [
+        {"a": "apontar", "x": 126, "y": 414, "s": 2.5, "em": 4.5}
+      ]
+    }
+  ]
+}

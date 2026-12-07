@@ -1,6 +1,71 @@
-{"tela": 1, "cenas": [
-{"fala": "a", "acoes": [{"a":"clicar","x":967,"y":70},{"a":"esperar","s":5.5}]},
-{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]},
-{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]},
-{"fala": "a", "acoes": [{"a":"esperar","s":0.5}]}
-]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Probabilidade Plinko, na tela Intro. É um tabuleiro de pinos com treze recipientes embaixo. No quadro do botão verde, a opção vezes um já está marcada, e o contador mostra N igual a zero. Então eu clico no botão verde e solto a primeira bola. Olha o caminho dela pelos pinos.",
+      "acoes": [
+        {"a": "apontar", "x": 554, "y": 500, "s": 1.5, "em": 5.5},
+        {"a": "apontar", "x": 1036, "y": 38, "s": 1.8, "em": 9.5},
+        {"a": "apontar", "x": 968, "y": 408, "s": 1.8, "em": 12.5},
+        {"a": "clicar", "x": 967, "y": 70, "em": 15.8}
+      ]
+    },
+    {
+      "fala": "A bola chegou lá embaixo, então eu solto a próxima. Cada pino é uma encruzilhada: a bola desvia para a esquerda ou para a direita. Espero ela cair no recipiente e solto mais uma.",
+      "acoes": [
+        {"a": "clicar", "x": 967, "y": 70, "em": 1.8},
+        {"a": "clicar", "x": 967, "y": 70, "em": 8.6},
+        {"a": "esperar", "s": 6.3}
+      ]
+    },
+    {
+      "fala": "Mais uma. Repara que o caminho nunca é igual ao anterior. Agora a quinta e última. Enquanto ela desce, pensa: dava para prever onde cada bola ia parar? Olha lá: as cinco não caíram todas no mesmo recipiente.",
+      "acoes": [
+        {"a": "clicar", "x": 967, "y": 70, "em": 0.2},
+        {"a": "clicar", "x": 967, "y": 70, "em": 6.8},
+        {"a": "apontar", "x": 554, "y": 580, "s": 2.5, "em": 13.2}
+      ]
+    },
+    {
+      "fala": "Agora eu clico no ícone do contador, à esquerda, logo acima do ícone das bolas. Aparece um gráfico. Clico na borracha amarela para zerar, marco vezes dez e aperto o botão verde. Dez bolas de uma vez. Embaixo fica o eixo Bin, numerado de zero a doze, e em cima de cada um aparece a Contagem.",
+      "acoes": [
+        {"a": "clicar", "x": 159, "y": 468, "em": 0.8},
+        {"a": "clicar", "x": 163, "y": 582, "em": 8.2},
+        {"a": "clicar", "x": 1036, "y": 70, "em": 10.6},
+        {"a": "clicar", "x": 967, "y": 70, "em": 12.2},
+        {"a": "apontar", "x": 554, "y": 616, "s": 2, "em": 16.5},
+        {"a": "apontar", "x": 554, "y": 396, "s": 2, "em": 20}
+      ]
+    },
+    {
+      "fala": "O contador marca N igual a dez. O Bin seis é o do meio. Para achar a frequência relativa dele, eu divido a contagem por dez.",
+      "acoes": [
+        {"a": "apontar", "x": 968, "y": 408, "s": 1.8, "em": 0.3},
+        {"a": "apontar", "x": 554, "y": 396, "s": 2.5, "em": 3}
+      ]
+    },
+    {
+      "fala": "Eu clico na borracha e solto mais dez bolas. Mesma coisa, mesmo tabuleiro. E o gráfico saiu diferente do anterior. Com poucas bolas, o acaso bagunça tudo.",
+      "acoes": [
+        {"a": "clicar", "x": 163, "y": 582, "em": 0.5},
+        {"a": "clicar", "x": 967, "y": 70, "em": 2.0},
+        {"a": "esperar", "s": 10}
+      ]
+    },
+    {
+      "fala": "Agora a rodada grande. Borracha, marco vezes Tudo e clico no botão verde. São cem bolas caindo. Olha as barras crescendo. Bola por bola, ninguém sabe onde vai cair. Mas o conjunto começa a desenhar uma forma: barras altas no meio, baixas nas pontas.",
+      "acoes": [
+        {"a": "clicar", "x": 163, "y": 582, "em": 1.2},
+        {"a": "clicar", "x": 1036, "y": 102, "em": 2.6},
+        {"a": "clicar", "x": 967, "y": 70, "em": 4.4},
+        {"a": "esperar", "s": 24}
+      ]
+    },
+    {
+      "fala": "Chegou a N igual a cem.",
+      "acoes": [
+        {"a": "apontar", "x": 968, "y": 408, "s": 1.8, "em": 0.3}
+      ]
+    }
+  ]
+}

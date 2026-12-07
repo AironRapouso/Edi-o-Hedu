@@ -1,1 +1,11 @@
-{"cenas":[{"fala":"Oi.","acoes":[]}]}
+{"cenas":[
+{"fala":"a","acoes":[{"a":"clicar","x":322,"y":629},{"a":"esperar","s":2}]},
+{"fala":"a","acoes":[{"a":"esperar","s":2}]},
+{"fala":"a","acoes":[{"a":"clicar","x":322,"y":629},{"a":"esperar","s":4},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":4}]},
+{"fala":"a","acoes":[{"a":"clicar","x":394,"y":643},{"a":"clicar","x":1107,"y":351},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":5}]},
+{"fala":"a","acoes":[{"a":"esperar","s":5},{"a":"clicar","x":322,"y":629}]},
+{"fala":"a","acoes":[{"a":"clicar","x":257,"y":207},{"a":"clicar","x":394,"y":614},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":3}]},
+{"fala":"a","acoes":[{"a":"esperar","s":3}]},
+{"fala":"a","acoes":[{"a":"clicar","x":394,"y":643},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":5}]},
+{"fala":"a","acoes":[{"a":"esperar","s":5},{"a":"clicar","x":322,"y":629}]}
+]}
