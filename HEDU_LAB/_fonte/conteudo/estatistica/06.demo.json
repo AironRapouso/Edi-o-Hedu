@@ -45,7 +45,7 @@
       ]
     },
     {
-      "fala": "Agora eu mudo o Tamanho da Amostra para quarenta. Marco Único e lanço três amostras, uma de cada vez. São quarenta projéteis espalhados pelo campo em cada amostra. Mas olha a Média na placa: de uma amostra para outra, ela muda pouco, menos de um metro.",
+      "fala": "Agora eu mudo o Tamanho da Amostra para quarenta. Marco Único e lanço três amostras, uma de cada vez. São quarenta projéteis espalhados pelo campo em cada amostra. Mas olha a Média na placa: de uma amostra para outra, ela muda bem pouco.",
       "acoes": [
         {"a": "clicar", "x": 257, "y": 207, "em": 1.5},
         {"a": "clicar", "x": 394, "y": 614, "em": 4},
