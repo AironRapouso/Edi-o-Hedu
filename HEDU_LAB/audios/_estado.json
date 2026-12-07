@@ -1,4 +1,382 @@
 {
+"bio-02/1-problematizacao": {
+"motor": "edge",
+"seg": 76.5,
+"texto": "b28c165ce517",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 50.2,
+"texto": "e87e02aa4b8f",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.8,
+"texto": "6e35e6a68672",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.2,
+"texto": "8855c65d3462",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/3-hipoteses": {
+"motor": "edge",
+"seg": 23.4,
+"texto": "5eb9ac34bb09",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/4-experimentacao": {
+"motor": "edge",
+"seg": 25.3,
+"texto": "cb00a8b7fe28",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/5-desafio": {
+"motor": "edge",
+"seg": 20.6,
+"texto": "b9f7ce564748",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/6-avaliacao": {
+"motor": "edge",
+"seg": 12.9,
+"texto": "e84729a21290",
+"voz": "pt-BR-AntonioNeural"
+},
+"bio-02/7-sintese": {
+"motor": "edge",
+"seg": 43.5,
+"texto": "f09dbfa478a0",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/1-problematizacao": {
+"motor": "edge",
+"seg": 74.2,
+"texto": "39f02d2b5700",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 58.9,
+"texto": "0db764207978",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.7,
+"texto": "0a2579f7ea40",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.0,
+"texto": "931b77c5434a",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/3-hipoteses": {
+"motor": "edge",
+"seg": 19.6,
+"texto": "9598352c33a8",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/4-experimentacao": {
+"motor": "edge",
+"seg": 22.1,
+"texto": "92befad0228c",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/5-desafio": {
+"motor": "edge",
+"seg": 18.1,
+"texto": "7627e1072acd",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/6-avaliacao": {
+"motor": "edge",
+"seg": 14.0,
+"texto": "447734339538",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-01/7-sintese": {
+"motor": "edge",
+"seg": 41.6,
+"texto": "bfe697931969",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/1-problematizacao": {
+"motor": "edge",
+"seg": 76.2,
+"texto": "57804f5b9bce",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.9,
+"texto": "56c553bf98a9",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.9,
+"texto": "04eb6e73efc5",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 57.8,
+"texto": "ab1df19b319b",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/3-hipoteses": {
+"motor": "edge",
+"seg": 19.7,
+"texto": "bda1883a1318",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/4-experimentacao": {
+"motor": "edge",
+"seg": 23.3,
+"texto": "15a918cd78d8",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/5-desafio": {
+"motor": "edge",
+"seg": 20.1,
+"texto": "b055b52c5cca",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/6-avaliacao": {
+"motor": "edge",
+"seg": 13.8,
+"texto": "f0526b05887e",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-02/7-sintese": {
+"motor": "edge",
+"seg": 40.1,
+"texto": "91f413b0374c",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/1-problematizacao": {
+"motor": "edge",
+"seg": 75.7,
+"texto": "1911aa67d0e4",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 59.9,
+"texto": "47b6b942f4df",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 62.2,
+"texto": "7ce846af064f",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 61.8,
+"texto": "440a0c17cc81",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/3-hipoteses": {
+"motor": "edge",
+"seg": 19.4,
+"texto": "025288159bf4",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/4-experimentacao": {
+"motor": "edge",
+"seg": 22.2,
+"texto": "061455e9837d",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/5-desafio": {
+"motor": "edge",
+"seg": 19.3,
+"texto": "83501efcd3c5",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/6-avaliacao": {
+"motor": "edge",
+"seg": 15.4,
+"texto": "609999712da7",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-03/7-sintese": {
+"motor": "edge",
+"seg": 45.9,
+"texto": "ce8f08348c93",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/1-problematizacao": {
+"motor": "edge",
+"seg": 76.8,
+"texto": "1b47b4bc14e6",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 61.4,
+"texto": "8ca79f9f3e02",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 62.0,
+"texto": "bf5a644d4589",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 62.8,
+"texto": "6c95636e9cc8",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/3-hipoteses": {
+"motor": "edge",
+"seg": 20.1,
+"texto": "85ef8b94bd10",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/4-experimentacao": {
+"motor": "edge",
+"seg": 20.1,
+"texto": "95895bb19965",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/5-desafio": {
+"motor": "edge",
+"seg": 19.9,
+"texto": "b092f2f0978f",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/6-avaliacao": {
+"motor": "edge",
+"seg": 15.4,
+"texto": "d5b5777ea77a",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-04/7-sintese": {
+"motor": "edge",
+"seg": 46.4,
+"texto": "6a3dd38b1a7a",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/1-problematizacao": {
+"motor": "edge",
+"seg": 78.6,
+"texto": "f2f2dc8af0ab",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 62.7,
+"texto": "31ab63a7b7ed",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 56.6,
+"texto": "420912317283",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 57.9,
+"texto": "a84bd97f5ac8",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/3-hipoteses": {
+"motor": "edge",
+"seg": 20.0,
+"texto": "cfd60d3a25be",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/4-experimentacao": {
+"motor": "edge",
+"seg": 21.6,
+"texto": "4c0db41a14d8",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/5-desafio": {
+"motor": "edge",
+"seg": 20.2,
+"texto": "2e134ed53d25",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/6-avaliacao": {
+"motor": "edge",
+"seg": 14.3,
+"texto": "996df1fead8c",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-05/7-sintese": {
+"motor": "edge",
+"seg": 43.5,
+"texto": "04571ae0a607",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/1-problematizacao": {
+"motor": "edge",
+"seg": 72.8,
+"texto": "740cebf0ab5d",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 60.6,
+"texto": "e303b9d9eeb4",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 62.9,
+"texto": "9feb5e306431",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 58.1,
+"texto": "be0729058ebb",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/3-hipoteses": {
+"motor": "edge",
+"seg": 20.7,
+"texto": "8e80d4ed817b",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/4-experimentacao": {
+"motor": "edge",
+"seg": 22.7,
+"texto": "2bd149fb207a",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/5-desafio": {
+"motor": "edge",
+"seg": 18.3,
+"texto": "e4adc0475085",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/6-avaliacao": {
+"motor": "edge",
+"seg": 15.3,
+"texto": "104e68349255",
+"voz": "pt-BR-AntonioNeural"
+},
+"est-06/7-sintese": {
+"motor": "edge",
+"seg": 44.6,
+"texto": "0164b9ac7a7d",
+"voz": "pt-BR-AntonioNeural"
+},
 "fis-01/1-problematizacao": {
 "motor": "edge",
 "seg": 73.2,
@@ -141,6 +519,1158 @@
 "motor": "edge",
 "seg": 23.7,
 "texto": "6da4f195f523",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/5-desafio": {
+"motor": "edge",
+"seg": 18.1,
+"texto": "5c744ccdc151",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/6-avaliacao": {
+"motor": "edge",
+"seg": 13.0,
+"texto": "578f6316faf4",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-03/7-sintese": {
+"motor": "edge",
+"seg": 42.3,
+"texto": "58465758b42f",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/1-problematizacao": {
+"motor": "edge",
+"seg": 67.1,
+"texto": "ff1ded1dcb7a",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.0,
+"texto": "32748df17f77",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 55.1,
+"texto": "65e2b155e9fd",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 51.2,
+"texto": "01a3d0ca5123",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/3-hipoteses": {
+"motor": "edge",
+"seg": 22.4,
+"texto": "784056643b6e",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/4-experimentacao": {
+"motor": "edge",
+"seg": 24.1,
+"texto": "ff594dd60443",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/5-desafio": {
+"motor": "edge",
+"seg": 18.4,
+"texto": "095d6d78f10a",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/6-avaliacao": {
+"motor": "edge",
+"seg": 12.7,
+"texto": "88aa2d1c4263",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-04/7-sintese": {
+"motor": "edge",
+"seg": 45.0,
+"texto": "22bdebb87ea7",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/1-problematizacao": {
+"motor": "edge",
+"seg": 68.2,
+"texto": "f9637172ed64",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 57.3,
+"texto": "cafa459df4a3",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 50.9,
+"texto": "8a0a58f5881d",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 57.0,
+"texto": "3f58c169e3f5",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/3-hipoteses": {
+"motor": "edge",
+"seg": 20.9,
+"texto": "dd6007771eea",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/4-experimentacao": {
+"motor": "edge",
+"seg": 25.0,
+"texto": "2cc3af93e430",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/5-desafio": {
+"motor": "edge",
+"seg": 21.1,
+"texto": "59abcbc94766",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/6-avaliacao": {
+"motor": "edge",
+"seg": 12.7,
+"texto": "6c000493f3a8",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-05/7-sintese": {
+"motor": "edge",
+"seg": 47.1,
+"texto": "e05a1eb3f778",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/1-problematizacao": {
+"motor": "edge",
+"seg": 65.7,
+"texto": "a901386ea790",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 53.4,
+"texto": "3d88bc7c9d81",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 54.5,
+"texto": "aeaabaefb92b",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 55.5,
+"texto": "2ee176194784",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/3-hipoteses": {
+"motor": "edge",
+"seg": 19.6,
+"texto": "9cda45e2764a",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/4-experimentacao": {
+"motor": "edge",
+"seg": 24.3,
+"texto": "7d1509b08214",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/5-desafio": {
+"motor": "edge",
+"seg": 19.3,
+"texto": "5478457de07b",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/6-avaliacao": {
+"motor": "edge",
+"seg": 13.3,
+"texto": "cc683d5205f8",
+"voz": "pt-BR-AntonioNeural"
+},
+"fis-06/7-sintese": {
+"motor": "edge",
+"seg": 44.9,
+"texto": "d274d15c3b6a",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/1-problematizacao": {
+"motor": "edge",
+"seg": 64.4,
+"texto": "6ff9b71548b2",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.9,
+"texto": "963d63f5e106",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 49.5,
+"texto": "c37bdb732d20",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 50.4,
+"texto": "ffaa9d5c0dc6",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/3-hipoteses": {
+"motor": "edge",
+"seg": 21.0,
+"texto": "a45a0a06b25d",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/4-experimentacao": {
+"motor": "edge",
+"seg": 21.4,
+"texto": "ce86b10a2ef6",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/5-desafio": {
+"motor": "edge",
+"seg": 23.0,
+"texto": "e3595c55a15a",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/6-avaliacao": {
+"motor": "edge",
+"seg": 13.7,
+"texto": "fe5f83da975f",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-01/7-sintese": {
+"motor": "edge",
+"seg": 40.8,
+"texto": "aef1af50bdb3",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/1-problematizacao": {
+"motor": "edge",
+"seg": 61.9,
+"texto": "81618b8ebe27",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 55.8,
+"texto": "904cba593e0f",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 50.9,
+"texto": "aa48ee36d41e",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 51.1,
+"texto": "cb24e8efcc69",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/3-hipoteses": {
+"motor": "edge",
+"seg": 22.3,
+"texto": "fa371b3055f5",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/4-experimentacao": {
+"motor": "edge",
+"seg": 24.8,
+"texto": "95bc7b57c9e9",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/5-desafio": {
+"motor": "edge",
+"seg": 17.4,
+"texto": "8dd7ea8c5a63",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/6-avaliacao": {
+"motor": "edge",
+"seg": 14.5,
+"texto": "a25e0604cf51",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-02/7-sintese": {
+"motor": "edge",
+"seg": 37.1,
+"texto": "016203bff7ac",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/1-problematizacao": {
+"motor": "edge",
+"seg": 67.9,
+"texto": "8001fb63cb81",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 58.5,
+"texto": "dfefb0d2b629",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 54.4,
+"texto": "64e848fe2e29",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 52.4,
+"texto": "0c4e28c12fcd",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/3-hipoteses": {
+"motor": "edge",
+"seg": 20.8,
+"texto": "1e0a5234efdb",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/4-experimentacao": {
+"motor": "edge",
+"seg": 23.7,
+"texto": "39d4f1ad2ad2",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/5-desafio": {
+"motor": "edge",
+"seg": 19.0,
+"texto": "e0b547d46aee",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/6-avaliacao": {
+"motor": "edge",
+"seg": 14.0,
+"texto": "b2b75f546336",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-03/7-sintese": {
+"motor": "edge",
+"seg": 41.6,
+"texto": "3da451500cd3",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/1-problematizacao": {
+"motor": "edge",
+"seg": 69.1,
+"texto": "90e27d2c6bd6",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.6,
+"texto": "052eb44ea8a1",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 50.9,
+"texto": "3f892d6a5aff",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 54.9,
+"texto": "3eab2b23e20c",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/3-hipoteses": {
+"motor": "edge",
+"seg": 24.4,
+"texto": "f89ddc12409f",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/4-experimentacao": {
+"motor": "edge",
+"seg": 26.9,
+"texto": "3daea80ffa89",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/5-desafio": {
+"motor": "edge",
+"seg": 19.0,
+"texto": "abbdfc5041e5",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/6-avaliacao": {
+"motor": "edge",
+"seg": 14.9,
+"texto": "13e41e5436ef",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-04/7-sintese": {
+"motor": "edge",
+"seg": 41.9,
+"texto": "4189d9cd4b11",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/1-problematizacao": {
+"motor": "edge",
+"seg": 66.5,
+"texto": "72fc202720c5",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 49.4,
+"texto": "1501fb1e7d84",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.3,
+"texto": "63f289a0e9d4",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.1,
+"texto": "68440b7b6b91",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/3-hipoteses": {
+"motor": "edge",
+"seg": 21.0,
+"texto": "963f72717136",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/4-experimentacao": {
+"motor": "edge",
+"seg": 26.7,
+"texto": "94a9944710aa",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/5-desafio": {
+"motor": "edge",
+"seg": 20.6,
+"texto": "f9c4009d5612",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/6-avaliacao": {
+"motor": "edge",
+"seg": 14.1,
+"texto": "41a7a7826712",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-05/7-sintese": {
+"motor": "edge",
+"seg": 41.4,
+"texto": "62195d6d1548",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/1-problematizacao": {
+"motor": "edge",
+"seg": 66.2,
+"texto": "927fc1d275fc",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 50.4,
+"texto": "6e577342c371",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.0,
+"texto": "c46e1e7a8670",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 49.7,
+"texto": "faf0c7c5cf23",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/3-hipoteses": {
+"motor": "edge",
+"seg": 21.6,
+"texto": "e08cceca0f7f",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/4-experimentacao": {
+"motor": "edge",
+"seg": 24.6,
+"texto": "8918155ee0d3",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/5-desafio": {
+"motor": "edge",
+"seg": 19.9,
+"texto": "143de5d40ae8",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/6-avaliacao": {
+"motor": "edge",
+"seg": 14.9,
+"texto": "8f157d5b30de",
+"voz": "pt-BR-AntonioNeural"
+},
+"mat-06/7-sintese": {
+"motor": "edge",
+"seg": 40.7,
+"texto": "88977a989953",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/1-problematizacao": {
+"motor": "edge",
+"seg": 73.7,
+"texto": "f959958a3487",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 58.2,
+"texto": "5c3397508554",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 58.2,
+"texto": "72beddc7d5bd",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 58.5,
+"texto": "e626ad487eff",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/3-hipoteses": {
+"motor": "edge",
+"seg": 20.4,
+"texto": "36fe0d5b39f1",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/4-experimentacao": {
+"motor": "edge",
+"seg": 26.3,
+"texto": "deb5766cd9c2",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/5-desafio": {
+"motor": "edge",
+"seg": 21.0,
+"texto": "38a512cbbf7b",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/6-avaliacao": {
+"motor": "edge",
+"seg": 13.8,
+"texto": "3a742becadcc",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-01/7-sintese": {
+"motor": "edge",
+"seg": 43.3,
+"texto": "30392a8a7b9c",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/1-problematizacao": {
+"motor": "edge",
+"seg": 68.6,
+"texto": "b970138433d8",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 47.2,
+"texto": "aba235086bc8",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.5,
+"texto": "1311a15b9107",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.2,
+"texto": "d5d959303e66",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/3-hipoteses": {
+"motor": "edge",
+"seg": 22.7,
+"texto": "001dfcb0440f",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/4-experimentacao": {
+"motor": "edge",
+"seg": 26.4,
+"texto": "735543733e91",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/5-desafio": {
+"motor": "edge",
+"seg": 21.2,
+"texto": "c3ac6ff6770d",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/6-avaliacao": {
+"motor": "edge",
+"seg": 14.0,
+"texto": "b7de94e8731a",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-02/7-sintese": {
+"motor": "edge",
+"seg": 42.4,
+"texto": "bed50d0ec304",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/1-problematizacao": {
+"motor": "edge",
+"seg": 68.3,
+"texto": "7397997caaf2",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.9,
+"texto": "c92cf2ed2ee7",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.9,
+"texto": "1ba3fe9d5736",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 53.7,
+"texto": "e40199d74018",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/3-hipoteses": {
+"motor": "edge",
+"seg": 24.1,
+"texto": "df0ad74d08c8",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/4-experimentacao": {
+"motor": "edge",
+"seg": 27.9,
+"texto": "69d48e425ac5",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/5-desafio": {
+"motor": "edge",
+"seg": 23.8,
+"texto": "94ff7ce76e3b",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/6-avaliacao": {
+"motor": "edge",
+"seg": 14.6,
+"texto": "5aa353653169",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-03/7-sintese": {
+"motor": "edge",
+"seg": 42.6,
+"texto": "ffac21b05e2b",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/1-problematizacao": {
+"motor": "edge",
+"seg": 70.3,
+"texto": "462c561b538a",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 54.1,
+"texto": "483145b15523",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.7,
+"texto": "686fa237fa1f",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 50.6,
+"texto": "cf301e4a41b1",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/3-hipoteses": {
+"motor": "edge",
+"seg": 22.3,
+"texto": "08964f0cc855",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/4-experimentacao": {
+"motor": "edge",
+"seg": 26.6,
+"texto": "a58845365efa",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/5-desafio": {
+"motor": "edge",
+"seg": 21.4,
+"texto": "00a91a923837",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/6-avaliacao": {
+"motor": "edge",
+"seg": 14.8,
+"texto": "ed21e3083db9",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-04/7-sintese": {
+"motor": "edge",
+"seg": 41.0,
+"texto": "fe34c7f7c0be",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/1-problematizacao": {
+"motor": "edge",
+"seg": 72.0,
+"texto": "d3982cc0e11f",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 54.3,
+"texto": "0ad5f839d8a7",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 56.0,
+"texto": "5af3eeab809a",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 55.8,
+"texto": "e42b64ee5b6e",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/3-hipoteses": {
+"motor": "edge",
+"seg": 24.5,
+"texto": "5e9391086662",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/4-experimentacao": {
+"motor": "edge",
+"seg": 29.0,
+"texto": "c9ab7e96cb7a",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/5-desafio": {
+"motor": "edge",
+"seg": 19.2,
+"texto": "57c0f3b58b45",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/6-avaliacao": {
+"motor": "edge",
+"seg": 12.2,
+"texto": "1b037955415e",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-05/7-sintese": {
+"motor": "edge",
+"seg": 43.2,
+"texto": "a7721ddde4d6",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/1-problematizacao": {
+"motor": "edge",
+"seg": 66.7,
+"texto": "b8fd5ba9a57a",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 59.8,
+"texto": "ad5a218b9337",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.2,
+"texto": "3f04caa2f727",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 51.7,
+"texto": "51f92e3fc171",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/3-hipoteses": {
+"motor": "edge",
+"seg": 22.7,
+"texto": "2e1676cc09d7",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/4-experimentacao": {
+"motor": "edge",
+"seg": 26.4,
+"texto": "46e32b803e61",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/5-desafio": {
+"motor": "edge",
+"seg": 21.7,
+"texto": "ab7d5477c6df",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/6-avaliacao": {
+"motor": "edge",
+"seg": 14.5,
+"texto": "a5b575d0ae4d",
+"voz": "pt-BR-AntonioNeural"
+},
+"qui-06/7-sintese": {
+"motor": "edge",
+"seg": 43.4,
+"texto": "383c4cd7b42c",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/1-problematizacao": {
+"motor": "edge",
+"seg": 72.3,
+"texto": "f8d971f976b6",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 53.5,
+"texto": "070e6fd1d4d0",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 52.9,
+"texto": "57a6f143d586",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 50.7,
+"texto": "0a8efcbc8c25",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/3-hipoteses": {
+"motor": "edge",
+"seg": 22.9,
+"texto": "233ff5f2be3e",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/4-experimentacao": {
+"motor": "edge",
+"seg": 25.1,
+"texto": "afd6c963975d",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/5-desafio": {
+"motor": "edge",
+"seg": 22.0,
+"texto": "a0d3b6e5d9be",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/6-avaliacao": {
+"motor": "edge",
+"seg": 14.3,
+"texto": "635b8dd0c4e4",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-01/7-sintese": {
+"motor": "edge",
+"seg": 42.6,
+"texto": "dc076ff0ed92",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/1-problematizacao": {
+"motor": "edge",
+"seg": 73.7,
+"texto": "5bb1066a9829",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 50.2,
+"texto": "cf8e2ba9441b",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 48.1,
+"texto": "afc8ac481599",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 53.6,
+"texto": "fac81c60bd2d",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/3-hipoteses": {
+"motor": "edge",
+"seg": 25.3,
+"texto": "d7f7799773db",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/4-experimentacao": {
+"motor": "edge",
+"seg": 23.8,
+"texto": "cda308dc0942",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/5-desafio": {
+"motor": "edge",
+"seg": 23.9,
+"texto": "e1f8211ee0b8",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/6-avaliacao": {
+"motor": "edge",
+"seg": 12.4,
+"texto": "4512806bc26f",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-02/7-sintese": {
+"motor": "edge",
+"seg": 43.3,
+"texto": "7e010e015bd2",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/1-problematizacao": {
+"motor": "edge",
+"seg": 73.2,
+"texto": "ec16b0c7e45c",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 53.0,
+"texto": "efc027859028",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 53.5,
+"texto": "4b3344fe8a49",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 53.6,
+"texto": "d9230c510c12",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/3-hipoteses": {
+"motor": "edge",
+"seg": 23.4,
+"texto": "94741732b02c",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/4-experimentacao": {
+"motor": "edge",
+"seg": 24.5,
+"texto": "e32040a7f8c3",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/5-desafio": {
+"motor": "edge",
+"seg": 22.0,
+"texto": "dce61362a41f",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/6-avaliacao": {
+"motor": "edge",
+"seg": 13.1,
+"texto": "aea443fdf468",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-03/7-sintese": {
+"motor": "edge",
+"seg": 44.6,
+"texto": "c8c32eceb897",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/1-problematizacao": {
+"motor": "edge",
+"seg": 70.7,
+"texto": "8bb4f9653284",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 53.8,
+"texto": "8cbf226b4eae",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 58.1,
+"texto": "84ab77560d44",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 52.1,
+"texto": "b751406d5d2f",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/3-hipoteses": {
+"motor": "edge",
+"seg": 20.1,
+"texto": "72514cea02b0",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/4-experimentacao": {
+"motor": "edge",
+"seg": 23.5,
+"texto": "04693d60bb84",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/5-desafio": {
+"motor": "edge",
+"seg": 18.2,
+"texto": "86409e0c2100",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/6-avaliacao": {
+"motor": "edge",
+"seg": 12.9,
+"texto": "3aee97b331a6",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-04/7-sintese": {
+"motor": "edge",
+"seg": 40.2,
+"texto": "e1631e0dbedc",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/1-problematizacao": {
+"motor": "edge",
+"seg": 70.5,
+"texto": "2ccd1ab84c9c",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 52.1,
+"texto": "95b332c97bf0",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 56.6,
+"texto": "dec52538409e",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.3,
+"texto": "924bd1ad08e9",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/3-hipoteses": {
+"motor": "edge",
+"seg": 23.6,
+"texto": "5e692c7cd5c1",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/4-experimentacao": {
+"motor": "edge",
+"seg": 24.6,
+"texto": "2fda45bcd89a",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/5-desafio": {
+"motor": "edge",
+"seg": 19.7,
+"texto": "6a0b133a0f5b",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/6-avaliacao": {
+"motor": "edge",
+"seg": 12.5,
+"texto": "1a160a0c46b9",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-05/7-sintese": {
+"motor": "edge",
+"seg": 40.4,
+"texto": "47bfd52a7d48",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/1-problematizacao": {
+"motor": "edge",
+"seg": 71.6,
+"texto": "3dc319a8c1d8",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/2-fundamentacao-1": {
+"motor": "edge",
+"seg": 56.3,
+"texto": "50c8c92e6981",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/2-fundamentacao-2": {
+"motor": "edge",
+"seg": 56.9,
+"texto": "a5c1fd58bad2",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/2-fundamentacao-3": {
+"motor": "edge",
+"seg": 56.7,
+"texto": "53de3d3a4505",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/3-hipoteses": {
+"motor": "edge",
+"seg": 19.0,
+"texto": "574b87ab839b",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/4-experimentacao": {
+"motor": "edge",
+"seg": 22.8,
+"texto": "e2df3c9d1c60",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/5-desafio": {
+"motor": "edge",
+"seg": 22.7,
+"texto": "54f80cc306b0",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/6-avaliacao": {
+"motor": "edge",
+"seg": 13.3,
+"texto": "ca80abfc8404",
+"voz": "pt-BR-AntonioNeural"
+},
+"ter-06/7-sintese": {
+"motor": "edge",
+"seg": 40.8,
+"texto": "b8b59c013e52",
 "voz": "pt-BR-AntonioNeural"
 }
 }

@@ -1,0 +1,341 @@
+{
+  "id": "bio-04",
+  "lab": "biologia",
+  "numero": 4,
+  "titulo": "Como as espécies evoluem?",
+  "objeto": "Evolução biológica",
+  "resumo": "Coelhos, uma mutação na cor do pelo e uma matilha de lobos: acompanhe, geração por geração, como uma população muda sem que nenhum indivíduo mude.",
+  "bncc": [
+    "EM13CNT201"
+  ],
+  "objetivos": [
+    "Explicar a seleção natural a partir de três ingredientes: variação, hereditariedade e sobrevivência desigual.",
+    "Interpretar gráficos de população e de proporções para descrever a mudança de uma característica ao longo das gerações.",
+    "Justificar por que a característica favorecida depende do ambiente e por que quem evolui é a população, e não o indivíduo."
+  ],
+  "sim": {
+    "slug": "natural-selection",
+    "nome": "Seleção Natural",
+    "tela": "Intro",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Mutação",
+      "definicao": "Alteração no material genético que surge ao acaso e pode criar uma característica nova, capaz de ser passada aos descendentes."
+    },
+    {
+      "termo": "Variação",
+      "definicao": "Diferenças entre os indivíduos de uma mesma população, como a cor do pelo dos coelhos."
+    },
+    {
+      "termo": "Fator de seleção",
+      "definicao": "Condição do ambiente que faz alguns indivíduos sobreviverem e se reproduzirem mais do que outros. Predadores são um exemplo."
+    },
+    {
+      "termo": "Seleção natural",
+      "definicao": "Processo em que indivíduos com características vantajosas em certo ambiente deixam mais descendentes, e essas características ficam mais comuns."
+    },
+    {
+      "termo": "Evolução",
+      "definicao": "Mudança, ao longo das gerações, na proporção das características hereditárias de uma população."
+    },
+    {
+      "termo": "Alelo dominante",
+      "definicao": "Versão de um gene que se manifesta mesmo quando o indivíduo tem só uma cópia dela. O alelo recessivo só aparece em dose dupla."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você já tomou antibiótico e ouviu aquela bronca clássica? Toma até o fim, mesmo se melhorar antes. Parece exagero, mas tem um motivo sério por trás. Em hospitais do mundo inteiro, existem hoje bactérias que não morrem mais com remédios que funcionavam muito bem na época dos seus avós. A mesma história se repete com o mosquito da dengue, que em muitas cidades já não liga para inseticidas que antes acabavam com ele. E se repete na lavoura, com pragas que resistem ao veneno usado safra após safra. Agora, pensa comigo. A bactéria não estudou o remédio. O mosquito não treinou para aguentar o veneno. Nenhum deles decidiu ficar resistente. Então como uma população inteira muda desse jeito, e tão rápido? Será que cada indivíduo vai se transformando aos poucos? Ou acontece outra coisa? Para investigar, você vai acompanhar uma população de coelhos, geração por geração. Vai provocar uma mutação na cor do pelo, soltar lobos e até trocar o ambiente. E vai ver, nos gráficos, o que muda de verdade. No final, você vai conseguir responder à pergunta que guia esta aula: como as espécies evoluem?",
+      "pergunta_norteadora": "Se nenhum ser vivo escolhe mudar, como uma população inteira fica diferente com o passar das gerações?",
+      "contexto": [
+        "Bactérias resistentes: antibióticos antigos já não funcionam contra algumas infecções.",
+        "Mosquito da dengue: populações que não morrem mais com certos inseticidas.",
+        "Pragas da lavoura: o mesmo veneno, safra após safra, vai perdendo o efeito."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Ninguém é igual: variação e mutação",
+          "narracao": "Vamos começar olhando para a sua turma. Tem gente mais alta, mais baixa, de cabelo liso, de cabelo crespo. Em qualquer população de seres vivos é assim. Os indivíduos são diferentes entre si, e a isso a gente chama variação. Mas de onde vem tanta diferença? A fonte original é a mutação. Mutação é uma alteração no material genético, uma espécie de erro de cópia na receita do ser vivo. E aqui tem um ponto que muita gente confunde. A mutação acontece ao acaso. Ela não aparece porque o indivíduo precisa dela. Um coelho não ganha pelo marrom porque seria útil se esconder. A mutação simplesmente surge, e pode ser boa, ruim ou indiferente, dependendo do lugar onde o animal vive. E se ela estiver nas células que formam os filhotes, pode ser herdada. Sem herança, a novidade morre com o indivíduo.",
+          "resumo": [
+            "Os indivíduos de uma população são diferentes entre si.",
+            "Mutações surgem ao acaso, não por necessidade.",
+            "Só características hereditárias passam para a geração seguinte."
+          ],
+          "exemplo": "Em uma ninhada de coelhos brancos nasce um filhote de pelo marrom, por causa de uma mutação. Ele não escolheu a cor e os irmãos não mudam: a novidade está só nele e poderá ser herdada pelos filhotes dele.",
+          "pare_e_pense": {
+            "pergunta": "Uma pessoa fica musculosa de tanto treinar. Os filhos dela já nascem musculosos?",
+            "resposta": "Não. O treino muda o corpo, mas não altera o material genético que vai para os filhos. Só características hereditárias são passadas adiante."
+          }
+        },
+        {
+          "titulo": "O ambiente faz a peneira",
+          "narracao": "Agora junta a variação com a vida real. Na natureza nascem muito mais filhotes do que o ambiente consegue sustentar. Falta comida, tem doença, tem predador. Nem todo mundo chega à idade de ter filhotes. E quem chega? Aí é que está. Não é só sorte. Imagina coelhos brancos e marrons num chão de terra escura, com lobos por perto. Qual deles o lobo enxerga primeiro? O branco, claro. O marrom se confunde com o chão, escapa mais vezes e, por isso, tem mais filhotes. E esses filhotes herdam o pelo marrom. Isso é a seleção natural. O ambiente funciona como uma peneira, que deixa passar mais os indivíduos com certas características. Repara que o lobo não cria o pelo marrom. A mutação já existia. O lobo só muda quem sobrevive para contar a história.",
+          "resumo": [
+            "Nascem mais indivíduos do que o ambiente sustenta.",
+            "Quem tem características vantajosas sobrevive mais e deixa mais descendentes.",
+            "A seleção não cria a característica: ela atua sobre a variação que já existe."
+          ],
+          "exemplo": "Em um chão de terra escura, os lobos encontram com mais facilidade os coelhos brancos. Os marrons escapam mais, têm mais filhotes e passam o pelo marrom adiante.",
+          "pare_e_pense": {
+            "pergunta": "Em um ambiente coberto de neve, qual cor de pelo seria a vantajosa diante dos lobos?",
+            "resposta": "A branca. Na neve, o coelho marrom é o mais visível. A mesma característica pode ser vantagem em um ambiente e desvantagem em outro."
+          }
+        },
+        {
+          "titulo": "Quem evolui é a população",
+          "narracao": "Agora vamos amarrar tudo. Se, a cada geração, os marrons deixam mais filhotes do que os brancos, o que acontece com a população depois de muito tempo? A proporção muda. O que era raro vira comum. Isso é evolução: a mudança na proporção das características hereditárias de uma população ao longo das gerações. Olha que interessante. Nenhum coelho mudou de cor durante a vida. Quem nasceu branco morreu branco. Quem mudou foi o conjunto. O indivíduo não evolui, a população evolui. E tem mais um detalhe importante. A evolução não tem meta nem direção fixa. Se o ambiente mudar, a peneira muda junto, e a característica que era vantagem pode virar problema. É exatamente o que acontece com as bactérias. O antibiótico elimina as sensíveis. As poucas resistentes sobram, se multiplicam e passam a dominar.",
+          "resumo": [
+            "Evolução é a mudança na proporção das características de uma população ao longo das gerações.",
+            "Indivíduos não evoluem; populações evoluem.",
+            "A evolução não tem meta: a vantagem depende do ambiente de cada momento."
+          ],
+          "formula": {
+            "expressao": "proporção = indivíduos com a característica / total da população",
+            "legenda": "Multiplique por 100 para obter a porcentagem. Há evolução quando essa proporção muda de uma geração para outra."
+          },
+          "exemplo": "Uma população tem 100 coelhos: 80 brancos e 20 marrons (20% de marrons). Os lobos comem metade dos brancos e um décimo dos marrons. Sobram 40 brancos e 18 marrons, total de 58. Os marrons passam a ser 18 / 58, cerca de 31%, sem que nenhum coelho tenha mudado de cor.",
+          "pare_e_pense": {
+            "pergunta": "No exemplo, se os 58 sobreviventes tiverem filhotes parecidos com eles, a próxima geração começa com mais ou menos de 20% de marrons?",
+            "resposta": "Com mais, perto de 31%. Como os marrons sobreviveram em proporção maior, eles contribuem com uma parte maior dos filhotes."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Você vai começar com coelhos brancos num chão de terra, provocar uma mutação que deixa o pelo marrom e, depois, soltar lobos. Leia as três perguntas e marque o que você acha que vai acontecer. Pense no que acabou de ouvir. E fica tranquilo, errar a previsão não tira ponto. O importante é comparar, depois, o palpite com o gráfico.",
+      "perguntas": [
+        {
+          "pergunta": "A mutação do pelo marrom aparece numa população de coelhos brancos, sem nenhum lobo por perto. O que acontece nas gerações seguintes?",
+          "opcoes": [
+            "Todos os coelhos ficam marrons rapidamente",
+            "Brancos e marrons aumentam juntos, sem uma cor dominar",
+            "Os marrons desaparecem logo"
+          ],
+          "conferir": "No gráfico População, compare as linhas Pelo Branco e Pelo Marrom antes de marcar Lobos."
+        },
+        {
+          "pergunta": "Com os lobos caçando no chão de terra, o que acontece com a proporção de coelhos marrons?",
+          "opcoes": [
+            "Aumenta a cada geração",
+            "Fica igual",
+            "Diminui a cada geração"
+          ],
+          "conferir": "Escolha o gráfico Proporções e acompanhe as porcentagens de Pelo Branco e Pelo Marrom por três gerações."
+        },
+        {
+          "pergunta": "Se o ambiente mudar para neve, com os lobos ainda caçando, o que acontece?",
+          "opcoes": [
+            "Os marrons continuam aumentando",
+            "Nada muda, a proporção fica congelada",
+            "Os brancos voltam a aumentar de proporção"
+          ],
+          "conferir": "Clique no botão do floco de neve, no alto da paisagem, e acompanhe o gráfico Proporções nas gerações seguintes."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Intro. Lá no alto da paisagem tem um relógio redondo. Cada volta completa dele é uma geração. Siga os passos na ordem. Se precisar de tempo para ler ou escrever, use o botão de pausa. Anote o que você viu nos campos de registro, com as suas palavras. Se der algo inesperado, ótimo. Clique no botão laranja de reiniciar e repita.",
+      "preparo": [
+        "Use a tela Intro do simulador.",
+        "No alto da paisagem, deixe selecionado o botão do sol, que mostra o ambiente de chão de terra.",
+        "Deixe escolhido o gráfico População, com a linha Total marcada.",
+        "Em Fatores Ambientais, deixe Lobos e Comida Limitada desmarcados."
+      ],
+      "passos": [
+        {
+          "faca": "Clique em Formar Casal e deixe o relógio do alto da paisagem dar três voltas.",
+          "observe": "Acompanhe a linha Total no gráfico População a cada nova geração.",
+          "registre": "Quantos coelhos havia nas gerações 1, 2 e 3? O que acontece com o total a cada geração quando nada atrapalha?"
+        },
+        {
+          "faca": "Em Adicionar Mutação, na linha Pelo, clique no botão da coluna Dominante. Espere a próxima geração nascer.",
+          "observe": "Procure os coelhos marrons na paisagem e veja as linhas Pelo Branco e Pelo Marrom no gráfico. Repare também nos coelhos brancos que já existiam.",
+          "registre": "Algum coelho que já era branco virou marrom, ou a novidade apareceu só em filhotes? As duas cores estão aumentando?"
+        },
+        {
+          "faca": "Em Fatores Ambientais, marque Lobos. Depois troque o gráfico para Proporções.",
+          "observe": "Veja os lobos cruzando a paisagem e compare as barras Início da Geração e Agora, com as porcentagens de Pelo Branco e Pelo Marrom.",
+          "registre": "Depois da passagem dos lobos, que cor perdeu mais coelhos? Anote as porcentagens das duas cores."
+        },
+        {
+          "faca": "Deixe passar mais três gerações com os lobos. Use as setinhas ao lado da palavra Geração, embaixo do gráfico Proporções, para rever as gerações anteriores.",
+          "observe": "Compare a porcentagem de Pelo Marrom no início de cada geração.",
+          "registre": "Como a proporção de marrons mudou de geração em geração? Algum coelho mudou de cor durante a vida?"
+        },
+        {
+          "faca": "Clique no botão do floco de neve, no alto da paisagem, mantendo Lobos marcado. Deixe passar pelo menos três gerações.",
+          "observe": "Veja qual cor se destaca agora contra o fundo e acompanhe as porcentagens no gráfico Proporções.",
+          "registre": "Que cor passou a levar vantagem? O que aconteceu com a proporção de brancos e de marrons?"
+        },
+        {
+          "faca": "Desmarque Lobos e marque Comida Limitada. Deixe passar mais três gerações.",
+          "observe": "Acompanhe as porcentagens de Pelo Branco e Pelo Marrom, agora sem predador.",
+          "registre": "Sem os lobos, a proporção entre as cores continuou mudando depressa? O que isso mostra sobre o papel dos lobos?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Acompanhe a proporção de cada cor",
+        "colunas": [
+          "Momento",
+          "Pelo Branco (%)",
+          "Pelo Marrom (%)",
+          "Cor em vantagem"
+        ],
+        "linhas": [
+          "Antes dos lobos",
+          "Três gerações com lobos na terra",
+          "Três gerações com lobos na neve"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para um problema bem brasileiro. Você viu que os lobos não criaram o pelo marrom. Eles só mudaram quem sobrevivia. Agora troca os coelhos por mosquitos e os lobos por inseticida. A lógica é a mesma, e ela explica um problema sério de saúde pública. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Em um bairro, o mesmo inseticida é aplicado ano após ano contra o mosquito Aedes aegypti, transmissor da dengue. No começo, quase todos os mosquitos morrem. Alguns anos depois, a mesma dose já mata bem menos. Suponha que, em uma população de 1.000 mosquitos, 10 tenham uma mutação que os torna resistentes. Uma aplicação mata 90% dos mosquitos sensíveis e nenhum dos resistentes.",
+      "tarefas": [
+        "Calcule a porcentagem de mosquitos resistentes antes e logo depois da aplicação.",
+        "Explique por que é errado dizer que os mosquitos se acostumaram com o inseticida.",
+        "Proponha e justifique uma medida de combate ao mosquito que não dependa de inseticida."
+      ],
+      "dica": "No simulador, o que aconteceu com a proporção de coelhos marrons quando os lobos comeram mais os brancos? Faça a mesma conta com os mosquitos.",
+      "resposta_esperada": "Antes: 10 resistentes em 1.000 mosquitos, ou 1%. A aplicação mata 90% dos 990 sensíveis, isto é, 891; sobram 99 sensíveis e os 10 resistentes, total de 109. Os resistentes passam a ser 10 / 109, cerca de 9%. Nenhum mosquito se acostumou: a mutação de resistência já existia ao acaso em poucos indivíduos, e o inseticida apenas eliminou a maioria sensível. Os resistentes sobreviveram, se reproduziram e passaram a característica aos descendentes; repetindo isso por várias gerações, a população fica quase toda resistente. Medidas sem inseticida, como eliminar a água parada onde as larvas se desenvolvem, tampar caixas de água e usar telas, reduzem a população inteira, sensíveis e resistentes, sem favorecer nenhum dos dois grupos."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre evolução e seleção natural. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "Na seleção natural, as mutações que dão origem a características novas surgem:",
+          "alternativas": [
+            "quando o indivíduo precisa delas para sobreviver",
+            "ao acaso, sem relação com a necessidade do indivíduo",
+            "pelo uso repetido de um órgão durante a vida",
+            "por decisão do grupo diante de um predador"
+          ],
+          "correta": 1,
+          "comentario": "Mutações são alterações ao acaso no material genético. Elas não aparecem porque são necessárias. O erro mais comum é pensar que a necessidade cria a característica; na verdade, o ambiente só seleciona entre as variações que já existem.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "No simulador, com os lobos caçando no chão de terra, a proporção de coelhos marrons aumentou porque:",
+          "alternativas": [
+            "os coelhos brancos foram ficando marrons para se esconder",
+            "os lobos preferem o sabor dos coelhos brancos",
+            "os coelhos marrons têm mais filhotes em cada ninhada",
+            "os marrons foram menos caçados, sobreviveram mais e deixaram mais descendentes"
+          ],
+          "correta": 3,
+          "comentario": "Nenhum coelho mudou de cor. Os marrons se confundem com a terra, escapam mais dos lobos e por isso chegam em maior número à reprodução. O tamanho da ninhada é o mesmo; a diferença está em quem sobrevive para se reproduzir.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Uma população tem 200 coelhos: 150 brancos e 50 marrons. Lobos comem 60% dos brancos e 20% dos marrons. Entre os sobreviventes, a proporção de marrons é de:",
+          "alternativas": [
+            "40%",
+            "25%",
+            "20%",
+            "50%"
+          ],
+          "correta": 0,
+          "comentario": "Sobram 40% dos brancos, 0,40 · 150 = 60, e 80% dos marrons, 0,80 · 50 = 40. Total de sobreviventes: 100. Marrons: 40 em 100, ou 40%. Antes eram 50 em 200, ou 25%. Quem marca 25% esqueceu de refazer a conta com os sobreviventes.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, depois de os marrons virarem maioria, o ambiente foi trocado para neve e os brancos voltaram a aumentar. Essa observação mostra que:",
+          "alternativas": [
+            "a evolução sempre caminha para o pelo mais claro",
+            "os coelhos percebem a neve e mudam de cor",
+            "não existe característica melhor em si: a vantagem depende do ambiente",
+            "os lobos passaram a caçar menos na neve"
+          ],
+          "correta": 2,
+          "comentario": "O pelo marrom era vantagem na terra e virou desvantagem na neve. A seleção natural não tem meta fixa: ela favorece o que funciona melhor no ambiente do momento. Os coelhos não mudam de cor; muda a proporção de cada cor na população.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Um paciente interrompe o antibiótico no terceiro dia, assim que se sente melhor. Do ponto de vista da seleção natural, o risco é que:",
+          "alternativas": [
+            "as bactérias aprendam a destruir o remédio durante esses três dias",
+            "sobrevivam justamente as bactérias mais resistentes, que se multiplicam e passam a predominar",
+            "o corpo do paciente fique resistente ao antibiótico",
+            "o antibiótico provoque de propósito mutações de resistência"
+          ],
+          "correta": 1,
+          "comentario": "As primeiras doses eliminam as bactérias mais sensíveis. Se o tratamento para cedo, as que restam tendem a ser as mais resistentes, e são elas que se multiplicam. Quem fica resistente é a população de bactérias, não o corpo do paciente, e o remédio não cria a mutação: ele seleciona.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder. Como as espécies evoluem? Não é o indivíduo que se transforma. Primeiro, as mutações criam variação, ao acaso. Depois, o ambiente faz a peneira. Quem tem a característica que ajuda naquele lugar sobrevive mais e deixa mais descendentes. Geração após geração, essa característica fica mais comum, e a população muda. Você viu isso com os coelhos. Os lobos não pintaram ninguém de marrom. Eles só mudaram quem sobrevivia. E quando o chão virou neve, a vantagem trocou de lado. É a mesma lógica das bactérias resistentes e do mosquito da dengue. Agora compare as suas previsões com o que os gráficos mostraram e registre, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "Mutações surgem ao acaso e criam variação hereditária na população.",
+        "A seleção natural não cria características: ela muda quem sobrevive e se reproduz em cada ambiente.",
+        "Evolução é a mudança da proporção das características na população ao longo das gerações; o indivíduo não evolui."
+      ],
+      "star": {
+        "situacao": "Que população você acompanhou e que problema do mundo real ela ajuda a entender?",
+        "tarefa": "Que pergunta você precisava responder sobre a mudança das populações?",
+        "acao": "O que você fez no simulador? Cite a mutação, o fator ambiental e a troca de ambiente.",
+        "resultado": "O que os gráficos População e Proporções mostraram na terra e na neve?",
+        "aprendizado": "O que você aprendeu sobre evolução e onde isso aparece no seu dia a dia?"
+      },
+      "para_casa": "Espalhe sobre uma folha de jornal 20 quadradinhos de jornal e 20 de papel colorido. Peça a alguém que pegue, em dez segundos, o máximo de papéis que conseguir. Conte quantos de cada tipo sobraram e escreva em três linhas como isso se parece com os lobos e os coelhos."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e deixe a tela Intro aberta. Cada geração dura poucos segundos: combine com a turma o uso do botão de pausa.",
+      "Retome rapidamente as ideias de gene, hereditariedade e população.",
+      "Se houver poucos computadores, organize duplas: um opera o simulador e o outro anota as porcentagens a cada geração."
+    ],
+    "durante": [
+      "No passo 2, insista na pergunta: algum coelho branco virou marrom? A resposta, não, é a chave para desfazer a ideia de transformação individual.",
+      "Se a população crescer demais antes de os lobos entrarem, o simulador encerra a rodada com o aviso de que os coelhos dominaram o mundo; se todos forem caçados, avisa que todos os coelhos morreram. Nos dois casos, basta reiniciar e repetir.",
+      "No passo 5, pergunte de onde vieram os coelhos brancos, se quase todos eram marrons: o alelo do pelo branco, recessivo, continuava presente, escondido em coelhos marrons."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Dizer que os coelhos ficaram marrons para se esconder dos lobos.",
+        "como_intervir": "Repita o passo 2 e mostre que a mutação surgiu antes de qualquer lobo aparecer, e só em filhotes. Pergunte: quem mudou, o coelho ou a população?"
+      },
+      {
+        "erro": "Achar que os lobos causam a mutação.",
+        "como_intervir": "Peça que o aluno marque Lobos sem ter adicionado a mutação: a população de brancos apenas diminui, e nenhum coelho marrom aparece."
+      },
+      {
+        "erro": "Entender evolução como melhoria ou progresso.",
+        "como_intervir": "Retome o passo 5: a característica vencedora na terra passou a perder na neve. Vantagem só existe em relação a um ambiente."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e conduza os passos com a turma, pausando a cada geração para que todos anotem as porcentagens. Sem internet, os áudios e os registros continuam funcionando; apenas o simulador precisa de conexão. Nesse caso, faça em sala a atividade dos papéis sobre o jornal, com um aluno no papel de predador, e use a tabela para registrar as proporções antes e depois de cada rodada.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Pensamento crítico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação da seleção natural",
+        "iniciante": "Diz que os seres vivos se adaptam porque precisam.",
+        "proficiente": "Explica a mudança por variação, sobrevivência desigual e herança.",
+        "avancado": "Inclui o acaso da mutação, a dependência do ambiente e a ideia de que quem evolui é a população."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar os gráficos.",
+        "proficiente": "Usa as porcentagens do gráfico Proporções para justificar uma conclusão.",
+        "avancado": "Compara as proporções na terra e na neve, geração por geração, e relaciona cada mudança ao fator ambiental."
+      },
+      {
+        "criterio": "Aplicação a problemas reais",
+        "iniciante": "Repete o exemplo dos coelhos.",
+        "proficiente": "Explica a resistência dos mosquitos ao inseticida pela seleção natural e faz o cálculo das proporções.",
+        "avancado": "Propõe e justifica medidas que reduzem a população sem selecionar indivíduos resistentes."
+      }
+    ]
+  }
+}

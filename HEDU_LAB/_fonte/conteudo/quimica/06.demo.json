@@ -1,4 +1,7 @@
 {"cenas":[
-{"fala":"a","acoes":[{"a":"arrastar","de":[403,549],"para":[700,490],"s":1.5},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":810,"y":41},{"a":"esperar","s":1}]}
+{"fala":"a","acoes":[{"a":"arrastar","de":[403,549],"para":[960,490],"s":1.5},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"clicar","x":810,"y":41},{"a":"clicar","x":700,"y":367},{"a":"esperar","s":1}]},
+{"fala":"a","acoes":[{"a":"esperar","s":3}]},
+{"fala":"a","acoes":[{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118}]},
+{"fala":"a","acoes":[{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118}]}
 ]}

@@ -156,7 +156,7 @@
         },
         {
           "faca": "À esquerda, clique no ícone do contador, logo acima do ícone das bolas, e depois na borracha. Marque ×10 e clique no botão verde.",
-          "observe": "Espere o contador marcar N = 10. Veja as barras vermelhas, o eixo Bin, numerado de 0 a 12, e a Contagem escrita em cima de cada um.",
+          "observe": "Espere o contador marcar N = 10. Veja as barras vermelhas, o eixo Bin, numerado de 0 a 12, e a Contagem escrita em cima de cada um. O Bin 6 é o do meio. O triângulo vermelho embaixo do eixo marca a média das bolas e pode cobrir um dos números.",
           "registre": "Qual Bin recebeu mais bolas? Divida a contagem do Bin 6 por 10 e anote a frequência relativa."
         },
         {
@@ -197,15 +197,15 @@
       }
     },
     "desafio": {
-      "narracao": "Hora de levar isso para fora do tabuleiro. Lembra da moeda que parecia viciada? Agora a suspeita caiu sobre a roleta de uma festa da escola. Você vai usar probabilidade e frequência relativa para decidir se a reclamação faz sentido. Faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
-      "situacao": "Na festa junina de uma escola de Goiânia, uma barraca tem uma roleta dividida em 8 partes iguais, e 2 delas dão prêmio. No primeiro recreio, 20 alunos giraram a roleta e 9 ganharam. O responsável pela barraca desconfiou que a roleta estava com defeito, dando prêmio demais. No fim da semana, depois de 400 giros, tinham saído 104 prêmios.",
+      "narracao": "Hora de levar isso para fora do tabuleiro. Lembra da moeda que parecia viciada? Agora a suspeita caiu sobre a roleta de uma festa da escola. Você vai usar probabilidade e frequência relativa para decidir se a reclamação faz sentido. E vai explicar por que uma pesquisa com pouca gente pode enganar. Faça as contas no papel e escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Na festa junina de uma escola de Goiânia, uma barraca tem uma roleta dividida em 8 partes iguais, e 2 delas dão prêmio. No primeiro recreio, 20 alunos giraram a roleta e 8 ganharam. O responsável pela barraca desconfiou que a roleta estava com defeito, dando prêmio demais. No fim da semana, depois de 400 giros, tinham saído 104 prêmios. Enquanto isso, o grêmio quer saber que fração dos 600 alunos da escola aprovou a festa e pensa em perguntar só a 10 colegas no recreio.",
       "tarefas": [
-        "Calcule a probabilidade de ganhar um prêmio em um giro da roleta.",
-        "Calcule a frequência relativa de prêmios depois de 20 giros e depois de 400 giros.",
+        "Calcule a probabilidade de ganhar um prêmio em um giro da roleta e a frequência relativa de prêmios depois de 20 giros e depois de 400 giros.",
+        "A roleta está com defeito? Justifique comparando as frequências com a probabilidade e diga quantos prêmios eram esperados em 400 giros.",
         "A roleta está com defeito? Justifique comparando as frequências com a probabilidade e diga quantos prêmios eram esperados em 400 giros."
       ],
       "dica": "Compare cada frequência relativa com a probabilidade e pense em qual das duas contagens merece mais confiança: a de 20 giros ou a de 400.",
-      "resposta_esperada": "A probabilidade de prêmio em um giro é 2 ÷ 8 = 0,25, ou 25%. Depois de 20 giros, a frequência relativa foi 9 ÷ 20 = 0,45, ou 45%. Depois de 400 giros, foi 104 ÷ 400 = 0,26, ou 26%. Não há sinal de defeito. Com apenas 20 giros, a frequência relativa oscila muito, e ficar longe de 25% é comum. Com 400 giros, ela ficou bem perto da probabilidade, como prevê a lei dos grandes números. Em 400 giros eram esperados cerca de 0,25 · 400 = 100 prêmios, e saíram 104, uma diferença pequena. A conclusão do primeiro recreio foi tirada de uma quantidade pequena demais de repetições."
+      "resposta_esperada": "A probabilidade de prêmio em um giro é 2 ÷ 8 = 0,25, ou 25%. Depois de 20 giros, a frequência relativa foi 8 ÷ 20 = 0,40, ou 40%. Depois de 400 giros, foi 104 ÷ 400 = 0,26, ou 26%. Não há sinal de defeito. Com apenas 20 giros, a frequência relativa oscila muito, e ficar longe de 25% é comum. Com 400 giros, ela ficou bem perto da probabilidade, como prevê a lei dos grandes números. Em 400 giros eram esperados cerca de 0,25 · 400 = 100 prêmios, e saíram 104, uma diferença pequena. A conclusão do primeiro recreio foi tirada de uma quantidade pequena demais de repetições. Na pesquisa do grêmio acontece o mesmo: cada colega entrevistado funciona como um giro. Com só 10 respostas, a fração de aprovação muda muito de uma amostra para outra e pode ficar bem longe da fração real dos 600 alunos, assim como os 40% do primeiro recreio ficaram longe dos 25%. Além disso, 10 colegas do mesmo recreio costumam ser amigos, com opiniões parecidas. O melhor é ouvir bem mais gente, sorteada entre todas as turmas."
     },
     "avaliacao": {
       "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre probabilidade e frequência relativa. Faça as contas no papel, com calma, e leia o comentário de cada uma, até das que você acertar. O comentário mostra o raciocínio completo.",
