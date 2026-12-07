@@ -1,12 +1,12 @@
 {
+"fis-01": {
+"motor": "edge",
+"roteiro": "310f2410ab64",
+"seg": 145
+},
 "fis-02": {
 "motor": "edge",
 "roteiro": "6d497f5b7987",
 "seg": 115
-},
-"mat-04": {
-"motor": "edge",
-"roteiro": "4701ee3e16ee",
-"seg": 183
 }
 }

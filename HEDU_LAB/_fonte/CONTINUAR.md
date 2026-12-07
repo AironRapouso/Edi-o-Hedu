@@ -26,3 +26,22 @@ https://youtube.com/shorts/IGSPEr04u8g, para a HEDU usar como reforço.
 - [ ] narração (provisória com voz Antonio; definitiva Zubenelgenubi quando houver chave)
 - [ ] documento "ESTRUTURA DO PROJETO"
 - [ ] conferência no navegador
+
+## Estado em 07/12/2026 (trabalho pausado a pedido do dono)
+
+Pronto:
+- 36 aulas escritas; `motor/validar.py` passa nas 36.
+- Revisão independente concluída: Química, Matemática, Física, Estatística.
+- Site (`motor/montar.py`), página do professor, ESTRUTURA DO PROJETO, LEIA-ME, GERAR VOZ DO GOOGLE.bat.
+- Roteiros de vídeo (`conteudo/<lab>/<NN>.demo.json`) ensaiados: Química 01-06, Matemática 01-06, Física 01-06, Estatística 01-06.
+- Vídeos gravados: fis-01, fis-02, mat-01, mat-04, qui-01 (fis-02 é anterior à correção do cursor nos arrastes: regravar).
+
+Falta:
+- Revisão de Terra e Espaço e de Biologia (interrompidas no meio; conferir `git diff` do que mudaram).
+- Roteiros de vídeo de Terra e Espaço e Biologia (12), depois da revisão.
+- Gravar os demais vídeos: `python3 -X utf8 motor/gravar_demo.py <ids>` (uns 5 min por vídeo; até 4 em paralelo).
+- Física 05, passo 3: voltar de 100 para 50 partículas pode mudar muito a temperatura (298 a 425 K), e a aula diz "um pouco". Corrigir (esvaziar e colocar 50 de novo).
+- Renarrar tudo: `python3 -X utf8 motor/narrar_aulas.py --motor edge` (só refaz trechos alterados) e rodar `motor/montar.py`.
+- Teste completo de mais uma aula no navegador (só fisica-02 foi testada de ponta a ponta, antes das revisões).
+- Motor de voz do Google (gemini) nunca foi testado: depende da chave do dono.
+- Licença: PhET é CC BY-NC; uso comercial (inclusive os vídeos que mostram o simulador) depende de licença do PhET.
