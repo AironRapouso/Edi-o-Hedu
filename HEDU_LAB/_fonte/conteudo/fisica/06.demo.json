@@ -1,1 +1,76 @@
-{"tela": 1, "cenas": [{"fala": "Este é o Kit para Montar Circuito DC, na tela Intro. A caixa Ver Corrente já está marcada, com a opção Elétrons. Eu marco a caixa Valores. Agora eu arrasto para a área azul uma Bateria, uma Lâmpada e um Fio, deixando espaço entre eles.", "acoes": [{"a": "apontar", "x": 1082, "y": 38, "s": 2, "em": 4.5}, {"a": "clicar", "x": 1076, "y": 131, "em": 8.8}, {"a": "arrastar", "de": [78, 160], "para": [560, 470], "s": 1.5, "em": 10.8}, {"a": "arrastar", "de": [78, 250], "para": [560, 230], "s": 1.5}, {"a": "arrastar", "de": [78, 82], "para": [330, 340], "s": 1.5}]}, {"fala": "Para ligar duas peças, eu arrasto a ponta de uma até encostar na ponta da outra. Uma ponta do Fio vai na Bateria. A outra vai em um terminal da Lâmpada, esse círculo tracejado. O outro lado fica sem ligar. Olha a lâmpada: apagada. E os elétrons, as bolinhas azuis, estão parados.", "acoes": [{"a": "arrastar", "de": [276, 340], "para": [503, 470], "s": 1.5, "em": 5.5}, {"a": "arrastar", "de": [385, 340], "para": [561, 243], "s": 1.5, "em": 9}, {"a": "apontar", "x": 566, "y": 196, "s": 1.5, "em": 15.5}, {"a": "apontar", "x": 536, "y": 362, "s": 2, "em": 17.5}]}, {"fala": "Agora eu pego um segundo Fio e ligo a ponta livre da Bateria ao terminal livre da Lâmpada. Fechei o caminho. A lâmpada acendeu. E repara nos elétrons: eles andam em todas as partes do circuito ao mesmo tempo.", "acoes": [{"a": "arrastar", "de": [78, 82], "para": [780, 340], "s": 1.3, "em": 0.5}, {"a": "arrastar", "de": [726, 340], "para": [617, 470], "s": 1.3}, {"a": "arrastar", "de": [835, 340], "para": [588, 213], "s": 1.3}, {"a": "apontar", "x": 536, "y": 362, "s": 3, "em": 11}]}, {"fala": "Hora de medir. Eu arrasto o Amperímetro para a área azul. Depois eu pego só a mira, esse círculo com uma cruz, e levo até um dos fios. A leitura é de zero vírgula nove ampere. Agora eu levo a mira para o outro fio. Compare as duas leituras. A lâmpada gasta corrente?", "acoes": [{"a": "arrastar", "de": [1220, 195], "para": [800, 420], "s": 1.5, "em": 1.2}, {"a": "apontar", "x": 842, "y": 358, "s": 1.5, "em": 5}, {"a": "arrastar", "de": [842, 358], "para": [539, 330], "s": 1.5, "em": 7.5}, {"a": "apontar", "x": 805, "y": 497, "s": 2, "em": 10.5}]}]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o Kit para Montar Circuito DC, na tela Intro. A caixa Ver Corrente já está marcada, com a opção Elétrons. Eu marco a caixa Valores. Agora eu arrasto para a área azul uma Bateria, uma Lâmpada e um Fio, deixando espaço entre eles.",
+      "acoes": [
+        {"a": "apontar", "x": 1082, "y": 38, "s": 2, "em": 4.5},
+        {"a": "clicar", "x": 1076, "y": 131, "em": 8.8},
+        {"a": "arrastar", "de": [78, 160], "para": [560, 470], "s": 1.5, "em": 10.8},
+        {"a": "arrastar", "de": [78, 250], "para": [560, 230], "s": 1.5},
+        {"a": "arrastar", "de": [78, 82], "para": [330, 340], "s": 1.5}
+      ]
+    },
+    {
+      "fala": "Para ligar duas peças, eu arrasto a ponta de uma até encostar na ponta da outra. Uma ponta do Fio vai na Bateria. A outra vai em um terminal da Lâmpada, esse círculo tracejado. O outro lado fica sem ligar. Olha a lâmpada: apagada. E os elétrons, as bolinhas azuis, estão parados.",
+      "acoes": [
+        {"a": "arrastar", "de": [276, 340], "para": [503, 470], "s": 1.5, "em": 5.5},
+        {"a": "arrastar", "de": [385, 340], "para": [561, 243], "s": 1.5, "em": 9},
+        {"a": "apontar", "x": 566, "y": 196, "s": 1.5, "em": 15.5},
+        {"a": "apontar", "x": 536, "y": 362, "s": 2, "em": 17.5}
+      ]
+    },
+    {
+      "fala": "Agora eu pego um segundo Fio e ligo a ponta livre da Bateria ao terminal livre da Lâmpada. Fechei o caminho. A lâmpada acendeu. E repara nos elétrons: eles andam em todas as partes do circuito ao mesmo tempo.",
+      "acoes": [
+        {"a": "arrastar", "de": [78, 82], "para": [780, 340], "s": 1.3, "em": 0.5},
+        {"a": "arrastar", "de": [726, 340], "para": [617, 470], "s": 1.3},
+        {"a": "arrastar", "de": [835, 340], "para": [588, 213], "s": 1.3},
+        {"a": "apontar", "x": 536, "y": 362, "s": 3, "em": 11}
+      ]
+    },
+    {
+      "fala": "Hora de medir. Eu arrasto o Amperímetro para a área azul. Depois eu pego só a mira, esse círculo com uma cruz, e levo até um dos fios. A leitura é de zero vírgula nove ampere. Agora eu levo a mira para o outro fio. Compare as duas leituras. A lâmpada gasta corrente?",
+      "acoes": [
+        {"a": "arrastar", "de": [1220, 195], "para": [800, 420], "s": 1.5, "em": 1.2},
+        {"a": "apontar", "x": 842, "y": 358, "s": 1.5, "em": 5},
+        {"a": "arrastar", "de": [842, 358], "para": [539, 330], "s": 1.5, "em": 7.5},
+        {"a": "apontar", "x": 805, "y": 497, "s": 2, "em": 10.5},
+        {"a": "arrastar", "de": [539, 330], "para": [601, 330], "s": 1.2, "em": 13.5},
+        {"a": "apontar", "x": 805, "y": 497, "s": 2.5, "em": 16.5}
+      ]
+    },
+    {
+      "fala": "Eu toco na Bateria e aparece o controle Tensão. Eu arrasto até dezoito volts. Se passar um pouco, as setas ao lado fazem o ajuste fino. A lâmpada brilha mais, os elétrons correm mais rápido, e a corrente foi para um vírgula oito ampere. Dezoito volts dividido por dez ohms. Bate com a leitura.",
+      "acoes": [
+        {"a": "clicar", "x": 560, "y": 470, "em": 0.5},
+        {"a": "arrastar", "de": [500, 630], "para": [510, 630], "s": 1.2, "em": 4},
+        {"a": "apontar", "x": 650, "y": 642, "s": 1.5, "em": 7.5},
+        {"a": "apontar", "x": 805, "y": 497, "s": 3, "em": 14}
+      ]
+    },
+    {
+      "fala": "Agora eu toco na Lâmpada e aparece o controle Resistência. Eu levo até vinte ohms, sem mexer na tensão. Olha o brilho e olha o Amperímetro. Faça a conta, tensão dividida por resistência, e veja se continua batendo.",
+      "acoes": [
+        {"a": "clicar", "x": 560, "y": 180, "em": 0.8},
+        {"a": "arrastar", "de": [464, 630], "para": [475, 630], "s": 1.2, "em": 4.5},
+        {"a": "apontar", "x": 805, "y": 497, "s": 3, "em": 9}
+      ]
+    },
+    {
+      "fala": "Último teste. Eu toco em um dos fios e clico no botão da lixeira. O caminho abriu. A lâmpada apagou e os elétrons pararam no circuito inteiro. A mira está no fio que sobrou, e a leitura caiu para zero.",
+      "acoes": [
+        {"a": "clicar", "x": 532, "y": 356, "em": 1.2},
+        {"a": "clicar", "x": 627, "y": 615, "em": 3.8},
+        {"a": "apontar", "x": 566, "y": 196, "s": 2, "em": 7},
+        {"a": "apontar", "x": 805, "y": 497, "s": 3, "em": 11.5}
+      ]
+    },
+    {
+      "fala": "É assim que funciona um interruptor: ele abre e fecha o caminho da corrente. Agora é com você: monte o seu circuito, repita os testes e registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 120, "y": 448, "s": 2.5, "em": 0.8}
+      ]
+    }
+  ]
+}
