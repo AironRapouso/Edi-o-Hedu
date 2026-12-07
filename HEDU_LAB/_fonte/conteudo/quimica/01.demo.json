@@ -17,7 +17,7 @@
         {"a": "esperar", "s": 1.2},
         {"a": "arrastar", "de": [203, 547], "para": [420, 298], "s": 1.4},
         {"a": "apontar", "x": 809, "y": 90, "s": 2, "em": 9.5},
-        {"a": "apontar", "x": 841, "y": 322, "s": 2.5, "em": 16}
+        {"a": "apontar", "x": 860, "y": 352, "s": 2.5, "em": 16}
       ]
     },
     {
@@ -25,9 +25,9 @@
       "acoes": [
         {"a": "esperar", "s": 1},
         {"a": "arrastar", "de": [586, 556], "para": [420, 335], "s": 1.4},
-        {"a": "apontar", "x": 841, "y": 322, "s": 2, "em": 5.5},
+        {"a": "apontar", "x": 860, "y": 352, "s": 2, "em": 5.5},
         {"a": "apontar", "x": 605, "y": 100, "s": 2.5, "em": 8.5},
-        {"a": "apontar", "x": 872, "y": 483, "s": 2, "em": 13.5}
+        {"a": "apontar", "x": 892, "y": 498, "s": 2, "em": 13.5}
       ]
     },
     {
@@ -37,7 +37,7 @@
         {"a": "arrastar", "de": [217, 572], "para": [420, 298], "s": 1.3},
         {"a": "arrastar", "de": [598, 575], "para": [420, 335], "s": 1.3},
         {"a": "apontar", "x": 1142, "y": 90, "s": 2, "em": 11.5},
-        {"a": "apontar", "x": 420, "y": 370, "s": 2.5, "em": 18.5}
+        {"a": "apontar", "x": 420, "y": 392, "s": 2.5, "em": 18.5}
       ]
     },
     {
@@ -46,8 +46,8 @@
         {"a": "esperar", "s": 1},
         {"a": "arrastar", "de": [406, 522], "para": [420, 298], "s": 1.2},
         {"a": "arrastar", "de": [392, 547], "para": [420, 298], "s": 1.2},
-        {"a": "apontar", "x": 872, "y": 483, "s": 2.5, "em": 8.5},
-        {"a": "apontar", "x": 420, "y": 370, "s": 2, "em": 12}
+        {"a": "apontar", "x": 892, "y": 498, "s": 2.5, "em": 8.5},
+        {"a": "apontar", "x": 420, "y": 392, "s": 2, "em": 12}
       ]
     },
     {
@@ -59,7 +59,25 @@
         {"a": "arrastar", "de": [449, 547], "para": [420, 298], "s": 1.0},
         {"a": "arrastar", "de": [620, 575], "para": [420, 335], "s": 1.1},
         {"a": "apontar", "x": 158, "y": 59, "s": 3, "em": 12},
-        {"a": "apontar", "x": 872, "y": 483, "s": 2.5, "em": 16}
+        {"a": "apontar", "x": 892, "y": 498, "s": 2.5, "em": 16}
+      ]
+    },
+    {
+      "fala": "Último teste. Eu pego um elétron do átomo e devolvo para o balde. A Carga Resultante foi para mais um e o aviso mostra Íon positivo. Mas o nome continua Lítio. Agora eu coloco esse elétron de volta e acrescento mais um, ficando com quatro. Olha de novo a carga e o aviso. O que mudou dessa vez?",
+      "acoes": [
+        {"a": "esperar", "s": 1.5},
+        {"a": "arrastar", "de": [362, 476], "para": [609, 612], "s": 1.3},
+        {"a": "apontar", "x": 860, "y": 352, "s": 2, "em": 6.5},
+        {"a": "apontar", "x": 605, "y": 100, "s": 2, "em": 9.3},
+        {"a": "arrastar", "de": [575, 576], "para": [420, 335], "s": 1.2, "em": 13.3},
+        {"a": "arrastar", "de": [644, 576], "para": [420, 335], "s": 1.2},
+        {"a": "apontar", "x": 860, "y": 352, "s": 2.5, "em": 19.5}
+      ]
+    },
+    {
+      "fala": "Então é assim que se usa o simulador: você arrasta uma partícula e olha o que muda no nome, na massa e na carga. Agora é com você. Repita os testes, preencha a tabela e descubra o que cada partícula muda no átomo.",
+      "acoes": [
+        {"a": "apontar", "x": 420, "y": 600, "s": 2.5, "em": 1.5}
       ]
     }
   ]

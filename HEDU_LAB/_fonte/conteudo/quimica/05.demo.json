@@ -1,7 +1,245 @@
-{"cenas":[
-{"fala":"a","acoes":[{"a":"clicar","x":300,"y":608},{"a":"arrastar","de":[206,341],"para":[206,165],"s":1.2},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[388,342],"para":[388,165],"s":1.2},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[388,185],"para":[388,460],"s":1.2},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[388,437],"para":[388,342],"s":1.2},{"a":"clicar","x":850,"y":608},{"a":"clicar","x":697,"y":555},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[206,185],"para":[206,430],"s":3},{"a":"esperar","s":1}]}
-]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Molaridade, que tem uma tela só. À esquerda ficam dois controles: Quantidade de Soluto e Volume da Solução. No meio, o béquer com suco em pó. À direita, a barra Concentração da Solução. Para ver os números, eu marco a caixa Ver valores, aqui embaixo. Pronto: zero vírgula cinco mol de soluto, meio litro de solução e concentração de um mol por litro. O simulador escreve com ponto no lugar da vírgula.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 206,
+     "y": 300,
+     "s": 1.3,
+     "em": 4.8
+    },
+    {
+     "a": "apontar",
+     "x": 388,
+     "y": 300,
+     "s": 1.3
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 430,
+     "s": 1.5,
+     "em": 9
+    },
+    {
+     "a": "apontar",
+     "x": 985,
+     "y": 300,
+     "s": 1.8,
+     "em": 11.5
+    },
+    {
+     "a": "clicar",
+     "x": 300,
+     "y": 608,
+     "em": 16
+    },
+    {
+     "a": "apontar",
+     "x": 285,
+     "y": 342,
+     "s": 1.3,
+     "em": 19
+    },
+    {
+     "a": "apontar",
+     "x": 457,
+     "y": 342,
+     "s": 1.3
+    },
+    {
+     "a": "apontar",
+     "x": 1095,
+     "y": 435,
+     "s": 1.8
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste. Eu arrasto a Quantidade de Soluto até o topo, em um mol, sem mexer no volume. Olha a cor do líquido: ficou bem mais forte. E a seta da concentração subiu para dois mols por litro. O soluto dobrou, e a concentração dobrou junto.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      206,
+      341
+     ],
+     "para": [
+      206,
+      165
+     ],
+     "s": 1.6,
+     "em": 1.5
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 430,
+     "s": 2,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 1095,
+     "y": 326,
+     "s": 3,
+     "em": 10.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu arrasto o Volume da Solução até o topo, em um litro, mantendo um mol de soluto. O béquer encheu e a cor clareou. A concentração caiu para um mol por litro. Repara que a quantidade de soluto não mudou. Então, por que a concentração caiu? Pensa nisso na hora de registrar.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      388,
+      342
+     ],
+     "para": [
+      388,
+      165
+     ],
+     "s": 1.6,
+     "em": 1
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 380,
+     "s": 2,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 1095,
+     "y": 435,
+     "s": 2,
+     "em": 10
+    },
+    {
+     "a": "apontar",
+     "x": 285,
+     "y": 185,
+     "s": 2,
+     "em": 13.5
+    }
+   ]
+  },
+  {
+   "fala": "Terceiro teste. Eu levo o volume até o ponto mais baixo, zero vírgula dois litro. É como se a água tivesse evaporado. O soluto continua o mesmo, mas agora está espremido em pouco líquido. A cor ficou intensa e a seta foi lá para cima. Confere o valor com a conta: quantidade de soluto dividida pelo volume.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      388,
+      185
+     ],
+     "para": [
+      388,
+      460
+     ],
+     "s": 1.8,
+     "em": 1.5
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 480,
+     "s": 2,
+     "em": 11.5
+    },
+    {
+     "a": "apontar",
+     "x": 1095,
+     "y": 141,
+     "s": 3,
+     "em": 14.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora vamos procurar o limite. Eu volto o volume para meio litro, abro a lista Soluto e escolho Permanganato de potássio. A quantidade de soluto já está em um mol. Olha o aviso no béquer: Saturado! Tem sólido no fundo, sem dissolver. Pela conta, a concentração seria de dois mols por litro. Mas a seta parou bem antes.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      388,
+      437
+     ],
+     "para": [
+      388,
+      342
+     ],
+     "s": 1.2,
+     "em": 2
+    },
+    {
+     "a": "clicar",
+     "x": 850,
+     "y": 608,
+     "em": 5
+    },
+    {
+     "a": "clicar",
+     "x": 697,
+     "y": 555,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 285,
+     "y": 185,
+     "s": 1.5,
+     "em": 10.5
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 457,
+     "s": 1.8,
+     "em": 13.5
+    },
+    {
+     "a": "apontar",
+     "x": 697,
+     "y": 505,
+     "s": 2,
+     "em": 16
+    },
+    {
+     "a": "apontar",
+     "x": 1095,
+     "y": 471,
+     "s": 3,
+     "em": 22
+    }
+   ]
+  },
+  {
+   "fala": "Por último, eu vou diminuindo a Quantidade de Soluto bem devagar. O sólido do fundo vai sumindo aos poucos, e a seta da concentração nem se mexe. Até que o aviso Saturado desaparece. A partir daqui, todo o soluto está dissolvido. Em que quantidade isso aconteceu? Descubra no seu teste.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      206,
+      185
+     ],
+     "para": [
+      206,
+      430
+     ],
+     "s": 10,
+     "em": 1.5
+    }
+   ]
+  },
+  {
+   "fala": "Viu como operar? Dois controles, um béquer e uma divisão. Ficou um desafio para você: conseguir a concentração de zero vírgula cinco mol por litro com um litro de solução, e depois com meio litro. Agora é com você: repita os testes, anote os valores e registre o que observar.",
+   "acoes": []
+  }
+ ]
+}

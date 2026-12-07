@@ -1,5 +1,73 @@
-{"tela":1,"cenas":[
-{"fala":"a","acoes":[{"a":"clicar","x":764,"y":490},{"a":"clicar","x":447,"y":490},{"a":"clicar","x":447,"y":490},{"a":"clicar","x":1058,"y":46},{"a":"clicar","x":969,"y":100},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":462,"y":616},{"a":"clicar","x":1058,"y":46},{"a":"clicar","x":969,"y":182},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":616,"y":616},{"a":"esperar","s":1}]}
-]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Balanceamento de Equações Químicas, na tela Intro. Na barra azul, a reação Síntese de Amônia já está marcada. No meio fica a equação, e cada fórmula tem setinhas para mudar o coeficiente. Os três estão em um. Agora eu abro o menu Ver, aqui no alto, e escolho o desenho da balança.",
+      "acoes": [
+        {"a": "apontar", "x": 212, "y": 616, "s": 2, "em": 5.5},
+        {"a": "apontar", "x": 447, "y": 522, "s": 3, "em": 10.5},
+        {"a": "clicar", "x": 1058, "y": 46, "em": 17},
+        {"a": "clicar", "x": 969, "y": 141, "em": 19.5}
+      ]
+    },
+    {
+      "fala": "Olha as duas balanças, sem mexer em nada. O lado esquerdo mostra os átomos dos reagentes, o direito, os dos produtos. Na balança do ene, são dois de um lado e um do outro. Na do agá, dois contra três. As duas estão tortas. Tem átomo sobrando e átomo faltando.",
+      "acoes": [
+        {"a": "apontar", "x": 640, "y": 250, "s": 3, "em": 8.5},
+        {"a": "apontar", "x": 640, "y": 405, "s": 2.5, "em": 13}
+      ]
+    },
+    {
+      "fala": "Vamos consertar. Eu clico na setinha de cima do coeficiente da amônia e passo de um para dois. A balança do ene ficou reta: dois e dois. Mas olha a do agá: agora são dois de um lado e seis do outro. Piorou.",
+      "acoes": [
+        {"a": "clicar", "x": 764, "y": 490, "em": 2.5},
+        {"a": "apontar", "x": 640, "y": 250, "s": 2, "em": 7.5},
+        {"a": "apontar", "x": 640, "y": 405, "s": 3, "em": 11}
+      ]
+    },
+    {
+      "fala": "Então eu ajusto o coeficiente do agá dois. Subo para dois, ainda não. Subo para três. Pronto! A balança do agá ficou reta, e lá no alto apareceu uma carinha feliz com o aviso balanceada. Seis átomos de hidrogênio de cada lado.",
+      "acoes": [
+        {"a": "clicar", "x": 447, "y": 490, "em": 2.8},
+        {"a": "clicar", "x": 447, "y": 490, "em": 5.5},
+        {"a": "apontar", "x": 320, "y": 62, "s": 2.5, "em": 10},
+        {"a": "apontar", "x": 640, "y": 405, "s": 2, "em": 14}
+      ]
+    },
+    {
+      "fala": "Agora eu volto ao menu Ver e escolho o primeiro desenho, o das moléculas. Aparecem duas caixas: reagentes à esquerda, produtos à direita. Conta as moléculas de cada caixa. O número de moléculas é o mesmo antes e depois? E o de átomos? Essa fica para o seu registro.",
+      "acoes": [
+        {"a": "clicar", "x": 1058, "y": 46, "em": 1.5},
+        {"a": "clicar", "x": 969, "y": 100, "em": 4},
+        {"a": "apontar", "x": 380, "y": 363, "s": 2, "em": 8},
+        {"a": "apontar", "x": 900, "y": 363, "s": 2, "em": 10.5}
+      ]
+    },
+    {
+      "fala": "Próxima reação: eu marco Hidrólise, que é a decomposição da água, e no menu Ver escolho as barras. Entre as barras aparece um sinal de igual ou de diferente. O agá está igual, mas o oxigênio não: um contra dois.",
+      "acoes": [
+        {"a": "clicar", "x": 462, "y": 616, "em": 1.3},
+        {"a": "clicar", "x": 1058, "y": 46, "em": 6},
+        {"a": "clicar", "x": 969, "y": 182, "em": 7.8},
+        {"a": "apontar", "x": 640, "y": 262, "s": 1.5, "em": 11.5},
+        {"a": "apontar", "x": 640, "y": 418, "s": 2.5, "em": 13.5}
+      ]
+    },
+    {
+      "fala": "Eu subo o coeficiente da água para dois. O oxigênio igualou, mas agora o agá ficou diferente. Então subo também o do agá dois para dois. Balanceada! Duas moléculas de água formam duas de hidrogênio e uma de oxigênio.",
+      "acoes": [
+        {"a": "clicar", "x": 430, "y": 489, "em": 1},
+        {"a": "apontar", "x": 640, "y": 262, "s": 2, "em": 5.5},
+        {"a": "clicar", "x": 778, "y": 489, "em": 9.5},
+        {"a": "apontar", "x": 320, "y": 62, "s": 2, "em": 11.5}
+      ]
+    },
+    {
+      "fala": "Falta a Queima de Metano. Eu marco a reação e as barras mostram carbono, hidrogênio e oxigênio. Essa eu deixo para você balancear do mesmo jeito, uma setinha de cada vez. Agora é com você: repita os testes e registre as equações balanceadas e a contagem de átomos.",
+      "acoes": [
+        {"a": "clicar", "x": 616, "y": 616, "em": 1.5},
+        {"a": "apontar", "x": 640, "y": 330, "s": 2.5, "em": 4.5}
+      ]
+    }
+  ]
+}

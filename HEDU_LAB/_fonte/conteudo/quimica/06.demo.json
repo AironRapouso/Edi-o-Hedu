@@ -1,7 +1,371 @@
-{"cenas":[
-{"fala":"a","acoes":[{"a":"arrastar","de":[403,549],"para":[960,490],"s":1.5},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":810,"y":41},{"a":"clicar","x":700,"y":367},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"esperar","s":3}]},
-{"fala":"a","acoes":[{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118}]},
-{"fala":"a","acoes":[{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118},{"a":"clicar","x":975,"y":118}]}
-]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Escala de pê agá, na tela macro. No meio fica o recipiente, com meio litro de água. Em cima, a lista de líquidos. À direita, a torneira de água. E à esquerda, a escala de pê agá com o medidor. Eu arrasto a ponta roxa para dentro do líquido e deixo lá. Apareceu o número: sete. A água é neutra, bem no meio da escala.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 830,
+     "y": 470,
+     "s": 1.5,
+     "em": 4
+    },
+    {
+     "a": "apontar",
+     "x": 700,
+     "y": 41,
+     "s": 1.3,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 1000,
+     "y": 118,
+     "s": 1.3,
+     "em": 9.5
+    },
+    {
+     "a": "apontar",
+     "x": 287,
+     "y": 285,
+     "s": 1.8,
+     "em": 12
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      403,
+      549
+     ],
+     "para": [
+      960,
+      490
+     ],
+     "s": 1.6,
+     "em": 16
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 300,
+     "s": 2.5,
+     "em": 21
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu abro a lista e escolho suco de laranja. O recipiente esvazia e enche de novo com o líquido novo. Eu espero o volume voltar a meio litro e leio: três e meio. Agora o café: cinco. Os dois estão na região ácida. Qual é o mais ácido? Lembra: quanto menor o número, maior a acidez.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 700,
+     "y": 367,
+     "em": 2.5
+    },
+    {
+     "a": "apontar",
+     "x": 1100,
+     "y": 430,
+     "s": 1.5,
+     "em": 8.5
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 394,
+     "s": 2,
+     "em": 10.5
+    },
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 13
+    },
+    {
+     "a": "clicar",
+     "x": 657,
+     "y": 212
+    },
+    {
+     "a": "esperar",
+     "s": 1.5
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 355,
+     "s": 2.5
+    }
+   ]
+  },
+  {
+   "fala": "Vamos para o outro lado. Eu escolho sabonete: pê agá dez, na região básica. E agora desentupidor de ralos: treze, quase no topo da escala. Qual dos dois é a base mais forte? O que está mais longe do sete.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 1.5
+    },
+    {
+     "a": "clicar",
+     "x": 694,
+     "y": 290
+    },
+    {
+     "a": "esperar",
+     "s": 1.2
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 222,
+     "s": 2
+    },
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 8
+    },
+    {
+     "a": "clicar",
+     "x": 703,
+     "y": 251
+    },
+    {
+     "a": "esperar",
+     "s": 1.2
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 142,
+     "s": 2.5
+    }
+   ]
+  },
+  {
+   "fala": "Hora de diluir. Eu escolho café de novo, pê agá cinco. Agora eu toco na torneira de água, várias vezes. Cada toque acrescenta só um pouco de água. Acompanha o volume subindo ao lado do recipiente, a cor clareando e o número do medidor subindo devagar. Recipiente cheio: um vírgula dois litro. O pê agá subiu um pouco, mas continua abaixo de sete. O café diluído ainda é ácido.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 657,
+     "y": 212
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118,
+     "em": 5.5
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "apontar",
+     "x": 1100,
+     "y": 265,
+     "s": 1.5
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 345,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "fala": "Agora a mesma coisa com uma base. Eu escolho desentupidor de ralos, pê agá treze, e toco na torneira até encher. Olha para que lado o número anda desta vez. Ele desceu. A água puxa o ácido para cima e a base para baixo, sempre na direção do sete.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 810,
+     "y": 41,
+     "em": 1.5
+    },
+    {
+     "a": "clicar",
+     "x": 703,
+     "y": 251
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118,
+     "em": 5.5
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "clicar",
+     "x": 975,
+     "y": 118
+    },
+    {
+     "a": "apontar",
+     "x": 387,
+     "y": 150,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "fala": "Viu como funciona? Medidor mergulhado, um líquido de cada vez e a torneira para diluir. Ficou faltando o ácido de bateria. Meça o pê agá dele, compare com o do café e descubra quantas vezes ele é mais ácido. Agora é com você: repita os testes e registre o que observar.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 700,
+     "y": 41,
+     "s": 2,
+     "em": 5.5
+    }
+   ]
+  }
+ ]
+}

@@ -152,7 +152,7 @@
       "passos": [
         {
           "faca": "Ao lado do botão verde, marque a opção de baixo, a das várias bolas, e clique no botão verde. Quando o contador N passar de 100, clique de novo no botão para pausar.",
-          "observe": "Veja a Fração escrita em cima do Bin 0 e do Bin 1 e os contornos azuis do Ideal.",
+          "observe": "Veja a Fração escrita em cima do Bin 0 e do Bin 1 e os contornos azuis do Ideal. Os triângulos embaixo do eixo marcam a média e podem cobrir o número de um Bin.",
           "registre": "Que fração das bolas foi para cada lado? Que valor a Probabilidade Binária representa?"
         },
         {

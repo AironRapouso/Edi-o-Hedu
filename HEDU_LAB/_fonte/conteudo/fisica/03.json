@@ -180,8 +180,8 @@
           "registre": "A massa mudou o alcance ou a altura da bala? Por quê?"
         },
         {
-          "faca": "Volte o ângulo para 45°, marque a caixa Resistência do Ar e dispare.",
-          "observe": "Compare a nova curva com a de 45° sem ar: o formato e o ponto de queda.",
+          "faca": "Volte o ângulo para 45°, arraste o controle Massa até o valor mínimo, marque a caixa Resistência do Ar e dispare.",
+          "observe": "Compare a nova curva com a de 45° sem ar, do passo 2: o formato e o ponto de queda. Com a bala leve, o efeito do ar aparece bem.",
           "registre": "O que a resistência do ar fez com o alcance? Por que as contas desta aula valem só como aproximação na vida real?"
         }
       ],
@@ -277,7 +277,7 @@
       ]
     },
     "sintese": {
-      "narracao": "Chegamos ao final, e agora você já pode responder. Qual ângulo leva mais longe? Sem a resistência do ar, quarenta e cinco graus. E o porquê é o mais bonito. O voo é a soma de dois movimentos independentes. Na horizontal, velocidade constante. Na vertical, a gravidade freando na subida e acelerando na descida. O alcance é a velocidade horizontal vezes o tempo no ar, e quarenta e cinco graus é o melhor equilíbrio entre as duas coisas. Você também viu que trinta e sessenta graus caem no mesmo lugar, e que a massa não muda nada. Agora registre a sua investigação. Compare as suas previsões com o que o canhão mostrou e escreva o que aprendeu.",
+      "narracao": "Chegamos ao final, e agora você já pode responder. Qual ângulo leva mais longe? Sem a resistência do ar, quarenta e cinco graus. E o porquê é o mais bonito. O voo é a soma de dois movimentos independentes. Na horizontal, velocidade constante. Na vertical, a gravidade freando na subida e acelerando na descida. O alcance é a velocidade horizontal vezes o tempo no ar, e quarenta e cinco graus é o melhor equilíbrio entre as duas coisas. Você também viu que trinta e sessenta graus caem no mesmo lugar, e que, sem ar, a massa não muda nada. Agora registre a sua investigação. Compare as suas previsões com o que o canhão mostrou e escreva o que aprendeu.",
       "ideias": [
         "Um lançamento é a soma de dois movimentos independentes: horizontal uniforme e vertical sob a gravidade.",
         "O tempo no ar depende só do movimento vertical; o alcance é a velocidade horizontal vezes esse tempo.",
@@ -302,7 +302,7 @@
     "durante": [
       "Na etapa de hipóteses, peça que a turma vote no ângulo campeão e justifique antes de disparar.",
       "No passo 3, pergunte por que duas curvas tão diferentes terminam no mesmo ponto, sem dar a resposta.",
-      "No passo 5, explore a surpresa de a massa não mudar a trajetória e relacione com a queda livre."
+      "No passo 5, explore a surpresa de a massa não mudar a trajetória e relacione com a queda livre. No passo 6, a massa vai ao mínimo porque, com a bala pesada, o efeito do ar é pequeno demais para aparecer na tela."
     ],
     "erros_comuns": [
       {
@@ -311,7 +311,7 @@
       },
       {
         "erro": "Pensar que o projétil mais pesado cai mais perto.",
-        "como_intervir": "Repita o passo 5 com a massa mínima e a máxima e peça que comparem as duas curvas sobrepostas."
+        "como_intervir": "Repita o passo 5 com a massa mínima e a máxima, com a caixa Resistência do Ar desmarcada, e peça que comparem as duas curvas sobrepostas."
       },
       {
         "erro": "Acreditar que quanto maior o ângulo, maior o alcance.",

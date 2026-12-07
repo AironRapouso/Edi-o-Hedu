@@ -1,5 +1,253 @@
-{"cenas":[
-{"fala":"a","acoes":[{"a":"clicar","x":337,"y":498},{"a":"clicar","x":337,"y":498},{"a":"clicar","x":480,"y":498},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":989,"y":59},{"a":"esperar","s":1}]},
-{"fala":"a","acoes":[{"a":"clicar","x":989,"y":94},{"a":"esperar","s":1}]}
-]}
+{
+ "tela": 2,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Reagentes, Produtos e Excesso, na tela Moléculas. Lá no alto está a receita da reação: duas moléculas de hidrogênio mais uma de oxigênio formam duas de água. Do lado direito, a reação Prepare Água já está marcada. E aqui embaixo, os dois reagentes começam em zero.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 535,
+     "y": 57,
+     "s": 3,
+     "em": 5.5
+    },
+    {
+     "a": "apontar",
+     "x": 989,
+     "y": 23,
+     "s": 1.8,
+     "em": 12.5
+    },
+    {
+     "a": "apontar",
+     "x": 390,
+     "y": 512,
+     "s": 2,
+     "em": 16.5
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste. Com as setinhas embaixo da caixa Antes de Reagir, eu coloco duas moléculas de hidrogênio e uma de oxigênio. Olha a caixa Após Reagir: apareceram duas moléculas de água. Em Produtos, o número dois. Em Excesso, zero e zero. Não sobrou nada, porque eu usei exatamente a receita.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498,
+     "em": 3.5
+    },
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 756,
+     "y": 440,
+     "s": 1.8,
+     "em": 10
+    },
+    {
+     "a": "apontar",
+     "x": 756,
+     "y": 512,
+     "s": 1.5,
+     "em": 13
+    },
+    {
+     "a": "apontar",
+     "x": 960,
+     "y": 512,
+     "s": 2,
+     "em": 15.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu dobro os dois reagentes: quatro moléculas de hidrogênio e duas de oxigênio. Repara no número de moléculas de água e compara com o teste anterior. O Excesso continua zerado. O que aconteceu com o produto quando os dois reagentes dobraram? Anota aí.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498,
+     "em": 5.5
+    },
+    {
+     "a": "apontar",
+     "x": 756,
+     "y": 512,
+     "s": 2.5,
+     "em": 8
+    },
+    {
+     "a": "apontar",
+     "x": 960,
+     "y": 512,
+     "s": 1.8,
+     "em": 12.5
+    }
+   ]
+  },
+  {
+   "fala": "Terceiro teste: cinco moléculas de hidrogênio e apenas uma de oxigênio. Eu subo o hidrogênio para cinco e desço o oxigênio para um. Bastante hidrogênio, né? Mesmo assim, só se formaram duas moléculas de água. E olha o Excesso: três moléculas de hidrogênio sobraram, sem oxigênio para reagir. O oxigênio acabou primeiro. Ele é o reagente limitante.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498,
+     "em": 5
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 524,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 756,
+     "y": 512,
+     "s": 2,
+     "em": 13
+    },
+    {
+     "a": "apontar",
+     "x": 891,
+     "y": 512,
+     "s": 3,
+     "em": 16.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora, quantidades iguais. Eu desço o hidrogênio para quatro e subo o oxigênio até quatro também. Formaram quatro moléculas de água, e desta vez quem aparece em Excesso é o oxigênio: sobraram duas moléculas. Quantidade igual não quer dizer proporção certa. Qual foi o limitante aqui?",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 524,
+     "em": 2
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498,
+     "em": 4.5
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498
+    },
+    {
+     "a": "apontar",
+     "x": 756,
+     "y": 512,
+     "s": 1.5,
+     "em": 8.5
+    },
+    {
+     "a": "apontar",
+     "x": 1027,
+     "y": 512,
+     "s": 2.5,
+     "em": 12
+    }
+   ]
+  },
+  {
+   "fala": "Vamos trocar de reação. Eu marco Prepare Amônia, e a equação lá no alto muda: uma molécula de nitrogênio mais três de hidrogênio formam duas de amônia. Eu coloco duas de nitrogênio e três de hidrogênio. Tem mais hidrogênio do que nitrogênio. Mas olha o Excesso: quem sobrou foi uma molécula de nitrogênio. Por que o hidrogênio foi o limitante? A resposta está na equação.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 989,
+     "y": 59,
+     "em": 1.5
+    },
+    {
+     "a": "apontar",
+     "x": 535,
+     "y": 57,
+     "s": 3.5,
+     "em": 4
+    },
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498,
+     "em": 11
+    },
+    {
+     "a": "clicar",
+     "x": 337,
+     "y": 498
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498,
+     "em": 13
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498
+    },
+    {
+     "a": "clicar",
+     "x": 480,
+     "y": 498
+    },
+    {
+     "a": "apontar",
+     "x": 891,
+     "y": 512,
+     "s": 3,
+     "em": 19
+    },
+    {
+     "a": "apontar",
+     "x": 535,
+     "y": 57,
+     "s": 2,
+     "em": 25
+    }
+   ]
+  },
+  {
+   "fala": "Viu como funciona? Você escolhe as quantidades, lê os Produtos e confere o Excesso. Ainda falta a reação Queime Metano, com três moléculas de metano e quatro de oxigênio. Essa fica para você. Agora é a sua vez: repita os testes, tente prever cada resultado antes de olhar e registre o que observar.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 1085,
+     "y": 94,
+     "s": 3,
+     "em": 5.5
+    }
+   ]
+  }
+ ]
+}

@@ -157,17 +157,17 @@
           "registre": "O que mudou ao fechar o caminho? Os elétrons começaram a andar em um trecho de cada vez ou em todos ao mesmo tempo?"
         },
         {
-          "faca": "Arraste o Amperímetro para a área azul e coloque a mira dele sobre um dos fios. Depois leve a mira para o outro fio.",
+          "faca": "Arraste o Amperímetro para a área azul. Depois arraste só a mira dele (o círculo com uma cruz) até ficar sobre um dos fios e, em seguida, leve a mira para o outro fio.",
           "observe": "A leitura de Corrente nos dois fios e os valores que aparecem junto da bateria e da lâmpada.",
           "registre": "Quanto vale a corrente antes e depois da lâmpada? A lâmpada gasta corrente?"
         },
         {
-          "faca": "Toque na Bateria e arraste o controle Tensão até um valor perto de 18 volts.",
+          "faca": "Toque na Bateria e arraste o controle Tensão até um valor perto de 18 volts. As setas ao lado do controle fazem o ajuste fino.",
           "observe": "O brilho da lâmpada, a rapidez dos elétrons e a leitura do Amperímetro.",
           "registre": "Que tensão você escolheu e que corrente apareceu? Divida a tensão pela resistência da lâmpada e compare com a leitura."
         },
         {
-          "faca": "Toque na Lâmpada e arraste o controle Resistência até perto de 20 ohms, sem mexer na tensão.",
+          "faca": "Toque na Lâmpada e arraste o controle Resistência até perto de 20 ohms, usando as setas para o ajuste fino, sem mexer na tensão.",
           "observe": "O brilho da lâmpada e a leitura do Amperímetro.",
           "registre": "O que aconteceu com a corrente e com o brilho quando a resistência aumentou? A conta tensão dividida por resistência continua batendo?"
         },

@@ -77,7 +77,7 @@
         },
         {
           "titulo": "Apertar o gás: pressão e volume",
-          "narracao": "Volta pra seringa tampada. Quando você empurra o êmbolo, as partículas continuam as mesmas, e com a mesma agitação, se a temperatura não mudar. O que muda é o espaço. Com menos espaço, cada partícula vai e volta mais depressa entre as paredes. Resultado: mais batidas por segundo, mais pressão. E a relação é certinha. Se o volume cai pela metade, a pressão dobra. Se o volume cai pra um terço, a pressão triplica. Dizendo de outro jeito: com a temperatura constante, a pressão vezes o volume dá sempre o mesmo resultado. Essa regra é conhecida como lei de Boyle. É por isso que a seringa fica cada vez mais dura de empurrar. E vale ao contrário também. Uma bolha de ar que sobe do fundo de um lago vai crescendo no caminho, porque a pressão da água em volta dela vai diminuindo.",
+          "narracao": "Volta pra seringa tampada. Quando você empurra o êmbolo, as partículas continuam as mesmas, e com a mesma agitação, se a temperatura não mudar. O que muda é o espaço. Com menos espaço, cada partícula leva menos tempo pra ir e voltar entre as paredes. Resultado: mais batidas por segundo, mais pressão. E a relação é certinha. Se o volume cai pela metade, a pressão dobra. Se o volume cai pra um terço, a pressão triplica. Dizendo de outro jeito: com a temperatura constante, a pressão vezes o volume dá sempre o mesmo resultado. Essa regra é conhecida como lei de Boyle. É por isso que a seringa fica cada vez mais dura de empurrar. E vale ao contrário também. Uma bolha de ar que sobe do fundo de um lago vai crescendo no caminho, porque a pressão da água em volta dela vai diminuindo.",
           "resumo": [
             "Menos volume, mesma temperatura: mais colisões por segundo.",
             "Com a temperatura constante, pressão e volume são inversamente proporcionais.",
@@ -165,7 +165,7 @@
           "registre": "O que aconteceu com a pressão quando o número de partículas dobrou? A temperatura mudou?"
         },
         {
-          "faca": "Volte a 50 partículas com a seta dupla para a esquerda. Depois segure o controle do balde para cima, em Aquecer, até o termômetro marcar perto de 600 K.",
+          "faca": "Volte a 50 partículas com a seta dupla para a esquerda (o termômetro pode sair um pouco de 300 K quando as partículas saem, é normal). Depois segure o controle do balde para cima, em Aquecer, até o termômetro marcar perto de 600 K.",
           "observe": "A rapidez das partículas e o medidor Pressão enquanto a temperatura sobe.",
           "registre": "Quanto ficou a pressão com a temperatura dobrada? O que mudou no movimento das partículas?"
         },

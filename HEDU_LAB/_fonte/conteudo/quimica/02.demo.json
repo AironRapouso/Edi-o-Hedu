@@ -1,13 +1,70 @@
-{"tela":1,"cenas":[
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":181},{"a":"clicar","x":556,"y":63},{"a":"clicar","x":520,"y":110},{"a":"clicar","x":1053,"y":244},{"a":"esperar","s":4}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":300},{"a":"esperar","s":4}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":356},{"a":"esperar","s":4}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":244},{"a":"esperar","s":2},{"a":"arrastar","de":[655,596],"para":[655,566],"via":[[655,566],[655,565],[655,566],[655,565]],"s":5}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[655,596],"para":[655,566],"via":[[655,566],[655,565],[655,566],[655,565]],"s":5}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":356},{"a":"esperar","s":2},{"a":"arrastar","de":[655,596],"para":[655,626],"via":[[655,626],[655,625],[655,626],[655,625]],"s":8}]},
-{"fala":"a","acoes":[{"a":"arrastar","de":[655,596],"para":[655,626],"via":[[655,626],[655,625],[655,626],[655,625]],"s":8}]},
-{"fala":"a","acoes":[{"a":"esperar","s":4}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":52},{"a":"clicar","x":1053,"y":244},{"a":"esperar","s":3}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":300},{"a":"esperar","s":3}]},
-{"fala":"a","acoes":[{"a":"clicar","x":1053,"y":356},{"a":"esperar","s":3}]}
-]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Estados da Matéria, na tela Estados. No meio fica o recipiente com as partículas e o termômetro em cima. Embaixo, o balde com o controle que aquece ou esfria. Primeiro o preparo: no quadro Átomos e Moléculas eu escolho Água. Depois toco na setinha ao lado do termômetro e escolho a leitura em graus Celsius.",
+      "acoes": [
+        {"a": "apontar", "x": 630, "y": 330, "s": 2, "em": 4.5},
+        {"a": "apontar", "x": 655, "y": 596, "s": 2.5, "em": 9.5},
+        {"a": "clicar", "x": 1053, "y": 181, "em": 15.5},
+        {"a": "clicar", "x": 556, "y": 63, "em": 18.5},
+        {"a": "clicar", "x": 520, "y": 110, "em": 20.5}
+      ]
+    },
+    {
+      "fala": "Primeiro teste: eu clico no botão Sólido. Olha as moléculas de água. Elas ficam juntas, cada uma presa no seu lugar. Mas repara bem: não estão paradas. Cada uma treme, vibra sem sair do lugar. E o termômetro marca cento e vinte e sete graus Celsius negativos.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 244, "em": 1.3},
+        {"a": "apontar", "x": 630, "y": 400, "s": 2.5, "em": 5},
+        {"a": "apontar", "x": 505, "y": 63, "s": 2.5, "em": 13.5}
+      ]
+    },
+    {
+      "fala": "Agora o botão Líquido. As moléculas continuam próximas, mas o arranjo se desfez. Elas escorregam umas pelas outras e trocam de lugar o tempo todo. O grupo se espalha pelo fundo do recipiente. E a temperatura subiu: agora o termômetro marca um valor acima de zero.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 300, "em": 0.8},
+        {"a": "apontar", "x": 630, "y": 440, "s": 2.5, "em": 9.5},
+        {"a": "apontar", "x": 505, "y": 63, "s": 2.5, "em": 14}
+      ]
+    },
+    {
+      "fala": "E o botão Gás. Agora é outra história. As moléculas estão longe umas das outras, voam rápido e ocupam o recipiente inteiro, batendo nas paredes. O termômetro passou dos cem graus. Mas repara em cada molécula: ela mudou de tamanho ou de formato? Guarda essa resposta para o seu registro.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 356, "em": 0.6},
+        {"a": "apontar", "x": 505, "y": 63, "s": 2.5, "em": 10.5}
+      ]
+    },
+    {
+      "fala": "Agora eu mesmo vou aquecer. Clico em Sólido de novo. Depois arrasto o controle do balde para cima, em direção a Aquecer, e seguro. O fogo acende e o termômetro vai subindo. Olha o bloco: as moléculas se agitam cada vez mais, até o arranjo se desmanchar. O sólido está derretendo.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 244, "em": 2.3},
+        {"a": "arrastar", "de": [655, 596], "para": [655, 566], "s": 13, "via": [[655, 566], [655, 565], [655, 566], [655, 565]], "em": 5.3}
+      ]
+    },
+    {
+      "fala": "Agora o caminho de volta. Clico em Gás e arrasto o controle para baixo, em direção a Esfriar, segurando. O termômetro desce e as moléculas vão perdendo velocidade. Olha o fundo: começam a se formar grupinhos, e logo quase todas estão juntas de novo. Por que será que elas se juntam quando esfriam? Pensa nisso.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 356, "em": 1.3},
+        {"a": "arrastar", "de": [655, 596], "para": [655, 626], "s": 15, "via": [[655, 626], [655, 627], [655, 626], [655, 627]], "em": 3.8}
+      ]
+    },
+    {
+      "fala": "Último teste: no quadro lá em cima eu troco para Neônio. Clico em Sólido, depois em Líquido, depois em Gás, lendo o termômetro em cada um. Repara que são três valores bem negativos. Anota cada um e compara com os da água.",
+      "acoes": [
+        {"a": "clicar", "x": 1053, "y": 52, "em": 2.3},
+        {"a": "clicar", "x": 1053, "y": 244, "em": 5},
+        {"a": "apontar", "x": 505, "y": 63, "s": 1.2},
+        {"a": "clicar", "x": 1053, "y": 300},
+        {"a": "apontar", "x": 505, "y": 63, "s": 1.2},
+        {"a": "clicar", "x": 1053, "y": 356},
+        {"a": "apontar", "x": 505, "y": 63, "s": 2}
+      ]
+    },
+    {
+      "fala": "Então é isso: você escolhe a substância, clica nos estados, aquece, esfria e fica de olho no termômetro e no jeito das moléculas. Agora é com você. Repita os testes, preencha a tabela e registre o que observar.",
+      "acoes": [
+        {"a": "esperar", "s": 1}
+      ]
+    }
+  ]
+}

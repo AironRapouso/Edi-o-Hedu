@@ -1,0 +1,341 @@
+{
+  "id": "bio-03",
+  "lab": "biologia",
+  "numero": 3,
+  "titulo": "Como um gene vira proteína?",
+  "objeto": "Expressão genética",
+  "resumo": "Monte, peça por peça, a linha de produção da célula: do gene ao RNA mensageiro e do RNA mensageiro à proteína.",
+  "bncc": [
+    "EM13CNT202"
+  ],
+  "objetivos": [
+    "Descrever a transcrição e a tradução, identificando o papel da RNA polimerase, do RNA mensageiro e do ribossomo.",
+    "Explicar como os fatores de transcrição e a destruição do RNA mensageiro controlam a quantidade de proteína produzida.",
+    "Relacionar genes diferentes a proteínas diferentes e justificar por que células com o mesmo DNA fabricam proteínas distintas."
+  ],
+  "sim": {
+    "slug": "gene-expression-essentials",
+    "nome": "Fundamentos da Expressão Genética",
+    "tela": "Expressão",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Gene",
+      "definicao": "Trecho do DNA que guarda a instrução para fabricar uma proteína. Tem uma região reguladora e uma região que é copiada."
+    },
+    {
+      "termo": "Transcrição",
+      "definicao": "Cópia da informação de um gene em uma molécula de RNA mensageiro, feita pela enzima RNA polimerase."
+    },
+    {
+      "termo": "RNA mensageiro (mRNA)",
+      "definicao": "Molécula que leva a cópia da instrução do gene até o ribossomo. Dura pouco: a célula a destrói depois de algum tempo."
+    },
+    {
+      "termo": "Tradução",
+      "definicao": "Leitura do RNA mensageiro pelo ribossomo, que une aminoácidos na ordem indicada e forma a proteína."
+    },
+    {
+      "termo": "Fator de transcrição",
+      "definicao": "Proteína que se liga à região reguladora do gene e facilita ou impede o trabalho da RNA polimerase."
+    },
+    {
+      "termo": "Códon",
+      "definicao": "Trinca de nucleotídeos do RNA mensageiro. Cada códon indica um aminoácido da proteína ou o fim da leitura."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Pensa numa pessoa com diabetes que aplica insulina todos os dias. Você sabe de onde vem essa insulina? Ela é fabricada por bactérias. Isso mesmo. Cientistas colocaram dentro delas o gene humano da insulina, e as bactérias passaram a produzir a proteína humana, direitinho. Agora olha para outro caso. Muita gente bebe leite numa boa quando é criança e, depois de adulta, passa mal com um copo. O corpo dela ainda tem a instrução para fabricar a enzima que digere o açúcar do leite. Só que essa instrução quase não é mais usada. E tem mais um mistério. Uma célula da sua pele e uma célula do seu fígado guardam exatamente o mesmo DNA. Mesmo assim, cada uma fabrica proteínas bem diferentes. Como pode? Se o DNA é só uma longa sequência guardada dentro da célula, como ele vira uma proteína de verdade? E quem decide a hora de usar cada instrução? Hoje você vai montar essa linha de produção com as próprias mãos, peça por peça, e descobrir o que acontece quando falta uma delas. No final, você vai responder à pergunta que guia esta aula: como um gene vira proteína?",
+      "pergunta_norteadora": "Se o DNA só guarda informação, como a célula transforma um gene em proteína e como ela controla quando e quanto produzir?",
+      "contexto": [
+        "Insulina: bactérias com o gene humano fabricam o hormônio usado por pessoas com diabetes.",
+        "Leite na vida adulta: o gene da enzima que digere a lactose continua lá, mas é pouco usado.",
+        "Pele e fígado: mesmo DNA, proteínas diferentes em cada tipo de célula."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "O gene é uma receita guardada",
+          "narracao": "Vamos começar pelo DNA. Pensa num livro de receitas enorme, guardado na cozinha de um restaurante. Esse livro é o DNA. Cada receita do livro é um gene. E o prato pronto é a proteína. Proteínas fazem quase tudo no seu corpo. A hemoglobina carrega oxigênio no sangue. A queratina forma o seu cabelo. As enzimas digerem a comida. Agora repara num detalhe. O livro de receitas não cozinha nada sozinho. Ele só guarda a informação. Para o prato existir, alguém precisa ler a receita e colocar a mão na massa. Com o gene é igual. Cada gene tem duas partes. Uma é a região que guarda a instrução da proteína. A outra, logo antes, é a região reguladora, uma espécie de interruptor que indica se aquele gene pode ser lido ou não. Usar a informação de um gene para fabricar uma proteína se chama expressão genética.",
+          "resumo": [
+            "O gene é um trecho do DNA com a instrução para uma proteína.",
+            "O DNA guarda a informação, mas não fabrica nada sozinho.",
+            "Cada gene tem uma região reguladora, que funciona como interruptor."
+          ],
+          "exemplo": "O gene da hemoglobina existe em todas as suas células, mas só é expresso nas células que dão origem aos glóbulos vermelhos. Nas células da pele, a receita fica guardada, sem ser lida.",
+          "pare_e_pense": {
+            "pergunta": "Uma célula da pele tem o gene da insulina?",
+            "resposta": "Tem. Todas as células do corpo com núcleo carregam o mesmo DNA. A diferença é que, na pele, esse gene não é expresso."
+          }
+        },
+        {
+          "titulo": "Duas etapas: copiar e montar",
+          "narracao": "Como a receita vira prato? Em duas etapas. A primeira é a transcrição. Uma enzima chamada RNA polimerase se encaixa no começo do gene e percorre o DNA, fabricando uma cópia daquele trecho. Essa cópia é o RNA mensageiro. É como tirar uma foto da receita com o celular, para não precisar levar o livro inteiro para o fogão. A segunda etapa é a tradução. O RNA mensageiro encontra o ribossomo, que é a fábrica de proteínas da célula. O ribossomo lê a mensagem de três em três letras. Cada trinca se chama códon e indica um aminoácido, que é a peça de montar das proteínas. O ribossomo vai unindo os aminoácidos, um por um, na ordem certa. Quando a leitura acaba, a proteína se solta, pronta para trabalhar. E o mesmo RNA mensageiro pode ser lido de novo.",
+          "resumo": [
+            "Transcrição: a RNA polimerase copia o gene em RNA mensageiro.",
+            "Tradução: o ribossomo lê o RNA mensageiro e une os aminoácidos.",
+            "Cada trinca de letras do RNA mensageiro, o códon, indica um aminoácido."
+          ],
+          "formula": {
+            "expressao": "DNA → RNA mensageiro → proteína",
+            "legenda": "Primeira seta: transcrição (RNA polimerase) · Segunda seta: tradução (ribossomo) · 3 nucleotídeos do mRNA = 1 códon = 1 aminoácido"
+          },
+          "exemplo": "Um trecho de RNA mensageiro com 300 nucleotídeos que codificam aminoácidos tem 300 / 3 = 100 códons e, portanto, orienta a união de 100 aminoácidos.",
+          "pare_e_pense": {
+            "pergunta": "Quantos nucleotídeos do RNA mensageiro são necessários para indicar 50 aminoácidos?",
+            "resposta": "150 nucleotídeos, porque cada aminoácido é indicado por um códon de 3 nucleotídeos: 50 · 3 = 150."
+          }
+        },
+        {
+          "titulo": "Quem liga e quem desliga o gene",
+          "narracao": "Agora a parte que amarra tudo. Se todas as suas células têm o mesmo DNA, por que cada uma fabrica proteínas diferentes? Porque nem todo gene está ligado ao mesmo tempo. Quem controla isso são os fatores de transcrição. São proteínas que se encaixam na região reguladora do gene. O fator positivo funciona como um sinal verde. Ele ajuda a RNA polimerase a se firmar no DNA e a começar a cópia. O fator negativo é o sinal vermelho, que atrapalha a polimerase. Mas existe um segundo controle. O RNA mensageiro não dura para sempre. A célula tem enzimas que destroem essa molécula depois de um tempo. Então a quantidade de proteína depende de um equilíbrio. De um lado, quanto RNA mensageiro é produzido. Do outro, quão rápido ele é destruído. É assim que a célula ajusta a produção, como quem regula uma torneira.",
+          "resumo": [
+            "Fatores de transcrição positivos ajudam a RNA polimerase; os negativos atrapalham.",
+            "O RNA mensageiro é destruído depois de algum tempo.",
+            "A quantidade de proteína depende de quanto mRNA é feito e de quanto é destruído."
+          ],
+          "exemplo": "Na maioria dos mamíferos, o gene da lactase, a enzima que digere o açúcar do leite, é muito expresso no filhote e bem menos no adulto. O gene continua no DNA; o que muda é a regulação.",
+          "pare_e_pense": {
+            "pergunta": "Uma célula passa a destruir o RNA mensageiro de um gene bem mais depressa, sem mudar a transcrição. O que acontece com a quantidade daquela proteína?",
+            "resposta": "Diminui. Cada RNA mensageiro dura menos tempo e, por isso, é lido menos vezes pelos ribossomos."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Você vai receber um pedaço de DNA com um gene e uma caixa de ferramentas com as peças da célula. Leia as três perguntas e marque o que você acha que vai acontecer. Pense no que acabou de ouvir sobre copiar e montar. E fica tranquilo, errar a previsão não tira ponto. O que vale é comparar depois com o que você viu.",
+      "perguntas": [
+        {
+          "pergunta": "Você coloca uma RNA Polimerase sobre o gene, sem nenhum Fator de Transcrição Positivo na Região Reguladora. O que acontece?",
+          "opcoes": [
+            "Ela copia o gene normalmente",
+            "Ela não se firma no DNA e não produz o mRNA",
+            "Ela fabrica a proteína direto, sem mRNA"
+          ],
+          "conferir": "Arraste só a RNA Polimerase até o gene e veja se ela percorre a Região Transcrita ou se solta do DNA."
+        },
+        {
+          "pergunta": "Um único mRNA, depois de pronto, serve para fabricar:",
+          "opcoes": [
+            "Apenas uma proteína",
+            "Várias proteínas iguais",
+            "Várias proteínas diferentes"
+          ],
+          "conferir": "Deixe um Ribossomo trabalhando no mesmo mRNA por algum tempo e conte as proteínas que aparecem."
+        },
+        {
+          "pergunta": "O simulador tem três genes. As proteínas produzidas por eles serão:",
+          "opcoes": [
+            "Iguais, porque o ribossomo é o mesmo",
+            "Diferentes, uma para cada gene",
+            "Iguais, porque o DNA é o mesmo"
+          ],
+          "conferir": "Use o botão Próximo Gene e compare a forma das proteínas em Sua Coleção de Proteínas."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula, na tela Expressão. A fita colorida no meio é o DNA, com o Gene 1 marcado. No alto, à esquerda, fica a caixa de ferramentas com as peças. Você vai arrastar cada peça até o lugar certo. Siga os passos na ordem e anote o que viu, com as suas palavras. Se uma peça escapar, sem problema. Pegue outra na caixa e tente de novo.",
+      "preparo": [
+        "Use a tela Expressão do simulador.",
+        "Localize, no DNA, a Região Reguladora e a Região Transcrita do Gene 1.",
+        "Localize a caixa Biomolécula: Caixa de Ferramentas, no alto à esquerda, e o quadro Sua Coleção de Proteínas, no alto à direita.",
+        "Se quiser recomeçar do zero em qualquer momento, clique no botão laranja de reiniciar, no canto inferior direito."
+      ],
+      "passos": [
+        {
+          "faca": "Arraste uma RNA Polimerase da caixa de ferramentas até o DNA, no começo da Região Transcrita, e solte. Não coloque mais nada.",
+          "observe": "Veja se a polimerase percorre o gene ou se ela se desprende do DNA e fica vagando.",
+          "registre": "Sozinha, a RNA Polimerase conseguiu produzir o mRNA? O que isso sugere sobre o que falta?"
+        },
+        {
+          "faca": "Arraste o Fator de Transcrição Positivo até a Região Reguladora. Depois arraste uma RNA Polimerase até o começo da Região Transcrita.",
+          "observe": "Acompanhe a polimerase percorrendo a Região Transcrita e o fio que vai saindo dela, com a etiqueta mRNA.",
+          "registre": "O que mudou em relação ao passo 1? O que a polimerase deixou para trás quando chegou ao fim do gene?"
+        },
+        {
+          "faca": "Arraste um Ribossomo da caixa de ferramentas até encostar no mRNA que está solto e mantenha os dois juntos até se ligarem.",
+          "observe": "Veja o mRNA passando pelo ribossomo e a figura colorida que cresce ao lado dele até se soltar.",
+          "registre": "O que o ribossomo produziu? De onde veio a informação para montar esse produto?"
+        },
+        {
+          "faca": "Arraste a proteína pronta até Sua Coleção de Proteínas. Depois continue observando o mesmo mRNA e o ribossomo por meio minuto.",
+          "observe": "Veja o contador da coleção e conte quantas proteínas saem do mesmo mRNA.",
+          "registre": "Quantas proteínas o mesmo mRNA rendeu? Elas tinham a mesma forma?"
+        },
+        {
+          "faca": "Arraste um Destruidor mRNA da caixa de ferramentas até encostar no mRNA.",
+          "observe": "Veja o que acontece com o fio de mRNA e com a produção de proteínas depois disso.",
+          "registre": "O que aconteceu com o mRNA? A produção de proteína continuou? Para que a célula teria uma peça assim?"
+        },
+        {
+          "faca": "Clique em Próximo Gene. No Gene 2, repita a montagem: fatores de transcrição positivos na Região Reguladora, RNA Polimerase, Ribossomo no mRNA e proteína na coleção. Depois faça o mesmo no Gene 3.",
+          "observe": "Compare, entre os três genes, a caixa de ferramentas, o tamanho da Região Transcrita e a forma da proteína que vai para a coleção.",
+          "registre": "Cada gene produziu a mesma proteína ou proteínas diferentes? O que mudou na caixa de ferramentas do Gene 2 e do Gene 3?"
+        }
+      ],
+      "tabela": {
+        "titulo": "Compare os três genes",
+        "colunas": [
+          "Gene",
+          "Fatores de transcrição positivos na caixa",
+          "Tamanho da Região Transcrita",
+          "Forma da proteína"
+        ],
+        "linhas": [
+          "Gene 1",
+          "Gene 2",
+          "Gene 3"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para a mesa do café da manhã. Você viu que ter o gene não basta. Sem o sinal verde na região reguladora, a polimerase não copia nada. Agora usa essa ideia para explicar por que tanta gente adulta passa mal com leite, mesmo tendo tomado mamadeira a infância inteira. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "A lactase é a enzima do intestino que digere a lactose, o açúcar do leite. Nos bebês, o gene da lactase é muito expresso. Em grande parte dos adultos, a expressão desse gene cai bastante, e a pessoa passa a ter dificuldade para digerir leite. Nos mercados brasileiros há leite sem lactose, que recebe a enzima lactase na fábrica.",
+      "tarefas": [
+        "Decida e justifique: o adulto com intolerância à lactose perdeu o gene da lactase? Use o que você observou no passo 1 e no passo 2.",
+        "Explique, com as palavras transcrição, RNA mensageiro e tradução, por que menos expressão do gene resulta em menos enzima no intestino.",
+        "Uma proteína tem 150 aminoácidos. Calcule quantos nucleotídeos do RNA mensageiro são necessários para indicar esses aminoácidos, sem contar o códon de parada."
+      ],
+      "dica": "No simulador, o Gene 1 estava lá o tempo todo. O que precisou acontecer na Região Reguladora para ele ser copiado?",
+      "resposta_esperada": "O adulto não perdeu o gene: ele continua no DNA de todas as células. O que muda é a regulação. Assim como a RNA Polimerase não conseguiu copiar o Gene 1 sem o Fator de Transcrição Positivo na Região Reguladora, nas células do intestino do adulto a transcrição do gene da lactase fica muito reduzida. Com menos transcrição, há menos RNA mensageiro; com menos RNA mensageiro, os ribossomos fazem menos tradução e montam menos moléculas da enzima. Sem lactase suficiente, a lactose não é digerida e causa desconforto. Cálculo: cada aminoácido é indicado por um códon de 3 nucleotídeos, então 150 · 3 = 450 nucleotídeos."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre a expressão dos genes. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "A molécula que percorre o gene e produz o RNA mensageiro é:",
+          "alternativas": [
+            "o ribossomo",
+            "a RNA polimerase",
+            "o fator de transcrição",
+            "o aminoácido"
+          ],
+          "correta": 1,
+          "comentario": "A RNA polimerase é a enzima da transcrição: ela percorre o DNA e fabrica o RNA mensageiro. O ribossomo atua depois, na tradução. O fator de transcrição só ajuda ou atrapalha a polimerase, sem copiar o gene.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "Na tradução, o papel do ribossomo é:",
+          "alternativas": [
+            "copiar o DNA em RNA mensageiro",
+            "destruir o RNA mensageiro já usado",
+            "ligar o gene, encaixando-se na região reguladora",
+            "ler o RNA mensageiro e unir os aminoácidos na ordem indicada"
+          ],
+          "correta": 3,
+          "comentario": "O ribossomo lê os códons do RNA mensageiro e une os aminoácidos, formando a proteína. Copiar o DNA é a transcrição, feita pela RNA polimerase. Confundir as duas etapas é o erro mais comum neste assunto.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um RNA mensageiro tem 240 nucleotídeos que codificam aminoácidos, sem contar o códon de parada. A proteína formada terá:",
+          "alternativas": [
+            "80 aminoácidos",
+            "240 aminoácidos",
+            "720 aminoácidos",
+            "120 aminoácidos"
+          ],
+          "correta": 0,
+          "comentario": "Cada aminoácido é indicado por um códon de 3 nucleotídeos. Então 240 : 3 = 80 aminoácidos. Quem marca 240 esqueceu que a leitura é feita de três em três; quem marca 720 multiplicou em vez de dividir.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "Em uma célula, a transcrição de um gene continua no mesmo ritmo, mas o RNA mensageiro desse gene passa a ser destruído muito mais depressa. O resultado esperado é:",
+          "alternativas": [
+            "mais proteína, porque sobra espaço para novos mRNA",
+            "a mesma quantidade de proteína, porque o gene não mudou",
+            "menos proteína, porque cada mRNA é lido menos vezes",
+            "uma proteína diferente, porque o mRNA fica mais curto"
+          ],
+          "correta": 2,
+          "comentario": "No simulador, o mesmo mRNA rendeu várias proteínas, e a produção parou quando ele foi destruído. Se o mRNA dura menos, os ribossomos o leem menos vezes e a quantidade de proteína cai. A sequência da proteína não muda, porque a mensagem é a mesma.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Um neurônio e uma célula do fígado da mesma pessoa têm o mesmo DNA, mas fabricam conjuntos diferentes de proteínas. A melhor explicação é:",
+          "alternativas": [
+            "cada célula perdeu os genes de que não precisa",
+            "os ribossomos do fígado leem o código de outra maneira",
+            "o DNA do neurônio sofreu mutações que o do fígado não sofreu",
+            "em cada célula, fatores de transcrição diferentes ligam conjuntos diferentes de genes"
+          ],
+          "correta": 3,
+          "comentario": "As células de um mesmo corpo guardam os mesmos genes e usam o mesmo código. O que muda é a regulação: cada tipo de célula tem fatores de transcrição que ligam alguns genes e deixam outros sem uso. Os genes não usados continuam lá.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder. Como um gene vira proteína? Em duas etapas. Primeiro, a RNA polimerase copia o gene e produz o RNA mensageiro. Isso é a transcrição. Depois, o ribossomo lê essa mensagem e une os aminoácidos na ordem certa. Isso é a tradução. E você viu que a célula controla o processo. Sem o fator de transcrição positivo, a polimerase não copia o gene. E quando o RNA mensageiro é destruído, a produção para. É por isso que células com o mesmo DNA fabricam proteínas diferentes. Agora compare as suas previsões com o que você observou e registre, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "O gene guarda a instrução; a proteína é o produto que faz o trabalho na célula.",
+        "Transcrição produz o RNA mensageiro; tradução, no ribossomo, monta a proteína a partir dele.",
+        "Fatores de transcrição e a destruição do RNA mensageiro controlam quando e quanto de cada proteína é produzido."
+      ],
+      "star": {
+        "situacao": "Que processo da célula você investigou e que casos do dia a dia ele ajuda a explicar?",
+        "tarefa": "Que pergunta você precisava responder sobre genes e proteínas?",
+        "acao": "Que peças você arrastou no simulador e em que ordem? O que testou tirando uma delas?",
+        "resultado": "O que aconteceu sem o fator de transcrição, com o ribossomo no mRNA e com o Destruidor mRNA?",
+        "aprendizado": "O que você aprendeu sobre a expressão dos genes e por que células com o mesmo DNA são diferentes?"
+      },
+      "para_casa": "Escolha uma receita de casa e escreva, em cinco linhas, uma comparação com a expressão genética: quem seria o DNA, o gene, o RNA mensageiro, o ribossomo e a proteína. Diga também um ponto em que a comparação falha."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala e treine o passo 3: o mRNA se move devagar pela tela e é preciso soltar o Ribossomo bem perto dele para que os dois se liguem.",
+      "Retome rapidamente a estrutura do DNA e a ideia de que proteínas são formadas por aminoácidos.",
+      "Se houver poucos computadores, organize duplas: um arrasta as peças e o outro narra o que está acontecendo e anota."
+    ],
+    "durante": [
+      "No passo 1, não antecipe a resposta: deixe a turma perceber sozinha que a polimerase não se firma no gene sem o fator de transcrição positivo.",
+      "No passo 4, peça que contem em voz alta as proteínas que saem do mesmo mRNA e pergunte qual a vantagem disso para a célula.",
+      "Se quiser ampliar, proponha arrastar o Fator de Transcrição Negativo até a Região Reguladora e observar o efeito; a peça pode se soltar com facilidade, então trate como exploração livre."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Confundir transcrição com tradução.",
+        "como_intervir": "Peça que o aluno aponte na tela quem trabalha em cada etapa: a RNA Polimerase sobre o DNA, na transcrição, e o Ribossomo sobre o mRNA, na tradução."
+      },
+      {
+        "erro": "Achar que o gene é gasto ou sai do DNA quando é usado.",
+        "como_intervir": "Mostre que, depois de a polimerase passar, o DNA continua igual e pode ser copiado de novo. O que sai é uma cópia, o mRNA."
+      },
+      {
+        "erro": "Pensar que células diferentes têm genes diferentes.",
+        "como_intervir": "Retome os passos 1 e 2: o Gene 1 estava presente nas duas situações; o que mudou foi a presença do fator de transcrição."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador e conduza os passos com a turma, chamando um aluno por vez para arrastar cada peça. No celular, as peças são pequenas: oriente a girar o aparelho para a horizontal e a arrastar devagar. Sem internet, os áudios e os registros continuam funcionando; apenas o simulador precisa de conexão. Nesse caso, represente o processo com os próprios alunos: uma tira de papel com letras faz o papel do gene, um aluno copia a tira como polimerase e outro monta uma fila de clipes coloridos, lendo a cópia de três em três letras.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Raciocínio lógico e científico",
+      "Resolução de problemas",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Descrição das etapas da expressão genética",
+        "iniciante": "Cita DNA e proteína sem explicar o caminho entre os dois.",
+        "proficiente": "Descreve transcrição e tradução com o papel da RNA polimerase, do mRNA e do ribossomo.",
+        "avancado": "Inclui a regulação pelos fatores de transcrição e pela destruição do mRNA e relaciona isso à quantidade de proteína."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que fez sem relacionar com o resultado.",
+        "proficiente": "Usa o que observou em um dos passos para justificar uma conclusão.",
+        "avancado": "Compara as situações com e sem fator de transcrição e com e sem o Destruidor mRNA para sustentar a explicação."
+      },
+      {
+        "criterio": "Aplicação a situações reais",
+        "iniciante": "Repete os exemplos da aula.",
+        "proficiente": "Explica a intolerância à lactose pela redução da expressão do gene e faz o cálculo dos nucleotídeos.",
+        "avancado": "Diferencia ter o gene de expressar o gene e aplica a ideia a outro caso, como as células da pele e do fígado."
+      }
+    ]
+  }
+}
