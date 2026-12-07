@@ -68,8 +68,8 @@ CAMADA = r"""
   const q = i => document.getElementById(i);
   const cur = q('hd-cursor'), onda = q('hd-onda'), anel = q('hd-anel'), cartao = q('hd-cartao');
   let ondaT = -1, anelFim = -1, anelIni = 0, alvoOp = 1, op = 1;
-  window.addEventListener('mousemove', e => { cur.style.left = (e.clientX - 2) + 'px'; cur.style.top = (e.clientY - 2) + 'px'; }, true);
-  window.addEventListener('mousedown', e => { ondaT = performance.now(); onda.style.left = e.clientX + 'px'; onda.style.top = e.clientY + 'px'; }, true);
+  for (const ev of ['mousemove', 'pointermove']) window.addEventListener(ev, e => { cur.style.left = (e.clientX - 2) + 'px'; cur.style.top = (e.clientY - 2) + 'px'; }, true);
+  for (const ev of ['mousedown', 'pointerdown']) window.addEventListener(ev, e => { ondaT = performance.now(); onda.style.left = e.clientX + 'px'; onda.style.top = e.clientY + 'px'; }, true);
   window.__hd = {
     cartao(l1, l2, l3, l4, l5) { q('hd-c1').textContent = l1; q('hd-c2').textContent = l2; q('hd-c3').textContent = l3; q('hd-c4').textContent = l4; q('hd-c5').textContent = l5; },
     mostrar(sim, jah) { alvoOp = sim ? 1 : 0; if (jah) { op = alvoOp; cartao.style.opacity = op; } },

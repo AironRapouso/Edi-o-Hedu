@@ -16,7 +16,7 @@
   "sim": {
     "slug": "projectile-sampling-distributions",
     "nome": "Distribuição Amostral de Projéteis",
-    "tela": "Distribuição Amostral de Projéteis",
+    "tela": "Amostragem",
     "tela_numero": 1
   },
   "glossario": [
@@ -47,7 +47,7 @@
   ],
   "etapas": {
     "problematizacao": {
-      "narracao": "Você está fazendo um panelão de feijão para a família inteira. Como saber se o sal está bom? Você não toma a panela toda. Mexe bem, pega uma colher e prova. Uma colherada decide sobre o panelão inteiro. Isso tem nome: amostra. E é assim que funciona muita coisa que aparece no jornal. A pesquisa eleitoral entrevista umas duas mil pessoas e fala sobre milhões de eleitores. A fábrica testa algumas lâmpadas e garante o lote todo. O exame de sangue usa um tubinho e conclui sobre o corpo inteiro. Agora, pensa comigo. Se você provar duas colheradas, uma pode vir com mais caldo e a outra com mais grão. Elas não são idênticas. Então como confiar? E tem a frase que sempre acompanha as pesquisas: a margem de erro é de dois pontos para mais ou para menos. De onde sai isso? Hoje você vai investigar essas perguntas com um lançador de projéteis. Cada lançamento cai num lugar um pouco diferente, e você vai tirar amostras pequenas e grandes para ver o que acontece com a média. E no final vai responder à pergunta que guia esta aula: como uma parte pequena pode falar pelo todo, e quanto dá para confiar no que ela diz?",
+      "narracao": "Você está fazendo um panelão de feijão para a família inteira. Como saber se o sal está bom? Você não toma a panela toda. Mexe bem, pega uma colher e prova. Uma colherada decide sobre o panelão inteiro. Isso tem nome: amostra. E é assim que funciona muita coisa que aparece no jornal. A pesquisa eleitoral entrevista umas duas mil pessoas e fala sobre milhões de eleitores. A fábrica testa algumas lâmpadas e garante o lote todo. O exame de sangue usa um tubinho e conclui sobre o corpo inteiro. Agora, pensa comigo. Se você provar duas colheradas, uma pode vir com mais caldo e a outra com mais grão. Elas não são idênticas. Então como confiar? E tem a frase que sempre acompanha as pesquisas: a margem de erro é de dois pontos para mais ou para menos. De onde sai isso? Hoje você vai investigar essas perguntas com um lançador de projéteis. Cada lançamento cai num lugar um pouco diferente, e você vai tirar amostras pequenas e grandes para ver o que acontece com a média. E no final vai responder à pergunta que guia esta aula: como uma amostra pequena pode falar por um grupo enorme, e quanto dá para confiar no que ela diz?",
       "pergunta_norteadora": "Como uma amostra pequena pode falar por um grupo enorme, e quanto dá para confiar no que ela diz?",
       "contexto": [
         "Pesquisa eleitoral: cerca de duas mil entrevistas para falar de milhões de eleitores.",
@@ -289,7 +289,7 @@
   "professor": {
     "antes": [
       "Teste o simulador; localize o quadro Lançador Mistério, os quatro tamanhos de amostra, o botão vermelho de lançamento com as opções Único e Contínuo, as opções Normal e Rápido e as miniaturas à direita do histograma.",
-      "Saiba que, em Único, cada clique gera uma amostra inteira e, em Contínuo, as amostras se sucedem até novo clique no botão; os dados de cada tamanho de amostra ficam guardados nas miniaturas.",
+      "Saiba que, em Único, cada clique gera uma amostra inteira e, em Contínuo, as amostras se sucedem até novo clique no botão; os dados de cada tamanho de amostra ficam guardados nas miniaturas. Rápido e Contínuo continuam marcados quando se troca o tamanho da amostra, a geração para sozinha ao chegar a 200 amostras, e o contador aparece na tela escrito Número de amostas, sem o r.",
       "Retome com a turma o cálculo da média aritmética e a leitura de histogramas."
     ],
     "durante": [

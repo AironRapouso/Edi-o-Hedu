@@ -133,7 +133,7 @@
             "Sim, favorece os dentes curtos",
             "Não, só segura o tamanho da população"
           ],
-          "conferir": "Marque Comida Limitada e compare, no gráfico Proporções, as barras de Dentes no Início da Geração e Agora."
+          "conferir": "Deixe só Comida Limitada marcada e compare, no gráfico Proporções, as barras de Dentes no Início da Geração e Agora."
         }
       ]
     },
@@ -162,12 +162,12 @@
           "registre": "Em torno de que valor a população passou a oscilar? A Comida Limitada fez a população desaparecer?"
         },
         {
-          "faca": "Troque o gráfico para Proporções e deixe passar duas gerações. Use as setinhas ao lado da palavra Geração para rever as gerações anteriores.",
-          "observe": "Compare, nas barras de Dentes, as porcentagens do Início da Geração com as de Agora, e compare o número de coelhos nesses dois momentos.",
-          "registre": "Qual é a porcentagem de Dentes Longos agora? Entre Comida Escassa e Comida Limitada, qual fator mudou a proporção e qual só reduziu o total?"
+          "faca": "Troque o gráfico para Proporções e anote a porcentagem de Dentes Longos. Depois desmarque Comida Escassa, deixando só Comida Limitada, e espere duas gerações.",
+          "observe": "Só com Comida Limitada, compare o número de coelhos no Início da Geração e Agora. Compare também as porcentagens de Dentes nesses dois momentos.",
+          "registre": "Com a Comida Limitada, o número de coelhos caiu dentro da geração? E as porcentagens de Dentes, mudaram muito ou quase nada? Qual dos dois fatores de comida seleciona e qual só limita?"
         },
         {
-          "faca": "Em Adicionar Mutações, clique no botão da coluna Dominante nas linhas Pelo e Orelhas. Deixe passar três gerações. Depois desmarque Comida Escassa e marque Lobos, mantendo Comida Limitada.",
+          "faca": "Em Adicionar Mutações, clique no botão da coluna Dominante nas linhas Pelo e Orelhas. Deixe passar três gerações. Depois marque Lobos, mantendo Comida Limitada.",
           "observe": "Acompanhe, no gráfico Proporções, as barras de Pelo, Orelhas e Dentes por pelo menos quatro gerações com os lobos.",
           "registre": "Qual característica mudou mais com a chegada dos lobos? Anote a porcentagem de Pelo Marrom antes dos lobos e quatro gerações depois."
         },

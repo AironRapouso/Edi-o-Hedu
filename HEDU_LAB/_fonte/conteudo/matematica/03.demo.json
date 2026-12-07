@@ -2,7 +2,7 @@
   "tela": 3,
   "cenas": [
     {
-      "fala": "Este é o simulador Gráfico de Quadráticas, agora na terceira tela, Forma Vértice. A equação lá em cima tem três números para ajustar com as setinhas: o a, o h e o k. A bolinha roxa é o vértice, com as coordenadas escritas ao lado. Eu marco também Eixos de Simetria e Equações.",
+      "fala": "Este é o simulador Gráfico de Quadráticas, agora na terceira tela, Forma Vértice. A equação lá em cima tem três números para ajustar com as setinhas: o a, o h e o k. A bolinha roxa é o vértice, com as coordenadas escritas ao lado. Eu marco também Eixos de Simetria e Equações. E vou mexer em um número de cada vez: é assim que a gente descobre o que cada um faz.",
       "acoes": [
         {
           "a": "clicar",
@@ -19,13 +19,13 @@
       ]
     },
     {
-      "fala": "Vou mexer só no h. Um clique de cada vez, até três. A parábola andou para a direita, e a bolinha roxa foi junto: o vértice agora está em três, zero. A reta pontilhada é o eixo de simetria, e ao lado dela aparece a equação x igual a três.",
+      "fala": "Começo só pelo h. Cada clique muda o número em uma unidade. Vou até três. A parábola andou para a direita, e a bolinha roxa foi junto: o vértice agora está em três, zero. A reta pontilhada é o eixo de simetria, e ao lado dela aparece a equação x igual a três.",
       "acoes": [
         {
           "a": "clicar",
           "x": 954,
           "y": 87,
-          "em": 4.6
+          "em": 5.8
         },
         {
           "a": "clicar",
@@ -42,12 +42,12 @@
           "x": 492,
           "y": 313,
           "s": 2,
-          "em": 11.9
+          "em": 13.1
         },
         {
           "a": "apontar",
-          "x": 492,
-          "y": 120,
+          "x": 522,
+          "y": 502,
           "s": 2.5
         }
       ]
@@ -88,9 +88,9 @@
         },
         {
           "a": "apontar",
-          "x": 954,
-          "y": 110,
-          "s": 2.5,
+          "x": 471,
+          "y": 100,
+          "s": 3,
           "em": 8.1
         }
       ]
@@ -231,8 +231,8 @@
         },
         {
           "a": "apontar",
-          "x": 492,
-          "y": 263,
+          "x": 514,
+          "y": 296,
           "s": 2.5,
           "em": 10.8
         }

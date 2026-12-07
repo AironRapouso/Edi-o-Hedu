@@ -41,7 +41,7 @@
       ]
     },
     {
-      "fala": "Hora de medir. Eu clico no botão laranja de reiniciar e marco de novo Valores, Massas e Velocidade, e também Cronômetro. Aplico cem newtons, inicio o Cronômetro e pauso perto de cinco segundos. Agora é só ler: a massa do caixote é cinquenta quilos, e o velocímetro mostra a velocidade que ele atingiu.",
+      "fala": "Hora de medir. Eu clico no botão laranja de reiniciar e marco de novo Valores, Massas e Velocidade, e também Cronômetro. Aplico cem newtons, inicio o Cronômetro e pauso perto de cinco segundos. Agora é só ler: a massa do caixote é cinquenta quilos, e o velocímetro marca treze metros por segundo.",
       "acoes": [
         {"a": "esperar", "s": 1.2},
         {"a": "clicar", "x": 1141, "y": 229},
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "fala": "Reinicio, marco as mesmas opções e arrasto o segundo caixote para cima do primeiro. Repito o teste: cem newtons, Cronômetro, e pauso perto de cinco segundos. A massa agora é o dobro. Compara o velocímetro com o do teste anterior.",
+      "fala": "Reinicio, marco as mesmas opções e arrasto o segundo caixote para cima do primeiro. Repito o teste: cem newtons, Cronômetro, e pauso perto de cinco segundos. A massa agora é o dobro, cem quilos. Mesma força, mesmo tempo. Compara o velocímetro com os treze metros por segundo do teste anterior.",
       "acoes": [
         {"a": "clicar", "x": 1141, "y": 229},
         {"a": "clicar", "x": 962, "y": 60},
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "fala": "Falta um teste, e esse é seu: um caixote só, com duzentos newtons. Será que a velocidade dobra? Agora é com você: repita os testes, preencha a tabela e registre o que observar.",
+      "fala": "Falta um teste, e esse é seu: um caixote só, com duzentos newtons. Será que a velocidade dobra? Faça a sua aposta antes de medir. Agora é com você: repita os testes, preencha a tabela e registre o que observar em cada passo.",
       "acoes": []
     }
   ]

@@ -1,0 +1,341 @@
+{
+  "id": "bio-06",
+  "lab": "biologia",
+  "numero": 6,
+  "titulo": "Como um neurônio manda um recado?",
+  "objeto": "Sistema nervoso: o neurônio",
+  "resumo": "Estimule um neurônio, acompanhe sódio e potássio cruzando a membrana e veja nascer, no gráfico, o sinal elétrico que percorre os seus nervos.",
+  "bncc": [
+    "EM13CNT202"
+  ],
+  "objetivos": [
+    "Descrever o potencial de repouso a partir da distribuição desigual de íons sódio e potássio entre os dois lados da membrana do neurônio.",
+    "Explicar as fases do potencial de ação pela abertura dos canais de sódio e de potássio.",
+    "Interpretar o gráfico de potencial da membrana em função do tempo e reconhecer que o impulso nervoso tem sempre a mesma amplitude."
+  ],
+  "sim": {
+    "slug": "neuron",
+    "nome": "Neurônio",
+    "tela": "Neurônio",
+    "tela_numero": 1
+  },
+  "glossario": [
+    {
+      "termo": "Neurônio",
+      "definicao": "Célula do sistema nervoso especializada em receber e transmitir sinais elétricos. Seu prolongamento mais longo é o axônio."
+    },
+    {
+      "termo": "Potencial de membrana",
+      "definicao": "Diferença de carga elétrica entre o lado de dentro e o lado de fora da membrana, medida em milivolts."
+    },
+    {
+      "termo": "Potencial de repouso",
+      "definicao": "Potencial de membrana do neurônio que não está transmitindo sinal: cerca de 70 milivolts negativos, com o interior mais negativo que o exterior."
+    },
+    {
+      "termo": "Potencial de ação",
+      "definicao": "Inversão rápida e passageira do potencial de membrana, que se propaga pelo axônio. É o impulso nervoso."
+    },
+    {
+      "termo": "Despolarização",
+      "definicao": "Fase em que o interior do neurônio fica menos negativo e chega a ficar positivo, por causa da entrada de íons sódio."
+    },
+    {
+      "termo": "Repolarização",
+      "definicao": "Fase em que o interior volta a ficar negativo, por causa da saída de íons potássio."
+    }
+  ],
+  "etapas": {
+    "problematizacao": {
+      "narracao": "Você está descalço em casa, andando distraído, e pisa naquela pecinha de montar esquecida no chão. Antes mesmo de pensar em qualquer coisa, o seu pé já subiu. Só depois vem a dor, e talvez um grito. Tudo isso em menos tempo do que um piscar de olhos. Agora, pensa comigo. O seu pé fica a mais de um metro da sua medula e mais longe ainda do seu cérebro. Como o aviso saiu lá de baixo e chegou tão depressa? E como a ordem de levantar a perna voltou? Não tem fio de cobre dentro de você. Não tem pilha nem tomada. Mesmo assim, é um sinal elétrico que faz esse caminho. E é o mesmo tipo de sinal que funciona agora, enquanto você escuta esta frase, enquanto o seu coração bate e enquanto você respira sem perceber. Quem carrega esse sinal é uma célula especial, o neurônio. Mas de que jeito uma célula viva, cheia de água e sal, consegue produzir eletricidade? Hoje você vai estimular um neurônio e acompanhar o que acontece na membrana dele, íon por íon. No final, você vai responder à pergunta que guia esta aula: como um neurônio manda um recado?",
+      "pergunta_norteadora": "Sem fios e sem pilhas, como o neurônio produz um sinal elétrico e o leva de uma ponta à outra?",
+      "contexto": [
+        "Reflexo: o pé sobe ao pisar em algo pontudo antes mesmo de a dor ser sentida.",
+        "Anestesia no dentista: a boca fica dormente e o sinal de dor não chega ao cérebro.",
+        "Exame do coração e do cérebro: aparelhos registram a atividade elétrica das células."
+      ]
+    },
+    "fundamentacao": {
+      "blocos": [
+        {
+          "titulo": "Uma pilha em repouso",
+          "narracao": "Vamos começar com o neurônio quietinho, sem transmitir nada. Mesmo parado, ele não está desligado. A membrana dele separa dois ambientes bem diferentes. Do lado de fora tem muito sódio. Do lado de dentro tem muito potássio. Quem mantém essa diferença é a bomba de sódio e potássio, que trabalha sem parar, gastando energia. Sódio e potássio são íons, ou seja, partículas com carga elétrica. E a distribuição dessas cargas não fica equilibrada. No repouso, sobra um pouco de carga negativa encostada na membrana pelo lado de dentro e um pouco de carga positiva pelo lado de fora. Essa diferença se chama potencial de membrana. No neurônio em repouso, ela vale mais ou menos setenta milivolts negativos. É pouco. Uma pilha comum tem vinte vezes mais. Mas é o bastante para deixar a célula carregada, pronta para disparar.",
+          "resumo": [
+            "No repouso há mais sódio fora e mais potássio dentro do neurônio.",
+            "O lado de dentro da membrana fica negativo em relação ao de fora.",
+            "O potencial de repouso vale cerca de −70 mV."
+          ],
+          "exemplo": "Uma pilha comum tem 1,5 V, isto é, 1.500 mV. O potencial de repouso do neurônio, de 70 mV em valor absoluto, é cerca de 20 vezes menor: 1.500 / 70 ≈ 21.",
+          "pare_e_pense": {
+            "pergunta": "Se há canais de sódio que se abrem na membrana, para que lado o sódio tende a passar: para dentro ou para fora do neurônio?",
+            "resposta": "Para dentro. Há muito mais sódio fora do que dentro, e o interior negativo ainda atrai esse íon positivo."
+          }
+        },
+        {
+          "titulo": "O disparo: entra sódio, sai potássio",
+          "narracao": "Agora o neurônio recebe um estímulo forte. O que acontece? Na membrana existem canais com portão, que ficam fechados no repouso. O estímulo abre primeiro os canais de sódio. E o sódio, que estava concentrado lá fora, entra de uma vez. Como ele tem carga positiva, o lado de dentro deixa de ser negativo e fica positivo. O potencial salta de setenta negativos para uns trinta ou quarenta milivolts positivos. Essa virada se chama despolarização. Logo em seguida, os canais de sódio se fecham e os de potássio se abrem. Agora é o potássio que sai, levando carga positiva para fora. O interior volta a ficar negativo. É a repolarização. Tudo isso dura poucos milésimos de segundo. Esse sobe e desce rápido é o potencial de ação, o famoso impulso nervoso. Depois, o neurônio volta ao repouso, pronto para outra.",
+          "resumo": [
+            "O estímulo abre os canais de sódio: o sódio entra e o interior fica positivo.",
+            "Em seguida abrem-se os canais de potássio: o potássio sai e o interior volta a ficar negativo.",
+            "Essa inversão rápida do potencial é o potencial de ação."
+          ],
+          "exemplo": "Se o potencial vai de −70 mV, no repouso, até +35 mV, no pico, a variação total é de 35 − (−70) = 105 mV, em cerca de um milésimo de segundo.",
+          "pare_e_pense": {
+            "pergunta": "Em qual fase o potencial da membrana está subindo: quando o sódio entra ou quando o potássio sai?",
+            "resposta": "Quando o sódio entra. A entrada de cargas positivas torna o interior menos negativo e depois positivo. A saída de potássio faz o potencial descer de volta."
+          }
+        },
+        {
+          "titulo": "Tudo ou nada, e sempre em frente",
+          "narracao": "Agora vamos amarrar tudo. O potencial de ação tem duas regras importantes. A primeira é a regra do tudo ou nada. Se o estímulo for fraco demais, nada acontece. Se passar de um certo limite, o disparo vem completo, sempre do mesmo tamanho. Não existe meio impulso. É como apertar o botão da descarga. Ou a água desce toda, ou não desce. Então como você sente a diferença entre um toque leve e uma pancada? Pela quantidade de impulsos por segundo, e não pelo tamanho de cada um. A segunda regra: o impulso viaja. A despolarização de um trecho abre os canais do trecho vizinho, que abre os do seguinte, como uma fileira de dominós caindo. E repara num detalhe curioso. A cada impulso, pouquíssimos íons trocam de lado. As concentrações quase não mudam. Por isso o neurônio consegue disparar de novo em seguida.",
+          "resumo": [
+            "O potencial de ação é tudo ou nada: tem sempre a mesma amplitude.",
+            "A intensidade do estímulo é informada pela frequência dos impulsos.",
+            "O impulso se propaga pelo axônio, trecho a trecho, e poucos íons cruzam a membrana em cada disparo."
+          ],
+          "formula": {
+            "expressao": "tempo = distância / velocidade",
+            "legenda": "distância em metros (m) · velocidade do impulso em metros por segundo (m/s) · tempo em segundos (s)"
+          },
+          "exemplo": "Um impulso que percorre 1 m de nervo a 50 m/s leva 1 / 50 = 0,02 s, ou 20 milésimos de segundo.",
+          "pare_e_pense": {
+            "pergunta": "Um impulso viaja a 100 m/s por um nervo de 1,5 m. Quanto tempo leva?",
+            "resposta": "0,015 s, ou 15 milésimos de segundo: 1,5 / 100 = 0,015."
+          }
+        }
+      ]
+    },
+    "hipoteses": {
+      "narracao": "Antes de abrir o simulador, eu quero o seu palpite. Você vai ver um neurônio cortado ao meio, com a membrana cheia de canais, e um botão para estimular. Leia as três perguntas e marque o que você acha que vai acontecer. Pense no que acabou de ouvir sobre sódio e potássio. E fica tranquilo, errar a previsão não tira ponto. O que vale é comparar depois com o gráfico.",
+      "perguntas": [
+        {
+          "pergunta": "Logo depois do estímulo, qual é o primeiro movimento de íons pela membrana?",
+          "opcoes": [
+            "O sódio entra no neurônio",
+            "O potássio sai do neurônio",
+            "Os dois se movem ao mesmo tempo"
+          ],
+          "conferir": "Clique em Estimular Neurônio na velocidade Devagar e veja qual íon da Legenda atravessa a membrana primeiro."
+        },
+        {
+          "pergunta": "Se você estimular o neurônio várias vezes seguidas, os picos no gráfico serão:",
+          "opcoes": [
+            "Cada vez mais altos",
+            "Cada vez mais baixos",
+            "Todos da mesma altura"
+          ],
+          "conferir": "Marque Gráfico de Potencial, estimule duas ou três vezes sem limpar o gráfico e compare a altura dos picos."
+        },
+        {
+          "pergunta": "Depois de um impulso, as concentrações de sódio e de potássio dentro e fora do neurônio:",
+          "opcoes": [
+            "Ficam iguais dos dois lados",
+            "Quase não mudam",
+            "Trocam de lugar"
+          ],
+          "conferir": "Marque Concentrações e compare os valores antes e depois de clicar em Estimular Neurônio."
+        }
+      ]
+    },
+    "experimentacao": {
+      "narracao": "Agora é com você. O simulador está aberto aqui na aula e tem uma tela só. O círculo azul é o interior do axônio de um neurônio, cortado ao meio. A faixa amarela em volta é a membrana, com os canais encaixados. As bolinhas e os losangos são os íons. Siga os passos na ordem e anote o que viu, com as suas palavras. O impulso é muito rápido, então abuse da velocidade Devagar e do botão de pausa.",
+      "preparo": [
+        "Use a tela única do simulador, chamada Neurônio.",
+        "Leia a Legenda, no alto à direita, e aprenda a reconhecer o íon sódio, o íon potássio e os quatro tipos de canal.",
+        "No painel Mostrar, marque Cargas e Concentrações. Deixe Todos os Íons marcado.",
+        "Embaixo, à esquerda, escolha a velocidade Devagar."
+      ],
+      "passos": [
+        {
+          "faca": "Antes de estimular, observe o neurônio em repouso, com Cargas e Concentrações marcadas.",
+          "observe": "Leia as concentrações de Na+ e de K+ dentro e fora da célula e veja de que lado da membrana ficam os sinais de mais e os de menos.",
+          "registre": "Onde há mais sódio: dentro ou fora? E potássio? Que lado da membrana está negativo?"
+        },
+        {
+          "faca": "No painel Mostrar, marque Gráfico de Potencial. Clique em Estimular Neurônio e espere a linha do gráfico voltar a ficar reta.",
+          "observe": "Acompanhe a linha no gráfico Potencial da Membrana x Tempo: o valor antes do estímulo, o ponto mais alto e o que acontece depois.",
+          "registre": "Qual era, aproximadamente, o potencial de repouso? Até que valor ele subiu? Quantos milissegundos durou o pico?"
+        },
+        {
+          "faca": "Desmarque Gráfico de Potencial e Concentrações para ver a membrana inteira. Clique em Estimular Neurônio e use o botão de pausa e o botão de avançar quadro a quadro, ao lado dele, para acompanhar com calma.",
+          "observe": "Compare com a Legenda: veja qual íon atravessa primeiro e por qual canal, e qual íon atravessa depois. Repare no sentido de cada um.",
+          "registre": "Que íon se moveu primeiro e para que lado? Que íon se moveu depois e para que lado?"
+        },
+        {
+          "faca": "Com Cargas marcado, clique de novo em Estimular Neurônio e pause quando os íons sódio estiverem entrando.",
+          "observe": "Compare os sinais de mais e de menos junto à membrana com o que você viu no repouso, no passo 1.",
+          "registre": "O que mudou nos sinais de carga durante a entrada do sódio? E depois que o potássio saiu?"
+        },
+        {
+          "faca": "Marque de novo Concentrações e Gráfico de Potencial. Clique em Limpar, no gráfico, e estimule o neurônio duas ou três vezes, esperando o botão Estimular Neurônio voltar a ficar disponível entre uma e outra.",
+          "observe": "Compare a altura dos picos no gráfico. Veja também o que acontece com o botão Estimular Neurônio enquanto o impulso está passando.",
+          "registre": "Os picos tiveram a mesma altura? Você conseguiu estimular de novo no meio de um impulso?"
+        },
+        {
+          "faca": "Depois dos disparos, leia outra vez os valores de Concentrações de Na+ e de K+, dentro e fora da célula.",
+          "observe": "Compare com os valores que você anotou no passo 1, reparando nas casas depois da vírgula.",
+          "registre": "As concentrações mudaram muito, pouco ou quase nada? O que isso indica sobre a quantidade de íons que cruza a membrana em cada impulso?"
+        }
+      ],
+      "tabela": {
+        "titulo": "As fases do impulso nervoso",
+        "colunas": [
+          "Fase",
+          "Íon que atravessa e sentido",
+          "Potencial da membrana (mV)",
+          "Sinal de carga no lado de dentro"
+        ],
+        "linhas": [
+          "Repouso",
+          "Subida do pico",
+          "Descida do pico"
+        ]
+      }
+    },
+    "desafio": {
+      "narracao": "Hora de levar isso para a cadeira do dentista. Você viu que o impulso nervoso começa com a entrada de sódio pelos canais da membrana. Agora pensa na anestesia local. O dentista aplica, espera uns minutos, e você não sente mais nada naquela região. A broca continua lá, mas a dor não chega. Use o que observou para explicar esse efeito. Escreva a sua resposta antes de abrir o comentário.",
+      "situacao": "Anestésicos locais, como a lidocaína usada pelos dentistas, bloqueiam os canais de sódio que se abrem durante o impulso nervoso. Aplicados perto de um nervo, eles deixam a região dormente por algum tempo, embora o dente continue sendo estimulado pela broca.",
+      "tarefas": [
+        "Explique, usando as fases do potencial de ação, por que o sinal de dor não chega ao cérebro quando os canais de sódio estão bloqueados.",
+        "Decida e justifique: o anestésico impede que a broca estimule o dente ou impede que o aviso seja transmitido?",
+        "Um impulso de dor viaja a 20 m/s por uma fibra nervosa. Calcule o tempo que ele leva para percorrer 1 m, da ponta do pé até a medula."
+      ],
+      "dica": "No simulador, qual foi o primeiro íon a atravessar a membrana depois do estímulo? O que aconteceria com o gráfico se ele não pudesse entrar?",
+      "resposta_esperada": "O potencial de ação começa com a abertura dos canais de sódio: o sódio entra e o interior do neurônio fica positivo. Com esses canais bloqueados pelo anestésico, o sódio não entra, não há despolarização e o potencial de ação não se forma nem se propaga para o trecho seguinte do axônio. O anestésico não impede o estímulo: a broca continua agindo sobre o dente. O que ele impede é a transmissão do aviso pelo nervo, e sem impulsos chegando ao cérebro não há sensação de dor. Quando o anestésico é eliminado, os canais voltam a funcionar e a sensibilidade retorna. Cálculo: tempo = distância / velocidade = 1 / 20 = 0,05 s, ou 50 milésimos de segundo."
+    },
+    "avaliacao": {
+      "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre o neurônio e o impulso nervoso. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",
+      "questoes": [
+        {
+          "enunciado": "No neurônio em repouso, a distribuição dos íons é:",
+          "alternativas": [
+            "mais sódio dentro e mais potássio fora",
+            "sódio e potássio em concentrações iguais dos dois lados",
+            "mais sódio e mais potássio dentro da célula",
+            "mais sódio fora e mais potássio dentro"
+          ],
+          "correta": 3,
+          "comentario": "No repouso há muito mais sódio no exterior e muito mais potássio no interior, como mostram as concentrações do simulador. Essa diferença é mantida pela bomba de sódio e potássio e é ela que torna o impulso possível.",
+          "nivel": "lembrar"
+        },
+        {
+          "enunciado": "A subida rápida do potencial de membrana no início do potencial de ação acontece porque:",
+          "alternativas": [
+            "íons sódio entram no neurônio",
+            "íons potássio saem do neurônio",
+            "íons potássio entram no neurônio",
+            "a bomba de sódio e potássio para de funcionar"
+          ],
+          "correta": 0,
+          "comentario": "A abertura dos canais de sódio deixa entrar cargas positivas, e o interior passa de negativo a positivo: é a despolarização. A saída de potássio vem depois e faz o potencial descer. Trocar a ordem dos dois íons é o erro mais comum.",
+          "nivel": "compreender"
+        },
+        {
+          "enunciado": "Um impulso nervoso percorre 1,2 m de um nervo a 60 m/s. O tempo gasto é de:",
+          "alternativas": [
+            "72 segundos",
+            "0,5 segundo",
+            "0,02 segundo",
+            "0,2 segundo"
+          ],
+          "correta": 2,
+          "comentario": "Tempo = distância / velocidade = 1,2 / 60 = 0,02 s, ou 20 milésimos de segundo. Quem marca 72 multiplicou em vez de dividir; quem marca 0,2 errou a posição da vírgula.",
+          "nivel": "aplicar"
+        },
+        {
+          "enunciado": "No simulador, todos os picos do gráfico tiveram a mesma altura, por mais que o neurônio fosse estimulado. Então, como o sistema nervoso diferencia um toque leve de uma pancada forte?",
+          "alternativas": [
+            "A pancada produz impulsos mais altos",
+            "A pancada produz mais impulsos por segundo",
+            "A pancada produz impulsos mais demorados",
+            "O toque leve usa potássio e a pancada usa sódio"
+          ],
+          "correta": 1,
+          "comentario": "O potencial de ação é tudo ou nada: sua amplitude não muda com a força do estímulo. A intensidade é informada pela frequência, isto é, pelo número de impulsos por segundo, e também pela quantidade de neurônios ativados.",
+          "nivel": "analisar"
+        },
+        {
+          "enunciado": "Uma toxina mantém fechados os canais de potássio que se abrem durante o impulso, sem afetar os canais de sódio. No gráfico de potencial, o efeito esperado é:",
+          "alternativas": [
+            "o pico não aparecer, porque o sódio não entra",
+            "o pico ficar muito mais alto que o normal",
+            "o potencial de repouso ficar positivo antes do estímulo",
+            "o potencial subir normalmente, mas demorar muito mais para descer"
+          ],
+          "correta": 3,
+          "comentario": "A subida depende do sódio, que continua entrando: o pico aparece. A descida depende da saída de potássio pelos canais que a toxina bloqueou; sem ela, a repolarização fica muito mais lenta. Impedir o pico seria o efeito de bloquear os canais de sódio.",
+          "nivel": "analisar"
+        }
+      ]
+    },
+    "sintese": {
+      "narracao": "Chegamos ao final, e agora você consegue responder. Como um neurônio manda um recado? Ele usa a diferença que mantém entre os dois lados da membrana. Muito sódio fora, muito potássio dentro, e o interior negativo. Quando chega o estímulo, os canais de sódio se abrem, o sódio entra e o interior fica positivo. Logo depois, o potássio sai e tudo volta ao que era. Esse sobe e desce é o potencial de ação. Ele tem sempre o mesmo tamanho e corre pelo axônio, trecho por trecho. Foi assim que o aviso saiu do seu pé e chegou à medula. Agora compare as suas previsões com o que você observou e registre, com as suas palavras, o que aprendeu.",
+      "ideias": [
+        "No repouso, o interior do neurônio é negativo, com mais sódio fora e mais potássio dentro.",
+        "No potencial de ação, o sódio entra e o potencial sobe; depois o potássio sai e o potencial desce.",
+        "O impulso é tudo ou nada, propaga-se pelo axônio e movimenta poucos íons a cada disparo."
+      ],
+      "star": {
+        "situacao": "Que célula você investigou e que situação do dia a dia ela ajuda a explicar?",
+        "tarefa": "Que pergunta você precisava responder sobre o sinal do neurônio?",
+        "acao": "O que você marcou no painel Mostrar e o que fez para acompanhar o impulso com calma?",
+        "resultado": "O que o gráfico de potencial, as cargas e as concentrações mostraram antes, durante e depois do estímulo?",
+        "aprendizado": "O que você aprendeu sobre o impulso nervoso e onde ele aparece no seu corpo?"
+      },
+      "para_casa": "Peça a alguém que segure uma régua na vertical e a solte sem avisar, enquanto você tenta pegá-la com dois dedos. Repita cinco vezes, anote em que marca da régua você a segurou e escreva em três linhas que caminho o sinal percorreu no seu corpo entre ver a régua cair e fechar os dedos."
+    }
+  },
+  "professor": {
+    "antes": [
+      "Teste o simulador no equipamento da sala: ele tem uma única tela. Treine o uso da velocidade Devagar, da pausa e do avanço quadro a quadro.",
+      "Avise a turma sobre os nomes da Legenda nesta tradução: os canais chamados Fechado são os canais com portão, que só se abrem durante o impulso; os chamados Aberto são os canais de repouso, que ficam sempre abertos.",
+      "Retome rapidamente o transporte pela membrana e a bomba de sódio e potássio, vistos na aula de transporte celular."
+    ],
+    "durante": [
+      "No passo 2, peça que os alunos leiam os valores no eixo do gráfico: o repouso fica perto de 70 milivolts negativos e o pico passa de zero.",
+      "No passo 3, o gráfico aberto cobre parte da membrana; por isso o passo pede para desmarcá-lo. Oriente a turma a olhar um único canal de sódio durante o disparo.",
+      "No passo 6, valorize a surpresa: as concentrações mudam só nas últimas casas decimais. Pergunte por que isso é vantajoso para uma célula que dispara centenas de vezes."
+    ],
+    "erros_comuns": [
+      {
+        "erro": "Achar que, no impulso, o sódio e o potássio trocam completamente de lado.",
+        "como_intervir": "Compare as concentrações antes e depois do disparo, no passo 6: a diferença aparece só nas últimas casas decimais."
+      },
+      {
+        "erro": "Pensar que um estímulo mais forte produz um impulso maior.",
+        "como_intervir": "Retome o passo 5: os picos têm sempre a mesma altura. Explique que a intensidade é informada pela frequência dos impulsos."
+      },
+      {
+        "erro": "Imaginar o impulso nervoso como uma corrente de elétrons correndo por um fio.",
+        "como_intervir": "Mostre, no passo 3, que as cargas que se movem são íons e que eles atravessam a membrana de um lado para o outro, e não ao longo do axônio."
+      }
+    ],
+    "adaptacoes": "Com poucos computadores, projete o simulador na velocidade Devagar e conduza os passos com a turma, pausando no início da subida, no pico e na descida para que todos preencham a tabela. Sem internet, os áudios e os registros continuam funcionando; apenas o simulador precisa de conexão. Nesse caso, faça a atividade da régua em duplas e represente a propagação do impulso com uma fileira de alunos que levantam e abaixam os braços em sequência, como uma onda de torcida.",
+    "competencias": [
+      "Formulação de hipóteses",
+      "Interpretação de dados e gráficos",
+      "Raciocínio lógico e científico",
+      "Argumentação científica"
+    ],
+    "rubrica": [
+      {
+        "criterio": "Explicação do potencial de ação",
+        "iniciante": "Diz que o neurônio transmite eletricidade, sem citar os íons.",
+        "proficiente": "Relaciona a subida do potencial à entrada de sódio e a descida à saída de potássio.",
+        "avancado": "Inclui o potencial de repouso, a regra do tudo ou nada e a propagação pelo axônio."
+      },
+      {
+        "criterio": "Uso das evidências do simulador",
+        "iniciante": "Descreve o que viu sem citar o gráfico.",
+        "proficiente": "Lê no gráfico o valor de repouso e o valor do pico para justificar uma conclusão.",
+        "avancado": "Relaciona cada trecho do gráfico ao movimento de íons observado e usa as concentrações para mostrar que poucos íons se movem."
+      },
+      {
+        "criterio": "Aplicação a situações reais",
+        "iniciante": "Repete o exemplo do reflexo.",
+        "proficiente": "Explica o efeito do anestésico local pelo bloqueio dos canais de sódio e faz o cálculo do tempo.",
+        "avancado": "Prevê o efeito de bloquear outro tipo de canal e diferencia estímulo de transmissão do sinal."
+      }
+    ]
+  }
+}

@@ -1,1 +1,72 @@
-{"cenas":[{"fala":"Teste inicial da tela.","acoes":[]}]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Onda em Corda. No canto de cima, à esquerda, eu seleciono Oscilador. À direita, Infinita: a corda atravessa a janela e a onda não volta. Aqui embaixo, levo o amortecimento todo para a esquerda, até zero por cento, e marco a caixa Réguas.",
+      "acoes": [
+        {"a": "esperar", "s": 3.3},
+        {"a": "clicar", "x": 117, "y": 56},
+        {"a": "clicar", "x": 1014, "y": 85, "em": 6.5},
+        {"a": "arrastar", "de": [563, 627], "para": [520, 627], "s": 1, "em": 12},
+        {"a": "clicar", "x": 945, "y": 562, "em": 16.3}
+      ]
+    },
+    {
+      "fala": "A Frequência está em um vírgula cinco hertz e a Amplitude em zero vírgula setenta e cinco centímetro. Eu seleciono Lento e escolho uma bolinha clara da corda, esta aqui. Acompanha só ela. As cristas passam em direção à janela, mas a bolinha não vai junto. Ela só sobe e desce, sempre no mesmo lugar.",
+      "acoes": [
+        {"a": "apontar", "x": 404, "y": 583, "s": 1.5, "em": 0.5},
+        {"a": "apontar", "x": 203, "y": 583, "s": 1.5, "em": 3.5},
+        {"a": "clicar", "x": 677, "y": 489, "em": 7.8},
+        {"a": "apontar", "x": 654, "y": 284, "s": 9, "em": 10.5}
+      ]
+    },
+    {
+      "fala": "Agora eu arrasto o controle Amplitude até o máximo. As cristas ficam bem mais altas. E a distância entre duas cristas vizinhas, mudou? Compare com a régua horizontal e anote. Depois eu volto a Amplitude para perto de zero vírgula setenta e cinco.",
+      "acoes": [
+        {"a": "esperar", "s": 0.8},
+        {"a": "arrastar", "de": [214, 627], "para": [285, 627], "s": 1.2},
+        {"a": "apontar", "x": 640, "y": 152, "s": 3, "em": 8},
+        {"a": "arrastar", "de": [270, 627], "para": [214, 627], "s": 1.2, "em": 13}
+      ]
+    },
+    {
+      "fala": "Hora de medir. Eu volto para Normal, espero a onda ocupar a corda inteira e clico na pausa. Uma crista está bem no zero da régua, junto do oscilador. A crista seguinte está um pouco depois do quatro. Esse é o comprimento de onda.",
+      "acoes": [
+        {"a": "esperar", "s": 1},
+        {"a": "clicar", "x": 677, "y": 462},
+        {"a": "esperar", "s": 4},
+        {"a": "clicar", "x": 559, "y": 475},
+        {"a": "apontar", "x": 251, "y": 152, "s": 2.5, "em": 9.5},
+        {"a": "apontar", "x": 695, "y": 152, "s": 3, "em": 13}
+      ]
+    },
+    {
+      "fala": "Solto a pausa e arrasto a Frequência até o máximo, três hertz. O oscilador gira mais depressa e as cristas ficam mais juntas. Espero a nova onda ocupar a corda, pauso e leio de novo na régua. Quanto mede agora: o dobro, a metade ou igual? Multiplique cada medida pela frequência e compare os resultados.",
+      "acoes": [
+        {"a": "clicar", "x": 559, "y": 475},
+        {"a": "arrastar", "de": [404, 627], "para": [490, 627], "s": 1.2},
+        {"a": "esperar", "s": 7},
+        {"a": "clicar", "x": 559, "y": 475},
+        {"a": "apontar", "x": 251, "y": 152, "s": 2},
+        {"a": "apontar", "x": 476, "y": 152, "s": 3}
+      ]
+    },
+    {
+      "fala": "Solto a pausa, volto a Frequência para perto de um vírgula cinco e arrasto o controle tensão até cinquenta por cento. Repara como as cristas avançam agora. Espero a onda ocupar a corda, pauso, e é só medir do mesmo jeito.",
+      "acoes": [
+        {"a": "clicar", "x": 559, "y": 475},
+        {"a": "arrastar", "de": [476, 627], "para": [404, 627], "s": 1.2},
+        {"a": "arrastar", "de": [880, 627], "para": [808, 627], "s": 1.2, "em": 5.5},
+        {"a": "esperar", "s": 6},
+        {"a": "clicar", "x": 559, "y": 475},
+        {"a": "apontar", "x": 640, "y": 152, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "Falta o último passo, e ele é seu: voltar a tensão para oitenta por cento, soltar a pausa e aumentar o amortecimento até perto da metade. Veja o que acontece com a altura das cristas ao longo da corda. Agora é com você: repita os testes, preencha a tabela e registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 606, "y": 627, "s": 2.5, "em": 6.5}
+      ]
+    }
+  ]
+}

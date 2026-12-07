@@ -1,1 +1,502 @@
-{"tela": 1, "cenas": [{"fala": "Este é o simulador.", "acoes": []}]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Construtor de Área, na tela Explore. A caixa da grade já vem marcada. Eu marco também a caixa de baixo, a do retângulo verde com números, para ver as medidas dos lados. Lá em cima, o painel mostra Área e Perímetro, os dois em zero por enquanto.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 250,
+     "y": 601,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 716,
+     "y": 92,
+     "s": 3,
+     "em": 14.5
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste. Eu arrasto quadrados do balde para o quadro, um por um, sempre encostados uns nos outros. Repara no painel: a cada peça, a Área aumenta um, porque área é a quantidade de quadradinhos da figura. Já o Perímetro, que é o contorno, muda de outro jeito. Estou montando um retângulo de três por quatro, com doze quadrados. Pronto. Nos lados aparecem as medidas. A Área é doze e o Perímetro é catorze.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      214
+     ],
+     "s": 0.7,
+     "em": 2
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      214
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      214
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      214
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      306
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      306
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      306
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      306
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "apontar",
+     "x": 716,
+     "y": 92,
+     "s": 3,
+     "em": 24.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora, com os mesmos doze quadrados, eu mudo a arrumação. Levo a fileira de baixo para o lado, e o retângulo vira dois por seis. A Área continua doze, é claro, nenhuma peça entrou ou saiu. Mas olha o Perímetro: subiu para dezesseis. Mesma área, contorno diferente. Depois, faça você a fila de um por doze e veja até onde o perímetro vai.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      549,
+      306
+     ],
+     "para": [
+      732,
+      214
+     ],
+     "s": 0.7,
+     "em": 3.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      594,
+      306
+     ],
+     "para": [
+      732,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      306
+     ],
+     "para": [
+      777,
+      214
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      686,
+      306
+     ],
+     "para": [
+      777,
+      260
+     ],
+     "s": 0.7
+    },
+    {
+     "a": "apontar",
+     "x": 716,
+     "y": 92,
+     "s": 3,
+     "em": 15
+    }
+   ]
+  },
+  {
+   "fala": "Agora o contrário: manter o perímetro e olhar a área. Eu limpo o quadro com o botão amarelo da borracha. Os retângulos de um por sete, dois por seis, três por cinco e quatro por quatro têm todos perímetro dezesseis. Eu vou montar o último deles, o quadrado de quatro por quatro, com dezesseis peças. Os outros ficam para você montar e anotar na tabela. Enquanto eu monto, vai pensando: com o mesmo contorno, a área é sempre a mesma? Pronto. O Perímetro é dezesseis, de novo. Mas a Área agora é dezesseis, maior que a do dois por seis.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 674,
+     "y": 608,
+     "em": 4.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      214
+     ],
+     "s": 0.45,
+     "em": 7
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      214
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      214
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      214
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      260
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      260
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      260
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      260
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      306
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      306
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      306
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      306
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      549,
+      352
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      594,
+      352
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      640,
+      352
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      352
+     ],
+     "s": 0.45
+    },
+    {
+     "a": "apontar",
+     "x": 716,
+     "y": 92,
+     "s": 3.5,
+     "em": 32
+    }
+   ]
+  },
+  {
+   "fala": "Agora um teste curioso. Eu pego um quadrado do canto e arrasto de volta para o balde. A Área caiu para quinze. E o Perímetro? Continua dezesseis. Por quê? Olha para o canto: conta os lados que sumiram e os que apareceram no lugar.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      686,
+      352
+     ],
+     "para": [
+      640,
+      524
+     ],
+     "s": 1.0,
+     "em": 3
+    },
+    {
+     "a": "apontar",
+     "x": 716,
+     "y": 92,
+     "s": 3,
+     "em": 8.5
+    },
+    {
+     "a": "apontar",
+     "x": 686,
+     "y": 352,
+     "s": 3,
+     "em": 13.5
+    }
+   ]
+  },
+  {
+   "fala": "Eu devolvo a peça ao canto, e o quadrado fica completo de novo. O próximo passo é seu: tire um quadrado do meio de um dos lados, sem ser canto, e veja o que o Perímetro faz. Prepare-se para uma surpresa. Agora é com você: repita os testes, complete a tabela e registre o que observar.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      640,
+      524
+     ],
+     "para": [
+      686,
+      352
+     ],
+     "s": 1.0,
+     "em": 0.5
+    }
+   ]
+  }
+ ]
+}

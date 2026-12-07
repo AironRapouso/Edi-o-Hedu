@@ -1,1 +1,86 @@
-{"cenas":[{"fala":"Teste inicial da tela.","acoes":[]}]}
+{
+  "tela": 4,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Movimento de Projétil, na tela Lab. Primeiro, o preparo. Com a seta ao lado de Rapidez Inicial, eu baixo o valor até catorze metros por segundo. O projétil é a Bala de canhão, e a caixa Resistência do Ar fica desmarcada.",
+      "acoes": [
+        {"a": "esperar", "s": 5.5},
+        {"a": "clicar", "x": 122, "y": 634},
+        {"a": "clicar", "x": 122, "y": 634},
+        {"a": "clicar", "x": 122, "y": 634},
+        {"a": "clicar", "x": 122, "y": 634},
+        {"a": "apontar", "x": 1110, "y": 120, "s": 1.5, "em": 12},
+        {"a": "apontar", "x": 1010, "y": 401, "s": 2, "em": 14.3}
+      ]
+    },
+    {
+      "fala": "Para mudar o ângulo, eu arrasto a ponta do canhão. Vou até trinta graus, e o valor aparece aqui ao lado. Agora o botão vermelho. Disparou! A bala desenha uma curva e cai. Eu arrasto o alvo até o ponto da queda, e o número embaixo dele dá a distância: dezessete vírgula três metros.",
+      "acoes": [
+        {"a": "esperar", "s": 2},
+        {"a": "arrastar", "de": [218, 432], "para": [304, 485], "s": 1.4},
+        {"a": "apontar", "x": 305, "y": 533, "s": 1.8, "em": 6},
+        {"a": "clicar", "x": 464, "y": 620, "em": 9},
+        {"a": "arrastar", "de": [680, 547], "para": [754, 547], "s": 1.2, "em": 13.5},
+        {"a": "apontar", "x": 754, "y": 571, "s": 2.5, "em": 17.5}
+      ]
+    },
+    {
+      "fala": "Agora quarenta e cinco graus, sem apagar a curva anterior. Disparo de novo. Essa bala sobe mais e cai mais longe. Levo o alvo até lá: vinte metros. Maior que o alcance de trinta graus.",
+      "acoes": [
+        {"a": "esperar", "s": 0.3},
+        {"a": "arrastar", "de": [304, 485], "para": [285, 459], "s": 0.8},
+        {"a": "clicar", "x": 464, "y": 620, "em": 4.3},
+        {"a": "arrastar", "de": [754, 547], "para": [841, 547], "s": 1.2, "em": 8.5},
+        {"a": "apontar", "x": 841, "y": 571, "s": 2}
+      ]
+    },
+    {
+      "fala": "E com sessenta graus? Será que vai ainda mais longe? Disparo. Ela sobe bem mais alto, demora mais, e olha onde cai: no mesmo ponto da bala de trinta graus. Eu volto o alvo para conferir: dezessete vírgula três metros de novo.",
+      "acoes": [
+        {"a": "esperar", "s": 0.3},
+        {"a": "arrastar", "de": [285, 459], "para": [259, 439], "s": 0.8},
+        {"a": "clicar", "x": 464, "y": 620, "em": 4.3},
+        {"a": "apontar", "x": 754, "y": 547, "s": 2, "em": 8.5},
+        {"a": "arrastar", "de": [841, 547], "para": [754, 547], "s": 1.2, "em": 11.8},
+        {"a": "apontar", "x": 754, "y": 571, "s": 2}
+      ]
+    },
+    {
+      "fala": "Para entender, eu pego o medidor azul lá do alto e encosto a mira no ponto mais alto da curva de sessenta graus. Ele mostra o Tempo, o Alcance e a Altura naquele ponto. Depois eu levo a mira ao topo da curva de trinta graus. Compare os dois tempos e as duas alturas, e anote na tabela.",
+      "acoes": [
+        {"a": "esperar", "s": 1.5},
+        {"a": "arrastar", "de": [825, 48], "para": [668, 306], "s": 1.8},
+        {"a": "apontar", "x": 545, "y": 306, "s": 3, "em": 8.5},
+        {"a": "arrastar", "de": [668, 306], "para": [668, 467], "s": 1.5, "em": 13.5},
+        {"a": "apontar", "x": 545, "y": 467, "s": 3, "em": 17.5}
+      ]
+    },
+    {
+      "fala": "Agora a massa. Eu guardo o medidor e, sem mudar o ângulo de sessenta graus, arrasto o controle Massa até o máximo, trinta e um quilos. Disparo. A bala pesada passa exatamente por cima da curva anterior. Sem ar, a massa não mudou a altura nem o alcance.",
+      "acoes": [
+        {"a": "esperar", "s": 0.8},
+        {"a": "arrastar", "de": [668, 467], "para": [825, 48], "s": 1.3},
+        {"a": "arrastar", "de": [1136, 204], "para": [1228, 204], "s": 1.2, "em": 6},
+        {"a": "clicar", "x": 464, "y": 620, "em": 10.5},
+        {"a": "apontar", "x": 475, "y": 306, "s": 2.5, "em": 13}
+      ]
+    },
+    {
+      "fala": "Último teste. Volto o ângulo para quarenta e cinco graus, levo a Massa ao mínimo, um quilo, marco a caixa Resistência do Ar e disparo. Olha a diferença: a curva nova fica mais baixa e mais curta do que a de quarenta e cinco graus sem ar.",
+      "acoes": [
+        {"a": "esperar", "s": 0.8},
+        {"a": "arrastar", "de": [259, 439], "para": [285, 459], "s": 0.8},
+        {"a": "arrastar", "de": [1213, 204], "para": [1028, 204], "s": 1.3, "em": 4.5},
+        {"a": "clicar", "x": 1010, "y": 401, "em": 8.5},
+        {"a": "clicar", "x": 464, "y": 620, "em": 10.5},
+        {"a": "esperar", "s": 3}
+      ]
+    },
+    {
+      "fala": "Quanto o ar encurtou o alcance? Leve o alvo até a queda e meça. Agora é com você: repita os disparos, use o medidor azul nas três curvas, preencha a tabela e registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 774, "y": 547, "s": 2.5, "em": 0.5}
+      ]
+    }
+  ]
+}

@@ -19,19 +19,19 @@
       ]
     },
     {
-      "fala": "Primeiro teste. Eu clico no botão da câmera, que guarda uma cópia cinza da curva. Agora aumento o a para dois e para três. Compara com a cópia cinza: a parábola fechou, ficou mais estreita. E o ponto mais baixo continua no mesmo lugar.",
+      "fala": "Primeiro teste. Cada clique nas setinhas muda o número em uma unidade, e a parábola responde na hora. Eu clico no botão da câmera, que guarda uma cópia cinza da curva. Agora aumento o a para dois e para três. Compara com a cópia cinza: a parábola fechou, ficou mais estreita. E o ponto mais baixo continua no mesmo lugar.",
       "acoes": [
         {
           "a": "clicar",
           "x": 890,
           "y": 169,
-          "em": 3.1
+          "em": 9.2
         },
         {
           "a": "clicar",
           "x": 868,
           "y": 87,
-          "em": 8.1
+          "em": 14.2
         },
         {
           "a": "mover",
@@ -42,7 +42,7 @@
           "a": "clicar",
           "x": 868,
           "y": 87,
-          "em": 9.2
+          "em": 15.4
         },
         {
           "a": "mover",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "fala": "Eu clico na borracha e volto o a para um. Câmera de novo, e agora subo o c até três. A curva inteira subiu, sem mudar de formato, e corta o eixo y no três. Repara: ela não encosta mais no eixo x.",
+      "fala": "Eu clico na borracha e volto o a para um. Câmera de novo, e agora subo o c até três. A curva inteira subiu, sem mudar de formato, e corta o eixo y no três. Repara: ela não encosta mais no eixo x. E a caixa Raízes avisa: Sem Raízes Reais.",
       "acoes": [
         {
           "a": "clicar",
@@ -97,6 +97,13 @@
           "a": "mover",
           "x": 1015,
           "y": 165
+        },
+        {
+          "a": "apontar",
+          "x": 417,
+          "y": 330,
+          "s": 2.5,
+          "em": 16.5
         }
       ]
     },
@@ -155,7 +162,7 @@
       ]
     },
     {
-      "fala": "Borracha, e levo o c para quatro. Agora baixo o a, um clique de cada vez. Com a igual a zero, olha: não tem mais parábola, sobrou uma reta. Mais um clique, a igual a menos um, e a curva volta, só que abrindo para baixo.",
+      "fala": "Borracha, e levo o c para quatro. Agora baixo o a, um clique de cada vez. Com a igual a zero, olha: não tem mais parábola, sobrou uma reta horizontal, passando pelo quatro. Mais um clique, a igual a menos um, e a curva volta, só que abrindo para baixo. Ela corta o eixo y no quatro, e as raízes são menos dois e dois.",
       "acoes": [
         {
           "a": "clicar",
@@ -219,7 +226,7 @@
           "a": "clicar",
           "x": 868,
           "y": 132,
-          "em": 11.2
+          "em": 12.7
         },
         {
           "a": "mover",
@@ -229,7 +236,7 @@
       ]
     },
     {
-      "fala": "Falta o b. Câmera, e aumento o b até três. A curva se deslocou para o lado e o ponto mais alto mudou de lugar. Mas olha o eixo y: ela continua cortando no quatro, igual à cópia cinza. As raízes novas estão marcadas no eixo x.",
+      "fala": "Falta o b. Câmera, e aumento o b até três. A curva se deslocou para o lado e o ponto mais alto mudou de lugar. Mas olha o eixo y: ela continua cortando no quatro, igual à cópia cinza. As raízes novas estão marcadas no eixo x: menos um e quatro.",
       "acoes": [
         {
           "a": "clicar",
@@ -268,25 +275,25 @@
       ]
     },
     {
-      "fala": "Por último, uma trajetória. Borracha, e monto a igual a menos um, b igual a quatro e c igual a zero. Marco também a caixa Vértice. Pensa no eixo x como o chão: a bola sai de uma raiz e cai na outra. E a etiqueta do vértice mostra o ponto mais alto. Leia esses valores e registre. Depois, encare o desafio de pontaria. Agora é com você.",
+      "fala": "Por último, uma trajetória, como o caminho de uma bola no ar. Borracha, e monto a igual a menos um, b igual a quatro e c igual a zero. Marco também a caixa Vértice. Pensa no eixo x como o chão: a bola sai de uma raiz e cai na outra. E a etiqueta do vértice mostra o ponto mais alto. Leia esses valores e registre. Depois, encare o desafio de pontaria. Agora é com você.",
       "acoes": [
         {
           "a": "clicar",
           "x": 971,
           "y": 169,
-          "em": 1.9
+          "em": 5.0
         },
         {
           "a": "clicar",
           "x": 956,
           "y": 87,
-          "em": 6.2
+          "em": 9.2
         },
         {
           "a": "clicar",
           "x": 1034,
           "y": 132,
-          "em": 8.1
+          "em": 11.2
         },
         {
           "a": "clicar",
@@ -307,14 +314,14 @@
           "a": "clicar",
           "x": 848,
           "y": 235,
-          "em": 10.0
+          "em": 13.1
         },
         {
           "a": "apontar",
           "x": 467,
           "y": 213,
           "s": 2.5,
-          "em": 16.5
+          "em": 19.6
         }
       ]
     }
