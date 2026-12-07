@@ -1,11 +1,76 @@
-{"cenas":[
-{"fala":"a","acoes":[{"a":"clicar","x":322,"y":629},{"a":"esperar","s":2}]},
-{"fala":"a","acoes":[{"a":"esperar","s":2}]},
-{"fala":"a","acoes":[{"a":"clicar","x":322,"y":629},{"a":"esperar","s":4},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":4}]},
-{"fala":"a","acoes":[{"a":"clicar","x":394,"y":643},{"a":"clicar","x":1107,"y":351},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":5}]},
-{"fala":"a","acoes":[{"a":"esperar","s":5},{"a":"clicar","x":322,"y":629}]},
-{"fala":"a","acoes":[{"a":"clicar","x":257,"y":207},{"a":"clicar","x":394,"y":614},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":3}]},
-{"fala":"a","acoes":[{"a":"esperar","s":3}]},
-{"fala":"a","acoes":[{"a":"clicar","x":394,"y":643},{"a":"clicar","x":322,"y":629},{"a":"esperar","s":5}]},
-{"fala":"a","acoes":[{"a":"esperar","s":5},{"a":"clicar","x":322,"y":629}]}
-]}
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Distribuição Amostral de Projéteis. Embaixo fica o campo, onde os projéteis caem. Em cima, o Histograma, que guarda a distância média de cada amostra. Eu confiro o preparo: lançador um selecionado, Tamanho da Amostra em dois, opção Único marcada e o Histograma aberto, com o eixo Distância Média.",
+      "acoes": [
+        {"a": "apontar", "x": 700, "y": 550, "s": 2, "em": 4},
+        {"a": "apontar", "x": 665, "y": 140, "s": 2.5, "em": 8},
+        {"a": "apontar", "x": 132, "y": 67, "s": 1.3, "em": 13.5},
+        {"a": "apontar", "x": 125, "y": 207, "s": 1.3},
+        {"a": "apontar", "x": 394, "y": 614, "s": 1.3},
+        {"a": "apontar", "x": 665, "y": 268, "s": 2}
+      ]
+    },
+    {
+      "fala": "Eu clico no botão vermelho de lançamento. Saem dois projéteis, e cada um cai num lugar. O triângulo roxo marca a média dos dois, e a placa do campo mostra o número da amostra e a Média. Eu lanço de novo, até completar cinco amostras. Repara: a média muda de uma amostra para outra. Com só dois lançamentos por amostra, a sorte pesa bastante.",
+      "acoes": [
+        {"a": "clicar", "x": 322, "y": 629, "em": 1},
+        {"a": "apontar", "x": 1038, "y": 468, "s": 2, "em": 4.8},
+        {"a": "clicar", "x": 322, "y": 629, "em": 7.6},
+        {"a": "clicar", "x": 322, "y": 629, "em": 11.8},
+        {"a": "clicar", "x": 322, "y": 629, "em": 16},
+        {"a": "clicar", "x": 322, "y": 629, "em": 20.2},
+        {"a": "esperar", "s": 3.6}
+      ]
+    },
+    {
+      "fala": "Com as setas da placa, eu volto e revejo as médias das amostras anteriores. Anote as cinco e veja a diferença entre a maior e a menor.",
+      "acoes": [
+        {"a": "clicar", "x": 955, "y": 468, "em": 1.5},
+        {"a": "clicar", "x": 955, "y": 468, "em": 3.5},
+        {"a": "clicar", "x": 955, "y": 468, "em": 5.5},
+        {"a": "clicar", "x": 955, "y": 468, "em": 7.5}
+      ]
+    },
+    {
+      "fala": "Agora eu marco Contínuo e Rápido e clico no botão vermelho. As amostras saem uma atrás da outra. Olha o histograma se formando: cada quadradinho é a média de uma amostra de dois lançamentos. Quando o Número de amostras passa de cem, eu clico de novo para parar. As médias se espalharam mais ou menos de quarenta a cinquenta e dois metros, e se acumulam no meio.",
+      "acoes": [
+        {"a": "clicar", "x": 394, "y": 643, "em": 1.2},
+        {"a": "clicar", "x": 1107, "y": 351, "em": 2.8},
+        {"a": "clicar", "x": 322, "y": 629, "em": 4.5},
+        {"a": "apontar", "x": 480, "y": 102, "s": 2, "em": 12.5},
+        {"a": "clicar", "x": 322, "y": 629, "em": 16},
+        {"a": "apontar", "x": 630, "y": 190, "s": 3, "em": 20}
+      ]
+    },
+    {
+      "fala": "Agora eu mudo o Tamanho da Amostra para quarenta. Marco Único e lanço três amostras, uma de cada vez. São quarenta projéteis espalhados pelo campo em cada amostra. Mas olha a Média na placa: de uma amostra para outra, ela muda pouco, menos de um metro.",
+      "acoes": [
+        {"a": "clicar", "x": 257, "y": 207, "em": 1.5},
+        {"a": "clicar", "x": 394, "y": 614, "em": 4},
+        {"a": "clicar", "x": 322, "y": 629, "em": 6},
+        {"a": "clicar", "x": 322, "y": 629, "em": 9.5},
+        {"a": "clicar", "x": 322, "y": 629, "em": 13},
+        {"a": "apontar", "x": 1038, "y": 480, "s": 2, "em": 16}
+      ]
+    },
+    {
+      "fala": "Marco Contínuo de novo e clico no botão vermelho. Enquanto as amostras saem, olha o histograma crescendo: desta vez, cada quadradinho é a média de quarenta lançamentos, e eles caem todos bem juntinhos. Passou de cem, eu paro. Agora compara as duas miniaturas, à direita do histograma. A de n igual a quarenta é bem mais estreita que a de n igual a dois. E o centro das duas fica no mesmo lugar. Amostra maior, médias mais parecidas.",
+      "acoes": [
+        {"a": "clicar", "x": 394, "y": 643, "em": 0.8},
+        {"a": "clicar", "x": 322, "y": 629, "em": 2.5},
+        {"a": "clicar", "x": 322, "y": 629, "em": 13.8},
+        {"a": "apontar", "x": 1073, "y": 266, "s": 2.5, "em": 18},
+        {"a": "apontar", "x": 1073, "y": 79, "s": 2.5}
+      ]
+    },
+    {
+      "fala": "Agora é com você. Repita esses testes e depois faça os tamanhos cinco e quinze, para comparar as quatro miniaturas. No fim, escolha outro lançador no quadro Lançador Mistério e estime a distância média dele com uma única amostra. Que tamanho de amostra você vai usar? Registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 191, "y": 207, "s": 2, "em": 4},
+        {"a": "apontar", "x": 190, "y": 96, "s": 2.5, "em": 10}
+      ]
+    }
+  ]
+}

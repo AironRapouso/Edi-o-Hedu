@@ -8,14 +8,14 @@
         {"a": "apontar", "x": 470, "y": 306, "s": 1.5, "em": 8.5},
         {"a": "clicar", "x": 967, "y": 124, "em": 13.3},
         {"a": "clicar", "x": 1044, "y": 534, "em": 17.5},
-        {"a": "apontar", "x": 524, "y": 607, "s": 2, "em": 20.5}
+        {"a": "apontar", "x": 524, "y": 552, "s": 2, "em": 20.5}
       ]
     },
     {
       "fala": "Primeiro teste. Eu clico no botão Juntar. Olha só: as maçãs dos três pratos foram para um grupo só. E o Total mostra nove maçãs. Juntar é o mesmo que somar: dois mais um mais seis.",
       "acoes": [
         {"a": "clicar", "x": 529, "y": 348, "em": 1.0},
-        {"a": "apontar", "x": 840, "y": 165, "s": 2.5, "em": 7.5}
+        {"a": "apontar", "x": 840, "y": 180, "s": 2.5, "em": 7.5}
       ]
     },
     {
@@ -23,7 +23,7 @@
       "acoes": [
         {"a": "clicar", "x": 622, "y": 348, "em": 0.6},
         {"a": "apontar", "x": 524, "y": 300, "s": 2, "em": 7},
-        {"a": "apontar", "x": 524, "y": 607, "s": 2.5, "em": 13.5}
+        {"a": "apontar", "x": 524, "y": 552, "s": 2.5, "em": 13.5}
       ]
     },
     {
@@ -35,7 +35,7 @@
         {"a": "clicar", "x": 524, "y": 582, "em": 9.3},
         {"a": "clicar", "x": 524, "y": 582},
         {"a": "clicar", "x": 622, "y": 348, "em": 13.8},
-        {"a": "apontar", "x": 840, "y": 165, "s": 2, "em": 15.6},
+        {"a": "apontar", "x": 840, "y": 180, "s": 2, "em": 15.6},
         {"a": "apontar", "x": 524, "y": 300, "s": 2}
       ]
     },
@@ -50,9 +50,9 @@
         {"a": "clicar", "x": 631, "y": 582},
         {"a": "clicar", "x": 631, "y": 582},
         {"a": "clicar", "x": 622, "y": 348, "em": 9.2},
-        {"a": "apontar", "x": 836, "y": 165, "s": 2, "em": 11},
+        {"a": "apontar", "x": 836, "y": 180, "s": 2, "em": 11},
         {"a": "apontar", "x": 524, "y": 290, "s": 2},
-        {"a": "apontar", "x": 524, "y": 607, "s": 2.5, "em": 19}
+        {"a": "apontar", "x": 524, "y": 552, "s": 2.5, "em": 19}
       ]
     },
     {
@@ -74,7 +74,10 @@
     },
     {
       "fala": "Fecho o quadro e pronto. Agora é com você: repita os testes, registre o Total e a média de cada situação e encare o desafio final. Monte quatro pratos diferentes com média exatamente cinco.",
-      "acoes": []
+      "acoes": [
+        {"a": "clicar", "x": 892, "y": 118, "em": 0.4},
+        {"a": "apontar", "x": 524, "y": 552, "s": 2.5, "em": 10}
+      ]
     }
   ]
 }

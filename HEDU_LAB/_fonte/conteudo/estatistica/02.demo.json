@@ -17,7 +17,7 @@
         {"a": "apontar", "x": 640, "y": 215, "s": 1.5, "em": 8},
         {"a": "apontar", "x": 640, "y": 458, "s": 1.5, "em": 11},
         {"a": "apontar", "x": 640, "y": 562, "s": 1.5, "em": 13.2},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 21}
+        {"a": "apontar", "x": 215, "y": 200, "s": 2.5, "em": 21}
       ]
     },
     {
@@ -26,7 +26,7 @@
         {"a": "arrastar", "de": [686, 540], "para": [967, 540], "s": 3, "em": 1.3},
         {"a": "apontar", "x": 696, "y": 562, "s": 1.8, "em": 8.2},
         {"a": "apontar", "x": 640, "y": 458, "s": 1.8, "em": 11.2},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 14}
+        {"a": "apontar", "x": 215, "y": 200, "s": 2.5, "em": 14}
       ]
     },
     {
@@ -36,7 +36,7 @@
         {"a": "clicar", "x": 198, "y": 632, "em": 7.6},
         {"a": "apontar", "x": 1030, "y": 530, "s": 1.5, "em": 12.6},
         {"a": "apontar", "x": 640, "y": 440, "s": 1.8},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2}
+        {"a": "apontar", "x": 215, "y": 200, "s": 2}
       ]
     },
     {
@@ -46,7 +46,7 @@
         {"a": "clicar", "x": 1065, "y": 184, "em": 8.8},
         {"a": "apontar", "x": 640, "y": 172, "s": 1.8, "em": 13.5},
         {"a": "apontar", "x": 733, "y": 172, "s": 1.8},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 19}
+        {"a": "apontar", "x": 215, "y": 214, "s": 2.5, "em": 19}
       ]
     },
     {
@@ -55,14 +55,14 @@
         {"a": "arrastar", "de": [499, 540], "para": [313, 540], "s": 2.5, "em": 2},
         {"a": "apontar", "x": 967, "y": 540, "s": 1.5, "em": 7.5},
         {"a": "apontar", "x": 686, "y": 172, "s": 2, "em": 10},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2}
+        {"a": "apontar", "x": 215, "y": 214, "s": 2}
       ]
     },
     {
       "fala": "Depois eu volto ao primeiro ícone para ver a Faixa. Ela vale catorze metros agora. Anota e compara: qual das duas medidas sentiu a mudança nos extremos?",
       "acoes": [
         {"a": "clicar", "x": 124, "y": 90, "em": 1},
-        {"a": "apontar", "x": 218, "y": 184, "s": 2.5, "em": 4}
+        {"a": "apontar", "x": 215, "y": 200, "s": 2.5, "em": 4}
       ]
     },
     {

@@ -19,7 +19,7 @@
       ]
     },
     {
-      "fala": "Mais uma. Repara que o caminho nunca é igual ao anterior. Agora a quinta e última. Enquanto ela desce, pensa: dava para prever onde cada bola ia parar? Olha lá: as cinco não caíram todas no mesmo recipiente.",
+      "fala": "Mais uma. Repara que o caminho nunca é igual ao anterior. Agora a quinta e última. Enquanto ela desce, pensa: dava para prever onde cada bola ia parar? Olha lá onde as cinco ficaram. Caíram todas no mesmo recipiente?",
       "acoes": [
         {"a": "clicar", "x": 967, "y": 70, "em": 0.2},
         {"a": "clicar", "x": 967, "y": 70, "em": 6.8},
@@ -34,37 +34,43 @@
         {"a": "clicar", "x": 1036, "y": 70, "em": 10.6},
         {"a": "clicar", "x": 967, "y": 70, "em": 12.2},
         {"a": "apontar", "x": 554, "y": 616, "s": 2, "em": 16.5},
-        {"a": "apontar", "x": 554, "y": 396, "s": 2, "em": 20}
+        {"a": "apontar", "x": 554, "y": 396, "s": 2, "em": 20},
+        {"a": "esperar", "s": 1}
       ]
     },
     {
-      "fala": "O contador marca N igual a dez. O Bin seis é o do meio. Para achar a frequência relativa dele, eu divido a contagem por dez.",
+      "fala": "O contador marca N igual a dez. O Bin seis é o do meio: olha a contagem em cima dele. A frequência relativa é essa contagem dividida pelo total de bolas. Se fossem duas bolas no Bin seis, seria dois dividido por dez, zero vírgula dois. Faz a conta com o número que aparecer para você.",
       "acoes": [
-        {"a": "apontar", "x": 968, "y": 408, "s": 1.8, "em": 0.3},
-        {"a": "apontar", "x": 554, "y": 396, "s": 2.5, "em": 3}
+        {"a": "apontar", "x": 968, "y": 424, "s": 1.8, "em": 0.3},
+        {"a": "apontar", "x": 554, "y": 414, "s": 2.5, "em": 4.5}
       ]
     },
     {
-      "fala": "Eu clico na borracha e solto mais dez bolas. Mesma coisa, mesmo tabuleiro. E o gráfico saiu diferente do anterior. Com poucas bolas, o acaso bagunça tudo.",
+      "fala": "Eu clico na borracha e solto mais dez bolas. Mesmo tabuleiro, mesmo jeito de soltar. Cada rodada é um experimento novo. Será que o gráfico vai sair igual? Espera as dez chegarem. Pronto. O desenho das barras já é outro. Confere de novo a contagem do Bin seis. Com poucas bolas, a frequência relativa muda bastante de uma rodada para outra.",
       "acoes": [
         {"a": "clicar", "x": 163, "y": 582, "em": 0.5},
         {"a": "clicar", "x": 967, "y": 70, "em": 2.0},
-        {"a": "esperar", "s": 10}
+        {"a": "apontar", "x": 554, "y": 414, "s": 2.5, "em": 17}
       ]
     },
     {
-      "fala": "Agora a rodada grande. Borracha, marco vezes Tudo e clico no botão verde. São cem bolas caindo. Olha as barras crescendo. Bola por bola, ninguém sabe onde vai cair. Mas o conjunto começa a desenhar uma forma: barras altas no meio, baixas nas pontas.",
+      "fala": "Agora a rodada grande. Borracha, marco vezes Tudo e clico no botão verde. São cem bolas caindo. Enquanto elas caem, lembra: cada pino manda a bola para a esquerda ou para a direita, e para chegar numa ponta ela teria de desviar sempre para o mesmo lado. Bola por bola, ninguém sabe onde vai cair. Mas o conjunto vai desenhando uma forma: barras altas no meio, baixas nas pontas.",
       "acoes": [
         {"a": "clicar", "x": 163, "y": 582, "em": 1.2},
         {"a": "clicar", "x": 1036, "y": 102, "em": 2.6},
         {"a": "clicar", "x": 967, "y": 70, "em": 4.4},
-        {"a": "esperar", "s": 24}
+        {"a": "mover", "x": 1000, "y": 250},
+        {"a": "esperar", "s": 21.5}
       ]
     },
     {
-      "fala": "Chegou a N igual a cem.",
+      "fala": "Chegou a N igual a cem. Olha a contagem do Bin seis. Com cem bolas, ela já é a própria porcentagem. Agora compara com os Bins zero e doze, lá nas pontas: quase nenhuma bola chega lá. Agora é com você: repita os testes, solte mais cem bolas e compare os dois gráficos. Depois some as contagens dos Bins cinco, seis e sete. Que fração das bolas caiu só nesses três?",
       "acoes": [
-        {"a": "apontar", "x": 968, "y": 408, "s": 1.8, "em": 0.3}
+        {"a": "apontar", "x": 968, "y": 424, "s": 1.8, "em": 0.3},
+        {"a": "apontar", "x": 554, "y": 414, "s": 2.5, "em": 2.5},
+        {"a": "apontar", "x": 257, "y": 414, "s": 1.5, "em": 10.5},
+        {"a": "apontar", "x": 851, "y": 414, "s": 1.5},
+        {"a": "apontar", "x": 554, "y": 500, "s": 2.5, "em": 24}
       ]
     }
   ]
