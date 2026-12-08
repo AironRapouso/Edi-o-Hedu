@@ -23,5 +23,10 @@
 "motor": "edge",
 "roteiro": "ee9edd8a884c",
 "seg": 164
+},
+"fis-06": {
+"motor": "edge",
+"roteiro": "16936bd39f54",
+"seg": 143
 }
 }

@@ -65,7 +65,7 @@
    ]
   },
   {
-   "fala": "Eu clico no botão laranja de reiniciar e começo de novo, com uma novidade. Formar Casal e, em Adicionar Mutações, na linha Dentes, o botão da coluna Dominante. Na legenda do gráfico, marco Dentes Curtos e Dentes Longos. Avanço até a Geração três e marco Comida Escassa outra vez.",
+   "fala": "Eu clico no botão laranja de reiniciar e começo de novo, com uma novidade. Formar Casal e, em Adicionar Mutações, na linha Dentes, o botão da coluna Dominante. Repara que, na legenda do gráfico, Dentes Curtos e Dentes Longos ficaram marcados. Avanço até a Geração três e marco Comida Escassa outra vez.",
    "acoes": [
     {
      "a": "clicar",
@@ -86,16 +86,11 @@
      "em": 9.5
     },
     {
-     "a": "clicar",
-     "x": 225,
-     "y": 524,
-     "em": 13
-    },
-    {
-     "a": "clicar",
-     "x": 225,
-     "y": 553,
-     "em": 14.2
+     "a": "apontar",
+     "x": 200,
+     "y": 538,
+     "s": 2.5,
+     "em": 12.5
     },
     {
      "a": "arrastar",
@@ -108,13 +103,13 @@
       625
      ],
      "s": 5.0,
-     "em": 15.2
+     "em": 16.5
     },
     {
      "a": "clicar",
      "x": 969,
      "y": 340,
-     "em": 22
+     "em": 23.3
     }
    ]
   },

@@ -66,7 +66,7 @@
    ]
   },
   {
-   "fala": "Agora, a novidade. Em Adicionar Mutação, na linha Pelo, eu clico no botão da coluna Dominante. Na legenda do gráfico, marco Pelo Branco e Pelo Marrom. E espero a próxima geração nascer.",
+   "fala": "Agora, a novidade. Em Adicionar Mutação, na linha Pelo, eu clico no botão da coluna Dominante. Repara que, na legenda do gráfico, Pelo Branco e Pelo Marrom ficaram marcados. Agora eu espero a próxima geração nascer.",
    "acoes": [
     {
      "a": "clicar",
@@ -75,16 +75,11 @@
      "em": 3.5
     },
     {
-     "a": "clicar",
-     "x": 218,
-     "y": 408,
-     "em": 7
-    },
-    {
-     "a": "clicar",
-     "x": 218,
-     "y": 437,
-     "em": 8.2
+     "a": "apontar",
+     "x": 190,
+     "y": 422,
+     "s": 2.5,
+     "em": 6.5
     }
    ]
   },

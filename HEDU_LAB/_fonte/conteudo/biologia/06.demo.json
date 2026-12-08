@@ -96,28 +96,35 @@
    ]
   },
   {
-   "fala": "Enquanto a linha volta devagar ao repouso, leia o gráfico: o valor antes do estímulo, o ponto mais alto e, no eixo de baixo, quantos milissegundos durou o pico. E repara no botão Estimular Neurônio: ele ficou apagado. Enquanto o impulso está passando, não dá para estimular de novo.",
+   "fala": "Repara no botão Estimular Neurônio: ele ficou apagado. Enquanto o impulso está passando, não dá para estimular de novo. E enquanto a linha volta devagar ao repouso, leia o gráfico: o valor antes do estímulo, o ponto mais alto e, no eixo de baixo, quantos milissegundos durou o pico.",
    "acoes": [
+    {
+     "a": "apontar",
+     "x": 852,
+     "y": 597,
+     "s": 3,
+     "em": 0.5
+    },
+    {
+     "a": "apontar",
+     "x": 275,
+     "y": 455,
+     "s": 2,
+     "em": 10
+    },
     {
      "a": "apontar",
      "x": 318,
      "y": 393,
-     "s": 2.5,
-     "em": 3.5
+     "s": 2,
+     "em": 12.5
     },
     {
      "a": "apontar",
      "x": 330,
      "y": 514,
      "s": 2.5,
-     "em": 7
-    },
-    {
-     "a": "apontar",
-     "x": 852,
-     "y": 597,
-     "s": 3,
-     "em": 11
+     "em": 15
     }
    ]
   },

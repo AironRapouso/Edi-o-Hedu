@@ -296,7 +296,7 @@
     "erros_comuns": [
       {
         "erro": "Confundir efeito estufa com buraco na camada de ozônio.",
-        "como_intervir": "Mostre que, no simulador, a luz solar chega ao chão do mesmo jeito em qualquer concentração; o que muda é a saída do infravermelho. Ozônio e radiação ultravioleta são outro assunto."
+        "como_intervir": "Mostre que, no simulador, a luz solar chega ao chão do mesmo jeito em qualquer concentração (a nuvem e o chão refletem uma parte dela, sempre igual); o que muda é a saída do infravermelho. Ozônio e radiação ultravioleta são outro assunto."
       },
       {
         "erro": "Achar que o efeito estufa é sempre ruim e deveria acabar.",
