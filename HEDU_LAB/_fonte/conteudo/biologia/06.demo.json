@@ -1,1 +1,237 @@
-{"tela": 1, "cenas": [{"fala": "Este é o simulador.", "acoes": []}]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 388
+    },
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 418
+    },
+    {
+     "a": "clicar",
+     "x": 140,
+     "y": 631
+    },
+    {
+     "a": "clicar",
+     "x": 852,
+     "y": 597
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "a",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  }
+ ]
+}

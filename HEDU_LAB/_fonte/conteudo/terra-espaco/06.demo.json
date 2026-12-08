@@ -38,99 +38,106 @@
       ]
     },
     {
-      "fala": "Agora sim: eu clico em Iniciar Luz Solar, de olho no painel Balanço Energético. Os fótons amarelos descem. No começo, só aparece a seta Chega, e a Resultante aponta para baixo: está entrando energia e ainda não sai nada. O chão esquenta e começa a soltar fótons vermelhos, de infravermelho.",
+      "fala": "Agora sim: eu clico em Iniciar Luz Solar, de olho no painel Balanço Energético. No começo, só aparece a seta Chega, e a Resultante aponta para baixo: entra energia e ainda não sai nada.",
       "acoes": [
         {
           "a": "clicar",
           "x": 525,
           "y": 236,
-          "em": 1.0
+          "em": 0.8
         },
         {
           "a": "apontar",
           "x": 209,
           "y": 150,
           "s": 3,
-          "em": 6.9
+          "em": 5.4
         }
       ]
     },
     {
-      "fala": "Agora eu espero. Olha a seta Sai: ela aparece e cresce, até ficar do tamanho da Chega. A Resultante sumiu. Entra e sai a mesma quantidade de energia: é o equilíbrio. E o termômetro do chão parou de mudar, bem abaixo de zero. Anote esse valor.",
+      "fala": "Agora eu espero. O chão esquenta e solta fótons vermelhos, de infravermelho. Quando eles chegam lá em cima, a seta Sai aparece e cresce, até ficar do tamanho da Chega. E a Resultante some. Entra e sai a mesma quantidade de energia: é o equilíbrio. O termômetro do chão parou de mudar, bem abaixo de zero. Anote esse valor.",
       "acoes": [
         {
           "a": "apontar",
           "x": 209,
           "y": 130,
           "s": 3,
-          "em": 1.2
+          "em": 4.6
         },
         {
           "a": "apontar",
-          "x": 216,
-          "y": 552,
+          "x": 260,
+          "y": 553,
           "s": 2.5,
-          "em": 11.9
+          "em": 17.3
         }
       ]
     },
     {
-      "fala": "Hora da primeira camada. Em Camadas Absorvedoras, eu clico na seta para cima e passo de zero para um. Apareceu uma faixa no céu, com um termômetro só dela. A seta Resultante voltou: a camada segura o infravermelho que subia, e por um tempo sai menos energia do que chega. No Medidor de Fluxo, surgiu uma seta vermelha apontando para baixo. É o infravermelho que a camada devolve para o chão.",
+      "fala": "Hora da primeira camada. Em Camadas Absorvedoras, eu clico na seta para cima e passo de zero para um. Olha o painel: a seta Sai encolheu e a Resultante voltou. A camada segura o infravermelho que subia, e por um tempo sai menos energia do que chega. Repara na faixa que apareceu no céu, com um termômetro só dela. E no Medidor de Fluxo surgiu uma seta vermelha apontando para baixo: é o infravermelho que a camada devolve para o chão.",
       "acoes": [
         {
           "a": "clicar",
           "x": 982,
           "y": 396,
-          "em": 2.5
+          "em": 1.5
         },
         {
           "a": "apontar",
           "x": 209,
           "y": 150,
           "s": 3,
-          "em": 11.2
+          "em": 7.3
+        },
+        {
+          "a": "apontar",
+          "x": 260,
+          "y": 381,
+          "s": 2,
+          "em": 18.1
         },
         {
           "a": "apontar",
           "x": 901,
           "y": 300,
           "s": 3,
-          "em": 19.2
+          "em": 22.7
         }
       ]
     },
     {
-      "fala": "Enquanto isso, o termômetro do chão sobe. Eu espero ele parar. Pronto: as setas Chega e Sai estão iguais de novo, e a Resultante sumiu. O planeta achou um novo equilíbrio, só que com o chão bem mais quente. Agora compara o termômetro do chão com o termômetro da camada, e anote os dois.",
+      "fala": "Enquanto isso, o termômetro do chão subiu bastante. Eu espero ele parar de vez. Pronto: as setas Chega e Sai estão iguais de novo, e a Resultante sumiu. O planeta achou um novo equilíbrio, só que com o chão bem mais quente. Agora compara o termômetro do chão com o termômetro da camada, e anote os dois.",
       "acoes": [
         {
           "a": "apontar",
-          "x": 216,
-          "y": 552,
+          "x": 260,
+          "y": 553,
           "s": 2.5
         },
         {
           "a": "esperar",
           "s": 1,
-          "em": 14
+          "em": 8
         },
         {
           "a": "apontar",
           "x": 209,
           "y": 130,
           "s": 2.5,
-          "em": 4.2
+          "em": 5.4
         },
         {
           "a": "apontar",
-          "x": 216,
-          "y": 380,
+          "x": 260,
+          "y": 381,
           "s": 2.5,
-          "em": 15.0
+          "em": 16.2
         }
       ]
     },
     {
-      "fala": "Eu subo para duas camadas e espero de novo. Fica de olho em três coisas: o termômetro do chão, o termômetro de cada camada e as setas do painel. O chão esquenta mais uma vez. E a camada mais alta, que temperatura ela marca? Compara com o que você já anotou.",
+      "fala": "Eu subo para duas camadas e espero de novo. Fica de olho em três coisas: o termômetro do chão, o termômetro de cada camada e as setas do painel. O chão esquenta mais uma vez. E a camada mais alta, que temperatura ela marca quando tudo se acalma? Compara com o que você já anotou.",
       "acoes": [
         {
           "a": "clicar",
@@ -139,8 +146,22 @@
           "em": 0
         },
         {
+          "a": "apontar",
+          "x": 260,
+          "y": 553,
+          "s": 2,
+          "em": 6.0
+        },
+        {
+          "a": "apontar",
+          "x": 260,
+          "y": 257,
+          "s": 3,
+          "em": 13.5
+        },
+        {
           "a": "esperar",
-          "s": 28
+          "s": 6
         }
       ]
     },

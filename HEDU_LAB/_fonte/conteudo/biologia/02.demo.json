@@ -1,0 +1,436 @@
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Difusão, que tem uma tela só. A caixa começa vazia, com um divisor verde no meio. Primeiro eu abro o painel Dados, clicando no sinal de mais. Depois eu marco três opções aqui do lado: Centro de Massa, Taxa de Fluxo de Partículas e Cronômetro.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 3.5
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 370,
+     "s": 2
+    },
+    {
+     "a": "clicar",
+     "x": 336,
+     "y": 56,
+     "em": 7.5
+    },
+    {
+     "a": "clicar",
+     "x": 871,
+     "y": 434,
+     "em": 13.5
+    },
+    {
+     "a": "clicar",
+     "x": 871,
+     "y": 465
+    },
+    {
+     "a": "clicar",
+     "x": 871,
+     "y": 529,
+     "em": 17
+    }
+   ]
+  },
+  {
+   "fala": "Agora as partículas. Em Número de Partículas, eu clico na setinha para cima até chegar em cinquenta azuis. Depois faço o mesmo com as vermelhas. Massa, raio e temperatura inicial eu deixo como estão, iguais para as duas cores. Repara no painel Dados: cada cor está só de um lado.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1.5
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69,
+     "em": 8.5
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "apontar",
+     "x": 1002,
+     "y": 246,
+     "s": 2.5,
+     "em": 14.5
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 100,
+     "s": 3,
+     "em": 18.5
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste. Eu dou início ao Cronômetro e clico em Remover Divisor. Olha só. As azuis invadem o lado direito, as vermelhas invadem o esquerdo. No painel Dados, os números de cada metade vão ficando parecidos. E repara nos dois marcadores coloridos embaixo da caixa: são os centros de massa. Eles estão caminhando para o meio.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1.2
+    },
+    {
+     "a": "clicar",
+     "x": 223,
+     "y": 104
+    },
+    {
+     "a": "clicar",
+     "x": 1006,
+     "y": 384,
+     "em": 4
+    },
+    {
+     "a": "esperar",
+     "s": 5
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 100,
+     "s": 3,
+     "em": 12.5
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 575,
+     "s": 4,
+     "em": 18.5,
+     "foto": 1
+    },
+    {
+     "a": "esperar",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "fala": "Agora as cores já estão misturadas. Será que as partículas pararam de atravessar? Olha as setas da Taxa de Fluxo de Partículas, aqui embaixo. Elas continuam lá, apontando para os dois lados, com tamanhos parecidos. O que isso significa? Pensa nisso na hora de registrar.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 6
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 622,
+     "s": 4,
+     "foto": 1
+    },
+    {
+     "a": "esperar",
+     "s": 6
+    }
+   ]
+  },
+  {
+   "fala": "Segundo teste. Eu clico em Reiniciar Divisor, subo as azuis para cem e baixo as vermelhas para zero. Agora, Remover Divisor. Olha as setas azuis logo no começo: a que aponta para a direita é bem maior que a outra. Continua olhando enquanto os números do painel Dados se aproximam.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 1
+    },
+    {
+     "a": "clicar",
+     "x": 1006,
+     "y": 384
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1006,
+     "y": 384,
+     "em": 13
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 612,
+     "s": 4,
+     "foto": 1
+    },
+    {
+     "a": "esperar",
+     "s": 2
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 100,
+     "s": 3,
+     "foto": 1
+    },
+    {
+     "a": "esperar",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "fala": "Terceiro teste: a temperatura. Reiniciar Divisor de novo. Eu volto para cinquenta azuis e cinquenta vermelhas. Em Temperatura Inicial, eu baixo as duas cores para cem. E zero o Cronômetro, para medir o tempo desde o começo.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 2
+    },
+    {
+     "a": "clicar",
+     "x": 1006,
+     "y": 384
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 86
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 69
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 340,
+     "em": 13.5
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 978,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 1102,
+     "y": 340
+    },
+    {
+     "a": "clicar",
+     "x": 185,
+     "y": 104
+    },
+    {
+     "a": "esperar",
+     "s": 0.8,
+     "foto": 1
+    }
+   ]
+  },
+  {
+   "fala": "Remover Divisor. Olha como as partículas estão lentas agora. Os marcadores do centro de massa demoram bem mais para se aproximar do meio. Fica de olho no Cronômetro, que marca o tempo em picossegundos.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1006,
+     "y": 384
+    },
+    {
+     "a": "esperar",
+     "s": 4
+    },
+    {
+     "a": "apontar",
+     "x": 466,
+     "y": 575,
+     "s": 3
+    },
+    {
+     "a": "apontar",
+     "x": 204,
+     "y": 72,
+     "s": 3
+    },
+    {
+     "a": "esperar",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "fala": "Agora é com você. Repita esse teste com a temperatura em quinhentos e compare os tempos. Depois teste a massa: quatro para as azuis, trinta e dois para as vermelhas. Qual cor se espalha primeiro? Anote tudo nos campos de registro.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 1002,
+     "y": 331,
+     "s": 2.5,
+     "em": 2
+    },
+    {
+     "a": "apontar",
+     "x": 1002,
+     "y": 162,
+     "s": 2.5,
+     "em": 8
+    }
+   ]
+  }
+ ]
+}

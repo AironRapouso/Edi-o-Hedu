@@ -18,5 +18,10 @@
 "motor": "edge",
 "roteiro": "56bc0000a1e7",
 "seg": 144
+},
+"mat-05": {
+"motor": "edge",
+"roteiro": "d5d92a0bf783",
+"seg": 152
 }
 }

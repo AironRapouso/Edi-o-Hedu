@@ -1,1 +1,205 @@
-{"tela": 2, "cenas": [{"fala": "Este é o simulador.", "acoes": []}]}
+{
+ "tela": 2,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Seleção Natural de novo, mas agora na tela Lab, a segunda da barra de baixo. Aqui os coelhos podem ter três características: Pelo, Orelhas e Dentes. E são três Fatores Ambientais: Lobos, Comida Escassa e Comida Limitada, todos desmarcados. Sem adicionar nenhuma mutação, eu clico em Formar Casal.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 1058,
+     "y": 160,
+     "s": 2.5,
+     "em": 8
+    },
+    {
+     "a": "apontar",
+     "x": 1040,
+     "y": 340,
+     "s": 3,
+     "em": 12.5
+    },
+    {
+     "a": "clicar",
+     "x": 520,
+     "y": 316,
+     "em": 19
+    }
+   ]
+  },
+  {
+   "fala": "Eu seguro o botão de avançar rápido até o relógio marcar Geração três. Agora marco Comida Escassa. Olha a paisagem: as plantas macias deram lugar a arbustos secos, duros de roer. E a linha Total, que só subia, despenca. Todos esses coelhos têm dentes curtos. Será que essa população aguenta? Deixe rodar até o fim e confira.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 6.0,
+     "em": 0.3
+    },
+    {
+     "a": "clicar",
+     "x": 969,
+     "y": 340,
+     "em": 9.5
+    },
+    {
+     "a": "apontar",
+     "x": 520,
+     "y": 200,
+     "s": 2,
+     "em": 11.5
+    },
+    {
+     "a": "apontar",
+     "x": 740,
+     "y": 500,
+     "s": 2,
+     "em": 16.5
+    }
+   ]
+  },
+  {
+   "fala": "Eu clico no botão laranja de reiniciar e começo de novo, com uma novidade. Formar Casal e, em Adicionar Mutações, na linha Dentes, o botão da coluna Dominante. Na legenda do gráfico, marco Dentes Curtos e Dentes Longos. Avanço até a Geração três e marco Comida Escassa outra vez.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1150,
+     "y": 624,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 520,
+     "y": 316,
+     "em": 5
+    },
+    {
+     "a": "clicar",
+     "x": 1053,
+     "y": 210,
+     "em": 9.5
+    },
+    {
+     "a": "clicar",
+     "x": 131,
+     "y": 524,
+     "em": 13
+    },
+    {
+     "a": "clicar",
+     "x": 131,
+     "y": 553,
+     "em": 14.2
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 5.0,
+     "em": 15.2
+    },
+    {
+     "a": "clicar",
+     "x": 969,
+     "y": 340,
+     "em": 22
+    }
+   ]
+  },
+  {
+   "fala": "Agora acompanha as três linhas por algumas gerações. A de Dentes Curtos vai caindo. A de Dentes Longos vai subindo. Quem tem dentes longos consegue roer os arbustos duros e deixa mais filhotes. Desta vez a população não some.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 5.0,
+     "em": 2
+    },
+    {
+     "a": "esperar",
+     "s": 6
+    }
+   ]
+  },
+  {
+   "fala": "Sem esperar muito, eu marco também Comida Limitada e clico no botão de menos, para afastar a escala. Olha a linha Total: ela sobe a cada geração e logo é puxada de volta para baixo. Falta comida para tanto coelho.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 969,
+     "y": 376,
+     "em": 1.5
+    },
+    {
+     "a": "clicar",
+     "x": 318,
+     "y": 403,
+     "em": 4.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 5,
+     "em": 7
+    },
+    {
+     "a": "esperar",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "fala": "Para terminar, eu troco o gráfico para Proporções. Aqui cada barra mostra a porcentagem de Dentes Curtos e de Dentes Longos, no Início da Geração e Agora. Anota a de Dentes Longos. Depois desmarque Comida Escassa, espere duas gerações e compare: qual das duas comidas seleciona e qual só limita?",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 968,
+     "y": 484,
+     "em": 2.5
+    },
+    {
+     "a": "apontar",
+     "x": 690,
+     "y": 500,
+     "s": 3,
+     "em": 6
+    }
+   ]
+  },
+  {
+   "fala": "Agora é com você: repita esses testes e faça os dois últimos passos, com as mutações de Pelo e de Orelhas e com os Lobos. Registre o que observar.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 3
+    }
+   ]
+  }
+ ]
+}

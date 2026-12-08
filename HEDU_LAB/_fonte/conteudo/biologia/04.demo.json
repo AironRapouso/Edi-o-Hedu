@@ -1,1 +1,221 @@
-{"tela": 1, "cenas": [{"fala": "Este é o simulador.", "acoes": []}]}
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Seleção Natural, na tela Intro. Tem um coelho branco sozinho num chão de terra. Antes de começar, eu confiro o preparo: o botão do sol selecionado, o gráfico População com a linha Total marcada, e Lobos e Comida Limitada desmarcados. Tudo certo. Então eu clico em Formar Casal.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 834,
+     "y": 55,
+     "s": 1.5,
+     "em": 8.5
+    },
+    {
+     "a": "apontar",
+     "x": 160,
+     "y": 379,
+     "s": 1.5,
+     "em": 11.5
+    },
+    {
+     "a": "apontar",
+     "x": 1010,
+     "y": 220,
+     "s": 1.8,
+     "em": 14.5
+    },
+    {
+     "a": "clicar",
+     "x": 520,
+     "y": 316,
+     "em": 18.5
+    }
+   ]
+  },
+  {
+   "fala": "Repara no relógio redondo, no alto da paisagem. Cada volta completa é uma geração. Para não esperar tanto, eu seguro o botão de avançar rápido. Olha a linha Total: a cada geração ela dá um salto maior que o anterior. Quando nada atrapalha, a população cresce cada vez mais depressa.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 520,
+     "y": 48,
+     "s": 2.5,
+     "em": 0.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 3.0,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 600,
+     "y": 540,
+     "s": 2,
+     "em": 12.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora, a novidade. Em Adicionar Mutação, na linha Pelo, eu clico no botão da coluna Dominante. Na legenda do gráfico, marco Pelo Branco e Pelo Marrom. E espero a próxima geração nascer.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1053,
+     "y": 108,
+     "em": 3.5
+    },
+    {
+     "a": "clicar",
+     "x": 131,
+     "y": 408,
+     "em": 7
+    },
+    {
+     "a": "clicar",
+     "x": 131,
+     "y": 437,
+     "em": 8.2
+    }
+   ]
+  },
+  {
+   "fala": "Nasceram! Eu aperto a pausa para olhar com calma. Tem coelho marrom no meio dos brancos. Repara: nenhum coelho que já era branco virou marrom. A novidade apareceu só em filhotes. E como as linhas saíram pelo alto do gráfico, eu clico no botão de menos.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 982,
+     "y": 625,
+     "em": 0.8
+    },
+    {
+     "a": "apontar",
+     "x": 520,
+     "y": 230,
+     "s": 2.5,
+     "em": 4
+    },
+    {
+     "a": "clicar",
+     "x": 318,
+     "y": 403,
+     "em": 15
+    }
+   ]
+  },
+  {
+   "fala": "Agora entra o predador. Em Fatores Ambientais, eu marco Lobos. Troco o gráfico para Proporções e solto a pausa. Olha os lobos cruzando a paisagem. Compara as barras Início da Geração e Agora: depois da caçada, que cor perdeu mais coelhos?",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 969,
+     "y": 203,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 968,
+     "y": 484,
+     "em": 4.5
+    },
+    {
+     "a": "clicar",
+     "x": 982,
+     "y": 625,
+     "em": 7
+    },
+    {
+     "a": "esperar",
+     "s": 10
+    }
+   ]
+  },
+  {
+   "fala": "Deixo passar mais três gerações com os lobos, segurando o avançar rápido. Agora, com as setinhas ao lado da palavra Geração, eu volto e comparo o início de cada geração. A fatia marrom cresce de geração em geração. E nenhum coelho mudou de cor durante a vida: os brancos é que foram mais caçados.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 6.5,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 535,
+     "y": 615,
+     "em": 10.5
+    },
+    {
+     "a": "clicar",
+     "x": 535,
+     "y": 615,
+     "em": 12
+    },
+    {
+     "a": "clicar",
+     "x": 535,
+     "y": 615,
+     "em": 13.5
+    },
+    {
+     "a": "clicar",
+     "x": 683,
+     "y": 615,
+     "em": 16
+    },
+    {
+     "a": "clicar",
+     "x": 683,
+     "y": 615,
+     "em": 17.5
+    },
+    {
+     "a": "clicar",
+     "x": 683,
+     "y": 615,
+     "em": 19
+    }
+   ]
+  },
+  {
+   "fala": "Último teste. Eu clico no botão do floco de neve, no alto da paisagem, mantendo Lobos marcado. E agora, qual cor se destaca contra o fundo? Deixe passar pelo menos três gerações e veja o que acontece com as proporções.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 892,
+     "y": 55,
+     "em": 1.5
+    },
+    {
+     "a": "esperar",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "fala": "Agora é com você: repita os testes, faça também o último passo, sem lobos e com Comida Limitada, e registre o que observar.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "tela": 4,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Transporte Celular, na tela Parque. No meio fica um pedaço de membrana. Em cima é o lado de fora da célula, embaixo é o lado de dentro. Aqui embaixo, o painel Concentrações de Solutos já está aberto, e a opção Realçar Travessia está marcada. A velocidade fica em Normal.",
+      "acoes": [
+        {"a": "esperar", "s": 4.5},
+        {"a": "apontar", "x": 640, "y": 222, "s": 2},
+        {"a": "apontar", "x": 640, "y": 110, "s": 1.5},
+        {"a": "apontar", "x": 640, "y": 340, "s": 1.5},
+        {"a": "apontar", "x": 230, "y": 524, "s": 2.5},
+        {"a": "apontar", "x": 789, "y": 458, "s": 2},
+        {"a": "apontar", "x": 641, "y": 457, "s": 1.5}
+      ]
+    },
+    {
+      "fala": "Primeiro teste. Na lista Solutos, o oxigênio já está selecionado. No painel Extracelular, eu clico na seta dupla da direita e coloco muitas moléculas do lado de fora. Olha só. A membrana não tem nenhuma proteína, e mesmo assim o oxigênio atravessa direto. Repara nas barras de oxigênio: a de dentro começa a crescer.",
+      "acoes": [
+        {"a": "esperar", "s": 2},
+        {"a": "apontar", "x": 136, "y": 68, "s": 1.5},
+        {"a": "clicar", "x": 284, "y": 61, "em": 6.5},
+        {"a": "esperar", "s": 8},
+        {"a": "apontar", "x": 226, "y": 595, "s": 3},
+        {"a": "esperar", "s": 3}
+      ]
+    },
+    {
+      "fala": "Segundo teste. Na lista Solutos, eu escolho o sódio. De novo no Extracelular, seta dupla da direita. Agora olha o que acontece quando os íons encostam na membrana. Eles batem e voltam. Compara as duas barras de sódio: tem muito do lado de fora, e do lado de dentro, nada.",
+      "acoes": [
+        {"a": "esperar", "s": 1.5},
+        {"a": "clicar", "x": 136, "y": 201},
+        {"a": "clicar", "x": 284, "y": 61, "em": 5},
+        {"a": "esperar", "s": 8},
+        {"a": "apontar", "x": 512, "y": 595, "s": 3},
+        {"a": "esperar", "s": 2}
+      ]
+    },
+    {
+      "fala": "Então eu vou dar um caminho para o sódio. No painel da direita, em Canais de Repouso, eu pego o canal de sódio, arrasto até a membrana e solto. Pronto. Agora os íons passam por dentro do canal. Acompanha as duas barras de sódio: a de dentro começa a subir.",
+      "acoes": [
+        {"a": "esperar", "s": 2.5},
+        {"a": "apontar", "x": 1030, "y": 67, "s": 1.5},
+        {"a": "arrastar", "de": [1030, 67], "para": [640, 222], "s": 1.8},
+        {"a": "esperar", "s": 10},
+        {"a": "apontar", "x": 512, "y": 595, "s": 3},
+        {"a": "esperar", "s": 3}
+      ]
+    },
+    {
+      "fala": "Agora o transporte ativo. Eu clico no botão laranja de reiniciar e limpo tudo. Escolho o sódio e adiciono muitos íons do lado de fora, com dois cliques na seta dupla, e do lado de dentro, com um clique. Depois escolho o potássio e adiciono muitos dos dois lados.",
+      "acoes": [
+        {"a": "esperar", "s": 1.5},
+        {"a": "clicar", "x": 1158, "y": 632},
+        {"a": "clicar", "x": 136, "y": 201, "em": 5.5},
+        {"a": "clicar", "x": 284, "y": 61, "em": 8.5},
+        {"a": "clicar", "x": 284, "y": 61},
+        {"a": "clicar", "x": 284, "y": 413, "em": 12.5},
+        {"a": "clicar", "x": 136, "y": 268, "em": 15},
+        {"a": "clicar", "x": 284, "y": 61},
+        {"a": "clicar", "x": 284, "y": 413}
+      ]
+    },
+    {
+      "fala": "Em Transportadores Ativos, eu pego a Bomba de sódio e potássio e arrasto até a membrana. Olha a bomba. Os íons sódio se encaixam nela pelo lado de dentro. Mas ela fica parada, esperando. Sem energia, a bomba não leva ninguém para o outro lado.",
+      "acoes": [
+        {"a": "esperar", "s": 1},
+        {"a": "arrastar", "de": [1002, 528], "para": [640, 222], "s": 1.8},
+        {"a": "esperar", "s": 5},
+        {"a": "apontar", "x": 640, "y": 240, "s": 3},
+        {"a": "esperar", "s": 5}
+      ]
+    },
+    {
+      "fala": "Falta o combustível. Na lista Solutos, eu escolho ATP e, no painel Intracelular, clico na seta dupla da direita. Agora sim. A bomba muda de forma a cada ciclo. O sódio sai da célula, o potássio entra. Fica de olho nas barras de sódio e de potássio enquanto ela trabalha.",
+      "acoes": [
+        {"a": "esperar", "s": 1.5},
+        {"a": "clicar", "x": 136, "y": 401},
+        {"a": "clicar", "x": 284, "y": 413},
+        {"a": "esperar", "s": 6},
+        {"a": "apontar", "x": 640, "y": 222, "s": 3},
+        {"a": "esperar", "s": 4},
+        {"a": "apontar", "x": 585, "y": 595, "s": 3},
+        {"a": "esperar", "s": 4}
+      ]
+    },
+    {
+      "fala": "Repara num detalhe: a barra de sódio do lado de fora já era a maior. Ela cresceu ou diminuiu? Essa resposta eu deixo para você. Agora é com você: repita os testes, coloque também o canal de sódio junto com a bomba e registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 512, "y": 580, "s": 3},
+        {"a": "esperar", "s": 8}
+      ]
+    }
+  ]
+}
