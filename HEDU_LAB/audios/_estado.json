@@ -325,219 +325,219 @@
 },
 "est-01/1-problematizacao": {
 "motor": "edge",
-"seg": 74.2,
+"seg": 70.9,
 "texto": "39f02d2b5700",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 58.9,
+"seg": 56.7,
 "texto": "0db764207978",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 53.7,
+"seg": 51.5,
 "texto": "0a2579f7ea40",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 56.0,
+"seg": 54.6,
 "texto": "931b77c5434a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/3-hipoteses": {
 "motor": "edge",
-"seg": 19.6,
+"seg": 19.5,
 "texto": "9598352c33a8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/4-experimentacao": {
 "motor": "edge",
-"seg": 22.1,
+"seg": 21.7,
 "texto": "92befad0228c",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/5-desafio": {
 "motor": "edge",
-"seg": 18.1,
+"seg": 17.9,
 "texto": "7627e1072acd",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/6-avaliacao": {
 "motor": "edge",
-"seg": 14.0,
+"seg": 13.8,
 "texto": "447734339538",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-01/7-sintese": {
 "motor": "edge",
-"seg": 41.6,
+"seg": 40.2,
 "texto": "bfe697931969",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/1-problematizacao": {
 "motor": "edge",
-"seg": 76.9,
+"seg": 72.9,
 "texto": "0d2c1df8810f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 52.9,
+"seg": 51.3,
 "texto": "56c553bf98a9",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 52.9,
+"seg": 52.2,
 "texto": "04eb6e73efc5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 57.8,
+"seg": 58.4,
 "texto": "ab1df19b319b",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/3-hipoteses": {
 "motor": "edge",
-"seg": 19.7,
+"seg": 19.6,
 "texto": "bda1883a1318",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/4-experimentacao": {
 "motor": "edge",
-"seg": 23.3,
+"seg": 23.1,
 "texto": "15a918cd78d8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/5-desafio": {
 "motor": "edge",
-"seg": 20.1,
+"seg": 20.5,
 "texto": "b055b52c5cca",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/6-avaliacao": {
 "motor": "edge",
-"seg": 13.8,
+"seg": 13.2,
 "texto": "f0526b05887e",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-02/7-sintese": {
 "motor": "edge",
-"seg": 40.1,
+"seg": 38.6,
 "texto": "91f413b0374c",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/1-problematizacao": {
 "motor": "edge",
-"seg": 75.7,
+"seg": 70.6,
 "texto": "1911aa67d0e4",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 59.9,
+"seg": 56.8,
 "texto": "47b6b942f4df",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 62.2,
+"seg": 60.0,
 "texto": "7ce846af064f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 61.8,
+"seg": 59.8,
 "texto": "440a0c17cc81",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/3-hipoteses": {
 "motor": "edge",
-"seg": 19.4,
+"seg": 19.7,
 "texto": "025288159bf4",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/4-experimentacao": {
 "motor": "edge",
-"seg": 22.2,
+"seg": 21.5,
 "texto": "061455e9837d",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/5-desafio": {
 "motor": "edge",
-"seg": 23.2,
+"seg": 23.5,
 "texto": "6b4260f38ec1",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/6-avaliacao": {
 "motor": "edge",
 "seg": 15.4,
 "texto": "609999712da7",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-03/7-sintese": {
 "motor": "edge",
-"seg": 45.9,
+"seg": 45.1,
 "texto": "ce8f08348c93",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/1-problematizacao": {
 "motor": "edge",
-"seg": 76.8,
+"seg": 74.2,
 "texto": "1b47b4bc14e6",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 61.4,
+"seg": 58.3,
 "texto": "8ca79f9f3e02",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 62.0,
+"seg": 59.3,
 "texto": "bf5a644d4589",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 62.8,
+"seg": 60.4,
 "texto": "6c95636e9cc8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/3-hipoteses": {
 "motor": "edge",
 "seg": 20.1,
 "texto": "85ef8b94bd10",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/4-experimentacao": {
 "motor": "edge",
-"seg": 20.1,
+"seg": 19.7,
 "texto": "95895bb19965",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/5-desafio": {
 "motor": "edge",
-"seg": 19.9,
+"seg": 20.1,
 "texto": "b092f2f0978f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/6-avaliacao": {
 "motor": "edge",
-"seg": 15.4,
+"seg": 15.1,
 "texto": "d5b5777ea77a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-04/7-sintese": {
 "motor": "edge",
-"seg": 46.4,
+"seg": 45.1,
 "texto": "6a3dd38b1a7a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-05/1-problematizacao": {
 "motor": "edge",
@@ -649,57 +649,57 @@
 },
 "fis-01/1-problematizacao": {
 "motor": "edge",
-"seg": 73.2,
+"seg": 68.7,
 "texto": "ada2e7055b9d",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 51.1,
+"seg": 47.4,
 "texto": "9009c12e811c",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 52.1,
+"seg": 49.2,
 "texto": "fc488af17dee",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 50.9,
+"seg": 49.3,
 "texto": "a6212ebd0f0f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/3-hipoteses": {
 "motor": "edge",
-"seg": 23.0,
+"seg": 22.1,
 "texto": "722f1a887b0e",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/4-experimentacao": {
 "motor": "edge",
-"seg": 24.9,
+"seg": 23.8,
 "texto": "124cebb8a850",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/5-desafio": {
 "motor": "edge",
-"seg": 20.5,
+"seg": 20.0,
 "texto": "ccc29dcf0a98",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/6-avaliacao": {
 "motor": "edge",
-"seg": 13.2,
+"seg": 12.8,
 "texto": "9c72554f20b5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-01/7-sintese": {
 "motor": "edge",
-"seg": 43.3,
+"seg": 41.4,
 "texto": "b10230326bf6",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-02/1-problematizacao": {
 "motor": "edge",
@@ -757,543 +757,543 @@
 },
 "fis-03/1-problematizacao": {
 "motor": "edge",
-"seg": 66.8,
+"seg": 65.1,
 "texto": "a745bc47602d",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 54.4,
+"seg": 52.9,
 "texto": "d84414c41015",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 56.7,
+"seg": 55.8,
 "texto": "560832947853",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 54.1,
+"seg": 52.0,
 "texto": "71c7288247f7",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/3-hipoteses": {
 "motor": "edge",
-"seg": 23.0,
+"seg": 22.8,
 "texto": "7ed942f8ecf9",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/4-experimentacao": {
 "motor": "edge",
-"seg": 23.7,
+"seg": 23.1,
 "texto": "6da4f195f523",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/5-desafio": {
 "motor": "edge",
-"seg": 18.1,
+"seg": 17.9,
 "texto": "5c744ccdc151",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/6-avaliacao": {
 "motor": "edge",
-"seg": 13.0,
+"seg": 12.9,
 "texto": "578f6316faf4",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-03/7-sintese": {
 "motor": "edge",
-"seg": 43.3,
+"seg": 43.1,
 "texto": "74f62fef4c3a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/1-problematizacao": {
 "motor": "edge",
-"seg": 67.1,
+"seg": 62.2,
 "texto": "ff1ded1dcb7a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 52.0,
+"seg": 51.5,
 "texto": "32748df17f77",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 55.1,
+"seg": 55.2,
 "texto": "65e2b155e9fd",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 51.2,
+"seg": 49.9,
 "texto": "01a3d0ca5123",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/3-hipoteses": {
 "motor": "edge",
 "seg": 22.4,
 "texto": "784056643b6e",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/4-experimentacao": {
 "motor": "edge",
-"seg": 24.1,
+"seg": 22.7,
 "texto": "ff594dd60443",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/5-desafio": {
 "motor": "edge",
-"seg": 18.4,
+"seg": 18.1,
 "texto": "095d6d78f10a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/6-avaliacao": {
 "motor": "edge",
 "seg": 12.7,
 "texto": "88aa2d1c4263",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-04/7-sintese": {
 "motor": "edge",
-"seg": 45.0,
+"seg": 41.7,
 "texto": "22bdebb87ea7",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/1-problematizacao": {
 "motor": "edge",
-"seg": 68.2,
+"seg": 66.1,
 "texto": "f9637172ed64",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 57.3,
+"seg": 56.3,
 "texto": "cafa459df4a3",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 51.6,
+"seg": 50.1,
 "texto": "0da09ae31d2e",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 57.0,
+"seg": 55.8,
 "texto": "3f58c169e3f5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/3-hipoteses": {
 "motor": "edge",
-"seg": 20.9,
+"seg": 21.1,
 "texto": "dd6007771eea",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/4-experimentacao": {
 "motor": "edge",
-"seg": 25.0,
+"seg": 24.2,
 "texto": "2cc3af93e430",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/5-desafio": {
 "motor": "edge",
-"seg": 21.1,
+"seg": 20.6,
 "texto": "59abcbc94766",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/6-avaliacao": {
 "motor": "edge",
-"seg": 12.7,
+"seg": 12.8,
 "texto": "6c000493f3a8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-05/7-sintese": {
 "motor": "edge",
-"seg": 47.1,
+"seg": 46.5,
 "texto": "e05a1eb3f778",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/1-problematizacao": {
 "motor": "edge",
-"seg": 65.7,
+"seg": 62.6,
 "texto": "a901386ea790",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 53.4,
+"seg": 52.2,
 "texto": "3d88bc7c9d81",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 54.5,
+"seg": 54.0,
 "texto": "aeaabaefb92b",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 55.5,
+"seg": 54.2,
 "texto": "2ee176194784",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/3-hipoteses": {
 "motor": "edge",
-"seg": 19.6,
+"seg": 19.3,
 "texto": "9cda45e2764a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/4-experimentacao": {
 "motor": "edge",
-"seg": 24.3,
+"seg": 23.7,
 "texto": "7d1509b08214",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/5-desafio": {
 "motor": "edge",
-"seg": 19.3,
+"seg": 19.6,
 "texto": "5478457de07b",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/6-avaliacao": {
 "motor": "edge",
-"seg": 13.3,
+"seg": 13.2,
 "texto": "cc683d5205f8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "fis-06/7-sintese": {
 "motor": "edge",
-"seg": 44.9,
+"seg": 43.0,
 "texto": "d274d15c3b6a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/1-problematizacao": {
 "motor": "edge",
-"seg": 64.4,
+"seg": 62.0,
 "texto": "6ff9b71548b2",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 52.9,
+"seg": 50.4,
 "texto": "963d63f5e106",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 49.5,
+"seg": 48.7,
 "texto": "c37bdb732d20",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 50.4,
+"seg": 48.9,
 "texto": "ffaa9d5c0dc6",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/3-hipoteses": {
 "motor": "edge",
-"seg": 21.0,
+"seg": 20.5,
 "texto": "a45a0a06b25d",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/4-experimentacao": {
 "motor": "edge",
-"seg": 21.4,
+"seg": 21.3,
 "texto": "ce86b10a2ef6",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/5-desafio": {
 "motor": "edge",
-"seg": 23.0,
+"seg": 22.5,
 "texto": "e3595c55a15a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/6-avaliacao": {
 "motor": "edge",
-"seg": 13.7,
+"seg": 13.6,
 "texto": "fe5f83da975f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-01/7-sintese": {
 "motor": "edge",
-"seg": 40.8,
+"seg": 40.4,
 "texto": "aef1af50bdb3",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/1-problematizacao": {
 "motor": "edge",
-"seg": 61.9,
+"seg": 60.7,
 "texto": "81618b8ebe27",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 55.8,
+"seg": 54.4,
 "texto": "904cba593e0f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 50.9,
+"seg": 49.8,
 "texto": "aa48ee36d41e",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 52.1,
+"seg": 51.1,
 "texto": "48bf137d5ec4",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/3-hipoteses": {
 "motor": "edge",
-"seg": 22.3,
+"seg": 21.8,
 "texto": "fa371b3055f5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/4-experimentacao": {
 "motor": "edge",
 "seg": 24.8,
 "texto": "95bc7b57c9e9",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/5-desafio": {
 "motor": "edge",
-"seg": 18.8,
+"seg": 19.0,
 "texto": "05205d70dcaf",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/6-avaliacao": {
 "motor": "edge",
-"seg": 14.5,
+"seg": 14.3,
 "texto": "a25e0604cf51",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-02/7-sintese": {
 "motor": "edge",
-"seg": 36.9,
+"seg": 37.5,
 "texto": "1135db499277",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/1-problematizacao": {
 "motor": "edge",
-"seg": 67.9,
+"seg": 66.1,
 "texto": "8001fb63cb81",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 58.5,
+"seg": 56.8,
 "texto": "dfefb0d2b629",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 54.4,
+"seg": 52.2,
 "texto": "64e848fe2e29",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 52.4,
+"seg": 51.2,
 "texto": "0c4e28c12fcd",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/3-hipoteses": {
 "motor": "edge",
-"seg": 20.8,
+"seg": 20.3,
 "texto": "1e0a5234efdb",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/4-experimentacao": {
 "motor": "edge",
 "seg": 23.7,
 "texto": "39d4f1ad2ad2",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/5-desafio": {
 "motor": "edge",
-"seg": 19.0,
+"seg": 18.3,
 "texto": "e0b547d46aee",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/6-avaliacao": {
 "motor": "edge",
-"seg": 14.0,
+"seg": 13.9,
 "texto": "b2b75f546336",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-03/7-sintese": {
 "motor": "edge",
-"seg": 41.6,
+"seg": 41.2,
 "texto": "3da451500cd3",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/1-problematizacao": {
 "motor": "edge",
-"seg": 69.1,
+"seg": 66.0,
 "texto": "90e27d2c6bd6",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 52.6,
+"seg": 49.7,
 "texto": "052eb44ea8a1",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 50.9,
+"seg": 49.8,
 "texto": "3f892d6a5aff",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 54.9,
+"seg": 53.5,
 "texto": "3eab2b23e20c",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/3-hipoteses": {
 "motor": "edge",
-"seg": 24.4,
+"seg": 24.0,
 "texto": "f89ddc12409f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/4-experimentacao": {
 "motor": "edge",
-"seg": 26.9,
+"seg": 26.1,
 "texto": "3daea80ffa89",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/5-desafio": {
 "motor": "edge",
-"seg": 19.0,
+"seg": 18.8,
 "texto": "abbdfc5041e5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/6-avaliacao": {
 "motor": "edge",
-"seg": 14.9,
+"seg": 14.7,
 "texto": "13e41e5436ef",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-04/7-sintese": {
 "motor": "edge",
-"seg": 41.9,
+"seg": 41.8,
 "texto": "4189d9cd4b11",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/1-problematizacao": {
 "motor": "edge",
-"seg": 66.5,
+"seg": 64.6,
 "texto": "72fc202720c5",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 49.4,
+"seg": 50.4,
 "texto": "1501fb1e7d84",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 52.3,
+"seg": 52.8,
 "texto": "63f289a0e9d4",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 56.1,
+"seg": 55.1,
 "texto": "68440b7b6b91",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/3-hipoteses": {
 "motor": "edge",
-"seg": 21.0,
+"seg": 20.5,
 "texto": "963f72717136",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/4-experimentacao": {
 "motor": "edge",
-"seg": 26.7,
+"seg": 25.8,
 "texto": "94a9944710aa",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/5-desafio": {
 "motor": "edge",
-"seg": 20.6,
+"seg": 20.4,
 "texto": "f9c4009d5612",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/6-avaliacao": {
 "motor": "edge",
 "seg": 14.1,
 "texto": "41a7a7826712",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-05/7-sintese": {
 "motor": "edge",
-"seg": 41.4,
+"seg": 41.5,
 "texto": "62195d6d1548",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/1-problematizacao": {
 "motor": "edge",
-"seg": 66.2,
+"seg": 64.0,
 "texto": "927fc1d275fc",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/2-fundamentacao-1": {
 "motor": "edge",
-"seg": 50.4,
+"seg": 50.1,
 "texto": "6e577342c371",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 53.0,
+"seg": 51.6,
 "texto": "c46e1e7a8670",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 49.7,
+"seg": 49.9,
 "texto": "faf0c7c5cf23",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/3-hipoteses": {
 "motor": "edge",
-"seg": 21.6,
+"seg": 21.9,
 "texto": "e08cceca0f7f",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/4-experimentacao": {
 "motor": "edge",
-"seg": 24.6,
+"seg": 24.2,
 "texto": "8918155ee0d3",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/5-desafio": {
 "motor": "edge",
 "seg": 19.9,
 "texto": "143de5d40ae8",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/6-avaliacao": {
 "motor": "edge",
-"seg": 14.9,
+"seg": 15.0,
 "texto": "8f157d5b30de",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "mat-06/7-sintese": {
 "motor": "edge",
-"seg": 40.7,
+"seg": 39.4,
 "texto": "88977a989953",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "qui-01/1-problematizacao": {
 "motor": "edge",
