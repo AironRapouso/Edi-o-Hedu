@@ -87,7 +87,7 @@
    ]
   },
   {
-   "fala": "Eu arrasto o fator até a Região Reguladora e, depois, uma RNA Polimerase até o começo da Região Transcrita. Agora sim: ela percorre o gene inteiro e solta um fio, o mRNA. No mesmo instante, eu encosto nele um Ribossomo. Olha: o fio passa por dentro do ribossomo, e ao lado cresce uma figura colorida.",
+   "fala": "Eu arrasto o fator até a Região Reguladora e, depois, uma RNA Polimerase até o começo da Região Transcrita. Agora sim: ela percorre o gene e solta um fio, o mRNA. Na hora, eu encosto nele um Ribossomo, e ao lado cresce uma figura colorida. É a proteína, que eu levo até Sua Coleção de Proteínas.",
    "acoes": [
     {
      "a": "arrastar",
@@ -129,28 +129,40 @@
      "em": 11.05
     },
     {
+     "a": "arrastar",
+     "de": [
+      771,
+      277
+     ],
+     "para": [
+      980,
+      110
+     ],
+     "s": 1.6,
+     "em": 16.77
+    },
+    {
      "a": "esperar",
-     "s": 0.1,
-     "em": 18.4
+     "s": 1.5
     }
    ]
   },
   {
-   "fala": "Essa figura que se soltou é a proteína, o produto final do gene. Para guardar, é só arrastar até Sua Coleção de Proteínas, e o contador sobe. E repara que o mRNA não foi gasto. O Ribossomo pode ler o mesmo fio de novo. Quantas proteínas será que ele rende?",
+   "fala": "Olha o contador: agora você tem um dos três tipos de proteína. E repara que o mRNA não foi gasto, ele continua ali. O Ribossomo pode ler o mesmo fio de novo. Quantas proteínas será que ele rende? Esse teste fica para você.",
    "acoes": [
-    {
-     "a": "apontar",
-     "x": 1054,
-     "y": 124,
-     "s": 3,
-     "em": 5.5
-    },
     {
      "a": "apontar",
      "x": 1100,
      "y": 178,
+     "s": 3,
+     "em": 0.8
+    },
+    {
+     "a": "apontar",
+     "x": 980,
+     "y": 110,
      "s": 2.5,
-     "em": 9.5
+     "em": 5
     }
    ]
   },

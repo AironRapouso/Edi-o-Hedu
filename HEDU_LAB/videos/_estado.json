@@ -43,5 +43,10 @@
 "motor": "edge",
 "roteiro": "ac2fed63f5af",
 "seg": 142
+},
+"ter-04": {
+"motor": "edge",
+"roteiro": "7fe5d7e6b04a",
+"seg": 183
 }
 }

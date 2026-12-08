@@ -158,12 +158,12 @@
           "registre": "No início, qual seta era maior? O que aconteceu com a diferença entre as setas conforme os dois lados ficaram parecidos?"
         },
         {
-          "faca": "Clique em Reiniciar Divisor e volte para 50 azuis e 50 vermelhas. Faça dois testes, zerando o Cronômetro antes de cada um: primeiro com Temperatura Inicial (K) em 100 para as duas cores, depois em 500.",
+          "faca": "Clique em Reiniciar Divisor e volte para 50 azuis e 50 vermelhas. Faça dois testes, zerando o Cronômetro e dando início a ele de novo antes de cada um: primeiro com Temperatura Inicial (K) em 100 para as duas cores, depois em 500.",
           "observe": "Em cada teste, veja no Cronômetro quanto tempo os dois marcadores do Centro de Massa levam para chegar perto do meio da caixa.",
           "registre": "Em qual temperatura a mistura foi mais rápida? Qual foi o tempo, em picossegundos, em cada teste?"
         },
         {
-          "faca": "Clique em Reiniciar Divisor. Volte a Temperatura Inicial (K) para 300 nas duas cores. Em Massa (u), coloque 4 para as azuis e 32 para as vermelhas. Zere o Cronômetro e clique em Remover Divisor.",
+          "faca": "Clique em Reiniciar Divisor. Volte a Temperatura Inicial (K) para 300 nas duas cores. Em Massa (u), coloque 4 para as azuis e 32 para as vermelhas. Zere o Cronômetro, dê início a ele de novo e clique em Remover Divisor.",
           "observe": "Compare a rapidez das partículas azuis e das vermelhas e veja qual marcador do Centro de Massa chega primeiro perto do meio.",
           "registre": "Qual cor se espalhou primeiro? Como a massa da partícula influencia a rapidez da difusão?"
         }
