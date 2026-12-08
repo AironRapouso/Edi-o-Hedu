@@ -541,9 +541,9 @@
 },
 "est-05/1-problematizacao": {
 "motor": "edge",
-"seg": 80.2,
+"seg": 76.5,
 "texto": "c57eaffd8d90",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "est-05/2-fundamentacao-1": {
 "motor": "edge",
