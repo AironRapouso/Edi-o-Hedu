@@ -1,13 +1,13 @@
 {
-"est-03": {
+"est-01": {
 "motor": "edge",
-"roteiro": "f6529bd8e6dc",
-"seg": 184
+"roteiro": "deebc22a5b02",
+"seg": 148
 },
-"est-04": {
+"est-02": {
 "motor": "edge",
-"roteiro": "da502af77aba",
-"seg": 165
+"roteiro": "ac606b2c959f",
+"seg": 149
 },
 "fis-01": {
 "motor": "edge",
@@ -19,29 +19,29 @@
 "roteiro": "6d497f5b7987",
 "seg": 115
 },
-"mat-02": {
+"qui-02": {
 "motor": "edge",
-"roteiro": "18413b2453a9",
-"seg": 151
+"roteiro": "97306a868819",
+"seg": 159
 },
-"mat-03": {
+"qui-03": {
 "motor": "edge",
-"roteiro": "56bc0000a1e7",
-"seg": 144
-},
-"mat-05": {
-"motor": "edge",
-"roteiro": "d5d92a0bf783",
+"roteiro": "133171928f7c",
 "seg": 152
 },
-"mat-06": {
+"qui-04": {
 "motor": "edge",
-"roteiro": "19877120ca7b",
-"seg": 164
+"roteiro": "e303adeba758",
+"seg": 160
 },
-"ter-03": {
+"qui-05": {
 "motor": "edge",
-"roteiro": "7db5d6b5badc",
-"seg": 185
+"roteiro": "db8b5f382bc6",
+"seg": 161
+},
+"qui-06": {
+"motor": "edge",
+"roteiro": "ac2fed63f5af",
+"seg": 142
 }
 }
