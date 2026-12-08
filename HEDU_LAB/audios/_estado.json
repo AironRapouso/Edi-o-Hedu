@@ -607,8 +607,8 @@
 },
 "fis-05/2-fundamentacao-2": {
 "motor": "edge",
-"seg": 50.9,
-"texto": "8a0a58f5881d",
+"seg": 51.6,
+"texto": "0da09ae31d2e",
 "voz": "pt-BR-AntonioNeural"
 },
 "fis-05/2-fundamentacao-3": {
@@ -775,8 +775,8 @@
 },
 "mat-02/2-fundamentacao-3": {
 "motor": "edge",
-"seg": 51.1,
-"texto": "cb24e8efcc69",
+"seg": 52.1,
+"texto": "48bf137d5ec4",
 "voz": "pt-BR-AntonioNeural"
 },
 "mat-02/3-hipoteses": {
