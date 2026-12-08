@@ -1,7 +1,7 @@
 # Gera a narração das aulas do HEDU LAB: um MP3 por trecho narrado (mono, 48 kbps, volume normalizado).
 #
 # Uso (a partir da pasta _fonte):
-#   python -X utf8 motor/narrar_aulas.py --motor edge                 voz provisória (pt-BR-AntonioNeural, Microsoft)
+#   python -X utf8 motor/narrar_aulas.py --motor edge                 voz escolhida pelo dono (pt-BR-ThalitaMultilingualNeural, Microsoft)
 #   python -X utf8 motor/narrar_aulas.py --motor gemini               voz definitiva (Zubenelgenubi, Google Gemini TTS)
 #   python -X utf8 motor/narrar_aulas.py --motor edge fis-02 qui      só algumas aulas (id da aula ou prefixo do laboratório)
 #
@@ -17,8 +17,8 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comum
 
-VOZ_EDGE = "pt-BR-AntonioNeural"
-RITMO_EDGE = "+8%"
+VOZ_EDGE = "pt-BR-ThalitaMultilingualNeural"
+RITMO_EDGE = "+0%"
 VOZ_GEMINI = "Zubenelgenubi"
 MODELO_GEMINI = "gemini-3.8-flash-tts"
 ESTILO_GEMINI = ("Young Brazilian male narrator speaking Brazilian Portuguese, casual and curious, like the host of a "
@@ -245,7 +245,7 @@ def main():
                 destino = os.path.join(pasta, nome + ".mp3")
                 reg = estado.get(chave, {})
                 if (not a.refazer and os.path.exists(destino) and reg.get("motor") == a.motor
-                        and reg.get("texto") == comum.marca(texto)):
+                        and reg.get("voz") == MOTORES[a.motor][1] and reg.get("texto") == comum.marca(texto)):
                     pulados += 1
                     continue
                 sintetizar(a.motor, texto, destino, ffmpeg)

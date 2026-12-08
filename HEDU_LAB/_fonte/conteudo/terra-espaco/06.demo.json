@@ -1,7 +1,7 @@
 {
   "cenas": [
     {
-      "fala": "Este é o simulador Efeito Estufa, agora na tela Modelo de Camada. É um planeta bem simplificado: um chão, a luz do Sol e camadas de atmosfera que eu mesmo coloco. Antes de ligar o Sol, o preparo. Eu marco Balanço Energético e Medidor de Fluxo. E confiro: Camadas Absorvedoras em zero, Intensidade Solar em Nosso Sol e a temperatura em graus Celsius.",
+      "fala": "Este é o simulador Efeito Estufa, agora na tela Modelo de Camada. É um planeta bem simplificado: um chão, a luz do Sol e camadas de atmosfera que eu mesma coloco. Antes de ligar o Sol, o preparo. Eu marco Balanço Energético e Medidor de Fluxo. E confiro: Camadas Absorvedoras em zero, Intensidade Solar em Nosso Sol e a temperatura em graus Celsius.",
       "acoes": [
         {
           "a": "clicar",

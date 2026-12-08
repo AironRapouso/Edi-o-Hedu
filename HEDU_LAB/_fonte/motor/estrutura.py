@@ -21,7 +21,7 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
              f'<tr><td>36 aulas da Fase 1 (conteúdo completo)</td><td>{est("ok" if n_prontas == total else "parte", f"{n_prontas} de {total} prontas")}</td><td>Escritas, validadas pelo conferidor automático e revisadas por um segundo revisor, aula por aula.</td></tr>'
              f'<tr><td>Site das aulas (abre do disco)</td><td>{est("ok", "pronto")}</td><td>Página inicial, uma página por aula e um material do professor por aula.</td></tr>'
              f'<tr><td>Narração de todas as etapas</td><td>{est("ok" if cont["audio"] == cont["trechos"] else "parte", str(cont["audio"]) + " de " + str(cont["trechos"]) + " trechos")}</td><td>'
-             + ("Gravada com a voz definitiva (Zubenelgenubi, Google)." if voz_def else "Gravada com a voz provisória Antonio (Microsoft). A voz definitiva depende da chave do Google.") + '</td></tr>'
+             + ("Gravada com a voz definitiva (Zubenelgenubi, Google)." if voz_def else "Gravada com a voz Thalita (Microsoft), escolhida pelo dono. A voz do Google é opcional e depende da chave.") + '</td></tr>'
              f'<tr><td>Vídeo de demonstração do simulador em cada aula</td><td>{est("ok" if cont["video"] == total else "parte", str(cont["video"]) + " de " + str(total) + " vídeos")}</td><td>Gravação real do simulador sendo operado, com narração. Não são slides.</td></tr>'
              f'<tr><td>Voz definitiva (a mesma do Short)</td><td>{est("ok", "gravada") if voz_def else est("dono", "depende do dono")}</td><td>Criar a chave gratuita do Google e rodar "GERAR VOZ DO GOOGLE.bat".</td></tr>'
              f'<tr><td>Licença comercial do PhET</td><td>{est("dono", "depende do dono")}</td><td>Obrigatória antes de vender ou incluir em produto pago. Ver a seção de licença.</td></tr>'
@@ -97,9 +97,9 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
     c.append('<h2>8. A voz da narração</h2>'
              '<p>O narrador do Short de referência foi comparado, pelo timbre, com as 30 vozes do Google AI Studio (Gemini TTS). A voz é a <b>Zubenelgenubi</b> (estilo "Casual"), primeira colocada com folga em dois conjuntos de amostras oficiais. '
              'O ritmo medido no Short é de 3,1 palavras por segundo, em tom casual e curioso, com perguntas ao ouvinte. As narrações das aulas foram escritas nesse tom.</p>'
-             f'<ul><li>{est("ok", "pronto")} Programa de narração com dois motores (<code>_fonte/motor/narrar_aulas.py</code>): Google (Zubenelgenubi) e Microsoft (pt-BR-AntonioNeural).</li>'
+             f'<ul><li>{est("ok", "pronto")} Programa de narração com dois motores (<code>_fonte/motor/narrar_aulas.py</code>): Google (Zubenelgenubi) e Microsoft (pt-BR-ThalitaMultilingualNeural).</li>'
              + (f'<li>{est("ok", "pronto")} Áudios e vídeos gravados com a voz definitiva.</li>' if voz_def else
-                f'<li>{est("ok", "pronto")} Áudios e vídeos desta entrega gravados com a voz provisória Antonio, já aprovada em outros projetos.</li>'
+                f'<li>{est("ok", "pronto")} Áudios e vídeos desta entrega gravados com a voz Thalita, escolhida pelo dono entre amostras.</li>'
                 f'<li>{est("dono", "depende do dono")} Voz definitiva: criar a chave gratuita em https://aistudio.google.com/apikey e dar dois cliques em "GERAR VOZ DO GOOGLE.bat". O programa regrava tudo, para ao bater no limite diário gratuito e continua no dia seguinte de onde parou.</li>')
              + f'<li>{est("nao", "não testado")} O motor do Google foi escrito conforme a documentação, mas nunca foi executado com uma chave real. Pode precisar de ajuste na primeira execução.</li></ul>')
 

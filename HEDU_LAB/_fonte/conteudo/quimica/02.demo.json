@@ -35,7 +35,7 @@
       ]
     },
     {
-      "fala": "Agora eu mesmo vou aquecer. Clico em Sólido de novo. Depois arrasto o controle do balde para cima, em direção a Aquecer, e seguro. O fogo acende e o termômetro vai subindo. Olha o bloco: as moléculas se agitam cada vez mais, até o arranjo se desmanchar. O sólido está derretendo.",
+      "fala": "Agora eu mesma vou aquecer. Clico em Sólido de novo. Depois arrasto o controle do balde para cima, em direção a Aquecer, e seguro. O fogo acende e o termômetro vai subindo. Olha o bloco: as moléculas se agitam cada vez mais, até o arranjo se desmanchar. O sólido está derretendo.",
       "acoes": [
         {"a": "clicar", "x": 1053, "y": 244, "em": 2.3},
         {"a": "arrastar", "de": [655, 596], "para": [655, 566], "s": 10.5, "via": [[655, 566], [655, 565], [655, 566], [655, 565]], "em": 5.3},

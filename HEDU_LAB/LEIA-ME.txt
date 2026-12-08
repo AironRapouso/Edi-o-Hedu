@@ -26,7 +26,7 @@ COMO O ALUNO USA
   "Imprimir ou salvar em PDF" gera o Registro de aprendizagem, que é a evidência para o professor.
 
 COMO TROCAR PARA A VOZ DO GOOGLE (a mesma do Short)
-  A narração entregue usa a voz provisória Antonio. Para a voz definitiva (Zubenelgenubi):
+  A narração entregue usa a voz Thalita (Microsoft), escolhida pelo dono. Para trocar pela voz do Google (Zubenelgenubi), opcional:
   1. Crie a chave gratuita em https://aistudio.google.com/apikey
   2. Dê dois cliques em "GERAR VOZ DO GOOGLE.bat" e cole a chave quando ele pedir.
   O programa regrava os áudios e os vídeos. Se o limite gratuito do dia acabar, ele avisa e para;
