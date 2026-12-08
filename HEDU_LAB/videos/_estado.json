@@ -1,4 +1,19 @@
 {
+"bio-01": {
+"motor": "edge",
+"roteiro": "8dfa32ff7d81",
+"seg": 171
+},
+"bio-04": {
+"motor": "edge",
+"roteiro": "fcc76ea04fe0",
+"seg": 150
+},
+"bio-05": {
+"motor": "edge",
+"roteiro": "112e496ca71a",
+"seg": 165
+},
 "est-01": {
 "motor": "edge",
 "roteiro": "deebc22a5b02",
@@ -48,5 +63,15 @@
 "motor": "edge",
 "roteiro": "7fe5d7e6b04a",
 "seg": 183
+},
+"ter-05": {
+"motor": "edge",
+"roteiro": "cb6fc4f59b9a",
+"seg": 161
+},
+"ter-06": {
+"motor": "edge",
+"roteiro": "b2a3f8bbab8f",
+"seg": 160
 }
 }
