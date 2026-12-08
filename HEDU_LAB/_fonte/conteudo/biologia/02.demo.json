@@ -147,8 +147,7 @@
      "x": 466,
      "y": 575,
      "s": 4,
-     "em": 18.5,
-     "foto": 1
+     "em": 18.5
     },
     {
      "a": "esperar",
@@ -167,8 +166,7 @@
      "a": "apontar",
      "x": 466,
      "y": 622,
-     "s": 4,
-     "foto": 1
+     "s": 4
     },
     {
      "a": "esperar",
@@ -248,8 +246,7 @@
      "a": "apontar",
      "x": 466,
      "y": 612,
-     "s": 4,
-     "foto": 1
+     "s": 4
     },
     {
      "a": "esperar",
@@ -259,8 +256,7 @@
      "a": "apontar",
      "x": 466,
      "y": 100,
-     "s": 3,
-     "foto": 1
+     "s": 3
     },
     {
      "a": "esperar",
@@ -378,28 +374,37 @@
     },
     {
      "a": "esperar",
-     "s": 0.8,
-     "foto": 1
+     "s": 0.8
     }
    ]
   },
   {
-   "fala": "Remover Divisor. Olha como as partículas estão lentas agora. Os marcadores do centro de massa demoram bem mais para se aproximar do meio. Fica de olho no Cronômetro, que marca o tempo em picossegundos.",
+   "fala": "Eu dou início ao Cronômetro e clico em Remover Divisor. Olha como as partículas estão lentas agora. Os marcadores do centro de massa demoram bem mais para se aproximar do meio. Fica de olho no Cronômetro, que marca o tempo em picossegundos.",
    "acoes": [
+    {
+     "a": "esperar",
+     "s": 0.8
+    },
+    {
+     "a": "clicar",
+     "x": 223,
+     "y": 104
+    },
     {
      "a": "clicar",
      "x": 1006,
-     "y": 384
+     "y": 384,
+     "em": 3
     },
     {
      "a": "esperar",
-     "s": 4
+     "s": 5
     },
     {
      "a": "apontar",
      "x": 466,
      "y": 575,
-     "s": 3
+     "s": 3.5
     },
     {
      "a": "apontar",
