@@ -216,7 +216,7 @@
    ]
   },
   {
-   "fala": "Eu marco de novo Concentrações e Gráfico de Potencial e clico em Limpar. Quando o botão voltar, estimule duas vezes seguidas e compare a altura dos picos. E, durante o impulso, use a pausa para ler as Concentrações, reparando nas casas depois da vírgula. Mudam muito, pouco ou quase nada?",
+   "fala": "Eu marco de novo Concentrações e Gráfico de Potencial e clico em Limpar. Depois estimule duas vezes, esperando o botão voltar entre uma e outra, e compare a altura dos picos. E, durante o impulso, use a pausa para ler as Concentrações, reparando nas casas depois da vírgula. Mudam muito, pouco ou quase nada?",
    "acoes": [
     {
      "a": "clicar",

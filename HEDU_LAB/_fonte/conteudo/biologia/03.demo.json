@@ -1,0 +1,198 @@
+{
+ "tela": 1,
+ "cenas": [
+  {
+   "fala": "Este é o simulador Fundamentos da Expressão Genética, na tela Expressão. A fita colorida no meio é o DNA, com o Gene 1 marcado. Ele tem duas partes: a Região Reguladora e a Região Transcrita. No alto, à esquerda, fica a caixa de ferramentas, com as peças. À direita, Sua Coleção de Proteínas, que começa vazia.",
+   "acoes": [
+    {
+     "a": "esperar",
+     "s": 4.5
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 424,
+     "s": 2.5
+    },
+    {
+     "a": "apontar",
+     "x": 456,
+     "y": 424,
+     "s": 2,
+     "em": 10
+    },
+    {
+     "a": "apontar",
+     "x": 670,
+     "y": 424,
+     "s": 2
+    },
+    {
+     "a": "apontar",
+     "x": 243,
+     "y": 150,
+     "s": 2.5,
+     "em": 15
+    },
+    {
+     "a": "apontar",
+     "x": 1054,
+     "y": 124,
+     "s": 2.5,
+     "em": 19
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro teste. Eu arrasto uma RNA Polimerase até o DNA, no começo da Região Transcrita, e solto. Só ela, mais nada. Olha: ela não percorre o gene. Ela se desprende do DNA e fica vagando por aí. Sozinha, ela não produz nada. Antes de continuar, eu clico no botão laranja de reiniciar, para limpar a tela.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      300,
+      117
+     ],
+     "para": [
+      500,
+      415
+     ],
+     "s": 1.6,
+     "em": 1.5
+    },
+    {
+     "a": "clicar",
+     "x": 1152,
+     "y": 627,
+     "em": 18.5
+    }
+   ]
+  },
+  {
+   "fala": "Segundo teste. Eu arrasto o Fator de Transcrição Positivo até a Região Reguladora. Depois, uma RNA Polimerase até o começo da Região Transcrita. Agora sim. Ela percorre o gene inteiro, e olha o fio que vai saindo dela, com a etiqueta mRNA.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      299,
+      69
+     ],
+     "para": [
+      455,
+      420
+     ],
+     "s": 1.6,
+     "em": 1.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      300,
+      117
+     ],
+     "para": [
+      500,
+      415
+     ],
+     "s": 1.6,
+     "em": 6.0
+    },
+    {
+     "a": "esperar",
+     "s": 0.1,
+     "em": 20.4
+    }
+   ]
+  },
+  {
+   "fala": "No fim do gene, a polimerase se soltou e deixou o mRNA para trás. Agora eu pego um Ribossomo e encosto nele. Olha: o fio passa por dentro, e ao lado cresce uma figura colorida. É a proteína, que eu arrasto até Sua Coleção de Proteínas.",
+   "acoes": [
+    {
+     "a": "arrastar",
+     "de": [
+      305,
+      170
+     ],
+     "para": [
+      757,
+      244
+     ],
+     "s": 1.6,
+     "em": 5.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      767,
+      193
+     ],
+     "para": [
+      980,
+      110
+     ],
+     "s": 1.6,
+     "em": 11.27
+    },
+    {
+     "a": "esperar",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "fala": "Olha o contador da coleção: agora você tem um dos três tipos de proteína. E repara que o mRNA não foi gasto, ele continua ali. O Ribossomo pode ler o mesmo fio de novo. Quantas proteínas será que ele rende? Esse teste fica para você.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 1100,
+     "y": 178,
+     "s": 3,
+     "em": 0.8
+    },
+    {
+     "a": "apontar",
+     "x": 980,
+     "y": 110,
+     "s": 2.5,
+     "em": 5
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu clico em Próximo Gene. A tela desliza até o Gene 2. Repara na caixa de ferramentas: as peças mudaram. E a Região Transcrita tem outro tamanho. Será que a proteína desse gene tem a mesma forma?",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1081,
+     "y": 537,
+     "em": 0.8
+    },
+    {
+     "a": "apontar",
+     "x": 243,
+     "y": 150,
+     "s": 3,
+     "em": 6
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 424,
+     "s": 3,
+     "em": 11
+    }
+   ]
+  },
+  {
+   "fala": "Agora é com você. Repita a montagem nos três genes e compare as proteínas. E não esqueça de testar o Destruidor mRNA: encoste ele no fio e veja o que acontece com a produção. Se uma peça escapar, sem problema: pegue outra na caixa e tente de novo. Registre tudo o que observar.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 297,
+     "y": 262,
+     "s": 3,
+     "em": 6
+    }
+   ]
+  }
+ ]
+}

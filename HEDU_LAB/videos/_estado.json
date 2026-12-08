@@ -1,4 +1,9 @@
 {
+"est-06": {
+"motor": "edge",
+"roteiro": "a6171485db5c",
+"seg": 153
+},
 "fis-01": {
 "motor": "edge",
 "roteiro": "310f2410ab64",
