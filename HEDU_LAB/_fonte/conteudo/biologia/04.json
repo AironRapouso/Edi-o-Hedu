@@ -152,7 +152,7 @@
           "registre": "Quantos coelhos havia nas gerações 1, 2 e 3? O que acontece com o total a cada geração quando nada atrapalha?"
         },
         {
-          "faca": "Em Adicionar Mutação, na linha Pelo, clique no botão da coluna Dominante. Na legenda do gráfico, marque Pelo Branco e Pelo Marrom. Espere a próxima geração nascer. Se as linhas saírem pelo alto do gráfico, clique no botão de menos ao lado dele.",
+          "faca": "Em Adicionar Mutação, na linha Pelo, clique no botão da coluna Dominante. Na legenda do gráfico, confira se Pelo Branco e Pelo Marrom ficaram marcados (o simulador costuma marcar sozinho; só clique se estiverem desmarcados). Espere a próxima geração nascer. Se as linhas saírem pelo alto do gráfico, clique no botão de menos ao lado dele.",
           "observe": "Procure os coelhos marrons na paisagem e veja as linhas Pelo Branco e Pelo Marrom no gráfico. Repare também nos coelhos brancos que já existiam.",
           "registre": "Algum coelho que já era branco virou marrom, ou a novidade apareceu só em filhotes? As duas cores estão aumentando?"
         },
@@ -162,7 +162,7 @@
           "registre": "Depois da passagem dos lobos, que cor perdeu mais coelhos? Anote as porcentagens das duas cores."
         },
         {
-          "faca": "Deixe passar mais três gerações com os lobos. Use as setinhas ao lado da palavra Geração, embaixo do gráfico Proporções, para rever as gerações anteriores.",
+          "faca": "Deixe passar mais três gerações com os lobos. Use as setinhas ao lado da palavra Geração, embaixo do gráfico Proporções, para rever as gerações anteriores. As setinhas pausam o simulador: clique no botão de iniciar para continuar.",
           "observe": "Compare a porcentagem de Pelo Marrom no início de cada geração.",
           "registre": "Como a proporção de marrons mudou de geração em geração? Algum coelho mudou de cor durante a vida?"
         },

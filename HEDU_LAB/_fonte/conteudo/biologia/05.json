@@ -152,7 +152,7 @@
           "registre": "O que aconteceu com a população em que todos tinham dentes curtos? Em quantas gerações?"
         },
         {
-          "faca": "Feche o aviso e clique em Reiniciar. Clique em Formar Casal e, em Adicionar Mutações, na linha Dentes, clique no botão da coluna Dominante. Na legenda do gráfico, marque Dentes Curtos e Dentes Longos. Quando o relógio marcar Geração 3, marque Comida Escassa.",
+          "faca": "Feche o aviso e clique em Reiniciar. Clique em Formar Casal e, em Adicionar Mutações, na linha Dentes, clique no botão da coluna Dominante. Na legenda do gráfico, confira se Dentes Curtos e Dentes Longos ficaram marcados (o simulador costuma marcar sozinho; só clique se estiverem desmarcados). Quando o relógio marcar Geração 3, marque Comida Escassa.",
           "observe": "Acompanhe, no gráfico População, as linhas Total, Dentes Curtos e Dentes Longos por pelo menos três gerações.",
           "registre": "Desta vez a população desapareceu? Que tipo de dente aumentou e que tipo diminuiu?"
         },
@@ -172,7 +172,7 @@
           "registre": "Qual característica mudou mais com a chegada dos lobos? Anote a porcentagem de Pelo Marrom antes dos lobos e quatro gerações depois."
         },
         {
-          "faca": "Ainda no gráfico Proporções, use as setinhas ao lado da palavra Geração para comparar as barras de Orelhas e de Pelo desde que as mutações apareceram.",
+          "faca": "Ainda no gráfico Proporções, use as setinhas ao lado da palavra Geração para comparar as barras de Orelhas e de Pelo desde que as mutações apareceram. As setinhas pausam o simulador: clique no botão de iniciar para continuar.",
           "observe": "Compare o tamanho da mudança em Orelhas Caídas com o tamanho da mudança em Pelo Marrom.",
           "registre": "A proporção de Orelhas Caídas mudou tanto quanto a de Pelo Marrom? Algum fator ambiental que você usou age sobre as orelhas?"
         }
