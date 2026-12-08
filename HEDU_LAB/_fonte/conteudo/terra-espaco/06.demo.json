@@ -38,13 +38,13 @@
       ]
     },
     {
-      "fala": "Agora sim: eu clico em Iniciar Luz Solar, de olho no painel Balanço Energético. No começo, só aparece a seta Chega, e a Resultante aponta para baixo: entra energia e ainda não sai nada.",
+      "fala": "Agora sim: eu clico em Iniciar Luz Solar, de olho no painel Balanço Energético. No começo, só aparece a seta Chega, e a Resultante aponta para baixo. O chão esquenta e solta fótons vermelhos, de infravermelho. Quando eles chegam lá em cima, olha: aparece a seta Sai.",
       "acoes": [
         {
           "a": "clicar",
           "x": 525,
           "y": 236,
-          "em": 0.8
+          "em": 0
         },
         {
           "a": "apontar",
@@ -52,25 +52,32 @@
           "y": 150,
           "s": 3,
           "em": 5.4
+        },
+        {
+          "a": "apontar",
+          "x": 209,
+          "y": 130,
+          "s": 2.5,
+          "em": 14.8
         }
       ]
     },
     {
-      "fala": "Agora eu espero. O chão esquenta e solta fótons vermelhos, de infravermelho. Quando eles chegam lá em cima, a seta Sai aparece e cresce, até ficar do tamanho da Chega. E a Resultante some. Entra e sai a mesma quantidade de energia: é o equilíbrio. O termômetro do chão parou de mudar, bem abaixo de zero. Anote esse valor.",
+      "fala": "Agora eu espero um pouco. A seta Sai cresceu até ficar do tamanho da Chega, e a Resultante sumiu. Entra e sai a mesma quantidade de energia: é o equilíbrio. O termômetro do chão parou de mudar, bem abaixo de zero. Anote esse valor.",
       "acoes": [
         {
           "a": "apontar",
           "x": 209,
           "y": 130,
           "s": 3,
-          "em": 4.6
+          "em": 1.9
         },
         {
           "a": "apontar",
           "x": 260,
           "y": 553,
           "s": 2.5,
-          "em": 17.3
+          "em": 11.5
         }
       ]
     },

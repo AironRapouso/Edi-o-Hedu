@@ -87,13 +87,13 @@
     },
     {
      "a": "clicar",
-     "x": 131,
+     "x": 225,
      "y": 524,
      "em": 13
     },
     {
      "a": "clicar",
-     "x": 131,
+     "x": 225,
      "y": 553,
      "em": 14.2
     },
@@ -141,7 +141,7 @@
    ]
   },
   {
-   "fala": "Sem esperar muito, eu marco também Comida Limitada e clico no botão de menos, para afastar a escala. Olha a linha Total: ela sobe a cada geração e logo é puxada de volta para baixo. Falta comida para tanto coelho.",
+   "fala": "Sem esperar muito, eu marco também Comida Limitada e clico no botão de menos, para afastar a escala. Olha a linha Total: ela sobe a cada geração e logo é puxada de volta para baixo. Falta comida para tanto coelho. Deixe rodar e veja em torno de que valor ela passa a oscilar.",
    "acoes": [
     {
      "a": "clicar",
@@ -156,6 +156,18 @@
      "em": 4.5
     },
     {
+     "a": "clicar",
+     "x": 318,
+     "y": 403,
+     "em": 5.5
+    },
+    {
+     "a": "clicar",
+     "x": 318,
+     "y": 403,
+     "em": 6.5
+    },
+    {
      "a": "arrastar",
      "de": [
       1032,
@@ -166,7 +178,7 @@
       625
      ],
      "s": 5,
-     "em": 7
+     "em": 8
     },
     {
      "a": "esperar",
@@ -175,25 +187,82 @@
    ]
   },
   {
-   "fala": "Para terminar, eu troco o gráfico para Proporções. Aqui cada barra mostra a porcentagem de Dentes Curtos e de Dentes Longos, no Início da Geração e Agora. Anota a de Dentes Longos. Depois desmarque Comida Escassa, espere duas gerações e compare: qual das duas comidas seleciona e qual só limita?",
+   "fala": "Agora eu troco o gráfico para Proporções. Cada barra mostra a porcentagem de Dentes Curtos e de Dentes Longos, no Início da Geração e Agora. Anota a de Dentes Longos. Depois eu desmarco Comida Escassa e deixo só Comida Limitada. Espere duas gerações e compare: qual das duas comidas seleciona e qual só limita?",
    "acoes": [
     {
      "a": "clicar",
      "x": 968,
      "y": 484,
-     "em": 2.5
+     "em": 1.5
     },
     {
      "a": "apontar",
-     "x": 690,
-     "y": 500,
-     "s": 3,
-     "em": 6
+     "x": 835,
+     "y": 467,
+     "s": 2,
+     "em": 5.5
+    },
+    {
+     "a": "apontar",
+     "x": 835,
+     "y": 552,
+     "s": 2,
+     "em": 8
+    },
+    {
+     "a": "clicar",
+     "x": 969,
+     "y": 340,
+     "em": 13
     }
    ]
   },
   {
-   "fala": "Agora é com você: repita esses testes e faça os dois últimos passos, com as mutações de Pelo e de Orelhas e com os Lobos. Registre o que observar.",
+   "fala": "Mais um ingrediente. Em Adicionar Mutações, eu clico em Dominante nas linhas Pelo e Orelhas e avanço até a próxima geração. Olha a paisagem: agora tem coelho marrom e coelho de orelhas caídas. E as barras de Pelo e de Orelhas ganharam uma segunda cor.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 1053,
+     "y": 108,
+     "em": 3
+    },
+    {
+     "a": "clicar",
+     "x": 1053,
+     "y": 159,
+     "em": 4.5
+    },
+    {
+     "a": "arrastar",
+     "de": [
+      1032,
+      625
+     ],
+     "para": [
+      1032,
+      625
+     ],
+     "s": 3,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 520,
+     "y": 220,
+     "s": 2,
+     "em": 12
+    },
+    {
+     "a": "apontar",
+     "x": 685,
+     "y": 467,
+     "s": 2,
+     "em": 15.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora é com você: repita os testes, deixe passar três gerações e marque Lobos, mantendo Comida Limitada. Qual característica muda mais? E as orelhas, mudam também? Registre o que observar.",
    "acoes": [
     {
      "a": "esperar",

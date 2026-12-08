@@ -76,13 +76,13 @@
     },
     {
      "a": "clicar",
-     "x": 131,
+     "x": 218,
      "y": 408,
      "em": 7
     },
     {
      "a": "clicar",
-     "x": 131,
+     "x": 218,
      "y": 437,
      "em": 8.2
     }
@@ -113,7 +113,7 @@
    ]
   },
   {
-   "fala": "Agora entra o predador. Em Fatores Ambientais, eu marco Lobos. Troco o gráfico para Proporções e solto a pausa. Olha os lobos cruzando a paisagem. Compara as barras Início da Geração e Agora: depois da caçada, que cor perdeu mais coelhos?",
+   "fala": "Agora entra o predador. Em Fatores Ambientais, eu marco Lobos. Troco o gráfico para Proporções e solto a pausa. A geração nova nasce e, quando o relógio entra na fatia cinza, os lobos cruzam a paisagem. Agora compara as barras Início da Geração e Agora: depois da caçada, que cor perdeu mais coelhos?",
    "acoes": [
     {
      "a": "clicar",
@@ -134,8 +134,18 @@
      "em": 7
     },
     {
-     "a": "esperar",
-     "s": 10
+     "a": "apontar",
+     "x": 520,
+     "y": 48,
+     "s": 2,
+     "em": 11
+    },
+    {
+     "a": "apontar",
+     "x": 690,
+     "y": 510,
+     "s": 3,
+     "em": 17
     }
    ]
   },
@@ -194,7 +204,7 @@
    ]
   },
   {
-   "fala": "Último teste. Eu clico no botão do floco de neve, no alto da paisagem, mantendo Lobos marcado. E agora, qual cor se destaca contra o fundo? Deixe passar pelo menos três gerações e veja o que acontece com as proporções.",
+   "fala": "Último teste. Eu clico no botão do floco de neve, no alto da paisagem, mantendo Lobos marcado, e solto a pausa. O chão ficou branco. E agora, qual cor se destaca contra o fundo? Deixe passar pelo menos três gerações e veja o que acontece com as proporções.",
    "acoes": [
     {
      "a": "clicar",
@@ -203,13 +213,19 @@
      "em": 1.5
     },
     {
+     "a": "clicar",
+     "x": 982,
+     "y": 625,
+     "em": 7
+    },
+    {
      "a": "esperar",
-     "s": 8
+     "s": 9
     }
    ]
   },
   {
-   "fala": "Agora é com você: repita os testes, faça também o último passo, sem lobos e com Comida Limitada, e registre o que observar.",
+   "fala": "Agora é com você: repita os testes, faça também o último passo, sem lobos e com Comida Limitada, e registre o que observar com as suas palavras.",
    "acoes": [
     {
      "a": "esperar",

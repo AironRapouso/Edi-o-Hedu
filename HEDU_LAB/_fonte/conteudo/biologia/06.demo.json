@@ -2,234 +2,255 @@
  "tela": 1,
  "cenas": [
   {
-   "fala": "a",
+   "fala": "Este é o simulador Neurônio, que tem uma tela só. O círculo azul é o interior do axônio de um neurônio, cortado ao meio. A faixa amarela em volta é a membrana, com os canais encaixados. Na Legenda, você aprende a reconhecer o íon sódio, o íon potássio e os canais. No painel Mostrar, eu marco Cargas e Concentrações. E aqui embaixo escolho a velocidade Devagar.",
    "acoes": [
     {
-     "a": "clicar",
-     "x": 943,
-     "y": 388
+     "a": "apontar",
+     "x": 530,
+     "y": 330,
+     "s": 2,
+     "em": 2.5
+    },
+    {
+     "a": "apontar",
+     "x": 770,
+     "y": 300,
+     "s": 2.5,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 1040,
+     "y": 150,
+     "s": 3,
+     "em": 11.5
     },
     {
      "a": "clicar",
      "x": 943,
-     "y": 418
+     "y": 388,
+     "em": 19
+    },
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 418,
+     "em": 20.3
     },
     {
      "a": "clicar",
      "x": 140,
-     "y": 631
+     "y": 631,
+     "em": 23
+    }
+   ]
+  },
+  {
+   "fala": "Antes de estimular, olha o neurônio em repouso. As Concentrações mostram quanto sódio e quanto potássio há fora e dentro da célula. Compara os números: de um lado para o outro, eles são bem diferentes. E repara nos sinais junto à membrana: de um lado ficam os de mais, do outro os de menos. Anota qual lado é qual.",
+   "acoes": [
+    {
+     "a": "apontar",
+     "x": 290,
+     "y": 100,
+     "s": 2.5,
+     "em": 4
+    },
+    {
+     "a": "apontar",
+     "x": 530,
+     "y": 198,
+     "s": 2.5,
+     "em": 7.5
+    },
+    {
+     "a": "apontar",
+     "x": 640,
+     "y": 110,
+     "s": 3,
+     "em": 13.5
+    }
+   ]
+  },
+  {
+   "fala": "Agora eu marco Gráfico de Potencial. Ele desenha o potencial da membrana ao longo do tempo. Eu clico em Estimular Neurônio e olha a linha. Ela começa reta, lá embaixo, num valor negativo: é o potencial de repouso. De repente dispara para cima, passa do zero, e logo cai de novo, até um pouco abaixo de onde começou.",
+   "acoes": [
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 448,
+     "em": 1
     },
     {
      "a": "clicar",
      "x": 852,
-     "y": 597
+     "y": 597,
+     "em": 6.5
+    },
+    {
+     "a": "apontar",
+     "x": 275,
+     "y": 455,
+     "s": 2.5,
+     "em": 10
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Enquanto a linha volta devagar ao repouso, leia o gráfico: o valor antes do estímulo, o ponto mais alto e, no eixo de baixo, quantos milissegundos durou o pico. E repara no botão Estimular Neurônio: ele ficou apagado. Enquanto o impulso está passando, não dá para estimular de novo.",
    "acoes": [
     {
-     "a": "esperar",
-     "s": 1
+     "a": "apontar",
+     "x": 318,
+     "y": 393,
+     "s": 2.5,
+     "em": 3.5
+    },
+    {
+     "a": "apontar",
+     "x": 330,
+     "y": 514,
+     "s": 2.5,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 852,
+     "y": 597,
+     "s": 3,
+     "em": 11
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Para ver a membrana inteira, eu desmarco Gráfico de Potencial e Concentrações. O botão voltou, então eu clico de novo em Estimular Neurônio. Primeiro, um sinal desce pelo axônio. Quando ele chega, os canais começam a abrir, e eu aperto a pausa.",
    "acoes": [
     {
-     "a": "esperar",
-     "s": 1
+     "a": "clicar",
+     "x": 943,
+     "y": 448,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 418,
+     "em": 4
+    },
+    {
+     "a": "clicar",
+     "x": 852,
+     "y": 597,
+     "em": 9
+    },
+    {
+     "a": "clicar",
+     "x": 546,
+     "y": 597,
+     "em": 16.6
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Compara com a Legenda: que canal abriu, e que íon está atravessando? Com o botão ao lado da pausa, eu avanço quadro a quadro, com calma. Depois solto a pausa e o resto acontece: logo em seguida, outro canal abre e outro íon atravessa, no sentido contrário. Qual é qual? Esse registro é seu.",
    "acoes": [
     {
+     "a": "apontar",
+     "x": 1040,
+     "y": 190,
+     "s": 2.5,
+     "em": 0.8
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 6.5
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 7.3
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 8.1
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 8.9
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 9.7
+    },
+    {
+     "a": "clicar",
+     "x": 613,
+     "y": 597,
+     "em": 10.5
+    },
+    {
+     "a": "clicar",
+     "x": 546,
+     "y": 597,
+     "em": 12.5
+    },
+    {
      "a": "esperar",
-     "s": 1
+     "s": 7
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Eu marco de novo Concentrações e Gráfico de Potencial e clico em Limpar. Quando o botão voltar, estimule duas vezes seguidas e compare a altura dos picos. E, durante o impulso, use a pausa para ler as Concentrações, reparando nas casas depois da vírgula. Mudam muito, pouco ou quase nada?",
    "acoes": [
     {
-     "a": "esperar",
-     "s": 1
+     "a": "clicar",
+     "x": 943,
+     "y": 418,
+     "em": 1
+    },
+    {
+     "a": "clicar",
+     "x": 943,
+     "y": 448,
+     "em": 2.5
+    },
+    {
+     "a": "clicar",
+     "x": 823,
+     "y": 323,
+     "em": 5
+    },
+    {
+     "a": "apontar",
+     "x": 852,
+     "y": 597,
+     "s": 2.5,
+     "em": 7
+    },
+    {
+     "a": "apontar",
+     "x": 410,
+     "y": 198,
+     "s": 3,
+     "em": 14
     }
    ]
   },
   {
-   "fala": "a",
+   "fala": "Agora é com você: repita os testes, observe também o que acontece com os sinais de Cargas durante o impulso e registre tudo com as suas palavras.",
    "acoes": [
     {
      "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 1
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
-    }
-   ]
-  },
-  {
-   "fala": "a",
-   "acoes": [
-    {
-     "a": "esperar",
-     "s": 8
+     "s": 3
     }
    ]
   }
