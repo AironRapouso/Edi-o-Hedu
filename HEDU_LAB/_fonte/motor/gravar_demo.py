@@ -250,7 +250,7 @@ def gravar(aula, lab, demo, motor, ensaio=None):
         filtros.append(f"[{i + 1}:a]adelay={int(t0 * 1000)}:all=1[a{i}]"); nomes.append(f"[a{i}]")
     filtros.append("".join(nomes) + f"amix=inputs={len(nomes)}:normalize=0:dropout_transition=0,apad[a]")
     r = subprocess.run([ffmpeg, "-hide_banner", "-loglevel", "error", "-y"] + ent + ["-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]",
-                        "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-pix_fmt", "yuv420p", "-g", "90",
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-maxrate", "600k", "-bufsize", "1500k", "-pix_fmt", "yuv420p", "-g", "90",
                         "-c:a", "aac", "-b:a", "64k", "-ac", "1", "-ar", "24000", "-shortest", "-movflags", "+faststart", final], capture_output=True)
     if r.returncode != 0:
         raise narrar_aulas.Erro("ffmpeg falhou ao montar o vídeo: " + r.stderr.decode("utf8", errors="replace")[-400:])
