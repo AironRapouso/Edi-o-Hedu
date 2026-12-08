@@ -165,7 +165,7 @@
           "registre": "O que aconteceu com a pressão quando o número de partículas dobrou? A temperatura mudou?"
         },
         {
-          "faca": "Volte a 50 partículas com a seta dupla para a esquerda (o termômetro pode sair um pouco de 300 K quando as partículas saem, é normal). Depois segure o controle do balde para cima, em Aquecer, até o termômetro marcar perto de 600 K.",
+          "faca": "Esvazie o recipiente clicando duas vezes na seta dupla para a esquerda e coloque 50 partículas de novo com a seta dupla para a direita: assim elas entram a 300 K. Depois segure o controle do balde para cima, em Aquecer, até o termômetro marcar perto de 600 K.",
           "observe": "A rapidez das partículas e o medidor Pressão enquanto a temperatura sobe.",
           "registre": "Quanto ficou a pressão com a temperatura dobrada? O que mudou no movimento das partículas?"
         },
