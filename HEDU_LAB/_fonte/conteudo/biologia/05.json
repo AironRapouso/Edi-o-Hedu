@@ -152,7 +152,7 @@
           "registre": "O que aconteceu com a população em que todos tinham dentes curtos? Em quantas gerações?"
         },
         {
-          "faca": "Feche o aviso e clique em Reiniciar. Clique em Formar Casal e, em Adicionar Mutações, na linha Dentes, clique no botão da coluna Dominante. Quando o relógio marcar Geração 3, marque Comida Escassa.",
+          "faca": "Feche o aviso e clique em Reiniciar. Clique em Formar Casal e, em Adicionar Mutações, na linha Dentes, clique no botão da coluna Dominante. Na legenda do gráfico, marque Dentes Curtos e Dentes Longos. Quando o relógio marcar Geração 3, marque Comida Escassa.",
           "observe": "Acompanhe, no gráfico População, as linhas Total, Dentes Curtos e Dentes Longos por pelo menos três gerações.",
           "registre": "Desta vez a população desapareceu? Que tipo de dente aumentou e que tipo diminuiu?"
         },
@@ -294,7 +294,7 @@
     "durante": [
       "No passo 1, deixe a rodada chegar ao aviso de que todos os coelhos morreram antes de comentar: o impacto da extinção é o ponto de partida da discussão.",
       "No passo 2, se a população crescer demais, o simulador encerra a rodada com o aviso de que os coelhos dominaram o mundo. Oriente a marcar Comida Limitada logo, como pede o passo 3.",
-      "No passo 6, explique que nenhum fator do simulador age sobre as orelhas. Se a proporção de Orelhas Caídas mudar, é por acaso ou porque a mutação estava nos mesmos coelhos que tinham a característica favorecida."
+      "No passo 6, explique que nenhum fator do simulador age sobre as orelhas. Se a proporção de Orelhas Caídas mudar, ou até cair a zero, é por acaso ou porque a mutação estava nos mesmos coelhos que tinham a característica favorecida."
     ],
     "erros_comuns": [
       {

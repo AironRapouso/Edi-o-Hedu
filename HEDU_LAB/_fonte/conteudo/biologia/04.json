@@ -152,7 +152,7 @@
           "registre": "Quantos coelhos havia nas gerações 1, 2 e 3? O que acontece com o total a cada geração quando nada atrapalha?"
         },
         {
-          "faca": "Em Adicionar Mutação, na linha Pelo, clique no botão da coluna Dominante. Espere a próxima geração nascer.",
+          "faca": "Em Adicionar Mutação, na linha Pelo, clique no botão da coluna Dominante. Na legenda do gráfico, marque Pelo Branco e Pelo Marrom. Espere a próxima geração nascer. Se as linhas saírem pelo alto do gráfico, clique no botão de menos ao lado dele.",
           "observe": "Procure os coelhos marrons na paisagem e veja as linhas Pelo Branco e Pelo Marrom no gráfico. Repare também nos coelhos brancos que já existiam.",
           "registre": "Algum coelho que já era branco virou marrom, ou a novidade apareceu só em filhotes? As duas cores estão aumentando?"
         },
@@ -172,7 +172,7 @@
           "registre": "Que cor passou a levar vantagem? O que aconteceu com a proporção de brancos e de marrons?"
         },
         {
-          "faca": "Desmarque Lobos e marque Comida Limitada. Deixe passar mais três gerações.",
+          "faca": "Desmarque Lobos e marque Comida Limitada, que serve aqui só para a população não crescer sem controle. Deixe passar mais três gerações.",
           "observe": "Acompanhe as porcentagens de Pelo Branco e Pelo Marrom, agora sem predador.",
           "registre": "Sem os lobos, a proporção entre as cores continuou mudando depressa? O que isso mostra sobre o papel dos lobos?"
         }
@@ -198,10 +198,10 @@
       "tarefas": [
         "Calcule a porcentagem de mosquitos resistentes antes e logo depois da aplicação.",
         "Explique por que é errado dizer que os mosquitos se acostumaram com o inseticida.",
-        "Proponha e justifique uma medida de combate ao mosquito que não dependa de inseticida."
+        "Proponha e justifique uma medida de combate ao mosquito que não dependa de inseticida. Depois cite outra alteração do ambiente causada pelas pessoas que pode mudar populações e afetar a biodiversidade."
       ],
       "dica": "No simulador, o que aconteceu com a proporção de coelhos marrons quando os lobos comeram mais os brancos? Faça a mesma conta com os mosquitos.",
-      "resposta_esperada": "Antes: 10 resistentes em 1.000 mosquitos, ou 1%. A aplicação mata 90% dos 990 sensíveis, isto é, 891; sobram 99 sensíveis e os 10 resistentes, total de 109. Os resistentes passam a ser 10 / 109, cerca de 9%. Nenhum mosquito se acostumou: a mutação de resistência já existia ao acaso em poucos indivíduos, e o inseticida apenas eliminou a maioria sensível. Os resistentes sobreviveram, se reproduziram e passaram a característica aos descendentes; repetindo isso por várias gerações, a população fica quase toda resistente. Medidas sem inseticida, como eliminar a água parada onde as larvas se desenvolvem, tampar caixas de água e usar telas, reduzem a população inteira, sensíveis e resistentes, sem favorecer nenhum dos dois grupos."
+      "resposta_esperada": "Antes: 10 resistentes em 1.000 mosquitos, ou 1%. A aplicação mata 90% dos 990 sensíveis, isto é, 891; sobram 99 sensíveis e os 10 resistentes, total de 109. Os resistentes passam a ser 10 / 109, cerca de 9%. Nenhum mosquito se acostumou: a mutação de resistência já existia ao acaso em poucos indivíduos, e o inseticida apenas eliminou a maioria sensível. Os resistentes sobreviveram, se reproduziram e passaram a característica aos descendentes; repetindo isso por várias gerações, a população fica quase toda resistente. Medidas sem inseticida, como eliminar a água parada onde as larvas se desenvolvem, tampar caixas de água e usar telas, reduzem a população inteira, sensíveis e resistentes, sem favorecer nenhum dos dois grupos. Outras alterações feitas pelas pessoas agem do mesmo jeito: desmatamento, poluição, aquecimento do clima e uso exagerado de antibióticos mudam o ambiente e, com ele, quem sobrevive. As populações mudam, e as que não têm indivíduos com a característica favorável podem desaparecer, o que reduz a biodiversidade."
     },
     "avaliacao": {
       "narracao": "Vamos conferir o que ficou. São cinco questões rápidas sobre evolução e seleção natural. Responda com calma e leia o comentário de cada uma, inclusive das que você acertar. O comentário mostra o raciocínio completo.",

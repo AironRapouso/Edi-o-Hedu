@@ -1,0 +1,171 @@
+{
+  "cenas": [
+    {
+      "fala": "Este é o simulador Efeito Estufa, na tela Fótons. Eu clico em Iniciar Luz Solar. Os pontos amarelos que descem são a luz do Sol. Os vermelhos, que saem do chão, são o infravermelho, o calor que a superfície manda de volta. A caixa Termômetro na Superfície já vem marcada: é nele que a gente acompanha a temperatura.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 525,
+          "y": 236,
+          "em": 4.0
+        },
+        {
+          "a": "apontar",
+          "x": 1074,
+          "y": 86,
+          "s": 2,
+          "em": 9.6
+        },
+        {
+          "a": "apontar",
+          "x": 125,
+          "y": 604,
+          "s": 1.5,
+          "em": 16.2
+        },
+        {
+          "a": "apontar",
+          "x": 172,
+          "y": 440,
+          "s": 2
+        }
+      ]
+    },
+    {
+      "fala": "Primeiro teste. Eu arrasto o controle Concentração de Gás de Efeito Estufa até Nula. Agora segue um fóton vermelho com os olhos: ele sai do chão e sobe direto, até escapar pelo topo da tela. Nada segura esse calor. E o termômetro vai caindo. Na sua vez, espere mais ou menos um minuto, até ele parar, e anote a temperatura.",
+      "acoes": [
+        {
+          "a": "arrastar",
+          "de": [
+            1065,
+            248
+          ],
+          "para": [
+            1065,
+            329
+          ],
+          "s": 1.5,
+          "em": 0.8
+        },
+        {
+          "a": "apontar",
+          "x": 172,
+          "y": 440,
+          "s": 2.5,
+          "em": 15.5
+        }
+      ]
+    },
+    {
+      "fala": "Agora o contrário: eu levo o controle até Alta. Olha os fótons vermelhos no meio do ar. Eles mudam de direção: alguns continuam subindo, outros voltam para o chão. Já os amarelos continuam descendo como antes. E o termômetro? Começou a subir.",
+      "acoes": [
+        {
+          "a": "arrastar",
+          "de": [
+            1065,
+            327
+          ],
+          "para": [
+            1065,
+            168
+          ],
+          "s": 1.8,
+          "em": 1.2
+        },
+        {
+          "a": "apontar",
+          "x": 172,
+          "y": 440,
+          "s": 2.5,
+          "em": 14.3
+        },
+        {
+          "a": "esperar",
+          "s": 3
+        }
+      ]
+    },
+    {
+      "fala": "Dá para viajar no tempo também. Eu clico no botão com desenho de calendário, abaixo do controle, e escolho Era do Gelo. A paisagem mudou: tem gelo cobrindo parte do chão. E embaixo do painel aparecem as concentrações de três gases: gás carbônico, metano e óxido nitroso. São esses números que vão para a sua tabela, junto com a temperatura.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1095,
+          "y": 389,
+          "em": 2.3
+        },
+        {
+          "a": "clicar",
+          "x": 1118,
+          "y": 306,
+          "em": 6.5
+        },
+        {
+          "a": "apontar",
+          "x": 1065,
+          "y": 450,
+          "s": 3,
+          "em": 11.9
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu escolho mil setecentos e cinquenta, época anterior às grandes indústrias. O gelo deu lugar a um campo, com uma fazenda. O gás carbônico passou de cento e oitenta para duzentos e setenta e sete partes por milhão. E a temperatura? Espere estabilizar e compare com a da Era do Gelo.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1118,
+          "y": 267,
+          "em": 0
+        },
+        {
+          "a": "apontar",
+          "x": 1065,
+          "y": 433,
+          "s": 3,
+          "em": 8.5
+        }
+      ]
+    },
+    {
+      "fala": "Mais um salto: dois mil e vinte. Olha o que apareceu na paisagem: prédios, estrada, fábrica com chaminés. E os três números mudaram de novo. Qual deles cresceu mais em proporção desde mil setecentos e cinquenta? Essa conta é sua. E não esqueça de passar também por mil novecentos e cinquenta.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1118,
+          "y": 190,
+          "em": 0
+        },
+        {
+          "a": "apontar",
+          "x": 1065,
+          "y": 450,
+          "s": 3,
+          "em": 6.9
+        },
+        {
+          "a": "apontar",
+          "x": 1118,
+          "y": 229,
+          "s": 1.5,
+          "em": 16.9
+        }
+      ]
+    },
+    {
+      "fala": "Último passo. Ainda em dois mil e vinte, eu escolho Lento. Assim dá para acompanhar um único fóton vermelho desde que ele sai do chão. Ele sobe, muda de direção, às vezes volta para baixo, às vezes escapa pelo topo. Faça isso com três fótons e conte as viradas de cada um. Agora é com você: repita os testes, preencha a tabela das quatro épocas e registre o que observar.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 562,
+          "y": 633,
+          "em": 0.8
+        },
+        {
+          "a": "esperar",
+          "s": 10
+        }
+      ]
+    }
+  ]
+}

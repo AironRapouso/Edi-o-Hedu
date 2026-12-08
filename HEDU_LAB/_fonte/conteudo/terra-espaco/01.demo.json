@@ -1,0 +1,70 @@
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Meu Sistema Solar, na tela Intro. O corpo um, amarelo, é o sol. O corpo dois, rosa, é o planeta, e a seta verde mostra a velocidade dele. As opções Vetor Velocidade e Caminho já vêm marcadas. Eu marco também a Grade, para comparar distâncias. E as massas ficam como estão: duzentos e cinquenta para o sol e vinte e cinco para o planeta.",
+      "acoes": [
+        {"a": "apontar", "x": 532, "y": 235, "s": 2, "em": 4.2},
+        {"a": "apontar", "x": 715, "y": 224, "s": 2, "em": 7.5},
+        {"a": "apontar", "x": 1100, "y": 309, "s": 1.5, "em": 13},
+        {"a": "clicar", "x": 1037, "y": 463, "em": 18.2},
+        {"a": "apontar", "x": 250, "y": 611, "s": 2.5, "em": 22.5}
+      ]
+    },
+    {
+      "fala": "Primeiro teste. Eu clico no botão azul de iniciar e deixo o planeta dar duas voltas. Olha o rastro rosa que ele vai desenhando. O caminho é quase um círculo. E repara: na segunda volta, o planeta passa de novo pelos mesmos lugares. Um caminho fechado assim, que se repete, é o que a gente chama de órbita.",
+      "acoes": [
+        {"a": "clicar", "x": 1144, "y": 55, "em": 1.6},
+        {"a": "esperar", "s": 24.5}
+      ]
+    },
+    {
+      "fala": "Agora eu marco Valor da Velocidade e Centro de Massa. Apareceram os números de cada corpo e um xis vermelho. Olha bem para o sol: ele não fica parado. Ele faz uma voltinha amarela em torno do xis. Só que o planeta é muito mais rápido. Quantas vezes mais rápido? Compare os dois valores e registre.",
+      "acoes": [
+        {"a": "clicar", "x": 1037, "y": 285, "em": 0.8},
+        {"a": "clicar", "x": 1037, "y": 247, "em": 2.6},
+        {"a": "apontar", "x": 562, "y": 252, "s": 4, "em": 8.5},
+        {"a": "esperar", "s": 6}
+      ]
+    },
+    {
+      "fala": "Agora eu marco Força Gravitacional. Surgiram duas setas azuis, uma em cada corpo. A do planeta aponta sempre para o sol. E a do sol aponta para o planeta. Acompanhe uma volta inteira e compare o comprimento das duas. Esse detalhe eu deixo para você registrar.",
+      "acoes": [
+        {"a": "clicar", "x": 1037, "y": 334, "em": 0.8},
+        {"a": "esperar", "s": 14}
+      ]
+    },
+    {
+      "fala": "Segundo teste. Eu clico no botão laranja de reiniciar, e tudo volta ao começo. Antes de iniciar, eu arrasto o círculo com a letra V do planeta para cima. A seta verde ficou um pouco mais comprida: é mais velocidade na partida. Para acompanhar a volta inteira, eu clico na lupa com o sinal de menos e escolho Rápido.",
+      "acoes": [
+        {"a": "clicar", "x": 1246, "y": 629, "em": 1.5},
+        {"a": "arrastar", "de": [715, 117], "para": [715, 101], "s": 1.5, "em": 7.5},
+        {"a": "clicar", "x": 30, "y": 27, "em": 17.5},
+        {"a": "clicar", "x": 1066, "y": 107, "em": 20.5}
+      ]
+    },
+    {
+      "fala": "Agora eu inicio. Olha a diferença. O planeta vai bem mais longe do sol, e o caminho deixou de ser quase um círculo: virou uma oval esticada. Mesmo assim, lá longe ele faz a curva e volta. O caminho ainda se fecha.",
+      "acoes": [
+        {"a": "clicar", "x": 1144, "y": 55, "em": 0.5},
+        {"a": "esperar", "s": 16}
+      ]
+    },
+    {
+      "fala": "Terceiro teste. Reinicio de novo. Agora eu arrasto o círculo V para baixo, até a seta verde ficar bem curtinha. O planeta vai partir quase sem velocidade. Eu inicio. Olha só: ele vai direto para o sol e some. E repara no painel Massa: o corpo dois saiu da lista. Por que será? Registre a sua explicação.",
+      "acoes": [
+        {"a": "clicar", "x": 1246, "y": 629, "em": 1.2},
+        {"a": "arrastar", "de": [715, 117], "para": [715, 205], "s": 1.8, "em": 3.5},
+        {"a": "clicar", "x": 1144, "y": 55, "em": 11.5},
+        {"a": "apontar", "x": 250, "y": 627, "s": 3, "em": 18}
+      ]
+    },
+    {
+      "fala": "Ainda falta um teste, e esse é seu. Reinicie, deixe a seta verde como está e arraste a massa do corpo um para a esquerda, até perto de cem. Será que um sol mais leve segura o planeta na mesma órbita? Agora é com você: repita os testes, preencha a tabela e registre o que observar.",
+      "acoes": [
+        {"a": "clicar", "x": 1246, "y": 629, "em": 2.2},
+        {"a": "apontar", "x": 382, "y": 595, "s": 3, "em": 6}
+      ]
+    }
+  ]
+}

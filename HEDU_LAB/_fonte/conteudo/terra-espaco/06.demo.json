@@ -1,0 +1,167 @@
+{
+  "cenas": [
+    {
+      "fala": "Este é o simulador Efeito Estufa, agora na tela Modelo de Camada. É um planeta bem simplificado: um chão, a luz do Sol e camadas de atmosfera que eu mesmo coloco. Antes de ligar o Sol, o preparo. Eu marco Balanço Energético e Medidor de Fluxo. E confiro: Camadas Absorvedoras em zero, Intensidade Solar em Nosso Sol e a temperatura em graus Celsius.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 777,
+          "y": 518,
+          "em": 14.6
+        },
+        {
+          "a": "clicar",
+          "x": 777,
+          "y": 546
+        },
+        {
+          "a": "apontar",
+          "x": 982,
+          "y": 420,
+          "s": 1.5,
+          "em": 18.2
+        },
+        {
+          "a": "apontar",
+          "x": 1037,
+          "y": 219,
+          "s": 1.5,
+          "em": 20.0
+        },
+        {
+          "a": "apontar",
+          "x": 162,
+          "y": 606,
+          "s": 1.5,
+          "em": 21.9
+        }
+      ]
+    },
+    {
+      "fala": "Agora sim: eu clico em Iniciar Luz Solar, de olho no painel Balanço Energético. Os fótons amarelos descem. No começo, só aparece a seta Chega, e a Resultante aponta para baixo: está entrando energia e ainda não sai nada. O chão esquenta e começa a soltar fótons vermelhos, de infravermelho.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 525,
+          "y": 236,
+          "em": 1.0
+        },
+        {
+          "a": "apontar",
+          "x": 209,
+          "y": 150,
+          "s": 3,
+          "em": 6.9
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu espero. Olha a seta Sai: ela aparece e cresce, até ficar do tamanho da Chega. A Resultante sumiu. Entra e sai a mesma quantidade de energia: é o equilíbrio. E o termômetro do chão parou de mudar, bem abaixo de zero. Anote esse valor.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 209,
+          "y": 130,
+          "s": 3,
+          "em": 1.2
+        },
+        {
+          "a": "apontar",
+          "x": 216,
+          "y": 552,
+          "s": 2.5,
+          "em": 11.9
+        }
+      ]
+    },
+    {
+      "fala": "Hora da primeira camada. Em Camadas Absorvedoras, eu clico na seta para cima e passo de zero para um. Apareceu uma faixa no céu, com um termômetro só dela. A seta Resultante voltou: a camada segura o infravermelho que subia, e por um tempo sai menos energia do que chega. No Medidor de Fluxo, surgiu uma seta vermelha apontando para baixo. É o infravermelho que a camada devolve para o chão.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 982,
+          "y": 396,
+          "em": 2.5
+        },
+        {
+          "a": "apontar",
+          "x": 209,
+          "y": 150,
+          "s": 3,
+          "em": 11.2
+        },
+        {
+          "a": "apontar",
+          "x": 901,
+          "y": 300,
+          "s": 3,
+          "em": 19.2
+        }
+      ]
+    },
+    {
+      "fala": "Enquanto isso, o termômetro do chão sobe. Eu espero ele parar. Pronto: as setas Chega e Sai estão iguais de novo, e a Resultante sumiu. O planeta achou um novo equilíbrio, só que com o chão bem mais quente. Agora compara o termômetro do chão com o termômetro da camada, e anote os dois.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 216,
+          "y": 552,
+          "s": 2.5
+        },
+        {
+          "a": "esperar",
+          "s": 1,
+          "em": 14
+        },
+        {
+          "a": "apontar",
+          "x": 209,
+          "y": 130,
+          "s": 2.5,
+          "em": 4.2
+        },
+        {
+          "a": "apontar",
+          "x": 216,
+          "y": 380,
+          "s": 2.5,
+          "em": 15.0
+        }
+      ]
+    },
+    {
+      "fala": "Eu subo para duas camadas e espero de novo. Fica de olho em três coisas: o termômetro do chão, o termômetro de cada camada e as setas do painel. O chão esquenta mais uma vez. E a camada mais alta, que temperatura ela marca? Compara com o que você já anotou.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 982,
+          "y": 396,
+          "em": 0
+        },
+        {
+          "a": "esperar",
+          "s": 28
+        }
+      ]
+    },
+    {
+      "fala": "Os próximos testes são seus. Três camadas. Depois, a Absorbância no Infravermelho, com uma camada só. E por fim o Albedo da Superfície, sem camada nenhuma. Em cada montagem, espere os termômetros pararem e confira se Chega e Sai ficaram iguais. Agora é com você: repita os passos e preencha a tabela.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 1144,
+          "y": 527,
+          "s": 2,
+          "em": 2.7
+        },
+        {
+          "a": "apontar",
+          "x": 1038,
+          "y": 310,
+          "s": 2,
+          "em": 6.2
+        }
+      ]
+    }
+  ]
+}

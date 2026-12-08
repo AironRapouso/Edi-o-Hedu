@@ -1,0 +1,61 @@
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o Laboratório de Força Gravitacional. São duas esferas, a m um e a m dois, uma régua e, lá em cima, o valor da força em cada uma. Em Valores de Força, a opção Notação Decimal já está marcada. As massas começam em cem e quatrocentos quilogramas. E os centros, nas linhas tracejadas, estão nas marcas de dois e de seis metros da régua: quatro metros de distância.",
+      "acoes": [
+        {"a": "apontar", "x": 903, "y": 520, "s": 2, "em": 11.5},
+        {"a": "apontar", "x": 437, "y": 526, "s": 1.3, "em": 16.5},
+        {"a": "apontar", "x": 717, "y": 526, "s": 1.3},
+        {"a": "apontar", "x": 425, "y": 404, "s": 1.3, "em": 23},
+        {"a": "apontar", "x": 711, "y": 404, "s": 1.5}
+      ]
+    },
+    {
+      "fala": "Primeiro, sem mexer em nada, eu leio os dois valores acima das esferas. Tem muitos zeros, porque a força é bem pequena. Então eu olho só os seis últimos algarismos: um, seis, seis, oito, cinco, dois. Esse é o meu valor de referência. Compare os dois números e as duas setas pretas, e registre o que notar.",
+      "acoes": [
+        {"a": "apontar", "x": 575, "y": 124, "s": 2.5, "em": 2.5},
+        {"a": "apontar", "x": 850, "y": 53, "s": 2.5},
+        {"a": "apontar", "x": 575, "y": 124, "s": 4, "em": 12}
+      ]
+    },
+    {
+      "fala": "Agora a massa. Eu arrasto o controle deslizante da Massa um de cem para duzentos quilogramas. Olha o novo valor: três, três, três, sete, zero, quatro. É o dobro da referência. E repara que ele mudou nas duas esferas ao mesmo tempo, não só na m um.",
+      "acoes": [
+        {"a": "arrastar", "de": [358, 591], "para": [376, 591], "s": 1.5, "em": 2},
+        {"a": "apontar", "x": 575, "y": 124, "s": 3, "em": 8.5},
+        {"a": "apontar", "x": 850, "y": 53, "s": 3, "em": 15}
+      ]
+    },
+    {
+      "fala": "Eu mantenho a Massa um em duzentos e levo a Massa dois de quatrocentos para oitocentos quilogramas. A força subiu de novo, e as setas pretas cresceram. Com as duas massas dobradas, por quanto a força inicial foi multiplicada? Compare com a referência e registre.",
+      "acoes": [
+        {"a": "arrastar", "de": [691, 591], "para": [762, 591], "s": 1.8, "em": 3},
+        {"a": "apontar", "x": 575, "y": 124, "s": 3, "em": 9}
+      ]
+    },
+    {
+      "fala": "Agora a distância. Eu clico no botão laranja de reiniciar, e as massas voltam ao início. Arrasto a esfera m dois para a esquerda, até o centro dela ficar na marca de quatro metros. A distância caiu pela metade, de quatro para dois metros. E a força não só dobrou. Ela ficou quatro vezes maior.",
+      "acoes": [
+        {"a": "clicar", "x": 1142, "y": 628, "em": 1.5},
+        {"a": "arrastar", "de": [711, 264], "para": [568, 264], "s": 2, "em": 6},
+        {"a": "apontar", "x": 568, "y": 404, "s": 2, "em": 10.5},
+        {"a": "apontar", "x": 575, "y": 124, "s": 3.5, "em": 17}
+      ]
+    },
+    {
+      "fala": "Agora o contrário. Eu arrasto a m dois para a direita, até a marca de dez metros. São oito metros entre os centros, o dobro do início. As setas ficaram pequenininhas e o valor despencou. Por quanto a força foi dividida? Essa conta é sua.",
+      "acoes": [
+        {"a": "arrastar", "de": [568, 264], "para": [997, 264], "s": 2.5, "em": 1.5},
+        {"a": "apontar", "x": 997, "y": 404, "s": 2, "em": 6},
+        {"a": "apontar", "x": 575, "y": 124, "s": 3.5, "em": 11.5}
+      ]
+    },
+    {
+      "fala": "Falta um passo. Com os oito metros de distância, escreva uma previsão: o que acontece com a força se a Massa um passar para duzentos quilogramas? Dobrar uma massa compensa dobrar a distância? Depois ajuste o controle e confira. Agora é com você: repita os testes, anote os valores na tabela e registre o que observar.",
+      "acoes": [
+        {"a": "apontar", "x": 358, "y": 591, "s": 3, "em": 7.5}
+      ]
+    }
+  ]
+}

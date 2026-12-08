@@ -1,0 +1,78 @@
+{
+  "tela": 1,
+  "cenas": [
+    {
+      "fala": "Este é o simulador Gravidade e Órbitas, na tela Modelo. No painel da direita, a primeira linha de figuras, com o Sol e o planeta, já está selecionada. Eu marco Força da Gravidade, Velocidade e Caminho. A seta azul é a força e a seta verde é a velocidade. Gravidade está em com, e a animação, em Normal.",
+      "acoes": [
+        {"a": "apontar", "x": 1025, "y": 33, "s": 2.5, "em": 6},
+        {"a": "clicar", "x": 939, "y": 228, "em": 11.5},
+        {"a": "clicar", "x": 939, "y": 258, "em": 13.3},
+        {"a": "clicar", "x": 939, "y": 288, "em": 14.6},
+        {"a": "apontar", "x": 1005, "y": 199, "s": 1.5, "em": 19.5},
+        {"a": "apontar", "x": 108, "y": 610, "s": 1.5}
+      ]
+    },
+    {
+      "fala": "Eu clico no botão azul de iniciar e deixo o planeta dar uma volta. Olha o rastro: é um caminho fechado em volta do Sol. Agora acompanha as setas. A azul, da força, aponta o tempo todo para o Sol. A verde, da velocidade, aponta para a frente, ao longo do caminho. Alguma delas aponta para fora da órbita? Registre. E olha o contador: a volta inteira leva cerca de um ano terrestre.",
+      "acoes": [
+        {"a": "clicar", "x": 514, "y": 610, "em": 1},
+        {"a": "apontar", "x": 790, "y": 600, "s": 3, "em": 25},
+        {"a": "esperar", "s": 1.2}
+      ]
+    },
+    {
+      "fala": "Agora eu mudo a animação para Lento e pauso, no mesmo botão azul. Com tudo parado, dá para comparar as duas setas do planeta: a verde fica quase atravessada em relação à azul. Faça isso em três pontos diferentes da órbita. E repara que o Sol também tem uma seta azul. O que será que ela indica?",
+      "acoes": [
+        {"a": "clicar", "x": 108, "y": 644, "em": 1},
+        {"a": "clicar", "x": 514, "y": 610, "em": 3.6},
+        {"a": "apontar", "x": 745, "y": 262, "s": 4, "em": 7},
+        {"a": "apontar", "x": 513, "y": 330, "s": 3.5, "em": 16.5}
+      ]
+    },
+    {
+      "fala": "Volto para Normal e solto a animação. Agora, com o planeta em plena órbita, eu mudo Gravidade de com para sem. Olha! As setas azuis sumiram e o planeta parou de fazer curva. Ele segue reto, na direção em que a seta verde apontava naquele instante.",
+      "acoes": [
+        {"a": "clicar", "x": 108, "y": 610, "em": 0.3},
+        {"a": "clicar", "x": 514, "y": 610, "em": 2},
+        {"a": "clicar", "x": 1072, "y": 199, "em": 8},
+        {"a": "esperar", "s": 10}
+      ]
+    },
+    {
+      "fala": "Agora o contrário: gravidade sem velocidade. Eu pauso, volto Gravidade para com e clico no botão com a seta curva, que recoloca o planeta no início. Arrasto o círculo com a letra V até bem perto do planeta, e a seta verde quase some. Eu inicio. Acompanhe o rastro até o fim e registre o que aconteceu com o planeta.",
+      "acoes": [
+        {"a": "clicar", "x": 514, "y": 610, "em": 3.2},
+        {"a": "clicar", "x": 1005, "y": 199, "em": 4.8},
+        {"a": "clicar", "x": 1152, "y": 33, "em": 7},
+        {"a": "arrastar", "de": [733, 105], "para": [733, 296], "s": 2, "em": 11},
+        {"a": "clicar", "x": 514, "y": 610, "em": 17.5},
+        {"a": "esperar", "s": 3},
+        {"a": "esperar", "s": 3},
+        {"a": "esperar", "s": 3}
+      ]
+    },
+    {
+      "fala": "Próximo teste. Eu pauso e clico de novo na seta curva: o planeta volta ao início, com a seta verde do tamanho original. Agora eu arrasto o controle Massa da Estrela de Nosso Sol até dois ponto zero. O Sol ficou duas vezes mais massivo, e a seta azul cresceu. Eu inicio, com a mesma velocidade de antes. Compare o novo rastro com a órbita normal.",
+      "acoes": [
+        {"a": "clicar", "x": 514, "y": 610, "em": 1.2},
+        {"a": "clicar", "x": 1152, "y": 33, "em": 2.8},
+        {"a": "arrastar", "de": [1019, 410], "para": [1153, 410], "s": 2, "em": 9},
+        {"a": "clicar", "x": 514, "y": 610, "em": 18.5},
+        {"a": "esperar", "s": 4},
+        {"a": "esperar", "s": 4},
+        {"a": "esperar", "s": 4}
+      ]
+    },
+    {
+      "fala": "Por último, eu seleciono a última linha de figuras, com a Terra e o satélite. Gravidade está em com. Eu inicio, e o satélite dá voltas na Terra do mesmo jeito que o planeta dava no Sol. E se você mudar Gravidade para sem? Esse teste é seu. Agora é com você: repita os passos, preencha a tabela e registre o que observar.",
+      "acoes": [
+        {"a": "clicar", "x": 1050, "y": 159, "em": 1.5},
+        {"a": "clicar", "x": 514, "y": 610, "em": 7.6},
+        {"a": "esperar", "s": 3},
+        {"a": "esperar", "s": 3},
+        {"a": "apontar", "x": 1072, "y": 199, "s": 3, "em": 15.5},
+        {"a": "esperar", "s": 3}
+      ]
+    }
+  ]
+}

@@ -124,7 +124,7 @@
             "Várias proteínas iguais",
             "Várias proteínas diferentes"
           ],
-          "conferir": "Deixe um Ribossomo trabalhando no mesmo mRNA por algum tempo e conte as proteínas que aparecem."
+          "conferir": "Leve o Ribossomo de volta ao mesmo mRNA mais de uma vez e conte as proteínas que aparecem."
         },
         {
           "pergunta": "O simulador tem três genes. As proteínas produzidas por eles serão:",
@@ -162,8 +162,8 @@
           "registre": "O que o ribossomo produziu? De onde veio a informação para montar esse produto?"
         },
         {
-          "faca": "Arraste a proteína pronta até Sua Coleção de Proteínas. Depois continue observando o mesmo mRNA e o ribossomo por meio minuto.",
-          "observe": "Veja o contador da coleção e conte quantas proteínas saem do mesmo mRNA.",
+          "faca": "Arraste a proteína pronta até Sua Coleção de Proteínas. O ribossomo solta o mRNA quando termina a leitura: arraste o Ribossomo de novo até o mesmo mRNA, duas ou três vezes.",
+          "observe": "Veja o contador da coleção e conte quantas proteínas saem do mesmo mRNA, uma a cada leitura.",
           "registre": "Quantas proteínas o mesmo mRNA rendeu? Elas tinham a mesma forma?"
         },
         {
@@ -293,7 +293,7 @@
     ],
     "durante": [
       "No passo 1, não antecipe a resposta: deixe a turma perceber sozinha que a polimerase não se firma no gene sem o fator de transcrição positivo.",
-      "No passo 4, peça que contem em voz alta as proteínas que saem do mesmo mRNA e pergunte qual a vantagem disso para a célula.",
+      "No passo 4, o ribossomo solta o mRNA depois de cada proteína: oriente a arrastá-lo de volta ao mesmo mRNA, peça que contem em voz alta as proteínas e pergunte qual a vantagem disso para a célula.",
       "Se quiser ampliar, proponha arrastar o Fator de Transcrição Negativo até a Região Reguladora e observar o efeito; a peça pode se soltar com facilidade, então trate como exploração livre."
     ],
     "erros_comuns": [

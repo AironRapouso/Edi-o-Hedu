@@ -1,0 +1,259 @@
+{
+  "cenas": [
+    {
+      "fala": "Este é o simulador Leis de Kepler, na tela Todas as Leis. Aqui embaixo, à esquerda, três botões com desenho de órbita trocam a lei que aparece. O primeiro já está escolhido: é a Primeira Lei. No painel da direita, eu marco Focos, Eixos e Excentricidade. O Vetor Velocidade já vem marcado, e eu marco também Valor da Velocidade.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 166,
+          "y": 616,
+          "s": 2.5,
+          "em": 4.6
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 121,
+          "em": 14.8
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 173
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 224
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 310,
+          "em": 20.0
+        }
+      ]
+    },
+    {
+      "fala": "Antes de dar a partida, olha a órbita. Os dois focos são estes xis. O cruzamento das linhas brancas é o centro da elipse. E o Sol? Ele não está no centro: está bem em cima de um dos focos. Aqui à esquerda, a escala Excentricidade mostra o quanto a órbita é achatada.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 747,
+          "y": 331,
+          "s": 1.5,
+          "em": 3.1
+        },
+        {
+          "a": "apontar",
+          "x": 694,
+          "y": 331,
+          "s": 1.8,
+          "em": 5.4
+        },
+        {
+          "a": "apontar",
+          "x": 640,
+          "y": 331,
+          "s": 2.5,
+          "em": 9.7
+        },
+        {
+          "a": "apontar",
+          "x": 170,
+          "y": 162,
+          "s": 2.5,
+          "em": 15.4
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu marco Circular fixa. A órbita vira um círculo, e os dois focos se juntam no mesmo ponto, bem onde está o Sol. Eu desmarco, pego o círculo com a letra V, na ponta da seta verde, e arrasto para deixar a seta mais curta. A órbita ficou achatada e os focos se afastaram um do outro. E repara na escala Excentricidade: a seta mudou de lugar.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 272,
+          "em": 0.5
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 272,
+          "em": 9.2
+        },
+        {
+          "a": "arrastar",
+          "de": [
+            855,
+            218
+          ],
+          "para": [
+            855,
+            262
+          ],
+          "s": 2.0,
+          "em": 12.2
+        },
+        {
+          "a": "apontar",
+          "x": 170,
+          "y": 235,
+          "s": 2.5,
+          "em": 22.3
+        }
+      ]
+    },
+    {
+      "fala": "Segunda Lei: eu clico no segundo botão. Aqui em cima, marco Valores de Área e Valores de Tempo, e aperto o botão de reproduzir. A órbita foi dividida em quatro fatias. Olha o formato delas: perto do Sol, a fatia é curta e aberta. Longe do Sol, é comprida e estreita. Agora compara a área e o tempo de cada fatia, e as barras do gráfico Área Varrida.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 166,
+          "y": 616,
+          "em": 0
+        },
+        {
+          "a": "clicar",
+          "x": 35,
+          "y": 98,
+          "em": 2.7
+        },
+        {
+          "a": "clicar",
+          "x": 35,
+          "y": 124
+        },
+        {
+          "a": "clicar",
+          "x": 593,
+          "y": 617,
+          "em": 6.9
+        },
+        {
+          "a": "apontar",
+          "x": 190,
+          "y": 370,
+          "s": 3,
+          "em": 19.6
+        }
+      ]
+    },
+    {
+      "fala": "Agora eu marco Afélio e Periélio. Fica de olho no valor da velocidade, que anda junto com o planeta. Longe do Sol, perto do afélio, ele vai devagar. Quando mergulha na direção do periélio, o número dispara. Se estiver rápido demais, é só escolher Lento.",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 31,
+          "em": 0
+        },
+        {
+          "a": "clicar",
+          "x": 1037,
+          "y": 57
+        },
+        {
+          "a": "esperar",
+          "s": 8
+        }
+      ]
+    },
+    {
+      "fala": "Terceira Lei. Eu pauso, volto o planeta para o ponto de partida com este botão, e clico no terceiro botão. Apareceu o Gráfico T versus a. T é o período, o tempo de uma volta. E a é o semieixo maior, que mede o tamanho da órbita. Agora eu arrasto o planeta devagar, para longe do Sol e depois para perto. Cada órbita vira um ponto, e o rastro desenha uma linha. Órbita maior, período maior. Mas repara no formato dessa linha: é reta ou é curva?",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 593,
+          "y": 617,
+          "em": 0.8
+        },
+        {
+          "a": "clicar",
+          "x": 530,
+          "y": 617
+        },
+        {
+          "a": "clicar",
+          "x": 273,
+          "y": 616,
+          "em": 5.8
+        },
+        {
+          "a": "arrastar",
+          "de": [
+            855,
+            331
+          ],
+          "para": [
+            790,
+            331
+          ],
+          "s": 7,
+          "via": [
+            [
+              935,
+              331
+            ]
+          ],
+          "em": 18.1
+        }
+      ]
+    },
+    {
+      "fala": "Agora, o truque. Ao lado do gráfico, eu clico em T ao quadrado e, embaixo, em a ao cubo. E arrasto o planeta de novo, para criar outras órbitas. Olha a linha agora. E acompanha o valor escrito acima do gráfico, a razão entre T ao quadrado e a ao cubo. Ele muda quando a órbita muda?",
+      "acoes": [
+        {
+          "a": "clicar",
+          "x": 52,
+          "y": 251,
+          "em": 1.2
+        },
+        {
+          "a": "clicar",
+          "x": 224,
+          "y": 380,
+          "em": 5.4
+        },
+        {
+          "a": "arrastar",
+          "de": [
+            790,
+            331
+          ],
+          "para": [
+            850,
+            331
+          ],
+          "s": 7,
+          "via": [
+            [
+              935,
+              331
+            ]
+          ],
+          "em": 7.3
+        },
+        {
+          "a": "apontar",
+          "x": 200,
+          "y": 101,
+          "s": 3,
+          "em": 12.7
+        }
+      ]
+    },
+    {
+      "fala": "Falta um teste, e esse fica com você: mover um pouco o controle Massa Estelar e ver o que acontece com essa razão. Agora é a sua vez: repita os passos, preencha a tabela das três leis e registre o que observar.",
+      "acoes": [
+        {
+          "a": "apontar",
+          "x": 145,
+          "y": 495,
+          "s": 3,
+          "em": 1.0
+        }
+      ]
+    }
+  ]
+}

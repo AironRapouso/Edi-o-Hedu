@@ -124,7 +124,7 @@
             "Cada vez mais baixos",
             "Todos da mesma altura"
           ],
-          "conferir": "Marque Gráfico de Potencial, estimule duas ou três vezes sem limpar o gráfico e compare a altura dos picos."
+          "conferir": "Marque Gráfico de Potencial, estimule duas vezes sem limpar o gráfico e compare a altura dos picos."
         },
         {
           "pergunta": "Depois de um impulso, as concentrações de sódio e de potássio dentro e fora do neurônio:",
@@ -133,7 +133,7 @@
             "Quase não mudam",
             "Trocam de lugar"
           ],
-          "conferir": "Marque Concentrações e compare os valores antes e depois de clicar em Estimular Neurônio."
+          "conferir": "Marque Concentrações e compare os valores antes do estímulo e durante o impulso."
         }
       ]
     },
@@ -163,18 +163,18 @@
         },
         {
           "faca": "Com Cargas marcado, clique de novo em Estimular Neurônio e pause quando os íons sódio estiverem entrando.",
-          "observe": "Compare os sinais de mais e de menos junto à membrana com o que você viu no repouso, no passo 1.",
+          "observe": "Compare os sinais de mais e de menos junto à membrana com o que você viu no repouso, no passo 1. Repare se eles diminuem, somem ou trocam de lado.",
           "registre": "O que mudou nos sinais de carga durante a entrada do sódio? E depois que o potássio saiu?"
         },
         {
-          "faca": "Marque de novo Concentrações e Gráfico de Potencial. Clique em Limpar, no gráfico, e estimule o neurônio duas ou três vezes, esperando o botão Estimular Neurônio voltar a ficar disponível entre uma e outra.",
+          "faca": "Marque de novo Concentrações e Gráfico de Potencial. Clique em Limpar, no gráfico, e estimule o neurônio duas vezes, esperando o botão Estimular Neurônio voltar a ficar disponível entre uma e outra. O gráfico registra 25 milissegundos; para repetir, clique em Limpar.",
           "observe": "Compare a altura dos picos no gráfico. Veja também o que acontece com o botão Estimular Neurônio enquanto o impulso está passando.",
           "registre": "Os picos tiveram a mesma altura? Você conseguiu estimular de novo no meio de um impulso?"
         },
         {
-          "faca": "Depois dos disparos, leia outra vez os valores de Concentrações de Na+ e de K+, dentro e fora da célula.",
-          "observe": "Compare com os valores que você anotou no passo 1, reparando nas casas depois da vírgula.",
-          "registre": "As concentrações mudaram muito, pouco ou quase nada? O que isso indica sobre a quantidade de íons que cruza a membrana em cada impulso?"
+          "faca": "Clique em Limpar e estimule mais uma vez. Durante o impulso, leia os valores de Concentrações de Na+ e de K+, dentro e fora da célula. Use a pausa para conseguir ler.",
+          "observe": "Compare com os valores que você anotou no passo 1, reparando nas casas depois da vírgula. Veja também para quanto eles voltam quando o impulso termina.",
+          "registre": "Durante o impulso, as concentrações mudaram muito, pouco ou quase nada? O que isso indica sobre a quantidade de íons que cruza a membrana em cada impulso?"
         }
       ],
       "tabela": {
@@ -294,12 +294,12 @@
     "durante": [
       "No passo 2, peça que os alunos leiam os valores no eixo do gráfico: o repouso fica perto de 70 milivolts negativos e o pico passa de zero.",
       "No passo 3, o gráfico aberto cobre parte da membrana; por isso o passo pede para desmarcá-lo. Oriente a turma a olhar um único canal de sódio durante o disparo.",
-      "No passo 6, valorize a surpresa: as concentrações mudam só nas últimas casas decimais. Pergunte por que isso é vantajoso para uma célula que dispara centenas de vezes."
+      "No passo 6, valorize a surpresa: durante o impulso, as concentrações mudam só nas últimas casas decimais e logo voltam ao valor inicial. Pergunte por que isso é vantajoso para uma célula que dispara centenas de vezes."
     ],
     "erros_comuns": [
       {
         "erro": "Achar que, no impulso, o sódio e o potássio trocam completamente de lado.",
-        "como_intervir": "Compare as concentrações antes e depois do disparo, no passo 6: a diferença aparece só nas últimas casas decimais."
+        "como_intervir": "Compare as concentrações antes do disparo e durante o impulso, no passo 6: a diferença aparece só nas últimas casas decimais."
       },
       {
         "erro": "Pensar que um estímulo mais forte produz um impulso maior.",
