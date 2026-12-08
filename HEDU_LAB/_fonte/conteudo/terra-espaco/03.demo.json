@@ -13,10 +13,10 @@
       ]
     },
     {
-      "fala": "Eu clico no botão azul de iniciar e deixo o planeta dar uma volta. Olha o rastro: é um caminho fechado em volta do Sol. Agora acompanha as setas. A azul, da força, aponta o tempo todo para o Sol. A verde, da velocidade, aponta para a frente, ao longo do caminho. Alguma delas aponta para fora da órbita? Registre. E olha o contador: a volta inteira leva cerca de um ano terrestre.",
+      "fala": "Eu clico no botão azul de iniciar e deixo o planeta dar uma volta. Olha o rastro: um caminho fechado em volta do Sol. Agora, as setas. A azul, da força, aponta o tempo todo para o Sol. A verde, da velocidade, aponta para a frente, ao longo do caminho. Alguma delas aponta para fora da órbita? E olha o contador: a volta inteira leva cerca de um ano terrestre.",
       "acoes": [
         {"a": "clicar", "x": 514, "y": 610, "em": 1},
-        {"a": "apontar", "x": 790, "y": 600, "s": 3, "em": 25},
+        {"a": "apontar", "x": 790, "y": 600, "s": 3.5, "em": 24},
         {"a": "esperar", "s": 1.2}
       ]
     },
@@ -25,7 +25,7 @@
       "acoes": [
         {"a": "clicar", "x": 108, "y": 644, "em": 1},
         {"a": "clicar", "x": 514, "y": 610, "em": 3.6},
-        {"a": "apontar", "x": 745, "y": 262, "s": 4, "em": 7},
+        {"a": "apontar", "x": 700, "y": 190, "s": 4, "em": 7},
         {"a": "apontar", "x": 513, "y": 330, "s": 3.5, "em": 16.5}
       ]
     },
@@ -64,13 +64,10 @@
       ]
     },
     {
-      "fala": "Por último, eu seleciono a última linha de figuras, com a Terra e o satélite. Gravidade está em com. Eu inicio, e o satélite dá voltas na Terra do mesmo jeito que o planeta dava no Sol. E se você mudar Gravidade para sem? Esse teste é seu. Agora é com você: repita os passos, preencha a tabela e registre o que observar.",
+      "fala": "Por último, eu seleciono a última linha de figuras, com a Terra e o satélite. Gravidade está em com, e a animação continua rodando. Olha: o satélite dá voltas na Terra do mesmo jeito que o planeta dava no Sol. E se você mudar Gravidade para sem? Esse teste é seu. Agora é com você: repita os passos, preencha a tabela e registre o que observar.",
       "acoes": [
         {"a": "clicar", "x": 1050, "y": 159, "em": 1.5},
-        {"a": "clicar", "x": 514, "y": 610, "em": 7.6},
-        {"a": "esperar", "s": 3},
-        {"a": "esperar", "s": 3},
-        {"a": "apontar", "x": 1072, "y": 199, "s": 3, "em": 15.5},
+        {"a": "apontar", "x": 1072, "y": 199, "s": 3, "em": 16.5},
         {"a": "esperar", "s": 3}
       ]
     }

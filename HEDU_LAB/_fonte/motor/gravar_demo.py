@@ -297,6 +297,10 @@ def main():
             print("\nPAREI: o limite diário gratuito do Google foi atingido. Rode de novo amanhã; continua de onde parou.", str(e)[:150])
             return 2
         if not a.ensaio:
+            try:  # relê: outra gravação em paralelo pode ter atualizado o arquivo
+                estado = json.load(open(p_est, encoding="utf8"))
+            except Exception:
+                pass
             estado[aula["id"]] = {"roteiro": marca, "motor": a.motor, "seg": round(seg)}
             json.dump(estado, open(p_est, "w", encoding="utf8"), ensure_ascii=False, indent=0, sort_keys=True)
     return 0
