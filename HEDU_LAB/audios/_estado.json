@@ -1393,9 +1393,9 @@
 },
 "qui-02/6-avaliacao": {
 "motor": "edge",
-"seg": 14.0,
+"seg": 13.9,
 "texto": "b7de94e8731a",
-"voz": "pt-BR-AntonioNeural"
+"voz": "pt-BR-ThalitaMultilingualNeural"
 },
 "qui-02/7-sintese": {
 "motor": "edge",
