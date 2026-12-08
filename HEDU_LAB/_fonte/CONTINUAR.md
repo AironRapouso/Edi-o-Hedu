@@ -27,21 +27,35 @@ https://youtube.com/shorts/IGSPEr04u8g, para a HEDU usar como reforço.
 - [ ] documento "ESTRUTURA DO PROJETO"
 - [ ] conferência no navegador
 
-## Estado em 07/12/2026 (trabalho pausado a pedido do dono)
+## Estado em 08/12/2026 (tarefa da nuvem concluída)
 
-Pronto:
-- 36 aulas escritas; `motor/validar.py` passa nas 36.
-- Revisão independente concluída: Química, Matemática, Física, Estatística.
-- Site (`motor/montar.py`), página do professor, ESTRUTURA DO PROJETO, LEIA-ME, GERAR VOZ DO GOOGLE.bat.
-- Roteiros de vídeo (`conteudo/<lab>/<NN>.demo.json`) ensaiados: Química 01-06, Matemática 01-06, Física 01-06, Estatística 01-06.
-- Vídeos gravados: fis-01, fis-02, mat-01, mat-04, qui-01 (fis-02 é anterior à correção do cursor nos arrastes: regravar).
+Pronto e conferido:
+- 36 aulas; `motor/validar.py` passa nas 36.
+- Revisão independente dos 6 laboratórios (contas, gabaritos e passos refeitos no simulador real).
+- Narração provisória (edge, pt-BR-AntonioNeural): 324 de 324 trechos, em dia com o texto.
+- 36 roteiros de vídeo (`conteudo/<lab>/<NN>.demo.json`) e 36 vídeos em `videos/` (cerca de 2,5 a 3 min cada, 191 MB no total).
+- Site remontado (`motor/montar.py`): 36 aulas, 36 páginas do professor, início e ESTRUTURA DO PROJETO.
+- Teste de ponta a ponta no navegador (computador e celular) em fisica-02, biologia-04 e terra-espaco-03: sem falhas.
+  As 36 páginas de aula apontam para um vídeo existente.
 
-Falta:
-- Revisão de Terra e Espaço e de Biologia (interrompidas no meio; conferir `git diff` do que mudaram).
-- Roteiros de vídeo de Terra e Espaço e Biologia (12), depois da revisão.
-- Gravar os demais vídeos: `python3 -X utf8 motor/gravar_demo.py <ids>` (uns 5 min por vídeo; até 4 em paralelo).
-- Física 05, passo 3: voltar de 100 para 50 partículas pode mudar muito a temperatura (298 a 425 K), e a aula diz "um pouco". Corrigir (esvaziar e colocar 50 de novo).
-- Renarrar tudo: `python3 -X utf8 motor/narrar_aulas.py --motor edge` (só refaz trechos alterados) e rodar `motor/montar.py`.
-- Teste completo de mais uma aula no navegador (só fisica-02 foi testada de ponta a ponta, antes das revisões).
-- Motor de voz do Google (gemini) nunca foi testado: depende da chave do dono.
-- Licença: PhET é CC BY-NC; uso comercial (inclusive os vídeos que mostram o simulador) depende de licença do PhET.
+Não conferido:
+- Nenhum vídeo foi assistido inteiro com som; conferi folhas de quadros de 8 deles (qui-01, mat-01, ter-03, ter-06,
+  bio-01, bio-03, bio-04, bio-05). Sincronia fala/ação depende do ritmo da voz.
+- Simuladores com sorteio (Plinko, Amostragem, Seleção Natural, Efeito Estufa/Fótons, Expressão Genética) dão números
+  diferentes a cada gravação; as falas não citam números exatos. bio-03: se regravar com outra voz, conferir a cena 4
+  (coleta da proteína).
+- Motor de voz do Google (gemini): nunca testado, depende da chave do dono. Trocar a voz muda a duração das falas:
+  rodar `GERAR VOZ DO GOOGLE.bat` regrava áudios e vídeos; conferir depois ter-03, fis-04 e bio-03 (cenas sensíveis a tempo).
+- Itens que os revisores deixaram sem teste: bio-01 cotransportador; bio-02 tempos a 100 K e 500 K; bio-06 inversão dos
+  sinais de Cargas; ter-06 valor com 2 camadas e Intensidade 200%; est-05 passos 2 a 4 refeitos só em parte;
+  dados do mundo real conferidos de memória.
+- BNCC: 20 códigos combinam, 15 em parte, 1 não combina (Estatística 6, EM13MAT102); ver ESTRUTURA DO PROJETO.
+
+Observações de uso:
+- ter-01: o botão laranja de reiniciar desmarca Grade, Valor da Velocidade, Centro de Massa e Força Gravitacional.
+- bio-04: sem lobos, a população estoura por volta da Geração 6; marcar Lobos logo.
+- Gravar em paralelo é seguro (até 4 processos). Se o ffmpeg travar, há limite de 5 min e basta rodar de novo.
+
+Depende do dono:
+- Chave do Google (variável GEMINI_API_KEY, nunca em arquivo) para a voz definitiva.
+- Licença do PhET para uso comercial (CC BY-NC): vale para o simulador embutido e para os vídeos que o mostram.

@@ -49,7 +49,10 @@ def achar_ffmpeg():
 
 
 def _ff(ffmpeg, args):
-    r = subprocess.run([ffmpeg, "-hide_banner", "-nostdin", "-y"] + args, capture_output=True)
+    try:
+        r = subprocess.run([ffmpeg, "-hide_banner", "-nostdin", "-y"] + args, capture_output=True, timeout=300)
+    except subprocess.TimeoutExpired:
+        raise Erro("O ffmpeg demorou demais e foi interrompido. Rode de novo; continua de onde parou.")
     if r.returncode != 0:
         raise Erro("O ffmpeg falhou: " + r.stderr.decode("utf8", errors="replace").strip()[-300:])
     return r
