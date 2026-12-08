@@ -4,6 +4,11 @@
 "roteiro": "8dfa32ff7d81",
 "seg": 171
 },
+"bio-02": {
+"motor": "edge",
+"roteiro": "f80032f9dde8",
+"seg": 179
+},
 "bio-04": {
 "motor": "edge",
 "roteiro": "fcc76ea04fe0",
@@ -13,6 +18,11 @@
 "motor": "edge",
 "roteiro": "112e496ca71a",
 "seg": 165
+},
+"bio-06": {
+"motor": "edge",
+"roteiro": "bfcc989f43c6",
+"seg": 160
 },
 "est-01": {
 "motor": "edge",
