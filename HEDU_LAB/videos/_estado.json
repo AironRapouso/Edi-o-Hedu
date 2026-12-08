@@ -1,8 +1,13 @@
 {
-"est-06": {
+"est-03": {
 "motor": "edge",
-"roteiro": "a6171485db5c",
-"seg": 153
+"roteiro": "f6529bd8e6dc",
+"seg": 184
+},
+"est-04": {
+"motor": "edge",
+"roteiro": "da502af77aba",
+"seg": 165
 },
 "fis-01": {
 "motor": "edge",
@@ -14,24 +19,29 @@
 "roteiro": "6d497f5b7987",
 "seg": 115
 },
-"fis-03": {
+"mat-02": {
 "motor": "edge",
-"roteiro": "0282331e8350",
-"seg": 142
+"roteiro": "18413b2453a9",
+"seg": 151
 },
-"fis-04": {
+"mat-03": {
 "motor": "edge",
-"roteiro": "59a0b54bef12",
-"seg": 138
+"roteiro": "56bc0000a1e7",
+"seg": 144
 },
-"fis-05": {
+"mat-05": {
 "motor": "edge",
-"roteiro": "ee9edd8a884c",
+"roteiro": "d5d92a0bf783",
+"seg": 152
+},
+"mat-06": {
+"motor": "edge",
+"roteiro": "19877120ca7b",
 "seg": 164
 },
-"fis-06": {
+"ter-03": {
 "motor": "edge",
-"roteiro": "16936bd39f54",
-"seg": 143
+"roteiro": "7db5d6b5badc",
+"seg": 185
 }
 }
