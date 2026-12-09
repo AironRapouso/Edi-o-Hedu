@@ -35,7 +35,8 @@ Pronto e conferido:
 - Narração (edge, pt-BR-ThalitaMultilingualNeural, voz escolhida pelo dono): 324 de 324 trechos, em dia com o texto.
 - 36 roteiros de vídeo (`conteudo/<lab>/<NN>.demo.json`) e 36 vídeos em `videos/` (cerca de 2,5 a 3 min cada, 191 MB no total).
 - Site remontado (`motor/montar.py`): 36 aulas, 36 páginas do professor, início e ESTRUTURA DO PROJETO.
-- Teste de ponta a ponta no navegador (computador e celular) em fisica-02, biologia-04 e terra-espaco-03: sem falhas.
+- Teste de ponta a ponta no navegador (computador e celular) nas 36 aulas, depois da troca de voz: 72 de 72 sem falhas.
+- Áudios: 324 com duração coerente com o texto (2,4 a 3,4 palavras por segundo). Vídeos: 36 com som do início ao fim e volume uniforme.
   As 36 páginas de aula apontam para um vídeo existente.
 
 Não conferido:
