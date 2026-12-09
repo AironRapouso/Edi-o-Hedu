@@ -32,7 +32,7 @@ https://youtube.com/shorts/IGSPEr04u8g, para a HEDU usar como reforço.
 Pronto e conferido:
 - 36 aulas; `motor/validar.py` passa nas 36.
 - Revisão independente dos 6 laboratórios (contas, gabaritos e passos refeitos no simulador real).
-- Narração provisória (edge, pt-BR-AntonioNeural): 324 de 324 trechos, em dia com o texto.
+- Narração (edge, pt-BR-ThalitaMultilingualNeural, voz escolhida pelo dono): 324 de 324 trechos, em dia com o texto.
 - 36 roteiros de vídeo (`conteudo/<lab>/<NN>.demo.json`) e 36 vídeos em `videos/` (cerca de 2,5 a 3 min cada, 191 MB no total).
 - Site remontado (`motor/montar.py`): 36 aulas, 36 páginas do professor, início e ESTRUTURA DO PROJETO.
 - Teste de ponta a ponta no navegador (computador e celular) em fisica-02, biologia-04 e terra-espaco-03: sem falhas.
