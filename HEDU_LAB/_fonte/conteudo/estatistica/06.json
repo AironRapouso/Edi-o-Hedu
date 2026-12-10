@@ -5,9 +5,7 @@
   "titulo": "Dá para confiar em uma amostra?",
   "objeto": "Amostragem e incerteza",
   "resumo": "Lançando projéteis em grupos pequenos e grandes, você descobre por que amostras variam e como o tamanho delas muda a confiança no resultado.",
-  "bncc": [
-    "EM13MAT102"
-  ],
+  "bncc": ["EM13CNT205"],
   "objetivos": [
     "Diferenciar população e amostra e reconhecer quando uma amostra não representa a população.",
     "Explicar por que amostras diferentes da mesma população produzem médias diferentes.",

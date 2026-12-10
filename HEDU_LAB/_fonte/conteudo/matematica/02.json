@@ -5,9 +5,7 @@
   "titulo": "A matemática por trás das trajetórias",
   "objeto": "Função quadrática",
   "resumo": "Três números, uma curva: mexa nos coeficientes a, b e c e descubra como cada um molda a parábola de um arremesso.",
-  "bncc": [
-    "EM13MAT502"
-  ],
+  "bncc": ["EM13MAT402", "EM13MAT502"],
   "objetivos": [
     "Reconhecer a função quadrática na forma y = ax² + bx + c e a parábola como seu gráfico.",
     "Descrever o efeito de cada coeficiente sobre a concavidade, a abertura e a posição da parábola.",

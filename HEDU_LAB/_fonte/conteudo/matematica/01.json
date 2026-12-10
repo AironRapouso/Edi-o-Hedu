@@ -5,9 +5,7 @@
   "titulo": "O que a reta conta sobre a conta?",
   "objeto": "Função afim",
   "resumo": "Duas setinhas, uma reta e a descoberta de que toda conta com parte fixa e parte variável cabe em y = mx + b.",
-  "bncc": [
-    "EM13MAT501"
-  ],
+  "bncc": ["EM13MAT401", "EM13MAT501"],
   "objetivos": [
     "Identificar o coeficiente angular e o coeficiente linear de uma função afim na equação e no gráfico.",
     "Relacionar o sinal e o tamanho da inclinação com o comportamento da reta.",

@@ -5,9 +5,7 @@
   "titulo": "Suco forte ou suco aguado?",
   "objeto": "Soluções e concentração",
   "resumo": "Um béquer, suco em pó e dois controles para descobrir que concentração é uma divisão: quantidade de soluto pelo volume da solução.",
-  "bncc": [
-    "EM13CNT301"
-  ],
+  "bncc": ["EM13CNT101", "EM13CNT301"],
   "objetivos": [
     "Identificar soluto, solvente e solução em misturas do cotidiano.",
     "Calcular a concentração em mol por litro a partir da quantidade de soluto e do volume da solução.",

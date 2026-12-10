@@ -5,9 +5,7 @@
   "titulo": "Por que a variedade salva uma população?",
   "objeto": "Adaptação e biodiversidade",
   "resumo": "Mude a comida, solte predadores e combine mutações de dentes, pelo e orelhas para descobrir por que populações variadas resistem melhor às mudanças do ambiente.",
-  "bncc": [
-    "EM13CNT206"
-  ],
+  "bncc": ["EM13CNT202", "EM13CNT206"],
   "objetivos": [
     "Explicar adaptação como característica hereditária que aumenta a sobrevivência em um ambiente específico.",
     "Comparar o destino de uma população sem variação e de uma população com variação diante da mesma mudança ambiental.",

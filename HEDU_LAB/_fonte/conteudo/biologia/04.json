@@ -5,9 +5,7 @@
   "titulo": "Como as espécies evoluem?",
   "objeto": "Evolução biológica",
   "resumo": "Coelhos, uma mutação na cor do pelo e uma matilha de lobos: acompanhe, geração por geração, como uma população muda sem que nenhum indivíduo mude.",
-  "bncc": [
-    "EM13CNT201"
-  ],
+  "bncc": ["EM13CNT202", "EM13CNT201"],
   "objetivos": [
     "Explicar a seleção natural a partir de três ingredientes: variação, hereditariedade e sobrevivência desigual.",
     "Interpretar gráficos de população e de proporções para descrever a mudança de uma característica ao longo das gerações.",

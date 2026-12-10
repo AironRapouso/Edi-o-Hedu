@@ -188,10 +188,14 @@ def pagina_aula(lab, n, a):
              + '<h3>Suas hipóteses e o que você observou</h3>' + comp
              + '<details><summary>Rever os meus registros da experimentação</summary><div id="meus-registros"></div></details>'
              + '<div class="card star"><h3>Registro STAR</h3><p class="sub">É assim que você mostra o que aprendeu: Situação, Tarefa, Ação, Resultado e Aprendizado.</p>' + star + '</div>'
+             + '<div class="card"><h3>Mapa de competências</h3><p class="sub">Indicadores calculados a partir do que você registrou nesta aula. '
+             f'Competências em foco: {e(", ".join(a["professor"]["competencias"]))}. A avaliação final é do professor, com a rubrica da aula.</p>'
+             '<div id="mapa-comp" class="tabela-wrap"></div></div>'
              + f'<div class="card"><h3>Para casa</h3><p style="margin:0">{e(st["para_casa"])}</p></div>'
              + '<div class="card marcado"><h3>Registro de aprendizagem</h3><p class="sub">Preencha os seus dados e gere o registro com todas as suas respostas. Na janela de impressão, escolha "Salvar como PDF" para enviar ao professor.</p>'
              '<div class="ident"><label>Nome<input type="text" data-g="nome" autocomplete="name"></label><label>Turma<input type="text" data-g="turma"></label><label>Data<input type="date" data-k="data"></label></div>'
              '<p style="margin:1rem 0 0" class="nao-imprime"><button type="button" class="btn" id="imprimir-registro">Imprimir ou salvar em PDF</button> '
+             '<button type="button" class="btn leve" id="copiar-registro">Copiar registro para análise por IA</button> '
              '<button type="button" class="btn leve" id="limpar-aula">Apagar minhas respostas desta aula</button></p></div>'
              + avancar(6, ROTA[6]) + '</section>')
 
@@ -200,7 +204,8 @@ def pagina_aula(lab, n, a):
         for i, r in enumerate(ROTA)) + '</nav>'
     dados = {"lab": lab["nome"], "numero": n, "titulo": a["titulo"], "objeto": a["objeto"], "bncc": ", ".join(a["bncc"]),
              "pergunta": p["pergunta_norteadora"], "hipoteses": [q["pergunta"] for q in h["perguntas"]],
-             "situacao": d["situacao"], "sim": sim["nome"]}
+             "situacao": d["situacao"], "sim": sim["nome"],
+             "competencias": a["professor"]["competencias"], "rubrica": a["professor"]["rubrica"]}
     corpo = (f'<header class="topo"><a class="marca" href="../ABRIR HEDU LAB.html">HEDU LAB</a><span class="onde">{e(lab["nome"])} · Aula {n}</span>'
              f'<span class="dir nao-imprime"><a href="../ABRIR HEDU LAB.html">Todas as aulas</a><a href="{arq}-professor.html">Material do professor</a></span></header>'
              + rota + '<main class="pagina">'
@@ -278,7 +283,7 @@ def pagina_professor(lab, n, a):
 # ------------------------------------------------------------------ página inicial
 def pagina_inicial(prontas):
     c = ['<header class="topo"><span class="marca">HEDU LAB</span><span class="onde">Laboratórios Digitais de Aprendizagem</span>'
-         '<span class="dir"><a href="TODOS OS CONTEUDOS.html">Todos os conteúdos</a><a href="ESTRUTURA DO PROJETO.html">Estrutura do projeto</a></span></header><main class="pagina">',
+         '<span class="dir"><a href="TODOS OS CONTEUDOS.html">Todos os conteúdos</a><a href="PROJETO DE ENTREGA.html">Projeto de entrega</a><a href="ESTRUTURA DO PROJETO.html">Estrutura do projeto</a></span></header><main class="pagina">',
          '<div class="heroi"><h1>HEDU LAB</h1><p><b style="color:#fff">Da teoria à experimentação científica.</b> Seis laboratórios digitais para o Ensino Médio, '
          'alinhados à BNCC. Em cada aula você ouve a explicação, faz as suas previsões, testa no simulador, resolve um desafio e registra o que aprendeu.</p></div>',
          '<span class="rotulo">Toda aula segue a mesma rota de 50 minutos</span><ol class="rota-vis">'
@@ -334,6 +339,12 @@ def main():
         import catalogo
         open(os.path.join(RAIZ, "TODOS OS CONTEUDOS.html"), "w", encoding="utf8", newline="\n").write(
             catalogo.montar(pagina, e, M, prontas, RAIZ, nome_arq, comum.trechos, ATRIB_EN))
+    except ImportError:
+        pass
+    try:
+        import projeto
+        open(os.path.join(RAIZ, "PROJETO DE ENTREGA.html"), "w", encoding="utf8", newline="\n").write(
+            projeto.montar(pagina, e, dict(aulas=len(prontas), audio=n_audio, trechos=n_trechos, video=n_video), ATRIB_EN))
     except ImportError:
         pass
     print(f"Site montado: {len(prontas)} aula(s), {n_audio} de {n_trechos} trechos com áudio, {n_video} vídeo(s) de demonstração.")

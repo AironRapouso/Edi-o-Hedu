@@ -5,9 +5,7 @@
   "titulo": "O que viaja numa onda?",
   "objeto": "Ondulatória",
   "resumo": "Uma corda, um oscilador e uma régua para descobrir o que uma onda transporta e o que decide a velocidade dela.",
-  "bncc": [
-    "EM13CNT301"
-  ],
+  "bncc": ["EM13MAT306", "EM13CNT301"],
   "objetivos": [
     "Explicar que uma onda transporta energia sem transportar matéria.",
     "Identificar e medir amplitude, frequência, período e comprimento de onda em uma onda numa corda.",

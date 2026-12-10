@@ -5,9 +5,7 @@
   "titulo": "Por que a Terra não esquenta sem parar?",
   "objeto": "Atmosfera e equilíbrio térmico",
   "resumo": "Monte um planeta do zero, meça a energia que entra e a que sai e descubra o que decide a temperatura em que ele se estabiliza.",
-  "bncc": [
-    "EM13CNT105"
-  ],
+  "bncc": ["EM13CNT101", "EM13CNT105"],
   "objetivos": [
     "Explicar o equilíbrio térmico de um planeta comparando a energia que chega com a energia que sai.",
     "Relacionar o albedo da superfície à quantidade de energia absorvida e à temperatura de equilíbrio.",

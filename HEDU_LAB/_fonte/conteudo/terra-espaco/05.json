@@ -5,9 +5,7 @@
   "titulo": "Um cobertor invisível feito de gás",
   "objeto": "Efeito estufa e clima",
   "resumo": "Você controla os gases da atmosfera, viaja da Era do Gelo a 2020 e descobre, no termômetro, como eles mudam o clima.",
-  "bncc": [
-    "EM13CNT203"
-  ],
+  "bncc": ["EM13CNT105", "EM13CNT203"],
   "objetivos": [
     "Explicar como os gases de efeito estufa retêm parte da radiação infravermelha emitida pela superfície da Terra.",
     "Relacionar a concentração de gases de efeito estufa em diferentes épocas com a temperatura média da superfície.",

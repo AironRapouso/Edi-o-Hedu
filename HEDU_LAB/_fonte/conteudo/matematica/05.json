@@ -5,9 +5,7 @@
   "titulo": "A mesma cerca pode guardar mais espaço?",
   "objeto": "Geometria e medidas: área e perímetro",
   "resumo": "Quadradinhos, um quadro e dois números para descobrir que área e perímetro são independentes e que o formato decide quanto material você gasta.",
-  "bncc": [
-    "EM13MAT201"
-  ],
+  "bncc": ["EM13MAT307", "EM13MAT201"],
   "objetivos": [
     "Diferenciar área e perímetro e calcular as duas medidas em retângulos e figuras formadas por quadrados.",
     "Mostrar, com exemplos, que figuras de mesma área podem ter perímetros diferentes e vice-versa.",

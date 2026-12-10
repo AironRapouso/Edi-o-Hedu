@@ -5,9 +5,7 @@
   "titulo": "O que o café e a bateria do carro têm em comum?",
   "objeto": "Ácidos, bases e pH",
   "resumo": "Um medidor de pH, líquidos do dia a dia e uma torneira de água para descobrir o que a escala de pH mede e por que cada número vale dez vezes o vizinho.",
-  "bncc": [
-    "EM13CNT104"
-  ],
+  "bncc": ["EM13MAT305", "EM13CNT104"],
   "objetivos": [
     "Classificar soluções do cotidiano como ácidas, neutras ou básicas a partir do valor de pH.",
     "Interpretar a escala de pH como escala de potências de dez, comparando a acidez de duas soluções.",

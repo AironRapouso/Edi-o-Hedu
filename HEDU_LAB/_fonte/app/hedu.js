@@ -26,7 +26,7 @@
   var E = ler(CH) || {};
   E.c = E.c || {}; E.et = E.et || {}; E.q = E.q || {};
   var G = ler('hedulab.aluno') || {};
-  function salvar() { gravar(CH, E); }
+  function salvar() { gravar(CH, E); if (typeof montarMapa === 'function') { try { montarMapa(); } catch (e) { } } }
   var ORDEM = $$('.etapa').map(function (s) { return s.getAttribute('data-etapa'); });
 
   /* ---------- campos que se salvam sozinhos ---------- */
@@ -181,7 +181,63 @@
       h += '<p><b>Passo ' + (i + 1) + '.</b> ' + esc(t.getAttribute('data-pergunta')) + '<br>' + bloco(t.value.trim()) + '</p>';
     });
     cx.innerHTML = h;
+    montarMapa();
   }
+
+  /* ---------- mapa de competências (indicadores a partir das evidências da aula) ---------- */
+  function palavras(sel) { return $$(sel).reduce(function (n, t) { return n + (t.value.trim() ? t.value.trim().split(/\s+/).length : 0); }, 0); }
+  function cheios(sel) { var l = $$(sel); return { n: l.filter(function (t) { return t.value.trim().length > 0; }).length, t: l.length }; }
+  function competencias() {
+    var A = window.HEDU_AULA || {}, nh = (A.hipoteses || []).length, i, hip = 0, conf = 0;
+    for (i = 1; i <= nh; i++) { if (valor('hip-' + i)) hip++; if (valor('conf-' + i)) conf++; }
+    var reg = cheios('[data-k^="reg-"]'), tab = cheios('#tabela-registro input'), des = cheios('[data-k^="desafio-"]'), star = cheios('[data-k^="star-"]');
+    var pd = palavras('[data-k^="desafio-"]'), ps = palavras('[data-k^="star-"]');
+    var feitas = ORDEM.filter(function (e) { return E.et[e]; }).length, resp = 0, cert = 0;
+    QS.forEach(function (q, j) { if (E.q[j] != null) { resp++; if (E.q[j] === parseInt(q.getAttribute('data-certa'), 10)) cert++; } });
+    function nv(parte, total, extra) { if (!total || !parte) return 0; return (parte >= total && extra !== false) ? 2 : 1; }
+    return [
+      ['Formulação de hipóteses', nv(hip, nh), hip + ' de ' + nh + ' previsões registradas antes do experimento'],
+      ['Interpretação de dados', nv(reg.n + tab.n, reg.t + tab.t), reg.n + ' de ' + reg.t + ' registros de passos e ' + tab.n + ' de ' + tab.t + ' células da tabela'],
+      ['Resolução de problemas', nv(des.n, des.t, pd >= 12 * des.t), des.n + ' de ' + des.t + ' tarefas do desafio respondidas (' + pd + ' palavras)'],
+      ['Raciocínio lógico e científico', resp < QS.length ? (resp ? 1 : 0) : (cert >= Math.ceil(QS.length * 0.6) ? 2 : 1), resp ? cert + ' de ' + QS.length + ' acertos na avaliação' : 'avaliação não respondida'],
+      ['Pensamento crítico', nv(conf, nh), conf + ' de ' + nh + ' previsões confrontadas com o que foi observado'],
+      ['Argumentação científica', nv(star.n, star.t, ps >= 40), star.n + ' de ' + star.t + ' campos do registro STAR (' + ps + ' palavras)'],
+      ['Autonomia na aprendizagem', nv(feitas, ORDEM.length), feitas + ' de ' + ORDEM.length + ' etapas concluídas']
+    ];
+  }
+  var NIVEL = ['sem evidência ainda', 'em desenvolvimento', 'evidência registrada'], CLN = ['nao', 'parte', 'ok'];
+  function montarMapa() {
+    var cx = $('#mapa-comp'); if (!cx) return;
+    cx.innerHTML = '<table><tr><th>Competência</th><th>Indicador</th><th>Evidência nesta aula</th></tr>' + competencias().map(function (c) {
+      return '<tr><td>' + esc(c[0]) + '</td><td><span class="estado ' + CLN[c[1]] + '">' + NIVEL[c[1]] + '</span></td><td>' + esc(c[2]) + '</td></tr>';
+    }).join('') + '</table>';
+  }
+  function registroTexto() {
+    var A = window.HEDU_AULA || {}, L = [], i;
+    function campo(sel, rot) { $$(sel).forEach(function (t, j) { L.push(rot + ' ' + (j + 1) + ' - ' + (t.getAttribute('data-pergunta') || '') + '\nResposta: ' + (t.value.trim() || '(em branco)')); }); }
+    L.push('Você é um avaliador pedagógico do Ensino Médio. Analise o registro de aprendizagem abaixo, de uma aula com simulador, e identifique o nível do estudante (iniciante, proficiente ou avançado) em cada critério da rubrica e em cada competência listada. Justifique cada nível citando trechos do registro, aponte um ponto forte e um próximo passo. Não invente informações que não estejam no registro.');
+    L.push('AULA: ' + A.lab + ', aula ' + A.numero + ' - ' + A.titulo + ' | Objeto: ' + A.objeto + ' | BNCC: ' + A.bncc + ' | Simulador: ' + A.sim);
+    L.push('PERGUNTA DA AULA: ' + A.pergunta);
+    L.push('COMPETÊNCIAS EM FOCO: ' + (A.competencias || []).join('; '));
+    L.push('RUBRICA:\n' + (A.rubrica || []).map(function (r) { return '- ' + r.criterio + ' | iniciante: ' + r.iniciante + ' | proficiente: ' + r.proficiente + ' | avançado: ' + r.avancado; }).join('\n'));
+    L.push('--- REGISTRO DO ESTUDANTE ---');
+    (A.hipoteses || []).forEach(function (p, j) { L.push('Hipótese ' + (j + 1) + ' - ' + p + '\nPrevisão: ' + (valor('hip-' + (j + 1)) || '(em branco)') + ' | Depois do experimento: ' + (valor('conf-' + (j + 1)) || '(não avaliou)')); });
+    campo('[data-k^="reg-"]', 'Experimentação, passo');
+    L.push('Desafio: ' + A.situacao); campo('[data-k^="desafio-"]', 'Desafio, tarefa');
+    var resp = 0, cert = 0; QS.forEach(function (q, j) { if (E.q[j] != null) { resp++; if (E.q[j] === parseInt(q.getAttribute('data-certa'), 10)) cert++; } });
+    L.push('Avaliação objetiva: ' + cert + ' acertos em ' + QS.length + ' questões (' + resp + ' respondidas).');
+    campo('[data-k^="star-"]', 'STAR, campo');
+    L.push('INDICADORES AUTOMÁTICOS: ' + competencias().map(function (c) { return c[0] + ': ' + NIVEL[c[1]] + ' (' + c[2] + ')'; }).join('; '));
+    return L.join('\n\n');
+  }
+  var btCop = $('#copiar-registro');
+  if (btCop) btCop.addEventListener('click', function () {
+    var t = registroTexto(), ok = function () { btCop.textContent = 'Copiado. Cole no assistente de IA'; }, falha = function () {
+      var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.cssText = 'width:100%;height:12rem;margin-top:1rem';
+      btCop.parentNode.parentNode.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) { btCop.textContent = 'Selecione o texto abaixo e copie'; }
+    };
+    try { navigator.clipboard.writeText(t).then(ok, falha); } catch (e) { falha(); }
+  });
 
   /* ---------- registro de aprendizagem (impressão / PDF) ---------- */
   function montarRegistro() {
@@ -220,6 +276,7 @@
     [['star-situacao', 'Situação'], ['star-tarefa', 'Tarefa'], ['star-acao', 'Ação'], ['star-resultado', 'Resultado'], ['star-aprendizado', 'Aprendizado']].forEach(function (s) {
       var t = $('[data-k="' + s[0] + '"]'); if (t) h += q(s[1] + ': ' + t.getAttribute('data-pergunta'), t.value);
     });
+    h += '<h2>Mapa de competências (indicadores automáticos)</h2><table><tr><th>Competência</th><th>Indicador</th><th>Evidência</th></tr>' + competencias().map(function (c) { return '<tr><td>' + esc(c[0]) + '</td><td>' + NIVEL[c[1]] + '</td><td>' + esc(c[2]) + '</td></tr>'; }).join('') + '</table>';
     h += '<div class="assin"><div>Assinatura do estudante</div><div>Visto do professor</div></div>';
     h += '<p style="font-size:8.5pt;margin-top:14pt">Simulador usado na aula: ' + esc(A.sim) + '. Simulation by PhET Interactive Simulations, University of Colorado Boulder, licensed under CC BY-NC 4.0 (https://phet.colorado.edu).</p>';
     R.innerHTML = h;

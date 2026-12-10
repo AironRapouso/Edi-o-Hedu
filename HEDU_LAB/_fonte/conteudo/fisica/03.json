@@ -5,9 +5,7 @@
   "titulo": "Qual ângulo leva mais longe?",
   "objeto": "Cinemática: lançamento de projéteis",
   "resumo": "Um canhão, três ângulos e um alvo para descobrir que todo lançamento esconde dois movimentos independentes.",
-  "bncc": [
-    "EM13CNT101"
-  ],
+  "bncc": ["EM13CNT204", "EM13CNT101"],
   "objetivos": [
     "Decompor o lançamento de um projétil em um movimento horizontal uniforme e um movimento vertical sob a ação da gravidade.",
     "Relacionar o ângulo de lançamento com o alcance, a altura máxima e o tempo de voo.",

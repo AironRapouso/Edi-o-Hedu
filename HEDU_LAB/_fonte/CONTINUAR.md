@@ -60,3 +60,15 @@ Observações de uso:
 Depende do dono:
 - Chave do Google (variável GEMINI_API_KEY, nunca em arquivo) para a voz definitiva.
 - Licença do PhET para uso comercial (CC BY-NC): vale para o simulador embutido e para os vídeos que o mostram.
+
+## Revisão de 10/12/2026 (ajustes para bater com a conversa de origem)
+
+- BNCC: 12 aulas passaram a usar o código que combina com o texto oficial (matriz.json, aulas e bncc_conferencia.json);
+  o código original ficou como complementar quando combinava em parte. Em 4 aulas (fis-01, mat-04, qui-01, bio-02) a BNCC
+  não tem habilidade mais específica e o código foi mantido.
+- Competências: mapa de 7 competências calculado pelas evidências da aula (app/hedu.js), também no registro em PDF, e botão
+  "Copiar registro para análise por IA" (texto com rubrica, pronto para colar em um assistente). Não há chamada a serviço de IA.
+- Páginas novas: TODOS OS CONTEUDOS.html (motor/catalogo.py) e PROJETO DE ENTREGA.html (motor/projeto.py), geradas pelo montar.py.
+- Conferido: validador 36/36; teste de ponta a ponta em fisica-03, estatistica-06 e biologia-04; mapa e botão de copiar
+  testados em estatistica-06; páginas novas sem estouro em computador e celular. As outras 33 aulas não foram retestadas
+  depois desta mudança no hedu.js.

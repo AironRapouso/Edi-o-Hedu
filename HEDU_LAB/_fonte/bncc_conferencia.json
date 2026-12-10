@@ -1,365 +1,417 @@
 {
-  "fonte": {
-    "documento": "Base Nacional Comum Curricular: Educação é a Base (MEC, versão final com Ensino Médio, arquivo BNCC_EI_EF_110518_versaofinal_site.pdf, 600 páginas)",
-    "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
-    "baixado_em": "2026-12-04",
-    "observacao": "Baixado do site oficial do MEC (redireciona para cdn.mec.gov.br), 3.058.960 bytes. Texto extraído com pypdf. Habilidades de Matemática nas páginas 535 a 548 do PDF (aparecem duas vezes, por competência e por unidade; as duas ocorrências foram comparadas e são idênticas) e de Ciências da Natureza nas páginas 557 a 562 do PDF. Únicos ajustes de extração: junção das linhas quebradas, 'T erra' corrigido para 'Terra' (espaço espúrio da fonte do PDF) e, em EM13MAT502, o expoente de 'y = ax2' grafado como 'y = ax²'."
+ "fonte": {
+  "documento": "Base Nacional Comum Curricular: Educação é a Base (MEC, versão final com Ensino Médio, arquivo BNCC_EI_EF_110518_versaofinal_site.pdf, 600 páginas)",
+  "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+  "baixado_em": "2026-12-04",
+  "observacao": "Baixado do site oficial do MEC (redireciona para cdn.mec.gov.br), 3.058.960 bytes. Texto extraído com pypdf. Habilidades de Matemática nas páginas 535 a 548 do PDF (aparecem duas vezes, por competência e por unidade; as duas ocorrências foram comparadas e são idênticas) e de Ciências da Natureza nas páginas 557 a 562 do PDF. Únicos ajustes de extração: junção das linhas quebradas, 'T erra' corrigido para 'Terra' (espaço espúrio da fonte do PDF) e, em EM13MAT502, o expoente de 'y = ax2' grafado como 'y = ax²'."
+ },
+ "habilidades": {
+  "EM13CNT101": "Analisar e representar, com ou sem o uso de dispositivos e de aplicativos digitais específicos, as transformações e conservações em sistemas que envolvam quantidade de matéria, de energia e de movimento para realizar previsões sobre seus comportamentos em situações cotidianas e em processos produtivos que priorizem o desenvolvimento sustentável, o uso consciente dos recursos naturais e a preservação da vida em todas as suas formas.",
+  "EM13CNT102": "Realizar previsões, avaliar intervenções e/ou construir protótipos de sistemas térmicos que visem à sustentabilidade, considerando sua composição e os efeitos das variáveis termodinâmicas sobre seu funcionamento, considerando também o uso de tecnologias digitais que auxiliem no cálculo de estimativas e no apoio à construção dos protótipos.",
+  "EM13CNT104": "Avaliar os benefícios e os riscos à saúde e ao ambiente, considerando a composição, a toxicidade e a reatividade de diferentes materiais e produtos, como também o nível de exposição a eles, posicionando-se criticamente e propondo soluções individuais e/ou coletivas para seus usos e descartes responsáveis.",
+  "EM13CNT105": "Analisar os ciclos biogeoquímicos e interpretar os efeitos de fenômenos naturais e da interferência humana sobre esses ciclos, para promover ações individuais e/ou coletivas que minimizem consequências nocivas à vida.",
+  "EM13CNT107": "Realizar previsões qualitativas e quantitativas sobre o funcionamento de geradores, motores elétricos e seus componentes, bobinas, transformadores, pilhas, baterias e dispositivos eletrônicos, com base na análise dos processos de transformação e condução de energia envolvidos – com ou sem o uso de dispositivos e aplicativos digitais –, para propor ações que visem a sustentabilidade.",
+  "EM13CNT201": "Analisar e discutir modelos, teorias e leis propostos em diferentes épocas e culturas para comparar distintas explicações sobre o surgimento e a evolução da Vida, da Terra e do Universo com as teorias científicas aceitas atualmente.",
+  "EM13CNT202": "Analisar as diversas formas de manifestação da vida em seus diferentes níveis de organização, bem como as condições ambientais favoráveis e os fatores limitantes a elas, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
+  "EM13CNT203": "Avaliar e prever efeitos de intervenções nos ecossistemas, e seus impactos nos seres vivos e no corpo humano, com base nos mecanismos de manutenção da vida, nos ciclos da matéria e nas transformações e transferências de energia, utilizando representações e simulações sobre tais fatores, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
+  "EM13CNT204": "Elaborar explicações, previsões e cálculos a respeito dos movimentos de objetos na Terra, no Sistema Solar e no Universo com base na análise das interações gravitacionais, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
+  "EM13CNT205": "Interpretar resultados e realizar previsões sobre atividades experimentais, fenômenos naturais e processos tecnológicos, com base nas noções de probabilidade e incerteza, reconhecendo os limites explicativos das ciências.",
+  "EM13CNT206": "Discutir a importância da preservação e conservação da biodiversidade, considerando parâmetros qualitativos e quantitativos, e avaliar os efeitos da ação humana e das políticas ambientais para a garantia da sustentabilidade do planeta.",
+  "EM13CNT301": "Construir questões, elaborar hipóteses, previsões e estimativas, empregar instrumentos de medição e representar e interpretar modelos explicativos, dados e/ou resultados experimentais para construir, avaliar e justificar conclusões no enfrentamento de situações-problema sob uma perspectiva científica.",
+  "EM13MAT102": "Analisar tabelas, gráficos e amostras de pesquisas estatísticas apresentadas em relatórios divulgados por diferentes meios de comunicação, identificando, quando for o caso, inadequações que possam induzir a erros de interpretação, como escalas e amostras não apropriadas.",
+  "EM13MAT201": "Propor ou participar de ações adequadas às demandas da região, preferencialmente para sua comunidade, envolvendo medições e cálculos de perímetro, de área, de volume, de capacidade ou de massa.",
+  "EM13MAT202": "Planejar e executar pesquisa amostral sobre questões relevantes, usando dados coletados diretamente ou em diferentes fontes, e comunicar os resultados por meio de relatório contendo gráficos e interpretação das medidas de tendência central e das medidas de dispersão (amplitude e desvio padrão), utilizando ou não recursos tecnológicos.",
+  "EM13MAT305": "Resolver e elaborar problemas com funções logarítmicas nos quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como os de abalos sísmicos, pH, radioatividade, Matemática Financeira, entre outros.",
+  "EM13MAT306": "Resolver e elaborar problemas em contextos que envolvem fenômenos periódicos reais (ondas sonoras, fases da lua, movimentos cíclicos, entre outros) e comparar suas representações com as funções seno e cosseno, no plano cartesiano, com ou sem apoio de aplicativos de álgebra e geometria.",
+  "EM13MAT307": "Empregar diferentes métodos para a obtenção da medida da área de uma superfície (reconfigurações, aproximação por cortes etc.) e deduzir expressões de cálculo para aplicá-las em situações reais (como o remanejamento e a distribuição de plantações, entre outros), com ou sem apoio de tecnologias digitais.",
+  "EM13MAT311": "Identificar e descrever o espaço amostral de eventos aleatórios, realizando contagem das possibilidades, para resolver e elaborar problemas que envolvem o cálculo da probabilidade.",
+  "EM13MAT312": "Resolver e elaborar problemas que envolvem o cálculo de probabilidade de eventos em experimentos aleatórios sucessivos.",
+  "EM13MAT314": "Resolver e elaborar problemas que envolvem grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade demográfica, energia elétrica etc.).",
+  "EM13MAT316": "Resolver e elaborar problemas, em diferentes contextos, que envolvem cálculo e interpretação das medidas de tendência central (média, moda, mediana) e das medidas de dispersão (amplitude, variância e desvio padrão).",
+  "EM13MAT401": "Converter representações algébricas de funções polinomiais de 1º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais o comportamento é proporcional, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica.",
+  "EM13MAT402": "Converter representações algébricas de funções polinomiais de 2º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais uma variável for diretamente proporcional ao quadrado da outra, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica, entre outros materiais.",
+  "EM13MAT501": "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 1º grau.",
+  "EM13MAT502": "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 2º grau do tipo y = ax².",
+  "EM13MAT503": "Investigar pontos de máximo ou de mínimo de funções quadráticas em contextos envolvendo superfícies, Matemática Financeira ou Cinemática, entre outros, com apoio de tecnologias digitais.",
+  "EM13MAT510": "Investigar conjuntos de dados relativos ao comportamento de duas variáveis numéricas, usando ou não tecnologias da informação, e, quando apropriado, levar em conta a variação e utilizar uma reta para descrever a relação observada.",
+  "EM13MAT511": "Reconhecer a existência de diferentes tipos de espaços amostrais, discretos ou não, e de eventos, equiprováveis ou não, e investigar implicações no cálculo de probabilidades."
+ },
+ "aulas": [
+  {
+   "lab": "fisica",
+   "n": 1,
+   "codigo": "EM13CNT101",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade trata de transformações e conservações de matéria, energia e movimento; a aula trabalha forças, atrito e aceleração (leis de Newton), que só tocam a habilidade pelo lado da previsão de movimentos. A BNCC do Ensino Médio não tem habilidade específica de dinâmica: 'mecânica newtoniana' aparece apenas na lista de conhecimentos das competências 2 e 3.",
+   "sugestao": null
   },
-  "habilidades": {
-    "EM13CNT101": "Analisar e representar, com ou sem o uso de dispositivos e de aplicativos digitais específicos, as transformações e conservações em sistemas que envolvam quantidade de matéria, de energia e de movimento para realizar previsões sobre seus comportamentos em situações cotidianas e em processos produtivos que priorizem o desenvolvimento sustentável, o uso consciente dos recursos naturais e a preservação da vida em todas as suas formas.",
-    "EM13CNT102": "Realizar previsões, avaliar intervenções e/ou construir protótipos de sistemas térmicos que visem à sustentabilidade, considerando sua composição e os efeitos das variáveis termodinâmicas sobre seu funcionamento, considerando também o uso de tecnologias digitais que auxiliem no cálculo de estimativas e no apoio à construção dos protótipos.",
-    "EM13CNT104": "Avaliar os benefícios e os riscos à saúde e ao ambiente, considerando a composição, a toxicidade e a reatividade de diferentes materiais e produtos, como também o nível de exposição a eles, posicionando-se criticamente e propondo soluções individuais e/ou coletivas para seus usos e descartes responsáveis.",
-    "EM13CNT105": "Analisar os ciclos biogeoquímicos e interpretar os efeitos de fenômenos naturais e da interferência humana sobre esses ciclos, para promover ações individuais e/ou coletivas que minimizem consequências nocivas à vida.",
-    "EM13CNT107": "Realizar previsões qualitativas e quantitativas sobre o funcionamento de geradores, motores elétricos e seus componentes, bobinas, transformadores, pilhas, baterias e dispositivos eletrônicos, com base na análise dos processos de transformação e condução de energia envolvidos – com ou sem o uso de dispositivos e aplicativos digitais –, para propor ações que visem a sustentabilidade.",
-    "EM13CNT201": "Analisar e discutir modelos, teorias e leis propostos em diferentes épocas e culturas para comparar distintas explicações sobre o surgimento e a evolução da Vida, da Terra e do Universo com as teorias científicas aceitas atualmente.",
-    "EM13CNT202": "Analisar as diversas formas de manifestação da vida em seus diferentes níveis de organização, bem como as condições ambientais favoráveis e os fatores limitantes a elas, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
-    "EM13CNT203": "Avaliar e prever efeitos de intervenções nos ecossistemas, e seus impactos nos seres vivos e no corpo humano, com base nos mecanismos de manutenção da vida, nos ciclos da matéria e nas transformações e transferências de energia, utilizando representações e simulações sobre tais fatores, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
-    "EM13CNT204": "Elaborar explicações, previsões e cálculos a respeito dos movimentos de objetos na Terra, no Sistema Solar e no Universo com base na análise das interações gravitacionais, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
-    "EM13CNT205": "Interpretar resultados e realizar previsões sobre atividades experimentais, fenômenos naturais e processos tecnológicos, com base nas noções de probabilidade e incerteza, reconhecendo os limites explicativos das ciências.",
-    "EM13CNT206": "Discutir a importância da preservação e conservação da biodiversidade, considerando parâmetros qualitativos e quantitativos, e avaliar os efeitos da ação humana e das políticas ambientais para a garantia da sustentabilidade do planeta.",
-    "EM13CNT301": "Construir questões, elaborar hipóteses, previsões e estimativas, empregar instrumentos de medição e representar e interpretar modelos explicativos, dados e/ou resultados experimentais para construir, avaliar e justificar conclusões no enfrentamento de situações-problema sob uma perspectiva científica.",
-    "EM13MAT102": "Analisar tabelas, gráficos e amostras de pesquisas estatísticas apresentadas em relatórios divulgados por diferentes meios de comunicação, identificando, quando for o caso, inadequações que possam induzir a erros de interpretação, como escalas e amostras não apropriadas.",
-    "EM13MAT201": "Propor ou participar de ações adequadas às demandas da região, preferencialmente para sua comunidade, envolvendo medições e cálculos de perímetro, de área, de volume, de capacidade ou de massa.",
-    "EM13MAT202": "Planejar e executar pesquisa amostral sobre questões relevantes, usando dados coletados diretamente ou em diferentes fontes, e comunicar os resultados por meio de relatório contendo gráficos e interpretação das medidas de tendência central e das medidas de dispersão (amplitude e desvio padrão), utilizando ou não recursos tecnológicos.",
-    "EM13MAT305": "Resolver e elaborar problemas com funções logarítmicas nos quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como os de abalos sísmicos, pH, radioatividade, Matemática Financeira, entre outros.",
-    "EM13MAT306": "Resolver e elaborar problemas em contextos que envolvem fenômenos periódicos reais (ondas sonoras, fases da lua, movimentos cíclicos, entre outros) e comparar suas representações com as funções seno e cosseno, no plano cartesiano, com ou sem apoio de aplicativos de álgebra e geometria.",
-    "EM13MAT307": "Empregar diferentes métodos para a obtenção da medida da área de uma superfície (reconfigurações, aproximação por cortes etc.) e deduzir expressões de cálculo para aplicá-las em situações reais (como o remanejamento e a distribuição de plantações, entre outros), com ou sem apoio de tecnologias digitais.",
-    "EM13MAT311": "Identificar e descrever o espaço amostral de eventos aleatórios, realizando contagem das possibilidades, para resolver e elaborar problemas que envolvem o cálculo da probabilidade.",
-    "EM13MAT312": "Resolver e elaborar problemas que envolvem o cálculo de probabilidade de eventos em experimentos aleatórios sucessivos.",
-    "EM13MAT314": "Resolver e elaborar problemas que envolvem grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade demográfica, energia elétrica etc.).",
-    "EM13MAT316": "Resolver e elaborar problemas, em diferentes contextos, que envolvem cálculo e interpretação das medidas de tendência central (média, moda, mediana) e das medidas de dispersão (amplitude, variância e desvio padrão).",
-    "EM13MAT401": "Converter representações algébricas de funções polinomiais de 1º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais o comportamento é proporcional, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica.",
-    "EM13MAT402": "Converter representações algébricas de funções polinomiais de 2º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais uma variável for diretamente proporcional ao quadrado da outra, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica, entre outros materiais.",
-    "EM13MAT501": "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 1º grau.",
-    "EM13MAT502": "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 2º grau do tipo y = ax².",
-    "EM13MAT503": "Investigar pontos de máximo ou de mínimo de funções quadráticas em contextos envolvendo superfícies, Matemática Financeira ou Cinemática, entre outros, com apoio de tecnologias digitais.",
-    "EM13MAT510": "Investigar conjuntos de dados relativos ao comportamento de duas variáveis numéricas, usando ou não tecnologias da informação, e, quando apropriado, levar em conta a variação e utilizar uma reta para descrever a relação observada.",
-    "EM13MAT511": "Reconhecer a existência de diferentes tipos de espaços amostrais, discretos ou não, e de eventos, equiprováveis ou não, e investigar implicações no cálculo de probabilidades."
+  {
+   "lab": "fisica",
+   "n": 2,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "Conservação e transformação de energia (cinética, potencial, térmica) com previsão do comportamento do sistema é exatamente o que a habilidade descreve, inclusive com uso de aplicativo digital.",
+   "sugestao": null
   },
-  "aulas": [
-    {
-      "lab": "fisica",
-      "n": 1,
-      "codigo": "EM13CNT101",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade trata de transformações e conservações de matéria, energia e movimento; a aula trabalha forças, atrito e aceleração (leis de Newton), que só tocam a habilidade pelo lado da previsão de movimentos. A BNCC do Ensino Médio não tem habilidade específica de dinâmica: 'mecânica newtoniana' aparece apenas na lista de conhecimentos das competências 2 e 3.",
-      "sugestao": null
-    },
-    {
-      "lab": "fisica",
-      "n": 2,
-      "codigo": "EM13CNT101",
-      "veredito": "combina",
-      "justificativa": "Conservação e transformação de energia (cinética, potencial, térmica) com previsão do comportamento do sistema é exatamente o que a habilidade descreve, inclusive com uso de aplicativo digital.",
-      "sugestao": null
-    },
-    {
-      "lab": "fisica",
-      "n": 3,
-      "codigo": "EM13CNT101",
-      "veredito": "combina em parte",
-      "justificativa": "O lançamento de projéteis é previsão de movimento sob a gravidade, não análise de conservações de matéria e energia; a habilidade cobre a aula só de forma indireta.",
-      "sugestao": {
-        "codigo": "EM13CNT204",
-        "motivo": "Trata de explicações, previsões e cálculos sobre movimentos de objetos na Terra com base nas interações gravitacionais, com uso de simulação; é o caso do projétil."
-      }
-    },
-    {
-      "lab": "fisica",
-      "n": 4,
-      "codigo": "EM13CNT301",
-      "veredito": "combina em parte",
-      "justificativa": "Habilidade procedimental e genérica (hipóteses, medições, interpretação de dados): serve a qualquer aula investigativa, mas não cita ondas. Não há habilidade de Ciências da Natureza específica para ondulatória mecânica.",
-      "sugestao": {
-        "codigo": "EM13MAT306",
-        "motivo": "Como complemento: trata de fenômenos periódicos reais (cita ondas sonoras) comparados às funções seno e cosseno, o que corresponde à onda na corda (amplitude, frequência, comprimento de onda)."
-      }
-    },
-    {
-      "lab": "fisica",
-      "n": 5,
-      "codigo": "EM13CNT102",
-      "veredito": "combina",
-      "justificativa": "A aula explora o efeito das variáveis termodinâmicas (pressão, volume, temperatura) e a realização de previsões com apoio digital, como pede a habilidade. Ressalva: o texto fala em sistemas térmicos que visem à sustentabilidade, então convém contextualizar.",
-      "sugestao": null
-    },
-    {
-      "lab": "fisica",
-      "n": 6,
-      "codigo": "EM13CNT107",
-      "veredito": "combina",
-      "justificativa": "Previsões qualitativas e quantitativas sobre pilhas, baterias e componentes de circuitos, com base na condução e transformação de energia e com uso de aplicativo digital: cobre diretamente a montagem de circuitos DC.",
-      "sugestao": null
-    },
-    {
-      "lab": "matematica",
-      "n": 1,
-      "codigo": "EM13MAT501",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade parte de tabelas de números para chegar ao plano cartesiano e à generalização algébrica; o simulador faz o caminho entre a equação da reta e o gráfico (inclinação e intercepto), sem tabelas.",
-      "sugestao": {
-        "codigo": "EM13MAT401",
-        "motivo": "Trata de converter a representação algébrica da função de 1º grau em representação no plano cartesiano com aplicativo, que é o que o Traçando Retas faz."
-      }
-    },
-    {
-      "lab": "matematica",
-      "n": 2,
-      "codigo": "EM13MAT502",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade se restringe a reconhecer, a partir de tabelas, a função do tipo y = ax²; a aula manipula a forma geral da quadrática (coeficientes, vértice, raízes) no gráfico.",
-      "sugestao": {
-        "codigo": "EM13MAT402",
-        "motivo": "Trata de converter a representação algébrica da função de 2º grau em gráfico no plano cartesiano com aplicativo, que é a atividade central do simulador."
-      }
-    },
-    {
-      "lab": "matematica",
-      "n": 3,
-      "codigo": "EM13MAT503",
-      "veredito": "combina",
-      "justificativa": "Investigar pontos de máximo ou de mínimo de funções quadráticas com apoio de tecnologia digital é o objeto da aula; basta contextualizar (superfícies, finanças ou cinemática).",
-      "sugestao": null
-    },
-    {
-      "lab": "matematica",
-      "n": 4,
-      "codigo": "EM13MAT314",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade fala de grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade); a aula trabalha razão e proporção de modo mais elementar (misturas, preço por unidade). É o código mais próximo no Ensino Médio, pois proporcionalidade é tratada sobretudo no Ensino Fundamental.",
-      "sugestao": null
-    },
-    {
-      "lab": "matematica",
-      "n": 5,
-      "codigo": "EM13MAT201",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade pede propor ou participar de ações para a comunidade envolvendo medições de perímetro e área; a aula constrói figuras e calcula área e perímetro no simulador, sem a dimensão de ação comunitária.",
-      "sugestao": {
-        "codigo": "EM13MAT307",
-        "motivo": "Trata de empregar diferentes métodos para obter a medida da área de uma superfície (reconfigurações, cortes) com apoio digital, que é o que o Construtor de Área permite."
-      }
-    },
-    {
-      "lab": "matematica",
-      "n": 6,
-      "codigo": "EM13MAT306",
-      "veredito": "combina",
-      "justificativa": "A habilidade trata das funções seno e cosseno no plano cartesiano com apoio de aplicativo, que é o conteúdo do Tour Trigonométrico. Ressalva: o texto pede contexto de fenômenos periódicos reais.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 1,
-      "codigo": "EM13MAT316",
-      "veredito": "combina",
-      "justificativa": "Cálculo e interpretação de medida de tendência central (média) estão explicitamente na habilidade.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 2,
-      "codigo": "EM13MAT316",
-      "veredito": "combina",
-      "justificativa": "Mediana e medidas de dispersão (amplitude, variância, desvio padrão) estão explicitamente na habilidade.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 3,
-      "codigo": "EM13MAT311",
-      "veredito": "combina",
-      "justificativa": "Contar os caminhos possíveis da bolinha (espaço amostral) para calcular a probabilidade de cada casa corresponde à habilidade. Vale notar que as casas não são equiprováveis, ponto tratado pela EM13MAT511.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 4,
-      "codigo": "EM13MAT312",
-      "veredito": "combina",
-      "justificativa": "Cada desvio da bolinha nos pinos é um experimento aleatório sucessivo; a habilidade trata exatamente do cálculo de probabilidade nesses casos.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 5,
-      "codigo": "EM13MAT510",
-      "veredito": "combina",
-      "justificativa": "Investigar o comportamento de duas variáveis numéricas e usar uma reta para descrever a relação é o que a regressão por quadrados mínimos faz.",
-      "sugestao": null
-    },
-    {
-      "lab": "estatistica",
-      "n": 6,
-      "codigo": "EM13MAT102",
-      "veredito": "nao combina",
-      "justificativa": "A habilidade trata da leitura crítica de tabelas, gráficos e amostras em relatórios divulgados pela mídia; a aula trata da variabilidade entre amostras e da incerteza de medidas experimentais, sem analisar relatórios.",
-      "sugestao": {
-        "codigo": "EM13CNT205",
-        "motivo": "Trata de interpretar resultados de atividades experimentais com base nas noções de probabilidade e incerteza. Outra opção lida no documento é a EM13MAT202 (pesquisa amostral com medidas de tendência central e dispersão)."
-      }
-    },
-    {
-      "lab": "quimica",
-      "n": 1,
-      "codigo": "EM13CNT301",
-      "veredito": "combina em parte",
-      "justificativa": "Habilidade procedimental e genérica: a aula a atinge apenas em 'representar e interpretar modelos explicativos'. A BNCC do Ensino Médio não tem habilidade específica de estrutura atômica ('modelos atômicos' aparece só na lista de conhecimentos da competência 2).",
-      "sugestao": null
-    },
-    {
-      "lab": "quimica",
-      "n": 2,
-      "codigo": "EM13CNT101",
-      "veredito": "combina",
-      "justificativa": "Mudanças de estado são transformações em sistemas que envolvem matéria e energia, com previsão de comportamento e uso de aplicativo, como descreve a habilidade.",
-      "sugestao": null
-    },
-    {
-      "lab": "quimica",
-      "n": 3,
-      "codigo": "EM13CNT101",
-      "veredito": "combina",
-      "justificativa": "Conservação da massa nas reações (balanceamento) é um caso direto de 'transformações e conservações em sistemas que envolvam quantidade de matéria'.",
-      "sugestao": null
-    },
-    {
-      "lab": "quimica",
-      "n": 4,
-      "codigo": "EM13CNT101",
-      "veredito": "combina",
-      "justificativa": "O cálculo estequiométrico (reagente limitante e excesso) é previsão sobre quantidade de matéria nas transformações; 'cálculo estequiométrico' consta da lista de conhecimentos da competência 1.",
-      "sugestao": null
-    },
-    {
-      "lab": "quimica",
-      "n": 5,
-      "codigo": "EM13CNT301",
-      "veredito": "combina em parte",
-      "justificativa": "Habilidade procedimental e genérica; não trata de soluções nem de concentração.",
-      "sugestao": {
-        "codigo": "EM13CNT101",
-        "motivo": "Concentração em mol/L é relação de quantidade de matéria em um sistema, com previsões apoiadas por aplicativo; a habilidade cobre melhor o conteúdo, ainda que sem citar soluções."
-      }
-    },
-    {
-      "lab": "quimica",
-      "n": 6,
-      "codigo": "EM13CNT104",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade trata de avaliar riscos e benefícios de materiais à saúde e ao ambiente (composição, toxicidade, reatividade). A aula só a atende se o pH for usado para discutir riscos e usos de produtos; a medida e a escala em si ficam de fora.",
-      "sugestao": {
-        "codigo": "EM13MAT305",
-        "motivo": "Como complemento: funções logarítmicas em contextos que citam explicitamente o pH, cobrindo a escala logarítmica."
-      }
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 1,
-      "codigo": "EM13CNT204",
-      "veredito": "combina",
-      "justificativa": "Explicações e previsões sobre movimentos de objetos no Sistema Solar com base nas interações gravitacionais, com simulação: correspondência direta.",
-      "sugestao": null
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 2,
-      "codigo": "EM13CNT204",
-      "veredito": "combina",
-      "justificativa": "A habilidade pede explicações e cálculos baseados na análise das interações gravitacionais, que é o objeto da aula.",
-      "sugestao": null
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 3,
-      "codigo": "EM13CNT204",
-      "veredito": "combina",
-      "justificativa": "Movimentos orbitais explicados pela interação gravitacional, com simulador: correspondência direta.",
-      "sugestao": null
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 4,
-      "codigo": "EM13CNT204",
-      "veredito": "combina",
-      "justificativa": "As leis de Kepler são previsões e cálculos sobre o movimento de objetos no Sistema Solar decorrentes da gravitação.",
-      "sugestao": null
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 5,
-      "codigo": "EM13CNT203",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade centra-se em intervenções nos ecossistemas e seus impactos nos seres vivos e no corpo humano; o simulador mostra gases estufa, radiação e temperatura, atingindo só o trecho 'transformações e transferências de energia'.",
-      "sugestao": {
-        "codigo": "EM13CNT105",
-        "motivo": "Trata dos efeitos de fenômenos naturais e da interferência humana sobre os ciclos biogeoquímicos; o próprio documento lista 'camada de ozônio e efeito estufa' entre os conhecimentos da competência 1."
-      }
-    },
-    {
-      "lab": "terra-espaco",
-      "n": 6,
-      "codigo": "EM13CNT105",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade trata de ciclos biogeoquímicos; o equilíbrio térmico da atmosfera é balanço de energia (radiação que entra e que sai), ligado a esses ciclos apenas pela concentração de gases.",
-      "sugestao": {
-        "codigo": "EM13CNT101",
-        "motivo": "Trata de transformações e conservações em sistemas que envolvem energia para realizar previsões, que é o balanço energético da atmosfera."
-      }
-    },
-    {
-      "lab": "biologia",
-      "n": 1,
-      "codigo": "EM13CNT202",
-      "veredito": "combina",
-      "justificativa": "O transporte pela membrana é manifestação da vida no nível celular de organização, analisado com simulação, como prevê a habilidade (que é ampla).",
-      "sugestao": null
-    },
-    {
-      "lab": "biologia",
-      "n": 2,
-      "codigo": "EM13CNT202",
-      "veredito": "combina em parte",
-      "justificativa": "O simulador de difusão é físico-químico (partículas de gás); só entra na habilidade se a aula ligar a difusão às trocas celulares e às condições favoráveis à vida. Não há habilidade específica para difusão.",
-      "sugestao": null
-    },
-    {
-      "lab": "biologia",
-      "n": 3,
-      "codigo": "EM13CNT202",
-      "veredito": "combina",
-      "justificativa": "A expressão gênica é manifestação da vida no nível molecular e celular, analisada com simulação; cabe na habilidade.",
-      "sugestao": null
-    },
-    {
-      "lab": "biologia",
-      "n": 4,
-      "codigo": "EM13CNT201",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade pede comparar modelos e teorias de diferentes épocas e culturas sobre a evolução da vida; o simulador mostra o mecanismo da seleção natural em uma população. Combina plenamente só se a aula comparar explicações (por exemplo, Lamarck e Darwin).",
-      "sugestao": {
-        "codigo": "EM13CNT202",
-        "motivo": "Como complemento: análise da vida em nível de população, das condições ambientais favoráveis e dos fatores limitantes, com simulação, que é o que o simulador manipula."
-      }
-    },
-    {
-      "lab": "biologia",
-      "n": 5,
-      "codigo": "EM13CNT206",
-      "veredito": "combina em parte",
-      "justificativa": "A habilidade trata de preservação e conservação da biodiversidade, ação humana e políticas ambientais; a aula mostra adaptação por seleção natural, sem conservação nem políticas.",
-      "sugestao": {
-        "codigo": "EM13CNT202",
-        "motivo": "Trata das condições ambientais favoráveis e dos fatores limitantes às formas de vida, com simulação, que é o que a aula de adaptação explora."
-      }
-    },
-    {
-      "lab": "biologia",
-      "n": 6,
-      "codigo": "EM13CNT202",
-      "veredito": "combina",
-      "justificativa": "O neurônio é analisado no nível celular de organização da vida, com simulação; 'neurociência' consta da lista de conhecimentos da competência 2.",
-      "sugestao": null
-    }
-  ]
+  {
+   "lab": "fisica",
+   "n": 3,
+   "codigo": "EM13CNT204",
+   "veredito": "combina",
+   "justificativa": "Trata de explicações, previsões e cálculos sobre movimentos de objetos na Terra com base nas interações gravitacionais, com uso de simulação; é o caso do projétil. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT101, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "fisica",
+   "n": 3,
+   "codigo": "EM13CNT101",
+   "veredito": "combina em parte",
+   "justificativa": "O lançamento de projéteis é previsão de movimento sob a gravidade, não análise de conservações de matéria e energia; a habilidade cobre a aula só de forma indireta. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "fisica",
+   "n": 4,
+   "codigo": "EM13MAT306",
+   "veredito": "combina",
+   "justificativa": "Como complemento: trata de fenômenos periódicos reais (cita ondas sonoras) comparados às funções seno e cosseno, o que corresponde à onda na corda (amplitude, frequência, comprimento de onda). Código adotado na revisão de 10/12/2026 no lugar de EM13CNT301, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "fisica",
+   "n": 4,
+   "codigo": "EM13CNT301",
+   "veredito": "combina em parte",
+   "justificativa": "Habilidade procedimental e genérica (hipóteses, medições, interpretação de dados): serve a qualquer aula investigativa, mas não cita ondas. Não há habilidade de Ciências da Natureza específica para ondulatória mecânica. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "fisica",
+   "n": 5,
+   "codigo": "EM13CNT102",
+   "veredito": "combina",
+   "justificativa": "A aula explora o efeito das variáveis termodinâmicas (pressão, volume, temperatura) e a realização de previsões com apoio digital, como pede a habilidade. Ressalva: o texto fala em sistemas térmicos que visem à sustentabilidade, então convém contextualizar.",
+   "sugestao": null
+  },
+  {
+   "lab": "fisica",
+   "n": 6,
+   "codigo": "EM13CNT107",
+   "veredito": "combina",
+   "justificativa": "Previsões qualitativas e quantitativas sobre pilhas, baterias e componentes de circuitos, com base na condução e transformação de energia e com uso de aplicativo digital: cobre diretamente a montagem de circuitos DC.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 1,
+   "codigo": "EM13MAT401",
+   "veredito": "combina",
+   "justificativa": "Trata de converter a representação algébrica da função de 1º grau em representação no plano cartesiano com aplicativo, que é o que o Traçando Retas faz. Código adotado na revisão de 10/12/2026 no lugar de EM13MAT501, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 1,
+   "codigo": "EM13MAT501",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade parte de tabelas de números para chegar ao plano cartesiano e à generalização algébrica; o simulador faz o caminho entre a equação da reta e o gráfico (inclinação e intercepto), sem tabelas. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 2,
+   "codigo": "EM13MAT402",
+   "veredito": "combina",
+   "justificativa": "Trata de converter a representação algébrica da função de 2º grau em gráfico no plano cartesiano com aplicativo, que é a atividade central do simulador. Código adotado na revisão de 10/12/2026 no lugar de EM13MAT502, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 2,
+   "codigo": "EM13MAT502",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade se restringe a reconhecer, a partir de tabelas, a função do tipo y = ax²; a aula manipula a forma geral da quadrática (coeficientes, vértice, raízes) no gráfico. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 3,
+   "codigo": "EM13MAT503",
+   "veredito": "combina",
+   "justificativa": "Investigar pontos de máximo ou de mínimo de funções quadráticas com apoio de tecnologia digital é o objeto da aula; basta contextualizar (superfícies, finanças ou cinemática).",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 4,
+   "codigo": "EM13MAT314",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade fala de grandezas determinadas pela razão ou pelo produto de outras (velocidade, densidade); a aula trabalha razão e proporção de modo mais elementar (misturas, preço por unidade). É o código mais próximo no Ensino Médio, pois proporcionalidade é tratada sobretudo no Ensino Fundamental.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 5,
+   "codigo": "EM13MAT307",
+   "veredito": "combina",
+   "justificativa": "Trata de empregar diferentes métodos para obter a medida da área de uma superfície (reconfigurações, cortes) com apoio digital, que é o que o Construtor de Área permite. Código adotado na revisão de 10/12/2026 no lugar de EM13MAT201, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 5,
+   "codigo": "EM13MAT201",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade pede propor ou participar de ações para a comunidade envolvendo medições de perímetro e área; a aula constrói figuras e calcula área e perímetro no simulador, sem a dimensão de ação comunitária. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "matematica",
+   "n": 6,
+   "codigo": "EM13MAT306",
+   "veredito": "combina",
+   "justificativa": "A habilidade trata das funções seno e cosseno no plano cartesiano com apoio de aplicativo, que é o conteúdo do Tour Trigonométrico. Ressalva: o texto pede contexto de fenômenos periódicos reais.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 1,
+   "codigo": "EM13MAT316",
+   "veredito": "combina",
+   "justificativa": "Cálculo e interpretação de medida de tendência central (média) estão explicitamente na habilidade.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 2,
+   "codigo": "EM13MAT316",
+   "veredito": "combina",
+   "justificativa": "Mediana e medidas de dispersão (amplitude, variância, desvio padrão) estão explicitamente na habilidade.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 3,
+   "codigo": "EM13MAT311",
+   "veredito": "combina",
+   "justificativa": "Contar os caminhos possíveis da bolinha (espaço amostral) para calcular a probabilidade de cada casa corresponde à habilidade. Vale notar que as casas não são equiprováveis, ponto tratado pela EM13MAT511.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 4,
+   "codigo": "EM13MAT312",
+   "veredito": "combina",
+   "justificativa": "Cada desvio da bolinha nos pinos é um experimento aleatório sucessivo; a habilidade trata exatamente do cálculo de probabilidade nesses casos.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 5,
+   "codigo": "EM13MAT510",
+   "veredito": "combina",
+   "justificativa": "Investigar o comportamento de duas variáveis numéricas e usar uma reta para descrever a relação é o que a regressão por quadrados mínimos faz.",
+   "sugestao": null
+  },
+  {
+   "lab": "estatistica",
+   "n": 6,
+   "codigo": "EM13CNT205",
+   "veredito": "combina",
+   "justificativa": "Trata de interpretar resultados de atividades experimentais com base nas noções de probabilidade e incerteza. Outra opção lida no documento é a EM13MAT202 (pesquisa amostral com medidas de tendência central e dispersão). Código adotado na revisão de 10/12/2026 no lugar de EM13MAT102, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 1,
+   "codigo": "EM13CNT301",
+   "veredito": "combina em parte",
+   "justificativa": "Habilidade procedimental e genérica: a aula a atinge apenas em 'representar e interpretar modelos explicativos'. A BNCC do Ensino Médio não tem habilidade específica de estrutura atômica ('modelos atômicos' aparece só na lista de conhecimentos da competência 2).",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 2,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "Mudanças de estado são transformações em sistemas que envolvem matéria e energia, com previsão de comportamento e uso de aplicativo, como descreve a habilidade.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 3,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "Conservação da massa nas reações (balanceamento) é um caso direto de 'transformações e conservações em sistemas que envolvam quantidade de matéria'.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 4,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "O cálculo estequiométrico (reagente limitante e excesso) é previsão sobre quantidade de matéria nas transformações; 'cálculo estequiométrico' consta da lista de conhecimentos da competência 1.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 5,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "Concentração em mol/L é relação de quantidade de matéria em um sistema, com previsões apoiadas por aplicativo; a habilidade cobre melhor o conteúdo, ainda que sem citar soluções. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT301, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 5,
+   "codigo": "EM13CNT301",
+   "veredito": "combina em parte",
+   "justificativa": "Habilidade procedimental e genérica; não trata de soluções nem de concentração. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 6,
+   "codigo": "EM13MAT305",
+   "veredito": "combina",
+   "justificativa": "Como complemento: funções logarítmicas em contextos que citam explicitamente o pH, cobrindo a escala logarítmica. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT104, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "quimica",
+   "n": 6,
+   "codigo": "EM13CNT104",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade trata de avaliar riscos e benefícios de materiais à saúde e ao ambiente (composição, toxicidade, reatividade). A aula só a atende se o pH for usado para discutir riscos e usos de produtos; a medida e a escala em si ficam de fora. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 1,
+   "codigo": "EM13CNT204",
+   "veredito": "combina",
+   "justificativa": "Explicações e previsões sobre movimentos de objetos no Sistema Solar com base nas interações gravitacionais, com simulação: correspondência direta.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 2,
+   "codigo": "EM13CNT204",
+   "veredito": "combina",
+   "justificativa": "A habilidade pede explicações e cálculos baseados na análise das interações gravitacionais, que é o objeto da aula.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 3,
+   "codigo": "EM13CNT204",
+   "veredito": "combina",
+   "justificativa": "Movimentos orbitais explicados pela interação gravitacional, com simulador: correspondência direta.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 4,
+   "codigo": "EM13CNT204",
+   "veredito": "combina",
+   "justificativa": "As leis de Kepler são previsões e cálculos sobre o movimento de objetos no Sistema Solar decorrentes da gravitação.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 5,
+   "codigo": "EM13CNT105",
+   "veredito": "combina",
+   "justificativa": "Trata dos efeitos de fenômenos naturais e da interferência humana sobre os ciclos biogeoquímicos; o próprio documento lista 'camada de ozônio e efeito estufa' entre os conhecimentos da competência 1. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT203, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 5,
+   "codigo": "EM13CNT203",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade centra-se em intervenções nos ecossistemas e seus impactos nos seres vivos e no corpo humano; o simulador mostra gases estufa, radiação e temperatura, atingindo só o trecho 'transformações e transferências de energia'. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 6,
+   "codigo": "EM13CNT101",
+   "veredito": "combina",
+   "justificativa": "Trata de transformações e conservações em sistemas que envolvem energia para realizar previsões, que é o balanço energético da atmosfera. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT105, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "terra-espaco",
+   "n": 6,
+   "codigo": "EM13CNT105",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade trata de ciclos biogeoquímicos; o equilíbrio térmico da atmosfera é balanço de energia (radiação que entra e que sai), ligado a esses ciclos apenas pela concentração de gases. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 1,
+   "codigo": "EM13CNT202",
+   "veredito": "combina",
+   "justificativa": "O transporte pela membrana é manifestação da vida no nível celular de organização, analisado com simulação, como prevê a habilidade (que é ampla).",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 2,
+   "codigo": "EM13CNT202",
+   "veredito": "combina em parte",
+   "justificativa": "O simulador de difusão é físico-químico (partículas de gás); só entra na habilidade se a aula ligar a difusão às trocas celulares e às condições favoráveis à vida. Não há habilidade específica para difusão.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 3,
+   "codigo": "EM13CNT202",
+   "veredito": "combina",
+   "justificativa": "A expressão gênica é manifestação da vida no nível molecular e celular, analisada com simulação; cabe na habilidade.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 4,
+   "codigo": "EM13CNT202",
+   "veredito": "combina",
+   "justificativa": "Como complemento: análise da vida em nível de população, das condições ambientais favoráveis e dos fatores limitantes, com simulação, que é o que o simulador manipula. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT201, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 4,
+   "codigo": "EM13CNT201",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade pede comparar modelos e teorias de diferentes épocas e culturas sobre a evolução da vida; o simulador mostra o mecanismo da seleção natural em uma população. Combina plenamente só se a aula comparar explicações (por exemplo, Lamarck e Darwin). Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 5,
+   "codigo": "EM13CNT202",
+   "veredito": "combina",
+   "justificativa": "Trata das condições ambientais favoráveis e dos fatores limitantes às formas de vida, com simulação, que é o que a aula de adaptação explora. Código adotado na revisão de 10/12/2026 no lugar de EM13CNT206, proposto na conversa de origem.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 5,
+   "codigo": "EM13CNT206",
+   "veredito": "combina em parte",
+   "justificativa": "A habilidade trata de preservação e conservação da biodiversidade, ação humana e políticas ambientais; a aula mostra adaptação por seleção natural, sem conservação nem políticas. Mantido como habilidade complementar.",
+   "sugestao": null
+  },
+  {
+   "lab": "biologia",
+   "n": 6,
+   "codigo": "EM13CNT202",
+   "veredito": "combina",
+   "justificativa": "O neurônio é analisado no nível celular de organização da vida, com simulação; 'neurociência' consta da lista de conhecimentos da competência 2.",
+   "sugestao": null
+  }
+ ]
 }

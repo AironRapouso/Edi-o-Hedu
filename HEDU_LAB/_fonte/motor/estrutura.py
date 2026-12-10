@@ -25,7 +25,7 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
              f'<tr><td>Vídeo de demonstração do simulador em cada aula</td><td>{est("ok" if cont["video"] == total else "parte", str(cont["video"]) + " de " + str(total) + " vídeos")}</td><td>Gravação real do simulador sendo operado, com narração. Não são slides.</td></tr>'
              f'<tr><td>Voz definitiva (a mesma do Short)</td><td>{est("ok", "gravada") if voz_def else est("dono", "depende do dono")}</td><td>Criar a chave gratuita do Google e rodar "GERAR VOZ DO GOOGLE.bat".</td></tr>'
              f'<tr><td>Licença comercial do PhET</td><td>{est("dono", "depende do dono")}</td><td>Obrigatória antes de vender ou incluir em produto pago. Ver a seção de licença.</td></tr>'
-             f'<tr><td>Códigos da BNCC</td><td>{est("parte", "conferidos, com ressalvas")}</td><td>Conferidos com o texto oficial; parte dos códigos sugeridos não combina bem com a aula. Ver a seção da BNCC.</td></tr>'
+             f'<tr><td>Códigos da BNCC</td><td>{est("ok", "conferidos e ajustados")}</td><td>Conferidos com o texto oficial; 12 aulas receberam o código que combina. Em 4 aulas a BNCC não tem habilidade mais específica. Ver a seção da BNCC.</td></tr>'
              '</table></div>')
 
     c.append('<h2>1. O projeto e o posicionamento</h2>'
@@ -68,14 +68,14 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
 
     c.append('<h2>5. O que cada aula contém</h2><div class="tabela-wrap"><table><tr><th>Item proposto</th><th>Situação</th><th>Onde está</th></tr>'
              + "".join(f'<tr><td>{e(a)}</td><td>{b}</td><td>{e(d)}</td></tr>' for a, b, d in [
-                 ("Fundamentação pedagógica na BNCC", est("parte", "com ressalvas"), "Código e texto oficial no material do professor; ver a conferência na seção 9."),
+                 ("Fundamentação pedagógica na BNCC", est("ok", "pronto"), "Código e texto oficial no material do professor; ver a conferência na seção 9."),
                  ("Conteúdo teórico", est("ok", "pronto"), "Etapa Fundamentação teórica."),
                  ("Áudio narrado em português brasileiro", est("ok", "pronto") if cont["audio"] == cont["trechos"] else est("parte", "parcial"), "Tocador em todas as etapas; voz provisória até a chave do Google."),
                  ("Simulação interativa", est("ok", "pronto"), "Simulador oficial do PhET embutido na etapa Experimentação (precisa de internet)."),
                  ("Tutorial de experimentação", est("ok", "pronto") if cont["video"] == total else est("parte", "parcial"), "Vídeo de demonstração gravado no simulador e passos escritos."),
                  ("Atividades práticas", est("ok", "pronto"), "Passos com registro, tabela e desafio."),
                  ("Banco de questões comentadas", est("ok", "pronto"), "Cinco questões por aula (180 no total), com gabarito comentado."),
-                 ("Avaliação por competências", est("ok", "pronto"), "Registro STAR do aluno e rubrica no material do professor."),
+                 ("Avaliação por competências", est("ok", "pronto"), "Registro STAR, mapa de competências por evidências e rubrica no material do professor."),
                  ("Material de apoio ao professor", est("ok", "pronto"), "Página \"Material do professor\" de cada aula, pronta para imprimir."),
                  ("Transcrição do áudio para acessibilidade", est("ok", "pronto"), "Botão Transcrição em cada tocador e texto completo no material do professor.")])
              + '</table></div>')
@@ -86,7 +86,7 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
              '<tr><td>Ação</td><td>Quais experiências realizou?</td></tr><tr><td>Resultado</td><td>O que os dados demonstraram?</td></tr><tr><td>Aprendizado</td><td>Que conhecimento construiu?</td></tr></table></div>'
              '<p><b>Competências mapeadas:</b> raciocínio lógico e científico; formulação de hipóteses; resolução de problemas; interpretação de dados; pensamento crítico; argumentação científica; autonomia na aprendizagem.</p>'
              f'<p>{est("ok", "pronto")} Em cada aula as perguntas STAR foram adaptadas ao tema; o aluno gera o "Registro de aprendizagem" (PDF) com hipóteses, registros, desafio, nota e STAR; o professor tem uma rubrica com três critérios e três níveis.</p>'
-             f'<p>{est("dono", "depende do dono")} A leitura automática das competências por inteligência artificial e a integração ao ambiente virtual da HEDU foram propostas na conversa, mas não fazem parte desta entrega: hoje a evidência é o registro em PDF, avaliado pelo professor.</p>')
+             f'<p>{est("dono", "depende do dono")} Cada aula calcula um mapa de competências a partir das evidências registradas e gera o registro pronto para ser colado em um assistente de inteligência artificial, com a rubrica. A análise automática dentro do ambiente virtual da HEDU depende de integração com a plataforma e de uma chave de serviço; ver o Projeto de entrega.</p>')
 
     c.append('<h2>7. Fases de produção</h2><div class="tabela-wrap"><table><tr><th>Fase</th><th>Meta</th><th>Carga</th><th>Situação</th></tr>'
              f'<tr><td>Fase 1: Validação (piloto)</td><td>36 aulas</td><td>30 horas de aprendizagem</td><td>{est("ok" if n_prontas == total else "parte", f"{n_prontas} de {total} aulas")}</td></tr>'
@@ -112,7 +112,7 @@ def montar(pagina, e, M, ROTA, prontas, BNCC, estado_audio, cont, ATRIB, ATRIB_E
         c.append(f'<p>Os códigos vieram da conversa com o ChatGPT, que já avisava que a associação precisaria ser validada. Cada um foi conferido com o texto oficial: {e(BNCC["fonte"]["documento"])} '
                  f'(<a href="{e(BNCC["fonte"]["url"])}">{e(BNCC["fonte"]["url"])}</a>, baixado em 04/12/2026). O texto das habilidades abaixo é o do documento oficial, sem reescrita.</p>'
                  f'<p><b>Resultado:</b> {cont_v.get("combina", 0)} combinam, {cont_v.get("combina em parte", 0)} combinam em parte e {cont_v.get("nao combina", 0)} não combina. '
-                 'Nesta entrega os códigos das aulas foram mantidos como na conversa de origem; as sugestões abaixo ficam para a decisão pedagógica da HEDU.</p>'
+                 'Na revisão de 10/12/2026, as 12 aulas que tinham sugestão passaram a usar o código que combina com o texto oficial; o código original ficou como complementar quando combinava em parte. Em 4 aulas a BNCC do Ensino Médio não tem habilidade mais específica, e o código original foi mantido.</p>'
                  '<div class="tabela-wrap"><table><tr><th>Aula</th><th>Código</th><th>Conferência</th><th>Justificativa</th><th>Sugestão</th></tr>')
         cls = {"combina": "ok", "combina em parte": "parte", "nao combina": "nao"}
         for a in BNCC["aulas"]:
