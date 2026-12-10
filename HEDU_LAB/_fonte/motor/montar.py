@@ -278,7 +278,7 @@ def pagina_professor(lab, n, a):
 # ------------------------------------------------------------------ página inicial
 def pagina_inicial(prontas):
     c = ['<header class="topo"><span class="marca">HEDU LAB</span><span class="onde">Laboratórios Digitais de Aprendizagem</span>'
-         '<span class="dir"><a href="ESTRUTURA DO PROJETO.html">Estrutura do projeto</a></span></header><main class="pagina">',
+         '<span class="dir"><a href="TODOS OS CONTEUDOS.html">Todos os conteúdos</a><a href="ESTRUTURA DO PROJETO.html">Estrutura do projeto</a></span></header><main class="pagina">',
          '<div class="heroi"><h1>HEDU LAB</h1><p><b style="color:#fff">Da teoria à experimentação científica.</b> Seis laboratórios digitais para o Ensino Médio, '
          'alinhados à BNCC. Em cada aula você ouve a explicação, faz as suas previsões, testa no simulador, resolve um desafio e registra o que aprendeu.</p></div>',
          '<span class="rotulo">Toda aula segue a mesma rota de 50 minutos</span><ol class="rota-vis">'
@@ -328,6 +328,12 @@ def main():
         import estrutura
         open(os.path.join(RAIZ, "ESTRUTURA DO PROJETO.html"), "w", encoding="utf8", newline="\n").write(
             estrutura.montar(pagina, e, M, ROTA, prontas, BNCC, ESTADO_AUDIO, dict(audio=n_audio, trechos=n_trechos, video=n_video), ATRIB, ATRIB_EN))
+    except ImportError:
+        pass
+    try:
+        import catalogo
+        open(os.path.join(RAIZ, "TODOS OS CONTEUDOS.html"), "w", encoding="utf8", newline="\n").write(
+            catalogo.montar(pagina, e, M, prontas, RAIZ, nome_arq, comum.trechos, ATRIB_EN))
     except ImportError:
         pass
     print(f"Site montado: {len(prontas)} aula(s), {n_audio} de {n_trechos} trechos com áudio, {n_video} vídeo(s) de demonstração.")

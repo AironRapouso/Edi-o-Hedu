@@ -8,6 +8,7 @@ COMO ABRIR
 
 O QUE TEM NA PASTA
   ABRIR HEDU LAB.html        página inicial: os 6 laboratórios e as 36 aulas, com o progresso do aluno
+  TODOS OS CONTEUDOS.html    catálogo: cada aula com link para a aula, o material do professor e o vídeo
   ESTRUTURA DO PROJETO.html  o projeto organizado: matriz das aulas, rota, BNCC conferida, voz, licença do PhET
   aulas/                     uma página por aula e uma página "Material do professor" por aula (para imprimir)
   audios/                    a narração de cada etapa de cada aula (MP3)
